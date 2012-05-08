@@ -1,5 +1,5 @@
+#summary Documentation covering gitinspector, it's options and how to use them.
 #labels Featured
-#Documentation covering gitinspector, it's options and how to use them.
 
 = Requirements =
 
