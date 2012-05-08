@@ -1,0 +1,35 @@
+#labels Featured
+#Documentation covering gitinspector, it's options and how to use them.
+
+= Requirements =
+
+  * Git executable defined somewhere in your PATH, otherwise gitinspector will not be able to run git.
+  * A fairly recent Python version; should work with Python 2.6+.
+= Running gitinspector =
+
+The program can be executed using two different methods.
+  # By _changind directory_ to a GIT repository and running the command <code>gitinspector.py [OPTION]...</code>.
+  # By running the command <code>gitinspector.py [OPTION]... [GIT REPOSITORY]</code>
+
+
+= The gitinspector options =
+
+The gitinspector script itself accepts a number of options that modifies it's behaviour and how statistics are generated. It is possible to get a brief explanation of all available options by supplying *-h* or *--help* when running the program.
+
+The available options are:
+
+|| *-c, --checkout-missing* || By default, gitinspector will just print out missing files in a list and skip the inclusion of certain statistics from those files. With this option, gitinspector will try to checkout any missing files before computing statistics. ||
+|| *-f, --file-types=EXTENSIONS* || A comma separated list of file extensions to include when computing statistics. The default file extensions used are: _java,c,cpp,h,hpp,py,glsl,rb,js,sql_ ||
+|| *-H, --hard* || Look harder for duplicates of rows and files. In essence, this passes an additional -C option to the git executable. ||
+|| *-l, --list-file-types* || List all the file extensions available in the current branch of the repository. This can be very useful when you want to check what extensions are available in the repository. These can later be passed to gitinspector using the *-f* or *--file-types* options. ||
+|| *-T, --timeline* || Show commit timeline, including author names. the timeline shows a statistical analysis where the amount of changes is calculated in relation to all other changes made by all other authors a specific month. Using the *-w* option, it is possible to get this output specified in weeks instead. ||
+|| *--tda367* || Show statistics and information in a way that is formatted for the course TDA367/DIT211 this is currently the same as -lTw, but will later include some additional searches for things such as documentation (RAD/SDD). ||
+|| *-w* || Show all statistical information in weeks instead of in months. ||
+|| *-h, --help* || Display this help and exit. ||
+|| *--version* || Output version information and exit. ||
+
+= Windows support =
+
+If you want to run gitinspector under Windows, there are a few things to consider. Refer to the following page for more information:
+
+http://docs.python.org/using/windows.html
