@@ -8,7 +8,7 @@
 = Running gitinspector =
 
 The program can be executed using two different methods.
-  # By _changind directory_ to a GIT repository and running the command <code>gitinspector.py [OPTION]...</code>.
+  # By _changing directory_ to a GIT repository and running the command <code>gitinspector.py [OPTION]...</code>.
   # By running the command <code>gitinspector.py [OPTION]... [GIT REPOSITORY]</code>
 
 
@@ -23,10 +23,11 @@ The available options are:
 || *-H, --hard* || Track rows and look for duplicates harder. In essence, this passes additional -C (and -M) options to the git executable. ||
 || *-l, --list-file-types* || List all the file extensions available in the current branch of the repository. This can be very useful when you want to check what extensions are available in the repository. These can later be passed to gitinspector using the *-f* or *--file-types* options. ||
 || *-m, --metrics* || Include checks for certain metrics during the analysis of commits. Currently very simple, but will be expanded. ||
+|| *-r, --responsibilities* || Show which files the different authors seem most responsible for. ||
 || *-T, --timeline* || Show commit timeline, including author names. the timeline shows a statistical analysis where the amount of changes is calculated in relation to all other changes made by all other authors a specific month. Using the *-w* option, it is possible to get this output specified in weeks instead. ||
 || *--tda367* || Show statistics and information in a way that is formatted for the course TDA367/DIT211; this parameter equals -lmTw. ||
 || *-w* || Show all statistical information in weeks instead of in months. ||
-|| *-x, --exclude* || An exclusion pattern describing file names that should be excluded from the statistics. Works in the same manner as an inverted grep, meaning that any matched file names will be excluded from the generated statistics. ||
+|| *-x, --exclude* || An exclusion pattern describing file names that should be excluded from the statistics. Works in the same manner as an inverted grep, meaning that any matched file names will be excluded from the generated statistics. Can be specified multiple times. ||
 || *-h, --help* || Display this help and exit. ||
 || *--version* || Output version information and exit. ||
 
