@@ -1,0 +1,13 @@
+#summary A list of some frequently asked questions from users of gitinspector.
+#labels Featured
+
+*Q:* In our project, someone accidently used two different e-mail
+addresses when commiting and now we have duplicates for the same user shown by the generated gitinspector statistics.
+
+A: This can easily happen. Luckily, git itself (not gitinspector) offers a solution via the use of a '.mailmap' file. See https://www.kernel.org/pub/software/scm/git/docs/git-shortlog.html#_mapping_authors for more information.
+
+----
+
+*Q:* My insertions minus deletions in the statistics does not equal the number of rows that have survived. There must be something wrong with the statistics!
+
+A: Probably not. The number of surviving rows will usually be different because the contributions from other authors will interfere with the statistics. Some other author might for example remove lines that you have written, or maybe you moved some of their code from one file to another?
