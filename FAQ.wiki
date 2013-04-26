@@ -11,3 +11,9 @@ A: This can easily happen. Luckily, git itself (not gitinspector) offers a solut
 *Q:* My insertions minus deletions in the statistics does not equal the number of rows that have survived. There must be something wrong with the statistics!
 
 A: Probably not. The number of surviving rows will usually be different because the contributions from other authors will interfere with the statistics. Some other author might for example remove lines that you have written, or maybe you moved some of their code from one file to another?
+
+----
+
+*Q:* When showing responsibilities (via the -r flag), gitinspector shows that I am responsible for rows in a file (or files) that I have never edited. How can this be?
+
+A: This is normal and probably means that someone else in the development team moved (or created) rows in that file from code originally written by you.
