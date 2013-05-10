@@ -1,0 +1,4698 @@
+<gitinspector
+	<version>0.2.1</version>
+	<changes>
+		<message>The following historical commit information, by author, was found in the repository</message>
+		<authors>
+			<author>
+				<name>Adam Coulombe</name>
+				<commits>1</commits>
+				<insertions>50</insertions>
+				<deletions>2</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
+			</author>
+			<author>
+				<name>Adam J Sontag</name>
+				<commits>5</commits>
+				<insertions>20</insertions>
+				<deletions>7</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Akintayo Akinwunmi</name>
+				<commits>1</commits>
+				<insertions>9</insertions>
+				<deletions>3</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Alex Sexton</name>
+				<commits>5</commits>
+				<insertions>23</insertions>
+				<deletions>17</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Alexander Farkas</name>
+				<commits>5</commits>
+				<insertions>92</insertions>
+				<deletions>79</deletions>
+				<percentage-of-changes>0.06</percentage-of-changes>
+			</author>
+			<author>
+				<name>Alexis Abril</name>
+				<commits>1</commits>
+				<insertions>24</insertions>
+				<deletions>3</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Allen J Schmidt Jr</name>
+				<commits>1</commits>
+				<insertions>38</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Andrea Giammarchi</name>
+				<commits>1</commits>
+				<insertions>1</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Andrew E Monat</name>
+				<commits>1</commits>
+				<insertions>0</insertions>
+				<deletions>6</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Andrew Plummer</name>
+				<commits>1</commits>
+				<insertions>16</insertions>
+				<deletions>2</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Anton Kovalyov</name>
+				<commits>1</commits>
+				<insertions>7</insertions>
+				<deletions>2</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Anton Matzneller</name>
+				<commits>31</commits>
+				<insertions>253</insertions>
+				<deletions>14091</deletions>
+				<percentage-of-changes>5.11</percentage-of-changes>
+			</author>
+			<author>
+				<name>Anton Ryzhov</name>
+				<commits>2</commits>
+				<insertions>15</insertions>
+				<deletions>2</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Ariel Flesler</name>
+				<commits>189</commits>
+				<insertions>14567</insertions>
+				<deletions>3099</deletions>
+				<percentage-of-changes>6.30</percentage-of-changes>
+			</author>
+			<author>
+				<name>Arne de Bree</name>
+				<commits>2</commits>
+				<insertions>31</insertions>
+				<deletions>3</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Batiste Bieler</name>
+				<commits>1</commits>
+				<insertions>19</insertions>
+				<deletions>3</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Ben Alman</name>
+				<commits>12</commits>
+				<insertions>288</insertions>
+				<deletions>133</deletions>
+				<percentage-of-changes>0.15</percentage-of-changes>
+			</author>
+			<author>
+				<name>Benjamin Truyman</name>
+				<commits>2</commits>
+				<insertions>49</insertions>
+				<deletions>4</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
+			</author>
+			<author>
+				<name>Bennett Sorbo</name>
+				<commits>1</commits>
+				<insertions>13</insertions>
+				<deletions>3</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Berker Peksag</name>
+				<commits>1</commits>
+				<insertions>2</insertions>
+				<deletions>7</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Brandon Aaron</name>
+				<commits>239</commits>
+				<insertions>5916</insertions>
+				<deletions>4372</deletions>
+				<percentage-of-changes>3.67</percentage-of-changes>
+			</author>
+			<author>
+				<name>Brandon Sterne</name>
+				<commits>1</commits>
+				<insertions>21</insertions>
+				<deletions>11</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Brian Brennan</name>
+				<commits>2</commits>
+				<insertions>38</insertions>
+				<deletions>4</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Carl Danley</name>
+				<commits>1</commits>
+				<insertions>54</insertions>
+				<deletions>43</deletions>
+				<percentage-of-changes>0.03</percentage-of-changes>
+			</author>
+			<author>
+				<name>Carl Fürstenberg</name>
+				<commits>1</commits>
+				<insertions>15</insertions>
+				<deletions>0</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Chad Killingsworth</name>
+				<commits>1</commits>
+				<insertions>585</insertions>
+				<deletions>575</deletions>
+				<percentage-of-changes>0.41</percentage-of-changes>
+			</author>
+			<author>
+				<name>Charles McNulty</name>
+				<commits>5</commits>
+				<insertions>47</insertions>
+				<deletions>22</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
+			</author>
+			<author>
+				<name>Chris Faulkner</name>
+				<commits>1</commits>
+				<insertions>19</insertions>
+				<deletions>19</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Colin Snover</name>
+				<commits>52</commits>
+				<insertions>4436</insertions>
+				<deletions>632</deletions>
+				<percentage-of-changes>1.81</percentage-of-changes>
+			</author>
+			<author>
+				<name>Corey Frang</name>
+				<commits>47</commits>
+				<insertions>1967</insertions>
+				<deletions>945</deletions>
+				<percentage-of-changes>1.04</percentage-of-changes>
+			</author>
+			<author>
+				<name>Corey Jewett</name>
+				<commits>6</commits>
+				<insertions>43</insertions>
+				<deletions>14</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
+			</author>
+			<author>
+				<name>Dan Heberden</name>
+				<commits>14</commits>
+				<insertions>158</insertions>
+				<deletions>94</deletions>
+				<percentage-of-changes>0.09</percentage-of-changes>
+			</author>
+			<author>
+				<name>Daniel Chatfield</name>
+				<commits>2</commits>
+				<insertions>27</insertions>
+				<deletions>7</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Daniel Gálvez</name>
+				<commits>2</commits>
+				<insertions>67</insertions>
+				<deletions>37</deletions>
+				<percentage-of-changes>0.04</percentage-of-changes>
+			</author>
+			<author>
+				<name>Daniel Herman</name>
+				<commits>2</commits>
+				<insertions>2</insertions>
+				<deletions>2</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Daniel Pihlstrom</name>
+				<commits>1</commits>
+				<insertions>18</insertions>
+				<deletions>7</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Danil Somsikov</name>
+				<commits>1</commits>
+				<insertions>17</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Dave Methvin</name>
+				<commits>342</commits>
+				<insertions>5082</insertions>
+				<deletions>5415</deletions>
+				<percentage-of-changes>3.74</percentage-of-changes>
+			</author>
+			<author>
+				<name>Dave Reed</name>
+				<commits>5</commits>
+				<insertions>154</insertions>
+				<deletions>78</deletions>
+				<percentage-of-changes>0.08</percentage-of-changes>
+			</author>
+			<author>
+				<name>David Benjamin</name>
+				<commits>1</commits>
+				<insertions>6</insertions>
+				<deletions>3</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>David Bonner</name>
+				<commits>1</commits>
+				<insertions>105</insertions>
+				<deletions>107</deletions>
+				<percentage-of-changes>0.08</percentage-of-changes>
+			</author>
+			<author>
+				<name>David Fox</name>
+				<commits>1</commits>
+				<insertions>6</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>David Murdoch</name>
+				<commits>2</commits>
+				<insertions>5</insertions>
+				<deletions>6</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>David Petersen</name>
+				<commits>2</commits>
+				<insertions>10</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>David Serduke</name>
+				<commits>63</commits>
+				<insertions>6886</insertions>
+				<deletions>2465</deletions>
+				<percentage-of-changes>3.33</percentage-of-changes>
+			</author>
+			<author>
+				<name>Denis Knauf</name>
+				<commits>1</commits>
+				<insertions>1</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Devin Cooper</name>
+				<commits>1</commits>
+				<insertions>20</insertions>
+				<deletions>2</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Digitalxero</name>
+				<commits>1</commits>
+				<insertions>51</insertions>
+				<deletions>0</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
+			</author>
+			<author>
+				<name>Dmitry Gusev</name>
+				<commits>1</commits>
+				<insertions>27</insertions>
+				<deletions>27</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
+			</author>
+			<author>
+				<name>Dominik D Geyer</name>
+				<commits>1</commits>
+				<insertions>1</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Earle Castledine</name>
+				<commits>1</commits>
+				<insertions>20</insertions>
+				<deletions>3</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Ed Engelhardt</name>
+				<commits>7</commits>
+				<insertions>25</insertions>
+				<deletions>21</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
+			</author>
+			<author>
+				<name>Elijah Manor</name>
+				<commits>8</commits>
+				<insertions>650</insertions>
+				<deletions>553</deletions>
+				<percentage-of-changes>0.43</percentage-of-changes>
+			</author>
+			<author>
+				<name>Erick Ruiz de Chávez</name>
+				<commits>4</commits>
+				<insertions>531</insertions>
+				<deletions>222</deletions>
+				<percentage-of-changes>0.27</percentage-of-changes>
+			</author>
+			<author>
+				<name>Filipe Fortes</name>
+				<commits>1</commits>
+				<insertions>11</insertions>
+				<deletions>6</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Franck Marcia</name>
+				<commits>3</commits>
+				<insertions>328</insertions>
+				<deletions>7</deletions>
+				<percentage-of-changes>0.12</percentage-of-changes>
+			</author>
+			<author>
+				<name>Gianni Alessandro Chiappetta</name>
+				<commits>6</commits>
+				<insertions>77</insertions>
+				<deletions>33</deletions>
+				<percentage-of-changes>0.04</percentage-of-changes>
+			</author>
+			<author>
+				<name>Gilles van den Hoven</name>
+				<commits>22</commits>
+				<insertions>659</insertions>
+				<deletions>261</deletions>
+				<percentage-of-changes>0.33</percentage-of-changes>
+			</author>
+			<author>
+				<name>Gilmore Davidson</name>
+				<commits>1</commits>
+				<insertions>5</insertions>
+				<deletions>0</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Greg Hazel</name>
+				<commits>1</commits>
+				<insertions>1</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Greg Lavallee</name>
+				<commits>1</commits>
+				<insertions>68</insertions>
+				<deletions>38</deletions>
+				<percentage-of-changes>0.04</percentage-of-changes>
+			</author>
+			<author>
+				<name>Heungsub Lee</name>
+				<commits>1</commits>
+				<insertions>1</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Iraê Carvalho</name>
+				<commits>3</commits>
+				<insertions>49</insertions>
+				<deletions>8</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
+			</author>
+			<author>
+				<name>Isaac Z Schlueter</name>
+				<commits>1</commits>
+				<insertions>10</insertions>
+				<deletions>2</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Ismail Khair</name>
+				<commits>2</commits>
+				<insertions>5</insertions>
+				<deletions>7</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>J Ryan Stinnett</name>
+				<commits>1</commits>
+				<insertions>1</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Jacob Wright</name>
+				<commits>1</commits>
+				<insertions>6</insertions>
+				<deletions>3</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>James Burke</name>
+				<commits>5</commits>
+				<insertions>112</insertions>
+				<deletions>41</deletions>
+				<percentage-of-changes>0.05</percentage-of-changes>
+			</author>
+			<author>
+				<name>James Huston</name>
+				<commits>7</commits>
+				<insertions>112</insertions>
+				<deletions>11</deletions>
+				<percentage-of-changes>0.04</percentage-of-changes>
+			</author>
+			<author>
+				<name>James Padolsey</name>
+				<commits>1</commits>
+				<insertions>42</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
+			</author>
+			<author>
+				<name>Jared Grippe</name>
+				<commits>1</commits>
+				<insertions>98</insertions>
+				<deletions>5</deletions>
+				<percentage-of-changes>0.04</percentage-of-changes>
+			</author>
+			<author>
+				<name>Jason Bedard</name>
+				<commits>2</commits>
+				<insertions>3</insertions>
+				<deletions>4</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Jason Moon</name>
+				<commits>2</commits>
+				<insertions>71</insertions>
+				<deletions>9</deletions>
+				<percentage-of-changes>0.03</percentage-of-changes>
+			</author>
+			<author>
+				<name>Jay Merrifield</name>
+				<commits>3</commits>
+				<insertions>64</insertions>
+				<deletions>48</deletions>
+				<percentage-of-changes>0.04</percentage-of-changes>
+			</author>
+			<author>
+				<name>Jean Boussier</name>
+				<commits>1</commits>
+				<insertions>28</insertions>
+				<deletions>3</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Jeffery To</name>
+				<commits>1</commits>
+				<insertions>42</insertions>
+				<deletions>6</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
+			</author>
+			<author>
+				<name>Jephte Clain</name>
+				<commits>3</commits>
+				<insertions>8</insertions>
+				<deletions>4</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Jess Thrysoee</name>
+				<commits>2</commits>
+				<insertions>3</insertions>
+				<deletions>3</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Joe Presbrey</name>
+				<commits>1</commits>
+				<insertions>1</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>John Firebaugh</name>
+				<commits>1</commits>
+				<insertions>5</insertions>
+				<deletions>2</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>John Resig</name>
+				<commits>1368</commits>
+				<insertions>55897</insertions>
+				<deletions>45252</deletions>
+				<percentage-of-changes>36.07</percentage-of-changes>
+			</author>
+			<author>
+				<name>Jonathan Sampson</name>
+				<commits>1</commits>
+				<insertions>1</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Jordan Boesch</name>
+				<commits>10</commits>
+				<insertions>165</insertions>
+				<deletions>146</deletions>
+				<percentage-of-changes>0.11</percentage-of-changes>
+			</author>
+			<author>
+				<name>Josh Varner</name>
+				<commits>1</commits>
+				<insertions>7</insertions>
+				<deletions>0</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Julian Aubourg</name>
+				<commits>291</commits>
+				<insertions>14048</insertions>
+				<deletions>11781</deletions>
+				<percentage-of-changes>9.21</percentage-of-changes>
+			</author>
+			<author>
+				<name>Justin</name>
+				<commits>1</commits>
+				<insertions>3</insertions>
+				<deletions>3</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Justin Meyer</name>
+				<commits>4</commits>
+				<insertions>316</insertions>
+				<deletions>49</deletions>
+				<percentage-of-changes>0.13</percentage-of-changes>
+			</author>
+			<author>
+				<name>Jörn Zaefferer</name>
+				<commits>280</commits>
+				<insertions>6800</insertions>
+				<deletions>5032</deletions>
+				<percentage-of-changes>4.22</percentage-of-changes>
+			</author>
+			<author>
+				<name>Karl Swedberg</name>
+				<commits>12</commits>
+				<insertions>247</insertions>
+				<deletions>178</deletions>
+				<percentage-of-changes>0.15</percentage-of-changes>
+			</author>
+			<author>
+				<name>Klaus Hartl</name>
+				<commits>2</commits>
+				<insertions>15</insertions>
+				<deletions>8</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Kyle Robinson Young</name>
+				<commits>1</commits>
+				<insertions>1</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Lee Carpenter</name>
+				<commits>1</commits>
+				<insertions>19</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Li Xudong</name>
+				<commits>2</commits>
+				<insertions>2</insertions>
+				<deletions>2</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>LouisRémi Babé</name>
+				<commits>42</commits>
+				<insertions>1376</insertions>
+				<deletions>1268</deletions>
+				<percentage-of-changes>0.94</percentage-of-changes>
+			</author>
+			<author>
+				<name>MORGAN</name>
+				<commits>1</commits>
+				<insertions>10</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Marcel Greter</name>
+				<commits>1</commits>
+				<insertions>10</insertions>
+				<deletions>2</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Mark Raddatz</name>
+				<commits>1</commits>
+				<insertions>13</insertions>
+				<deletions>2</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Mathias Bynens</name>
+				<commits>6</commits>
+				<insertions>25</insertions>
+				<deletions>23</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
+			</author>
+			<author>
+				<name>Matt Curry</name>
+				<commits>1</commits>
+				<insertions>4</insertions>
+				<deletions>4</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Matt Farmer</name>
+				<commits>2</commits>
+				<insertions>14</insertions>
+				<deletions>8</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Matt Mueller</name>
+				<commits>1</commits>
+				<insertions>0</insertions>
+				<deletions>2</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Matthias Jäggli</name>
+				<commits>1</commits>
+				<insertions>10</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Michael Geary</name>
+				<commits>1</commits>
+				<insertions>6</insertions>
+				<deletions>4</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Michael Monteleone</name>
+				<commits>1</commits>
+				<insertions>41</insertions>
+				<deletions>5</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
+			</author>
+			<author>
+				<name>Michael Murray</name>
+				<commits>1</commits>
+				<insertions>18</insertions>
+				<deletions>3</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Michał Gołębiowski</name>
+				<commits>18</commits>
+				<insertions>720</insertions>
+				<deletions>704</deletions>
+				<percentage-of-changes>0.51</percentage-of-changes>
+			</author>
+			<author>
+				<name>Mike Alsup</name>
+				<commits>10</commits>
+				<insertions>63</insertions>
+				<deletions>30</deletions>
+				<percentage-of-changes>0.03</percentage-of-changes>
+			</author>
+			<author>
+				<name>Mike Pennisi</name>
+				<commits>1</commits>
+				<insertions>1</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Mike Petrovich</name>
+				<commits>1</commits>
+				<insertions>6</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Mike Sherov</name>
+				<commits>78</commits>
+				<insertions>8011</insertions>
+				<deletions>8595</deletions>
+				<percentage-of-changes>5.92</percentage-of-changes>
+			</author>
+			<author>
+				<name>Neeraj Singh</name>
+				<commits>2</commits>
+				<insertions>12</insertions>
+				<deletions>2</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Nguyen Phuc Lam</name>
+				<commits>2</commits>
+				<insertions>35</insertions>
+				<deletions>12</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
+			</author>
+			<author>
+				<name>Nikita Govorov</name>
+				<commits>1</commits>
+				<insertions>24</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Noah Sloan</name>
+				<commits>1</commits>
+				<insertions>13</insertions>
+				<deletions>6</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Nowres Rafid</name>
+				<commits>1</commits>
+				<insertions>5</insertions>
+				<deletions>2</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Oleg Gaidarenko</name>
+				<commits>100</commits>
+				<insertions>1755</insertions>
+				<deletions>1227</deletions>
+				<percentage-of-changes>1.06</percentage-of-changes>
+			</author>
+			<author>
+				<name>Oskari</name>
+				<commits>1</commits>
+				<insertions>1</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Pascal Borreli</name>
+				<commits>1</commits>
+				<insertions>2</insertions>
+				<deletions>2</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Paul Bakaus</name>
+				<commits>9</commits>
+				<insertions>343</insertions>
+				<deletions>22</deletions>
+				<percentage-of-changes>0.13</percentage-of-changes>
+			</author>
+			<author>
+				<name>Paul Irish</name>
+				<commits>2</commits>
+				<insertions>10</insertions>
+				<deletions>2</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Paul Mclanahan</name>
+				<commits>1</commits>
+				<insertions>5</insertions>
+				<deletions>5</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Paul Ramos</name>
+				<commits>3</commits>
+				<insertions>357</insertions>
+				<deletions>211</deletions>
+				<percentage-of-changes>0.20</percentage-of-changes>
+			</author>
+			<author>
+				<name>Pinhook</name>
+				<commits>1</commits>
+				<insertions>4</insertions>
+				<deletions>4</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Rafaël Blais Masson</name>
+				<commits>1</commits>
+				<insertions>4</insertions>
+				<deletions>5</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Renato Oliveira dos Santos</name>
+				<commits>1</commits>
+				<insertions>69</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
+			</author>
+			<author>
+				<name>Rich Dougherty</name>
+				<commits>1</commits>
+				<insertions>8</insertions>
+				<deletions>3</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Richard D Worth</name>
+				<commits>3</commits>
+				<insertions>53</insertions>
+				<deletions>7</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
+			</author>
+			<author>
+				<name>Richard Gibson</name>
+				<commits>114</commits>
+				<insertions>4799</insertions>
+				<deletions>4076</deletions>
+				<percentage-of-changes>3.16</percentage-of-changes>
+			</author>
+			<author>
+				<name>Rick Waldron</name>
+				<commits>240</commits>
+				<insertions>5016</insertions>
+				<deletions>10903</deletions>
+				<percentage-of-changes>5.68</percentage-of-changes>
+			</author>
+			<author>
+				<name>Robert Katić</name>
+				<commits>22</commits>
+				<insertions>198</insertions>
+				<deletions>89</deletions>
+				<percentage-of-changes>0.10</percentage-of-changes>
+			</author>
+			<author>
+				<name>Rod Vagg</name>
+				<commits>1</commits>
+				<insertions>31</insertions>
+				<deletions>16</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
+			</author>
+			<author>
+				<name>Roland Eckl</name>
+				<commits>1</commits>
+				<insertions>1</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Ron Otten</name>
+				<commits>1</commits>
+				<insertions>3</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Russell Holbrook</name>
+				<commits>1</commits>
+				<insertions>1</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Sahab Yazdani</name>
+				<commits>1</commits>
+				<insertions>1</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Sai Lung Wong</name>
+				<commits>3</commits>
+				<insertions>114</insertions>
+				<deletions>45</deletions>
+				<percentage-of-changes>0.06</percentage-of-changes>
+			</author>
+			<author>
+				<name>Sam Bisbee</name>
+				<commits>1</commits>
+				<insertions>10</insertions>
+				<deletions>7</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Schalk Neethling</name>
+				<commits>1</commits>
+				<insertions>1</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Scott González</name>
+				<commits>20</commits>
+				<insertions>88</insertions>
+				<deletions>58</deletions>
+				<percentage-of-changes>0.05</percentage-of-changes>
+			</author>
+			<author>
+				<name>Scott Hughes</name>
+				<commits>1</commits>
+				<insertions>2</insertions>
+				<deletions>0</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Scott Jehl</name>
+				<commits>3</commits>
+				<insertions>8</insertions>
+				<deletions>5</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Sean Catchpole</name>
+				<commits>5</commits>
+				<insertions>8</insertions>
+				<deletions>5</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Sebastian Burkhard</name>
+				<commits>2</commits>
+				<insertions>19</insertions>
+				<deletions>6</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Shi Chuan</name>
+				<commits>1</commits>
+				<insertions>1</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Sindre Sorhus</name>
+				<commits>5</commits>
+				<insertions>36</insertions>
+				<deletions>15</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
+			</author>
+			<author>
+				<name>Steen Nielsen</name>
+				<commits>1</commits>
+				<insertions>4</insertions>
+				<deletions>3</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Stefan Petre</name>
+				<commits>7</commits>
+				<insertions>226</insertions>
+				<deletions>204</deletions>
+				<percentage-of-changes>0.15</percentage-of-changes>
+			</author>
+			<author>
+				<name>Sylvester Keil</name>
+				<commits>1</commits>
+				<insertions>31</insertions>
+				<deletions>3</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>TJ Holowaychuk</name>
+				<commits>1</commits>
+				<insertions>4</insertions>
+				<deletions>4</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Timmy Willison</name>
+				<commits>247</commits>
+				<insertions>4414</insertions>
+				<deletions>3505</deletions>
+				<percentage-of-changes>2.82</percentage-of-changes>
+			</author>
+			<author>
+				<name>Timo Tijhof</name>
+				<commits>16</commits>
+				<insertions>481</insertions>
+				<deletions>303</deletions>
+				<percentage-of-changes>0.28</percentage-of-changes>
+			</author>
+			<author>
+				<name>Toby Brain</name>
+				<commits>1</commits>
+				<insertions>32</insertions>
+				<deletions>3</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Tom H Fuertes</name>
+				<commits>1</commits>
+				<insertions>10</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Tom Viner</name>
+				<commits>1</commits>
+				<insertions>1</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Uri Gilad</name>
+				<commits>2</commits>
+				<insertions>24</insertions>
+				<deletions>6</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Vladimir Zhuravlev</name>
+				<commits>1</commits>
+				<insertions>71</insertions>
+				<deletions>37</deletions>
+				<percentage-of-changes>0.04</percentage-of-changes>
+			</author>
+			<author>
+				<name>Vladislav Zarakovsky</name>
+				<commits>1</commits>
+				<insertions>19</insertions>
+				<deletions>21</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Wesley Walser</name>
+				<commits>1</commits>
+				<insertions>8</insertions>
+				<deletions>3</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Xavi Ramirez</name>
+				<commits>6</commits>
+				<insertions>39</insertions>
+				<deletions>32</deletions>
+				<percentage-of-changes>0.03</percentage-of-changes>
+			</author>
+			<author>
+				<name>Yehuda Katz</name>
+				<commits>50</commits>
+				<insertions>1594</insertions>
+				<deletions>439</deletions>
+				<percentage-of-changes>0.72</percentage-of-changes>
+			</author>
+			<author>
+				<name>Yiming He</name>
+				<commits>1</commits>
+				<insertions>22</insertions>
+				<deletions>4</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>avaly</name>
+				<commits>1</commits>
+				<insertions>54</insertions>
+				<deletions>2</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
+			</author>
+			<author>
+				<name>cmc3cn</name>
+				<commits>1</commits>
+				<insertions>3</insertions>
+				<deletions>3</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>nanto_vi</name>
+				<commits>2</commits>
+				<insertions>26</insertions>
+				<deletions>13</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>ros3cin</name>
+				<commits>1</commits>
+				<insertions>3</insertions>
+				<deletions>4</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>temp01</name>
+				<commits>1</commits>
+				<insertions>12</insertions>
+				<deletions>2</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>tsinha</name>
+				<commits>1</commits>
+				<insertions>10</insertions>
+				<deletions>7</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>unknown</name>
+				<commits>1</commits>
+				<insertions>2</insertions>
+				<deletions>2</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+		</authors>
+	</changes>
+	<blame>
+		<message>Below are the number of rows from each author that have survived and are still intact in the current revision</message>
+		<authors>
+			<author>
+				<name>Adam Coulombe</name>
+				<rows>50</rows>
+				<percentage-in-comments>4.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Adam J Sontag</name>
+				<rows>5</rows>
+				<percentage-in-comments>40.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Alexander Farkas</name>
+				<rows>8</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Alexis Abril</name>
+				<rows>9</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Allen J Schmidt Jr</name>
+				<rows>36</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Andrew Plummer</name>
+				<rows>16</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Anton Kovalyov</name>
+				<rows>3</rows>
+				<percentage-in-comments>33.33</percentage-in-comments>
+			</author>
+			<author>
+				<name>Anton Matzneller</name>
+				<rows>91</rows>
+				<percentage-in-comments>9.89</percentage-in-comments>
+			</author>
+			<author>
+				<name>Anton Ryzhov</name>
+				<rows>7</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Ariel Flesler</name>
+				<rows>473</rows>
+				<percentage-in-comments>10.78</percentage-in-comments>
+			</author>
+			<author>
+				<name>Arne de Bree</name>
+				<rows>10</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Batiste Bieler</name>
+				<rows>10</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Ben Alman</name>
+				<rows>110</rows>
+				<percentage-in-comments>17.27</percentage-in-comments>
+			</author>
+			<author>
+				<name>Benjamin Truyman</name>
+				<rows>21</rows>
+				<percentage-in-comments>14.29</percentage-in-comments>
+			</author>
+			<author>
+				<name>Bennett Sorbo</name>
+				<rows>13</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Brandon Aaron</name>
+				<rows>1796</rows>
+				<percentage-in-comments>8.63</percentage-in-comments>
+			</author>
+			<author>
+				<name>Brandon Sterne</name>
+				<rows>1</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Brian Brennan</name>
+				<rows>9</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Carl Danley</name>
+				<rows>15</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Carl Fürstenberg</name>
+				<rows>1</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Chad Killingsworth</name>
+				<rows>397</rows>
+				<percentage-in-comments>2.27</percentage-in-comments>
+			</author>
+			<author>
+				<name>Charles McNulty</name>
+				<rows>16</rows>
+				<percentage-in-comments>6.25</percentage-in-comments>
+			</author>
+			<author>
+				<name>Chris Faulkner</name>
+				<rows>17</rows>
+				<percentage-in-comments>100.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Colin Snover</name>
+				<rows>380</rows>
+				<percentage-in-comments>11.84</percentage-in-comments>
+			</author>
+			<author>
+				<name>Corey Frang</name>
+				<rows>1385</rows>
+				<percentage-in-comments>6.21</percentage-in-comments>
+			</author>
+			<author>
+				<name>Dan Heberden</name>
+				<rows>33</rows>
+				<percentage-in-comments>6.06</percentage-in-comments>
+			</author>
+			<author>
+				<name>Daniel Chatfield</name>
+				<rows>12</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Daniel Gálvez</name>
+				<rows>16</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Daniel Herman</name>
+				<rows>2</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Daniel Pihlstrom</name>
+				<rows>3</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Danil Somsikov</name>
+				<rows>2</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Dave Methvin</name>
+				<rows>2081</rows>
+				<percentage-in-comments>10.72</percentage-in-comments>
+			</author>
+			<author>
+				<name>Dave Reed</name>
+				<rows>10</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>David Fox</name>
+				<rows>6</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>David Serduke</name>
+				<rows>149</rows>
+				<percentage-in-comments>23.49</percentage-in-comments>
+			</author>
+			<author>
+				<name>Devin Cooper</name>
+				<rows>11</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Dmitry Gusev</name>
+				<rows>26</rows>
+				<percentage-in-comments>19.23</percentage-in-comments>
+			</author>
+			<author>
+				<name>Elijah Manor</name>
+				<rows>24</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Erick Ruiz de Chávez</name>
+				<rows>236</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Filipe Fortes</name>
+				<rows>2</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Gianni Alessandro Chiappetta</name>
+				<rows>21</rows>
+				<percentage-in-comments>38.10</percentage-in-comments>
+			</author>
+			<author>
+				<name>Gilles van den Hoven</name>
+				<rows>1</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Greg Lavallee</name>
+				<rows>2</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Iraê Carvalho</name>
+				<rows>3</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Isaac Z Schlueter</name>
+				<rows>8</rows>
+				<percentage-in-comments>50.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>J Ryan Stinnett</name>
+				<rows>1</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Jacob Wright</name>
+				<rows>1</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>James Burke</name>
+				<rows>48</rows>
+				<percentage-in-comments>22.92</percentage-in-comments>
+			</author>
+			<author>
+				<name>James Huston</name>
+				<rows>31</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>James Padolsey</name>
+				<rows>21</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Jared Grippe</name>
+				<rows>6</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Jason Bedard</name>
+				<rows>3</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Jason Moon</name>
+				<rows>61</rows>
+				<percentage-in-comments>16.39</percentage-in-comments>
+			</author>
+			<author>
+				<name>Jay Merrifield</name>
+				<rows>28</rows>
+				<percentage-in-comments>3.57</percentage-in-comments>
+			</author>
+			<author>
+				<name>Jean Boussier</name>
+				<rows>27</rows>
+				<percentage-in-comments>11.11</percentage-in-comments>
+			</author>
+			<author>
+				<name>Jeffery To</name>
+				<rows>30</rows>
+				<percentage-in-comments>20.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Jephte Clain</name>
+				<rows>3</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Jess Thrysoee</name>
+				<rows>1</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Joe Presbrey</name>
+				<rows>1</rows>
+				<percentage-in-comments>100.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>John Firebaugh</name>
+				<rows>3</rows>
+				<percentage-in-comments>33.33</percentage-in-comments>
+			</author>
+			<author>
+				<name>John Resig</name>
+				<rows>8627</rows>
+				<percentage-in-comments>10.05</percentage-in-comments>
+			</author>
+			<author>
+				<name>Jordan Boesch</name>
+				<rows>12</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Julian Aubourg</name>
+				<rows>3568</rows>
+				<percentage-in-comments>8.07</percentage-in-comments>
+			</author>
+			<author>
+				<name>Justin Meyer</name>
+				<rows>45</rows>
+				<percentage-in-comments>13.33</percentage-in-comments>
+			</author>
+			<author>
+				<name>Jörn Zaefferer</name>
+				<rows>251</rows>
+				<percentage-in-comments>3.59</percentage-in-comments>
+			</author>
+			<author>
+				<name>Karl Swedberg</name>
+				<rows>78</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Kyle Robinson Young</name>
+				<rows>1</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Lee Carpenter</name>
+				<rows>5</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Li Xudong</name>
+				<rows>2</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>LouisRémi Babé</name>
+				<rows>334</rows>
+				<percentage-in-comments>1.50</percentage-in-comments>
+			</author>
+			<author>
+				<name>MORGAN</name>
+				<rows>7</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Marcel Greter</name>
+				<rows>8</rows>
+				<percentage-in-comments>12.50</percentage-in-comments>
+			</author>
+			<author>
+				<name>Mark Raddatz</name>
+				<rows>4</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Mathias Bynens</name>
+				<rows>5</rows>
+				<percentage-in-comments>20.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Matt Farmer</name>
+				<rows>12</rows>
+				<percentage-in-comments>33.33</percentage-in-comments>
+			</author>
+			<author>
+				<name>Matthias Jäggli</name>
+				<rows>9</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Michael Monteleone</name>
+				<rows>8</rows>
+				<percentage-in-comments>12.50</percentage-in-comments>
+			</author>
+			<author>
+				<name>Michał Gołębiowski</name>
+				<rows>392</rows>
+				<percentage-in-comments>9.69</percentage-in-comments>
+			</author>
+			<author>
+				<name>Mike Alsup</name>
+				<rows>3</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Mike Pennisi</name>
+				<rows>1</rows>
+				<percentage-in-comments>100.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Mike Petrovich</name>
+				<rows>4</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Mike Sherov</name>
+				<rows>1954</rows>
+				<percentage-in-comments>4.45</percentage-in-comments>
+			</author>
+			<author>
+				<name>Neeraj Singh</name>
+				<rows>7</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Nguyen Phuc Lam</name>
+				<rows>34</rows>
+				<percentage-in-comments>2.94</percentage-in-comments>
+			</author>
+			<author>
+				<name>Nikita Govorov</name>
+				<rows>16</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Noah Sloan</name>
+				<rows>1</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Nowres Rafid</name>
+				<rows>1</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Oleg Gaidarenko</name>
+				<rows>923</rows>
+				<percentage-in-comments>5.09</percentage-in-comments>
+			</author>
+			<author>
+				<name>Pascal Borreli</name>
+				<rows>2</rows>
+				<percentage-in-comments>100.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Paul Irish</name>
+				<rows>4</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Paul Ramos</name>
+				<rows>298</rows>
+				<percentage-in-comments>2.01</percentage-in-comments>
+			</author>
+			<author>
+				<name>Rafaël Blais Masson</name>
+				<rows>3</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Renato Oliveira dos Santos</name>
+				<rows>65</rows>
+				<percentage-in-comments>10.77</percentage-in-comments>
+			</author>
+			<author>
+				<name>Richard D Worth</name>
+				<rows>13</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Richard Gibson</name>
+				<rows>2999</rows>
+				<percentage-in-comments>8.27</percentage-in-comments>
+			</author>
+			<author>
+				<name>Rick Waldron</name>
+				<rows>1771</rows>
+				<percentage-in-comments>12.93</percentage-in-comments>
+			</author>
+			<author>
+				<name>Robert Katić</name>
+				<rows>71</rows>
+				<percentage-in-comments>12.68</percentage-in-comments>
+			</author>
+			<author>
+				<name>Rod Vagg</name>
+				<rows>3</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Sai Lung Wong</name>
+				<rows>55</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Sam Bisbee</name>
+				<rows>6</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Schalk Neethling</name>
+				<rows>1</rows>
+				<percentage-in-comments>100.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Scott González</name>
+				<rows>26</rows>
+				<percentage-in-comments>7.69</percentage-in-comments>
+			</author>
+			<author>
+				<name>Sebastian Burkhard</name>
+				<rows>12</rows>
+				<percentage-in-comments>8.33</percentage-in-comments>
+			</author>
+			<author>
+				<name>Sindre Sorhus</name>
+				<rows>42</rows>
+				<percentage-in-comments>4.76</percentage-in-comments>
+			</author>
+			<author>
+				<name>Stefan Petre</name>
+				<rows>1</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Sylvester Keil</name>
+				<rows>19</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>TJ Holowaychuk</name>
+				<rows>1</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Timmy Willison</name>
+				<rows>1741</rows>
+				<percentage-in-comments>8.67</percentage-in-comments>
+			</author>
+			<author>
+				<name>Timo Tijhof</name>
+				<rows>279</rows>
+				<percentage-in-comments>17.56</percentage-in-comments>
+			</author>
+			<author>
+				<name>Toby Brain</name>
+				<rows>29</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Tom H Fuertes</name>
+				<rows>10</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Uri Gilad</name>
+				<rows>17</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Vladimir Zhuravlev</name>
+				<rows>11</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Vladislav Zarakovsky</name>
+				<rows>5</rows>
+				<percentage-in-comments>40.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Xavi Ramirez</name>
+				<rows>5</rows>
+				<percentage-in-comments>20.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Yehuda Katz</name>
+				<rows>396</rows>
+				<percentage-in-comments>0.76</percentage-in-comments>
+			</author>
+			<author>
+				<name>Yiming He</name>
+				<rows>14</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>avaly</name>
+				<rows>27</rows>
+				<percentage-in-comments>3.70</percentage-in-comments>
+			</author>
+			<author>
+				<name>cmc3cn</name>
+				<rows>1</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>nanto_vi</name>
+				<rows>22</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>ros3cin</name>
+				<rows>3</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>tsinha</name>
+				<rows>6</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+		</authors>
+	</blame>
+	<timeline>
+		<message>The following history timeline has been gathered from the repository</message>
+		<periods length="month">
+			<period>
+				<name>2006-03</name>
+				<authors>
+					<author>
+						<name>John Resig</name>
+						<work>-------++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>334</modified_rows>
+			</period>
+			<period>
+				<name>2006-04</name>
+				<authors>
+					<author>
+						<name>John Resig</name>
+						<work>-----++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>104</modified_rows>
+			</period>
+			<period>
+				<name>2006-05</name>
+				<authors>
+					<author>
+						<name>Gilles van den Hoven</name>
+						<work>---++++++++</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>----------+++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>993</modified_rows>
+			</period>
+			<period>
+				<name>2006-06</name>
+				<authors>
+					<author>
+						<name>Gilles van den Hoven</name>
+						<work>-+++</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>-----------++++++++++++</work>
+					</author>
+					<author>
+						<name>Stefan Petre</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>3765</modified_rows>
+			</period>
+			<period>
+				<name>2006-07</name>
+				<authors>
+					<author>
+						<name>John Resig</name>
+						<work>------++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Michael Geary</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Yehuda Katz</name>
+						<work>+</work>
+					</author>
+				</authors>
+				<modified_rows>6003</modified_rows>
+			</period>
+			<period>
+				<name>2006-08</name>
+				<authors>
+					<author>
+						<name>Corey Jewett</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>-----------+++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>18404</modified_rows>
+			</period>
+			<period>
+				<name>2006-09</name>
+				<authors>
+					<author>
+						<name>Franck Marcia</name>
+						<work>+++</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>--------+++++++++++++++</work>
+					</author>
+					<author>
+						<name>Jörn Zaefferer</name>
+						<work>------+++++++++++</work>
+					</author>
+					<author>
+						<name>Klaus Hartl</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Paul Bakaus</name>
+						<work>+</work>
+					</author>
+				</authors>
+				<modified_rows>4930</modified_rows>
+			</period>
+			<period>
+				<name>2006-10</name>
+				<authors>
+					<author>
+						<name>Brandon Aaron</name>
+						<work>-----+++++++</work>
+					</author>
+					<author>
+						<name>Gilles van den Hoven</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>----------------+++</work>
+					</author>
+					<author>
+						<name>Jörn Zaefferer</name>
+						<work>-------++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Paul Bakaus</name>
+						<work>++++++</work>
+					</author>
+					<author>
+						<name>Yehuda Katz</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>1460</modified_rows>
+			</period>
+			<period>
+				<name>2006-11</name>
+				<authors>
+					<author>
+						<name>Brandon Aaron</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Jörn Zaefferer</name>
+						<work>----------+++++++++++++</work>
+					</author>
+					<author>
+						<name>Klaus Hartl</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Mike Alsup</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Stefan Petre</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>2311</modified_rows>
+			</period>
+			<period>
+				<name>2006-12</name>
+				<authors>
+					<author>
+						<name>Brandon Aaron</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Dave Methvin</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>-----------++++++++++++</work>
+					</author>
+					<author>
+						<name>Jörn Zaefferer</name>
+						<work>------------+++++++</work>
+					</author>
+					<author>
+						<name>Mike Alsup</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Paul Bakaus</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>4485</modified_rows>
+			</period>
+			<period>
+				<name>2007-01</name>
+				<authors>
+					<author>
+						<name>Brandon Aaron</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>-------------++++++++++</work>
+					</author>
+					<author>
+						<name>Jörn Zaefferer</name>
+						<work>------++++++++</work>
+					</author>
+					<author>
+						<name>Mike Alsup</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Stefan Petre</name>
+						<work>-+</work>
+					</author>
+				</authors>
+				<modified_rows>5184</modified_rows>
+			</period>
+			<period>
+				<name>2007-02</name>
+				<authors>
+					<author>
+						<name>Brandon Aaron</name>
+						<work>--+++++</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>-+</work>
+					</author>
+					<author>
+						<name>Jörn Zaefferer</name>
+						<work>--------+++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>506</modified_rows>
+			</period>
+			<period>
+				<name>2007-03</name>
+				<authors>
+					<author>
+						<name>Brandon Aaron</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>---------++++++++++++++</work>
+					</author>
+					<author>
+						<name>Jörn Zaefferer</name>
+						<work>++</work>
+					</author>
+				</authors>
+				<modified_rows>1147</modified_rows>
+			</period>
+			<period>
+				<name>2007-04</name>
+				<authors>
+					<author>
+						<name>Brandon Aaron</name>
+						<work>-++</work>
+					</author>
+					<author>
+						<name>Corey Jewett</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>-+</work>
+					</author>
+					<author>
+						<name>Jörn Zaefferer</name>
+						<work>++++++++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>1713</modified_rows>
+			</period>
+			<period>
+				<name>2007-05</name>
+				<authors>
+					<author>
+						<name>Brandon Aaron</name>
+						<work>---------++++++++++++++</work>
+					</author>
+					<author>
+						<name>Ed Engelhardt</name>
+						<work>-+</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>--------++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>571</modified_rows>
+			</period>
+			<period>
+				<name>2007-06</name>
+				<authors>
+					<author>
+						<name>Brandon Aaron</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>+++++++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Jörn Zaefferer</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>2727</modified_rows>
+			</period>
+			<period>
+				<name>2007-07</name>
+				<authors>
+					<author>
+						<name>Brandon Aaron</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Ed Engelhardt</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>----++++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Jörn Zaefferer</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Sean Catchpole</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Yehuda Katz</name>
+						<work>+</work>
+					</author>
+				</authors>
+				<modified_rows>1921</modified_rows>
+			</period>
+			<period>
+				<name>2007-08</name>
+				<authors>
+					<author>
+						<name>John Resig</name>
+						<work>-------++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Jörn Zaefferer</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>1151</modified_rows>
+			</period>
+			<period>
+				<name>2007-09</name>
+				<authors>
+					<author>
+						<name>Brandon Aaron</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>-----------------+++++++</work>
+					</author>
+					<author>
+						<name>Paul Mclanahan</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Sean Catchpole</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>5771</modified_rows>
+			</period>
+			<period>
+				<name>2007-10</name>
+				<authors>
+					<author>
+						<name>Brandon Aaron</name>
+						<work>------+++++++++</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>--------++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Jörn Zaefferer</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>246</modified_rows>
+			</period>
+			<period>
+				<name>2007-11</name>
+				<authors>
+					<author>
+						<name>Brandon Aaron</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>David Serduke</name>
+						<work>----+++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>435</modified_rows>
+			</period>
+			<period>
+				<name>2007-12</name>
+				<authors>
+					<author>
+						<name>Brandon Aaron</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>David Serduke</name>
+						<work>------+++++++++++++++++</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Jörn Zaefferer</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Richard D Worth</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Yehuda Katz</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>10207</modified_rows>
+			</period>
+			<period>
+				<name>2008-01</name>
+				<authors>
+					<author>
+						<name>Brandon Aaron</name>
+						<work>++++</work>
+					</author>
+					<author>
+						<name>David Serduke</name>
+						<work>-+++</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>----------++++++++++++++</work>
+					</author>
+					<author>
+						<name>Jörn Zaefferer</name>
+						<work>--+++</work>
+					</author>
+					<author>
+						<name>Yehuda Katz</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>304</modified_rows>
+			</period>
+			<period>
+				<name>2008-02</name>
+				<authors>
+					<author>
+						<name>John Resig</name>
+						<work>----+++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Scott González</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>177</modified_rows>
+			</period>
+			<period>
+				<name>2008-03</name>
+				<authors>
+					<author>
+						<name>John Resig</name>
+						<work>---++++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>41</modified_rows>
+			</period>
+			<period>
+				<name>2008-04</name>
+				<authors>
+					<author>
+						<name>Ariel Flesler</name>
+						<work>-------++++++++++++++</work>
+					</author>
+					<author>
+						<name>Brandon Aaron</name>
+						<work>------++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Jörn Zaefferer</name>
+						<work>-++++++</work>
+					</author>
+					<author>
+						<name>Scott González</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Sean Catchpole</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Yehuda Katz</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>757</modified_rows>
+			</period>
+			<period>
+				<name>2008-05</name>
+				<authors>
+					<author>
+						<name>Ariel Flesler</name>
+						<work>--++++++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Brandon Aaron</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Ed Engelhardt</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Jörn Zaefferer</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Paul Bakaus</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Scott González</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>13587</modified_rows>
+			</period>
+			<period>
+				<name>2008-06</name>
+				<authors>
+					<author>
+						<name>Ariel Flesler</name>
+						<work>----------++++++++++++++</work>
+					</author>
+					<author>
+						<name>Paul Bakaus</name>
+						<work>---------+++++</work>
+					</author>
+					<author>
+						<name>Scott González</name>
+						<work>-+</work>
+					</author>
+				</authors>
+				<modified_rows>77</modified_rows>
+			</period>
+			<period>
+				<name>2008-07</name>
+				<authors>
+					<author>
+						<name>Ariel Flesler</name>
+						<work>------+++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>1672</modified_rows>
+			</period>
+			<period>
+				<name>2008-08</name>
+				<authors>
+					<author>
+						<name>Ariel Flesler</name>
+						<work>------++++</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Jörn Zaefferer</name>
+						<work>------------------------</work>
+					</author>
+				</authors>
+				<modified_rows>483</modified_rows>
+			</period>
+			<period>
+				<name>2008-10</name>
+				<authors>
+					<author>
+						<name>Ariel Flesler</name>
+						<work>----------++++++++++++++</work>
+					</author>
+					<author>
+						<name>Jörn Zaefferer</name>
+						<work>-+</work>
+					</author>
+				</authors>
+				<modified_rows>102</modified_rows>
+			</period>
+			<period>
+				<name>2008-11</name>
+				<authors>
+					<author>
+						<name>Brandon Aaron</name>
+						<work>------------+++++++++++</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>--------+++++++++++</work>
+					</author>
+					<author>
+						<name>Paul Bakaus</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>331</modified_rows>
+			</period>
+			<period>
+				<name>2008-12</name>
+				<authors>
+					<author>
+						<name>Ariel Flesler</name>
+						<work>------+++++++++</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>-------++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Jörn Zaefferer</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>3558</modified_rows>
+			</period>
+			<period>
+				<name>2009-01</name>
+				<authors>
+					<author>
+						<name>Ariel Flesler</name>
+						<work>-+</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>----------------++++++++</work>
+					</author>
+					<author>
+						<name>Jörn Zaefferer</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Scott González</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>7051</modified_rows>
+			</period>
+			<period>
+				<name>2009-02</name>
+				<authors>
+					<author>
+						<name>Ariel Flesler</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Brandon Aaron</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>---------+++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>1289</modified_rows>
+			</period>
+			<period>
+				<name>2009-03</name>
+				<authors>
+					<author>
+						<name>Ariel Flesler</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Brandon Aaron</name>
+						<work>-----------++++++++++++</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>5497</modified_rows>
+			</period>
+			<period>
+				<name>2009-04</name>
+				<authors>
+					<author>
+						<name>Brandon Aaron</name>
+						<work>----------++++++++++++++</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>433</modified_rows>
+			</period>
+			<period>
+				<name>2009-05</name>
+				<authors>
+					<author>
+						<name>Ariel Flesler</name>
+						<work>-+</work>
+					</author>
+					<author>
+						<name>Brandon Aaron</name>
+						<work>-----+++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>-+++</work>
+					</author>
+				</authors>
+				<modified_rows>476</modified_rows>
+			</period>
+			<period>
+				<name>2009-06</name>
+				<authors>
+					<author>
+						<name>Ariel Flesler</name>
+						<work>----++++++++</work>
+					</author>
+					<author>
+						<name>Brandon Aaron</name>
+						<work>-----++++++++</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>-----++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>191</modified_rows>
+			</period>
+			<period>
+				<name>2009-07</name>
+				<authors>
+					<author>
+						<name>Ariel Flesler</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Brandon Aaron</name>
+						<work>-----++++++</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>--------++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Yehuda Katz</name>
+						<work>------++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>2470</modified_rows>
+			</period>
+			<period>
+				<name>2009-08</name>
+				<authors>
+					<author>
+						<name>John Resig</name>
+						<work>---------++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>30</modified_rows>
+			</period>
+			<period>
+				<name>2009-09</name>
+				<authors>
+					<author>
+						<name>Ariel Flesler</name>
+						<work>---++++++++++</work>
+					</author>
+					<author>
+						<name>Brandon Aaron</name>
+						<work>--++++++++</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>--------+++++++++++++++</work>
+					</author>
+					<author>
+						<name>Jörn Zaefferer</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Yehuda Katz</name>
+						<work>-++++</work>
+					</author>
+				</authors>
+				<modified_rows>1929</modified_rows>
+			</period>
+			<period>
+				<name>2009-10</name>
+				<authors>
+					<author>
+						<name>John Resig</name>
+						<work>------------------------</work>
+					</author>
+					<author>
+						<name>TJ Holowaychuk</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>8096</modified_rows>
+			</period>
+			<period>
+				<name>2009-11</name>
+				<authors>
+					<author>
+						<name>Andrea Giammarchi</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Earle Castledine</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>-------+++++++++++++</work>
+					</author>
+					<author>
+						<name>Karl Swedberg</name>
+						<work>----------+++++++++++++</work>
+					</author>
+					<author>
+						<name>LouisRémi Babé</name>
+						<work>++</work>
+					</author>
+					<author>
+						<name>Rich Dougherty</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Robert Katić</name>
+						<work>-----++++++++</work>
+					</author>
+					<author>
+						<name>Scott González</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Yehuda Katz</name>
+						<work>+</work>
+					</author>
+				</authors>
+				<modified_rows>702</modified_rows>
+			</period>
+			<period>
+				<name>2009-12</name>
+				<authors>
+					<author>
+						<name>Alexander Farkas</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Batiste Bieler</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Ben Alman</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Dave Methvin</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>David Petersen</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>James Padolsey</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>----------+++++++++++++++</work>
+					</author>
+					<author>
+						<name>Justin Meyer</name>
+						<work>++</work>
+					</author>
+					<author>
+						<name>Jörn Zaefferer</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Karl Swedberg</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>LouisRémi Babé</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Robert Katić</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Yehuda Katz</name>
+						<work>+</work>
+					</author>
+				</authors>
+				<modified_rows>4262</modified_rows>
+			</period>
+			<period>
+				<name>2010-01</name>
+				<authors>
+					<author>
+						<name>Ben Alman</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Filipe Fortes</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Iraê Carvalho</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>-------++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Karl Swedberg</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Matt Curry</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Michael Monteleone</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Mike Alsup</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Neeraj Singh</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Paul Irish</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Rick Waldron</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Robert Katić</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Yehuda Katz</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>2848</modified_rows>
+			</period>
+			<period>
+				<name>2010-02</name>
+				<authors>
+					<author>
+						<name>Ben Alman</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Brandon Aaron</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>--------+++++++++++++++</work>
+					</author>
+					<author>
+						<name>Justin Meyer</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Neeraj Singh</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Noah Sloan</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Robert Katić</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Tom Viner</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>4938</modified_rows>
+			</period>
+			<period>
+				<name>2010-03</name>
+				<authors>
+					<author>
+						<name>Brandon Aaron</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>-++++++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Robert Katić</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>6967</modified_rows>
+			</period>
+			<period>
+				<name>2010-04</name>
+				<authors>
+					<author>
+						<name>John Resig</name>
+						<work>---------+++++++++++++++</work>
+					</author>
+					<author>
+						<name>Mike Alsup</name>
+						<work>-++++++++++++</work>
+					</author>
+					<author>
+						<name>Robert Katić</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>52</modified_rows>
+			</period>
+			<period>
+				<name>2010-05</name>
+				<authors>
+					<author>
+						<name>J Ryan Stinnett</name>
+						<work>------------++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>2</modified_rows>
+			</period>
+			<period>
+				<name>2010-06</name>
+				<authors>
+					<author>
+						<name>Adam J Sontag</name>
+						<work>------++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Dave Methvin</name>
+						<work>--++</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>---++++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>LouisRémi Babé</name>
+						<work>--++++</work>
+					</author>
+				</authors>
+				<modified_rows>51</modified_rows>
+			</period>
+			<period>
+				<name>2010-07</name>
+				<authors>
+					<author>
+						<name>Dave Reed</name>
+						<work>--+++++++</work>
+					</author>
+					<author>
+						<name>Heungsub Lee</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Jörn Zaefferer</name>
+						<work>-----------+++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>273</modified_rows>
+			</period>
+			<period>
+				<name>2010-08</name>
+				<authors>
+					<author>
+						<name>Dave Methvin</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>--------+++++++++++++++</work>
+					</author>
+					<author>
+						<name>Robert Katić</name>
+						<work>+</work>
+					</author>
+				</authors>
+				<modified_rows>254</modified_rows>
+			</period>
+			<period>
+				<name>2010-09</name>
+				<authors>
+					<author>
+						<name>Brandon Aaron</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Colin Snover</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Dave Methvin</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Dave Reed</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>David Petersen</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Jacob Wright</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>--------++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Karl Swedberg</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Robert Katić</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>temp01</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>unknown</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>8284</modified_rows>
+			</period>
+			<period>
+				<name>2010-10</name>
+				<authors>
+					<author>
+						<name>Alex Sexton</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Anton Matzneller</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Colin Snover</name>
+						<work>-----++++++++++++</work>
+					</author>
+					<author>
+						<name>Dan Heberden</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Dave Methvin</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Jared Grippe</name>
+						<work>+++</work>
+					</author>
+					<author>
+						<name>Jephte Clain</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>---------+++++++++++++++</work>
+					</author>
+					<author>
+						<name>Justin Meyer</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Karl Swedberg</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>LouisRémi Babé</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Paul Irish</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Pinhook</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Rick Waldron</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Ron Otten</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Scott González</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Yehuda Katz</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>1768</modified_rows>
+			</period>
+			<period>
+				<name>2010-11</name>
+				<authors>
+					<author>
+						<name>Adam J Sontag</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Anton Matzneller</name>
+						<work>-++++++++</work>
+					</author>
+					<author>
+						<name>Colin Snover</name>
+						<work>++</work>
+					</author>
+					<author>
+						<name>Dan Heberden</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Jephte Clain</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>--------+++++++++++++++</work>
+					</author>
+					<author>
+						<name>Rick Waldron</name>
+						<work>-++++++++++</work>
+					</author>
+					<author>
+						<name>Russell Holbrook</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>627</modified_rows>
+			</period>
+			<period>
+				<name>2010-12</name>
+				<authors>
+					<author>
+						<name>Anton Matzneller</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Ben Alman</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Colin Snover</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Dave Methvin</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Gianni Alessandro Chiappetta</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>James Burke</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Julian Aubourg</name>
+						<work>-----------++++++++++++++</work>
+					</author>
+					<author>
+						<name>LouisRémi Babé</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Rick Waldron</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>10496</modified_rows>
+			</period>
+			<period>
+				<name>2011-01</name>
+				<authors>
+					<author>
+						<name>Adam J Sontag</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Alex Sexton</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Anton Matzneller</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Brandon Sterne</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Colin Snover</name>
+						<work>-++++++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Corey Frang</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Dan Heberden</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Dave Methvin</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Digitalxero</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Gianni Alessandro Chiappetta</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Julian Aubourg</name>
+						<work>---------++++++++++++</work>
+					</author>
+					<author>
+						<name>Lee Carpenter</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>LouisRémi Babé</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Mathias Bynens</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Rick Waldron</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Scott González</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Scott Jehl</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Sylvester Keil</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Timmy Willison</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Xavi Ramirez</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Yehuda Katz</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>8505</modified_rows>
+			</period>
+			<period>
+				<name>2011-02</name>
+				<authors>
+					<author>
+						<name>Alex Sexton</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Anton Kovalyov</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Anton Matzneller</name>
+						<work>-------------------------</work>
+					</author>
+					<author>
+						<name>Charles McNulty</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Colin Snover</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Corey Frang</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Dan Heberden</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Dave Methvin</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>David Murdoch</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>James Burke</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Jordan Boesch</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Josh Varner</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Julian Aubourg</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>LouisRémi Babé</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Rick Waldron</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Timmy Willison</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>16295</modified_rows>
+			</period>
+			<period>
+				<name>2011-03</name>
+				<authors>
+					<author>
+						<name>Ben Alman</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Charles McNulty</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Dan Heberden</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Dave Methvin</name>
+						<work>-++</work>
+					</author>
+					<author>
+						<name>Jess Thrysoee</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>---++++++</work>
+					</author>
+					<author>
+						<name>Jordan Boesch</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Julian Aubourg</name>
+						<work>---------+++++++++</work>
+					</author>
+					<author>
+						<name>LouisRémi Babé</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Michael Murray</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Richard D Worth</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Rick Waldron</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Timmy Willison</name>
+						<work>----------++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>2804</modified_rows>
+			</period>
+			<period>
+				<name>2011-04</name>
+				<authors>
+					<author>
+						<name>Alexander Farkas</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Alexis Abril</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Brian Brennan</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Carl Fürstenberg</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Dan Heberden</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Dave Methvin</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Gilmore Davidson</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>James Burke</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>John Firebaugh</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>---------++++++++++++++</work>
+					</author>
+					<author>
+						<name>Jordan Boesch</name>
+						<work>-+</work>
+					</author>
+					<author>
+						<name>Julian Aubourg</name>
+						<work>---++++++</work>
+					</author>
+					<author>
+						<name>LouisRémi Babé</name>
+						<work>------------++++++++++++</work>
+					</author>
+					<author>
+						<name>Rick Waldron</name>
+						<work>-+++</work>
+					</author>
+					<author>
+						<name>Sam Bisbee</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Timmy Willison</name>
+						<work>----+++++</work>
+					</author>
+				</authors>
+				<modified_rows>7902</modified_rows>
+			</period>
+			<period>
+				<name>2011-05</name>
+				<authors>
+					<author>
+						<name>Corey Frang</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Daniel Pihlstrom</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>---+++++++++</work>
+					</author>
+					<author>
+						<name>Julian Aubourg</name>
+						<work>+++</work>
+					</author>
+					<author>
+						<name>LouisRémi Babé</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Mathias Bynens</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Rick Waldron</name>
+						<work>++</work>
+					</author>
+					<author>
+						<name>Sahab Yazdani</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Scott Hughes</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Timmy Willison</name>
+						<work>--------++++++++++++++++</work>
+					</author>
+					<author>
+						<name>avaly</name>
+						<work>+</work>
+					</author>
+				</authors>
+				<modified_rows>1631</modified_rows>
+			</period>
+			<period>
+				<name>2011-06</name>
+				<authors>
+					<author>
+						<name>Corey Frang</name>
+						<work>-+++</work>
+					</author>
+					<author>
+						<name>Greg Hazel</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Julian Aubourg</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Mike Sherov</name>
+						<work>--++++++++</work>
+					</author>
+					<author>
+						<name>Rick Waldron</name>
+						<work>---+++++++++++++</work>
+					</author>
+					<author>
+						<name>Schalk Neethling</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Timmy Willison</name>
+						<work>------------++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>511</modified_rows>
+			</period>
+			<period>
+				<name>2011-07</name>
+				<authors>
+					<author>
+						<name>Corey Frang</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Dave Methvin</name>
+						<work>------------++++++++++++</work>
+					</author>
+					<author>
+						<name>Denis Knauf</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Julian Aubourg</name>
+						<work>++++</work>
+					</author>
+					<author>
+						<name>Rick Waldron</name>
+						<work>-+</work>
+					</author>
+					<author>
+						<name>Steen Nielsen</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Timmy Willison</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Timo Tijhof</name>
+						<work>+</work>
+					</author>
+				</authors>
+				<modified_rows>1257</modified_rows>
+			</period>
+			<period>
+				<name>2011-08</name>
+				<authors>
+					<author>
+						<name>Anton Ryzhov</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Dave Methvin</name>
+						<work>----------+++++++++++++</work>
+					</author>
+					<author>
+						<name>Julian Aubourg</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Rick Waldron</name>
+						<work>++++</work>
+					</author>
+					<author>
+						<name>Scott Jehl</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Timmy Willison</name>
+						<work>----+++++</work>
+					</author>
+				</authors>
+				<modified_rows>997</modified_rows>
+			</period>
+			<period>
+				<name>2011-09</name>
+				<authors>
+					<author>
+						<name>Corey Frang</name>
+						<work>--++++++++</work>
+					</author>
+					<author>
+						<name>Dave Methvin</name>
+						<work>---------++++++++</work>
+					</author>
+					<author>
+						<name>Julian Aubourg</name>
+						<work>-------+++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Mathias Bynens</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Rick Waldron</name>
+						<work>---++++++++</work>
+					</author>
+					<author>
+						<name>Timmy Willison</name>
+						<work>-------+++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>3722</modified_rows>
+			</period>
+			<period>
+				<name>2011-10</name>
+				<authors>
+					<author>
+						<name>Corey Frang</name>
+						<work>-++</work>
+					</author>
+					<author>
+						<name>Dave Methvin</name>
+						<work>---------++++++++++++++</work>
+					</author>
+					<author>
+						<name>Julian Aubourg</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Mathias Bynens</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Matt Mueller</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Mike Sherov</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Rick Waldron</name>
+						<work>+++++</work>
+					</author>
+					<author>
+						<name>Shi Chuan</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Timmy Willison</name>
+						<work>--------++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>1249</modified_rows>
+			</period>
+			<period>
+				<name>2011-11</name>
+				<authors>
+					<author>
+						<name>Berker Peksag</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Corey Frang</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Daniel Herman</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Dave Methvin</name>
+						<work>-++</work>
+					</author>
+					<author>
+						<name>James Burke</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Julian Aubourg</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Justin</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Mike Sherov</name>
+						<work>------------++++++++++++</work>
+					</author>
+					<author>
+						<name>Oleg Gaidarenko</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Rick Waldron</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Timmy Willison</name>
+						<work>-++</work>
+					</author>
+					<author>
+						<name>Toby Brain</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>4841</modified_rows>
+			</period>
+			<period>
+				<name>2011-12</name>
+				<authors>
+					<author>
+						<name>Dave Methvin</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Mike Sherov</name>
+						<work>-------------++++++++++</work>
+					</author>
+					<author>
+						<name>Rafaël Blais Masson</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Richard Gibson</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Rick Waldron</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Timmy Willison</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>10822</modified_rows>
+			</period>
+			<period>
+				<name>2012-01</name>
+				<authors>
+					<author>
+						<name>Dave Methvin</name>
+						<work>++++</work>
+					</author>
+					<author>
+						<name>Joe Presbrey</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Julian Aubourg</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Mike Sherov</name>
+						<work>-------++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Oleg Gaidarenko</name>
+						<work>+++++</work>
+					</author>
+					<author>
+						<name>Richard Gibson</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Rick Waldron</name>
+						<work>+++</work>
+					</author>
+					<author>
+						<name>Timmy Willison</name>
+						<work>++</work>
+					</author>
+					<author>
+						<name>cmc3cn</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>510</modified_rows>
+			</period>
+			<period>
+				<name>2012-02</name>
+				<authors>
+					<author>
+						<name>Arne de Bree</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Dave Methvin</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Mathias Bynens</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Mike Sherov</name>
+						<work>-----------++++++++++++</work>
+					</author>
+					<author>
+						<name>Richard Gibson</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Rick Waldron</name>
+						<work>-+</work>
+					</author>
+					<author>
+						<name>Scott González</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Sindre Sorhus</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Vladislav Zarakovsky</name>
+						<work>--++</work>
+					</author>
+				</authors>
+				<modified_rows>355</modified_rows>
+			</period>
+			<period>
+				<name>2012-03</name>
+				<authors>
+					<author>
+						<name>Andrew E Monat</name>
+						<work>-</work>
+					</author>
+					<author>
+						<name>Dave Methvin</name>
+						<work>---+++++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Julian Aubourg</name>
+						<work>-+++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>LouisRémi Babé</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Mike Sherov</name>
+						<work>-</work>
+					</author>
+					<author>
+						<name>Oleg Gaidarenko</name>
+						<work>-++</work>
+					</author>
+					<author>
+						<name>Oskari</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Rick Waldron</name>
+						<work>++++++++++++</work>
+					</author>
+					<author>
+						<name>Robert Katić</name>
+						<work>--</work>
+					</author>
+					<author>
+						<name>Sindre Sorhus</name>
+						<work>-+</work>
+					</author>
+					<author>
+						<name>Timmy Willison</name>
+						<work>-++++</work>
+					</author>
+				</authors>
+				<modified_rows>286</modified_rows>
+			</period>
+			<period>
+				<name>2012-04</name>
+				<authors>
+					<author>
+						<name>Arne de Bree</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Charles McNulty</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Corey Frang</name>
+						<work>---------++++++++++</work>
+					</author>
+					<author>
+						<name>Dave Methvin</name>
+						<work>---------+++++++++++</work>
+					</author>
+					<author>
+						<name>Dominik D Geyer</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Julian Aubourg</name>
+						<work>-----+++++++</work>
+					</author>
+					<author>
+						<name>Mike Sherov</name>
+						<work>----+++++</work>
+					</author>
+					<author>
+						<name>Oleg Gaidarenko</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Richard Gibson</name>
+						<work>---+++</work>
+					</author>
+					<author>
+						<name>Rick Waldron</name>
+						<work>-----------++++++++++++</work>
+					</author>
+					<author>
+						<name>Sindre Sorhus</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Timo Tijhof</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Yehuda Katz</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>tsinha</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>4931</modified_rows>
+			</period>
+			<period>
+				<name>2012-05</name>
+				<authors>
+					<author>
+						<name>Ben Alman</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Corey Frang</name>
+						<work>----++++++</work>
+					</author>
+					<author>
+						<name>Dave Methvin</name>
+						<work>-</work>
+					</author>
+					<author>
+						<name>Jason Moon</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Julian Aubourg</name>
+						<work>-+++</work>
+					</author>
+					<author>
+						<name>Jörn Zaefferer</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Matt Farmer</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Mike Sherov</name>
+						<work>----++++</work>
+					</author>
+					<author>
+						<name>Oleg Gaidarenko</name>
+						<work>--++++</work>
+					</author>
+					<author>
+						<name>Richard Gibson</name>
+						<work>----------++++++++++++++</work>
+					</author>
+					<author>
+						<name>Rick Waldron</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Scott González</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Sindre Sorhus</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Timmy Willison</name>
+						<work>-+++</work>
+					</author>
+					<author>
+						<name>Timo Tijhof</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>2935</modified_rows>
+			</period>
+			<period>
+				<name>2012-06</name>
+				<authors>
+					<author>
+						<name>Corey Frang</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Dave Methvin</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Jeffery To</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Julian Aubourg</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Jörn Zaefferer</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Mike Sherov</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Oleg Gaidarenko</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Richard Gibson</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Rick Waldron</name>
+						<work>----------------------++</work>
+					</author>
+					<author>
+						<name>Timmy Willison</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Timo Tijhof</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Vladimir Zhuravlev</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>10915</modified_rows>
+			</period>
+			<period>
+				<name>2012-07</name>
+				<authors>
+					<author>
+						<name>Chad Killingsworth</name>
+						<work>-----------++++++++++++</work>
+					</author>
+					<author>
+						<name>Chris Faulkner</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Corey Frang</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Daniel Chatfield</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Dave Methvin</name>
+						<work>--++++</work>
+					</author>
+					<author>
+						<name>David Benjamin</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Elijah Manor</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Julian Aubourg</name>
+						<work>----+++++</work>
+					</author>
+					<author>
+						<name>Marcel Greter</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Mike Sherov</name>
+						<work>---+++</work>
+					</author>
+					<author>
+						<name>Nowres Rafid</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Oleg Gaidarenko</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Richard Gibson</name>
+						<work>--+++</work>
+					</author>
+					<author>
+						<name>Rick Waldron</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Timmy Willison</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Uri Gilad</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>3017</modified_rows>
+			</period>
+			<period>
+				<name>2012-08</name>
+				<authors>
+					<author>
+						<name>Corey Frang</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Daniel Gálvez</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Dave Methvin</name>
+						<work>-----++++++</work>
+					</author>
+					<author>
+						<name>Elijah Manor</name>
+						<work>------------+++++++++++++</work>
+					</author>
+					<author>
+						<name>Julian Aubourg</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Matthias Jäggli</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Mike Pennisi</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Mike Sherov</name>
+						<work>-+</work>
+					</author>
+					<author>
+						<name>Nikita Govorov</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Oleg Gaidarenko</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Richard Gibson</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Rick Waldron</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Timmy Willison</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Wesley Walser</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>2145</modified_rows>
+			</period>
+			<period>
+				<name>2012-09</name>
+				<authors>
+					<author>
+						<name>Dave Methvin</name>
+						<work>-------++++++++++++</work>
+					</author>
+					<author>
+						<name>Devin Cooper</name>
+						<work>++++</work>
+					</author>
+					<author>
+						<name>Julian Aubourg</name>
+						<work>++++</work>
+					</author>
+					<author>
+						<name>Mike Sherov</name>
+						<work>-++++</work>
+					</author>
+					<author>
+						<name>Oleg Gaidarenko</name>
+						<work>--++++</work>
+					</author>
+					<author>
+						<name>Richard Gibson</name>
+						<work>------------+++++++++++</work>
+					</author>
+					<author>
+						<name>Timmy Willison</name>
+						<work>+</work>
+					</author>
+				</authors>
+				<modified_rows>307</modified_rows>
+			</period>
+			<period>
+				<name>2012-10</name>
+				<authors>
+					<author>
+						<name>Akintayo Akinwunmi</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Allen J Schmidt Jr</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Benjamin Truyman</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Carl Danley</name>
+						<work>-+</work>
+					</author>
+					<author>
+						<name>Daniel Gálvez</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Dave Methvin</name>
+						<work>-------++</work>
+					</author>
+					<author>
+						<name>David Bonner</name>
+						<work>---+++</work>
+					</author>
+					<author>
+						<name>David Fox</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Erick Ruiz de Chávez</name>
+						<work>-------+++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Greg Lavallee</name>
+						<work>-++</work>
+					</author>
+					<author>
+						<name>Ismail Khair</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>James Huston</name>
+						<work>+++</work>
+					</author>
+					<author>
+						<name>Jay Merrifield</name>
+						<work>-++</work>
+					</author>
+					<author>
+						<name>Jonathan Sampson</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Julian Aubourg</name>
+						<work>--++</work>
+					</author>
+					<author>
+						<name>MORGAN</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Mike Petrovich</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Mike Sherov</name>
+						<work>-----++++++</work>
+					</author>
+					<author>
+						<name>Oleg Gaidarenko</name>
+						<work>+++</work>
+					</author>
+					<author>
+						<name>Richard Gibson</name>
+						<work>-</work>
+					</author>
+					<author>
+						<name>Rick Waldron</name>
+						<work>------++++++++++</work>
+					</author>
+					<author>
+						<name>Roland Eckl</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Sai Lung Wong</name>
+						<work>-+++</work>
+					</author>
+					<author>
+						<name>Timmy Willison</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Timo Tijhof</name>
+						<work>-------++++++++++</work>
+					</author>
+					<author>
+						<name>Yiming He</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>3855</modified_rows>
+			</period>
+			<period>
+				<name>2012-11</name>
+				<authors>
+					<author>
+						<name>Alexander Farkas</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Corey Frang</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Dave Methvin</name>
+						<work>--+</work>
+					</author>
+					<author>
+						<name>Julian Aubourg</name>
+						<work>---------------+++++++++</work>
+					</author>
+					<author>
+						<name>Matt Farmer</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Oleg Gaidarenko</name>
+						<work>-+</work>
+					</author>
+					<author>
+						<name>Richard Gibson</name>
+						<work>-----------+++++++++++</work>
+					</author>
+					<author>
+						<name>Scott González</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Timo Tijhof</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>7026</modified_rows>
+			</period>
+			<period>
+				<name>2012-12</name>
+				<authors>
+					<author>
+						<name>Bennett Sorbo</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Dave Methvin</name>
+						<work>----------++</work>
+					</author>
+					<author>
+						<name>Julian Aubourg</name>
+						<work>------------++++++++++++</work>
+					</author>
+					<author>
+						<name>Mike Sherov</name>
+						<work>-+</work>
+					</author>
+					<author>
+						<name>Oleg Gaidarenko</name>
+						<work>----++++</work>
+					</author>
+					<author>
+						<name>Paul Ramos</name>
+						<work>-++</work>
+					</author>
+					<author>
+						<name>Richard Gibson</name>
+						<work>----++++</work>
+					</author>
+					<author>
+						<name>Rick Waldron</name>
+						<work>----++++</work>
+					</author>
+					<author>
+						<name>Rod Vagg</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Scott González</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Sebastian Burkhard</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Timmy Willison</name>
+						<work>---</work>
+					</author>
+					<author>
+						<name>Timo Tijhof</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>9494</modified_rows>
+			</period>
+			<period>
+				<name>2013-01</name>
+				<authors>
+					<author>
+						<name>Adam Coulombe</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Andrew Plummer</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Corey Frang</name>
+						<work>+++</work>
+					</author>
+					<author>
+						<name>Danil Somsikov</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Dave Methvin</name>
+						<work>--------------+++++++++</work>
+					</author>
+					<author>
+						<name>James Burke</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Jean Boussier</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Julian Aubourg</name>
+						<work>-------+++</work>
+					</author>
+					<author>
+						<name>Mike Sherov</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Oleg Gaidarenko</name>
+						<work>--+++</work>
+					</author>
+					<author>
+						<name>Richard Gibson</name>
+						<work>------+++++++</work>
+					</author>
+					<author>
+						<name>Timmy Willison</name>
+						<work>-+</work>
+					</author>
+					<author>
+						<name>nanto_vi</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>3182</modified_rows>
+			</period>
+			<period>
+				<name>2013-02</name>
+				<authors>
+					<author>
+						<name>Dave Methvin</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Dmitry Gusev</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Isaac Z Schlueter</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Julian Aubourg</name>
+						<work>-++</work>
+					</author>
+					<author>
+						<name>Mark Raddatz</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Nguyen Phuc Lam</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Oleg Gaidarenko</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Pascal Borreli</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Richard Gibson</name>
+						<work>-------+++++++++++++</work>
+					</author>
+					<author>
+						<name>Rick Waldron</name>
+						<work>-----------++++++++++++</work>
+					</author>
+					<author>
+						<name>Scott González</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Timo Tijhof</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>2001</modified_rows>
+			</period>
+			<period>
+				<name>2013-03</name>
+				<authors>
+					<author>
+						<name>Li Xudong</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Michał Gołębiowski</name>
+						<work>------------++++++++++++</work>
+					</author>
+					<author>
+						<name>Nguyen Phuc Lam</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Oleg Gaidarenko</name>
+						<work>++++</work>
+					</author>
+					<author>
+						<name>Renato Oliveira dos Santos</name>
+						<work>++</work>
+					</author>
+					<author>
+						<name>Richard Gibson</name>
+						<work>---++++</work>
+					</author>
+					<author>
+						<name>Rick Waldron</name>
+						<work>--+++</work>
+					</author>
+					<author>
+						<name>Timmy Willison</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Tom H Fuertes</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>1447</modified_rows>
+			</period>
+			<period>
+				<name>2013-04</name>
+				<authors>
+					<author>
+						<name>Corey Frang</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Dave Methvin</name>
+						<work>-++</work>
+					</author>
+					<author>
+						<name>Kyle Robinson Young</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Michał Gołębiowski</name>
+						<work>------++++++</work>
+					</author>
+					<author>
+						<name>Oleg Gaidarenko</name>
+						<work>-++</work>
+					</author>
+					<author>
+						<name>Richard Gibson</name>
+						<work>--+++++</work>
+					</author>
+					<author>
+						<name>Rick Waldron</name>
+						<work>-++</work>
+					</author>
+					<author>
+						<name>Timmy Willison</name>
+						<work>----------+++++++++++++</work>
+					</author>
+					<author>
+						<name>ros3cin</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>2889</modified_rows>
+			</period>
+			<period>
+				<name>2013-05</name>
+				<authors>
+					<author>
+						<name>Dave Methvin</name>
+						<work>------++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Jason Bedard</name>
+						<work>-</work>
+					</author>
+					<author>
+						<name>Richard Gibson</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Rick Waldron</name>
+						<work>++++++++</work>
+					</author>
+					<author>
+						<name>Timmy Willison</name>
+						<work>+++</work>
+					</author>
+				</authors>
+				<modified_rows>158</modified_rows>
+			</period>
+		</periods>
+	</timeline>
+	<extensions>
+		<message>The extensions below were found in the repository history</message>
+		<used>
+			<extension>js</extension>
+		</used>
+		<unused>
+			<extension>xml</extension>
+			<extension>md</extension>
+			<extension>bat</extension>
+			<extension>php</extension>
+			<extension>markdown</extension>
+			<extension>sh</extension>
+			<extension>json</extension>
+			<extension>html</extension>
+			<extension>xsl</extension>
+			<extension>txt</extension>
+			<extension>cgi</extension>
+			<extension>pl</extension>
+			<extension>css</extension>
+			<extension>pm</extension>
+		</unused>
+	</extensions>
+</gitinspector>

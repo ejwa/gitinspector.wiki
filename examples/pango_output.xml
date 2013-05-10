@@ -1,0 +1,3815 @@
+<gitinspector>
+	<version>0.2.1</version>
+	<changes>
+		<message>The following historical commit information, by author, was found in the repository</message>
+		<authors>
+			<author>
+				<name>3</name>
+				<commits>2</commits>
+				<insertions>24</insertions>
+				<deletions>8</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>5</name>
+				<commits>1</commits>
+				<insertions>3</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>8</name>
+				<commits>1</commits>
+				<insertions>4</insertions>
+				<deletions>4</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Alberto Ruiz</name>
+				<commits>96</commits>
+				<insertions>226</insertions>
+				<deletions>207</deletions>
+				<percentage-of-changes>0.11</percentage-of-changes>
+			</author>
+			<author>
+				<name>Alessandro Pignotti</name>
+				<commits>9</commits>
+				<insertions>52</insertions>
+				<deletions>35</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
+			</author>
+			<author>
+				<name>Alex Larsson</name>
+				<commits>11</commits>
+				<insertions>186</insertions>
+				<deletions>74</deletions>
+				<percentage-of-changes>0.06</percentage-of-changes>
+			</author>
+			<author>
+				<name>Alexander Larsson</name>
+				<commits>25</commits>
+				<insertions>11778</insertions>
+				<deletions>8381</deletions>
+				<percentage-of-changes>4.92</percentage-of-changes>
+			</author>
+			<author>
+				<name>Anders Carlsson</name>
+				<commits>5</commits>
+				<insertions>1634</insertions>
+				<deletions>9</deletions>
+				<percentage-of-changes>0.40</percentage-of-changes>
+			</author>
+			<author>
+				<name>Behdad Esfahbod</name>
+				<commits>1182</commits>
+				<insertions>72489</insertions>
+				<deletions>100047</deletions>
+				<percentage-of-changes>42.08</percentage-of-changes>
+			</author>
+			<author>
+				<name>Benjamin Otte</name>
+				<commits>3</commits>
+				<insertions>610</insertions>
+				<deletions>601</deletions>
+				<percentage-of-changes>0.30</percentage-of-changes>
+			</author>
+			<author>
+				<name>Carl Worth</name>
+				<commits>1</commits>
+				<insertions>3</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Changwoo Ryu</name>
+				<commits>15</commits>
+				<insertions>677</insertions>
+				<deletions>281</deletions>
+				<percentage-of-changes>0.23</percentage-of-changes>
+			</author>
+			<author>
+				<name>Chema Celorio</name>
+				<commits>1</commits>
+				<insertions>1</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Chookij Vanatham</name>
+				<commits>11</commits>
+				<insertions>3450</insertions>
+				<deletions>720</deletions>
+				<percentage-of-changes>1.02</percentage-of-changes>
+			</author>
+			<author>
+				<name>Chris Wilson</name>
+				<commits>2</commits>
+				<insertions>132</insertions>
+				<deletions>75</deletions>
+				<percentage-of-changes>0.05</percentage-of-changes>
+			</author>
+			<author>
+				<name>Christian Persch</name>
+				<commits>2</commits>
+				<insertions>40</insertions>
+				<deletions>153</deletions>
+				<percentage-of-changes>0.05</percentage-of-changes>
+			</author>
+			<author>
+				<name>Christopher Blizzard</name>
+				<commits>3</commits>
+				<insertions>419</insertions>
+				<deletions>25</deletions>
+				<percentage-of-changes>0.11</percentage-of-changes>
+			</author>
+			<author>
+				<name>Chunwei Fan</name>
+				<commits>5</commits>
+				<insertions>331</insertions>
+				<deletions>6</deletions>
+				<percentage-of-changes>0.08</percentage-of-changes>
+			</author>
+			<author>
+				<name>Colin Walters</name>
+				<commits>5</commits>
+				<insertions>62</insertions>
+				<deletions>16</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
+			</author>
+			<author>
+				<name>Darin Adler</name>
+				<commits>4</commits>
+				<insertions>57</insertions>
+				<deletions>63</deletions>
+				<percentage-of-changes>0.03</percentage-of-changes>
+			</author>
+			<author>
+				<name>David E Hollingsworth</name>
+				<commits>1</commits>
+				<insertions>6</insertions>
+				<deletions>7</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Dominic Lachowicz</name>
+				<commits>1</commits>
+				<insertions>1</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Dov Grobgeld</name>
+				<commits>11</commits>
+				<insertions>830</insertions>
+				<deletions>22</deletions>
+				<percentage-of-changes>0.21</percentage-of-changes>
+			</author>
+			<author>
+				<name>Elliot Lee</name>
+				<commits>11</commits>
+				<insertions>200</insertions>
+				<deletions>70</deletions>
+				<percentage-of-changes>0.07</percentage-of-changes>
+			</author>
+			<author>
+				<name>Eric Mader</name>
+				<commits>4</commits>
+				<insertions>2077</insertions>
+				<deletions>54</deletions>
+				<percentage-of-changes>0.52</percentage-of-changes>
+			</author>
+			<author>
+				<name>Evan Nemerson</name>
+				<commits>1</commits>
+				<insertions>141</insertions>
+				<deletions>121</deletions>
+				<percentage-of-changes>0.06</percentage-of-changes>
+			</author>
+			<author>
+				<name>Fabian Groffen</name>
+				<commits>1</commits>
+				<insertions>1</insertions>
+				<deletions>0</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Federico Mena Quintero</name>
+				<commits>3</commits>
+				<insertions>8867</insertions>
+				<deletions>316</deletions>
+				<percentage-of-changes>2.24</percentage-of-changes>
+			</author>
+			<author>
+				<name>Hans Breuer</name>
+				<commits>22</commits>
+				<insertions>1289</insertions>
+				<deletions>373</deletions>
+				<percentage-of-changes>0.41</percentage-of-changes>
+			</author>
+			<author>
+				<name>Havoc Pennington</name>
+				<commits>47</commits>
+				<insertions>8060</insertions>
+				<deletions>2116</deletions>
+				<percentage-of-changes>2.48</percentage-of-changes>
+			</author>
+			<author>
+				<name>Hidetoshi Tajima</name>
+				<commits>2</commits>
+				<insertions>39</insertions>
+				<deletions>6</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>James Henstridge</name>
+				<commits>2</commits>
+				<insertions>123</insertions>
+				<deletions>0</deletions>
+				<percentage-of-changes>0.03</percentage-of-changes>
+			</author>
+			<author>
+				<name>Jasper St Pierre</name>
+				<commits>3</commits>
+				<insertions>181</insertions>
+				<deletions>76</deletions>
+				<percentage-of-changes>0.06</percentage-of-changes>
+			</author>
+			<author>
+				<name>Javier Jardon</name>
+				<commits>1</commits>
+				<insertions>2</insertions>
+				<deletions>2</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Javier Jardón</name>
+				<commits>16</commits>
+				<insertions>134</insertions>
+				<deletions>434</deletions>
+				<percentage-of-changes>0.14</percentage-of-changes>
+			</author>
+			<author>
+				<name>Jean Brefort</name>
+				<commits>1</commits>
+				<insertions>1</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Jody Goldberg</name>
+				<commits>1</commits>
+				<insertions>22</insertions>
+				<deletions>3</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Johan Dahlin</name>
+				<commits>2</commits>
+				<insertions>108</insertions>
+				<deletions>105</deletions>
+				<percentage-of-changes>0.05</percentage-of-changes>
+			</author>
+			<author>
+				<name>John J5 Palmieri</name>
+				<commits>1</commits>
+				<insertions>31</insertions>
+				<deletions>27</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>John Ralls</name>
+				<commits>12</commits>
+				<insertions>141</insertions>
+				<deletions>141</deletions>
+				<percentage-of-changes>0.07</percentage-of-changes>
+			</author>
+			<author>
+				<name>Jonathan Blandford</name>
+				<commits>1</commits>
+				<insertions>107</insertions>
+				<deletions>8</deletions>
+				<percentage-of-changes>0.03</percentage-of-changes>
+			</author>
+			<author>
+				<name>José Aliste</name>
+				<commits>1</commits>
+				<insertions>2</insertions>
+				<deletions>17</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Kalev Lember</name>
+				<commits>1</commits>
+				<insertions>1</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Keith Packard</name>
+				<commits>2</commits>
+				<insertions>31</insertions>
+				<deletions>37</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
+			</author>
+			<author>
+				<name>Khaled Hosny</name>
+				<commits>2</commits>
+				<insertions>52</insertions>
+				<deletions>9</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Kjartan Maraas</name>
+				<commits>1</commits>
+				<insertions>1</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Kristian Rietveld</name>
+				<commits>30</commits>
+				<insertions>4039</insertions>
+				<deletions>677</deletions>
+				<percentage-of-changes>1.15</percentage-of-changes>
+			</author>
+			<author>
+				<name>Laszlo Pandy</name>
+				<commits>2</commits>
+				<insertions>6</insertions>
+				<deletions>6</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Manish Singh</name>
+				<commits>19</commits>
+				<insertions>278</insertions>
+				<deletions>158</deletions>
+				<percentage-of-changes>0.11</percentage-of-changes>
+			</author>
+			<author>
+				<name>Martin Baulig</name>
+				<commits>2</commits>
+				<insertions>4</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Matej Knopp</name>
+				<commits>1</commits>
+				<insertions>4</insertions>
+				<deletions>6</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Mathias Hasselmann</name>
+				<commits>3</commits>
+				<insertions>29</insertions>
+				<deletions>5</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Matt Wilson</name>
+				<commits>2</commits>
+				<insertions>10</insertions>
+				<deletions>8</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Matthias Clasen</name>
+				<commits>58</commits>
+				<insertions>1380</insertions>
+				<deletions>695</deletions>
+				<percentage-of-changes>0.51</percentage-of-changes>
+			</author>
+			<author>
+				<name>Matthias Warkus</name>
+				<commits>1</commits>
+				<insertions>1</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Michael Vogt</name>
+				<commits>1</commits>
+				<insertions>2</insertions>
+				<deletions>2</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Morten Welinder</name>
+				<commits>4</commits>
+				<insertions>13</insertions>
+				<deletions>7</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Murray Cumming</name>
+				<commits>2</commits>
+				<insertions>3</insertions>
+				<deletions>3</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Noah Levitt</name>
+				<commits>13</commits>
+				<insertions>964</insertions>
+				<deletions>428</deletions>
+				<percentage-of-changes>0.34</percentage-of-changes>
+			</author>
+			<author>
+				<name>Owen Taylor</name>
+				<commits>562</commits>
+				<insertions>94453</insertions>
+				<deletions>50521</deletions>
+				<percentage-of-changes>35.36</percentage-of-changes>
+			</author>
+			<author>
+				<name>Owen W Taylor</name>
+				<commits>1</commits>
+				<insertions>17</insertions>
+				<deletions>9</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Pablo Saratxaga</name>
+				<commits>2</commits>
+				<insertions>21</insertions>
+				<deletions>5</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Padraig OBriain</name>
+				<commits>3</commits>
+				<insertions>15</insertions>
+				<deletions>6</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Paolo Borelli</name>
+				<commits>1</commits>
+				<insertions>3</insertions>
+				<deletions>3</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Pavel Holejsovsky</name>
+				<commits>4</commits>
+				<insertions>28</insertions>
+				<deletions>25</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Richard Hult</name>
+				<commits>15</commits>
+				<insertions>671</insertions>
+				<deletions>412</deletions>
+				<percentage-of-changes>0.26</percentage-of-changes>
+			</author>
+			<author>
+				<name>Robert Ancell</name>
+				<commits>2</commits>
+				<insertions>3</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Robert Brady</name>
+				<commits>6</commits>
+				<insertions>4823</insertions>
+				<deletions>880</deletions>
+				<percentage-of-changes>1.39</percentage-of-changes>
+			</author>
+			<author>
+				<name>Roozbeh Pournader</name>
+				<commits>3</commits>
+				<insertions>206</insertions>
+				<deletions>113</deletions>
+				<percentage-of-changes>0.08</percentage-of-changes>
+			</author>
+			<author>
+				<name>Ryan Lortie</name>
+				<commits>1</commits>
+				<insertions>39</insertions>
+				<deletions>39</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
+			</author>
+			<author>
+				<name>Sebastian Dröge</name>
+				<commits>1</commits>
+				<insertions>5</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Sebastian Wilhelmi</name>
+				<commits>1</commits>
+				<insertions>33</insertions>
+				<deletions>33</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
+			</author>
+			<author>
+				<name>Soeren Sandmann</name>
+				<commits>4</commits>
+				<insertions>115</insertions>
+				<deletions>98</deletions>
+				<percentage-of-changes>0.05</percentage-of-changes>
+			</author>
+			<author>
+				<name>Sven Herzberg</name>
+				<commits>1</commits>
+				<insertions>17</insertions>
+				<deletions>23</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Sven Neumann</name>
+				<commits>24</commits>
+				<insertions>587</insertions>
+				<deletions>432</deletions>
+				<percentage-of-changes>0.25</percentage-of-changes>
+			</author>
+			<author>
+				<name>Theppitak Karoonboonyanan</name>
+				<commits>12</commits>
+				<insertions>857</insertions>
+				<deletions>477</deletions>
+				<percentage-of-changes>0.33</percentage-of-changes>
+			</author>
+			<author>
+				<name>Tim Janik</name>
+				<commits>5</commits>
+				<insertions>39</insertions>
+				<deletions>45</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
+			</author>
+			<author>
+				<name>Tor Lillqvist</name>
+				<commits>112</commits>
+				<insertions>12803</insertions>
+				<deletions>4138</deletions>
+				<percentage-of-changes>4.13</percentage-of-changes>
+			</author>
+			<author>
+				<name>Wouter Bolsterlee</name>
+				<commits>1</commits>
+				<insertions>10</insertions>
+				<deletions>10</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+		</authors>
+	</changes>
+	<blame>
+		<message>Below are the number of rows from each author that have survived and are still intact in the current revision</message>
+		<authors>
+			<author>
+				<name>3</name>
+				<rows>6</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Alberto Ruiz</name>
+				<rows>176</rows>
+				<percentage-in-comments>100.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Alessandro Pignotti</name>
+				<rows>47</rows>
+				<percentage-in-comments>4.26</percentage-in-comments>
+			</author>
+			<author>
+				<name>Alex Larsson</name>
+				<rows>72</rows>
+				<percentage-in-comments>18.06</percentage-in-comments>
+			</author>
+			<author>
+				<name>Alexander Larsson</name>
+				<rows>1674</rows>
+				<percentage-in-comments>10.16</percentage-in-comments>
+			</author>
+			<author>
+				<name>Anders Carlsson</name>
+				<rows>90</rows>
+				<percentage-in-comments>8.89</percentage-in-comments>
+			</author>
+			<author>
+				<name>Behdad Esfahbod</name>
+				<rows>19194</rows>
+				<percentage-in-comments>21.21</percentage-in-comments>
+			</author>
+			<author>
+				<name>Benjamin Otte</name>
+				<rows>603</rows>
+				<percentage-in-comments>0.17</percentage-in-comments>
+			</author>
+			<author>
+				<name>Carl Worth</name>
+				<rows>3</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Chris Wilson</name>
+				<rows>72</rows>
+				<percentage-in-comments>12.50</percentage-in-comments>
+			</author>
+			<author>
+				<name>Christian Persch</name>
+				<rows>40</rows>
+				<percentage-in-comments>2.50</percentage-in-comments>
+			</author>
+			<author>
+				<name>Christopher Blizzard</name>
+				<rows>286</rows>
+				<percentage-in-comments>32.52</percentage-in-comments>
+			</author>
+			<author>
+				<name>Chunwei Fan</name>
+				<rows>318</rows>
+				<percentage-in-comments>7.23</percentage-in-comments>
+			</author>
+			<author>
+				<name>Colin Walters</name>
+				<rows>38</rows>
+				<percentage-in-comments>31.58</percentage-in-comments>
+			</author>
+			<author>
+				<name>Darin Adler</name>
+				<rows>21</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Dominic Lachowicz</name>
+				<rows>1</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Dov Grobgeld</name>
+				<rows>10</rows>
+				<percentage-in-comments>100.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Elliot Lee</name>
+				<rows>56</rows>
+				<percentage-in-comments>8.93</percentage-in-comments>
+			</author>
+			<author>
+				<name>Eric Mader</name>
+				<rows>13</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Evan Nemerson</name>
+				<rows>141</rows>
+				<percentage-in-comments>97.87</percentage-in-comments>
+			</author>
+			<author>
+				<name>Fabian Groffen</name>
+				<rows>1</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Federico Mena Quintero</name>
+				<rows>16</rows>
+				<percentage-in-comments>6.25</percentage-in-comments>
+			</author>
+			<author>
+				<name>Hans Breuer</name>
+				<rows>624</rows>
+				<percentage-in-comments>11.38</percentage-in-comments>
+			</author>
+			<author>
+				<name>Havoc Pennington</name>
+				<rows>4853</rows>
+				<percentage-in-comments>18.75</percentage-in-comments>
+			</author>
+			<author>
+				<name>James Henstridge</name>
+				<rows>41</rows>
+				<percentage-in-comments>17.07</percentage-in-comments>
+			</author>
+			<author>
+				<name>Jasper St Pierre</name>
+				<rows>114</rows>
+				<percentage-in-comments>30.70</percentage-in-comments>
+			</author>
+			<author>
+				<name>Javier Jardon</name>
+				<rows>2</rows>
+				<percentage-in-comments>100.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Javier Jardón</name>
+				<rows>92</rows>
+				<percentage-in-comments>5.43</percentage-in-comments>
+			</author>
+			<author>
+				<name>Jean Brefort</name>
+				<rows>1</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Jody Goldberg</name>
+				<rows>13</rows>
+				<percentage-in-comments>15.38</percentage-in-comments>
+			</author>
+			<author>
+				<name>Johan Dahlin</name>
+				<rows>80</rows>
+				<percentage-in-comments>8.75</percentage-in-comments>
+			</author>
+			<author>
+				<name>John J5 Palmieri</name>
+				<rows>10</rows>
+				<percentage-in-comments>100.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>John Ralls</name>
+				<rows>120</rows>
+				<percentage-in-comments>3.33</percentage-in-comments>
+			</author>
+			<author>
+				<name>Jonathan Blandford</name>
+				<rows>100</rows>
+				<percentage-in-comments>17.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>José Aliste</name>
+				<rows>2</rows>
+				<percentage-in-comments>100.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Kalev Lember</name>
+				<rows>1</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Keith Packard</name>
+				<rows>11</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Kristian Rietveld</name>
+				<rows>2648</rows>
+				<percentage-in-comments>7.52</percentage-in-comments>
+			</author>
+			<author>
+				<name>Laszlo Pandy</name>
+				<rows>6</rows>
+				<percentage-in-comments>100.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Manish Singh</name>
+				<rows>179</rows>
+				<percentage-in-comments>2.79</percentage-in-comments>
+			</author>
+			<author>
+				<name>Matej Knopp</name>
+				<rows>3</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Mathias Hasselmann</name>
+				<rows>20</rows>
+				<percentage-in-comments>20.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Matthias Clasen</name>
+				<rows>747</rows>
+				<percentage-in-comments>57.83</percentage-in-comments>
+			</author>
+			<author>
+				<name>Michael Vogt</name>
+				<rows>2</rows>
+				<percentage-in-comments>100.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Morten Welinder</name>
+				<rows>10</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Murray Cumming</name>
+				<rows>2</rows>
+				<percentage-in-comments>50.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Noah Levitt</name>
+				<rows>667</rows>
+				<percentage-in-comments>23.39</percentage-in-comments>
+			</author>
+			<author>
+				<name>Owen Taylor</name>
+				<rows>26654</rows>
+				<percentage-in-comments>26.86</percentage-in-comments>
+			</author>
+			<author>
+				<name>Owen W Taylor</name>
+				<rows>12</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Padraig OBriain</name>
+				<rows>11</rows>
+				<percentage-in-comments>36.36</percentage-in-comments>
+			</author>
+			<author>
+				<name>Paolo Borelli</name>
+				<rows>3</rows>
+				<percentage-in-comments>100.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Pavel Holejsovsky</name>
+				<rows>28</rows>
+				<percentage-in-comments>100.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Richard Hult</name>
+				<rows>60</rows>
+				<percentage-in-comments>15.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Robert Brady</name>
+				<rows>1</rows>
+				<percentage-in-comments>100.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Roozbeh Pournader</name>
+				<rows>53</rows>
+				<percentage-in-comments>64.15</percentage-in-comments>
+			</author>
+			<author>
+				<name>Ryan Lortie</name>
+				<rows>36</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Sebastian Dröge</name>
+				<rows>1</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Sebastian Wilhelmi</name>
+				<rows>34</rows>
+				<percentage-in-comments>5.88</percentage-in-comments>
+			</author>
+			<author>
+				<name>Soeren Sandmann</name>
+				<rows>65</rows>
+				<percentage-in-comments>21.54</percentage-in-comments>
+			</author>
+			<author>
+				<name>Sven Herzberg</name>
+				<rows>14</rows>
+				<percentage-in-comments>100.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Sven Neumann</name>
+				<rows>209</rows>
+				<percentage-in-comments>25.36</percentage-in-comments>
+			</author>
+			<author>
+				<name>Tim Janik</name>
+				<rows>3</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Tor Lillqvist</name>
+				<rows>4136</rows>
+				<percentage-in-comments>10.93</percentage-in-comments>
+			</author>
+			<author>
+				<name>Wouter Bolsterlee</name>
+				<rows>4</rows>
+				<percentage-in-comments>100.00</percentage-in-comments>
+			</author>
+		</authors>
+	</blame>
+	<timeline>
+		<message>The following history timeline has been gathered from the repository</message>
+		<periods length="month">
+			<period>
+				<name>2000-01</name>
+				<authors>
+					<author>
+						<name>Owen Taylor</name>
+						<work>---+++++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>10216</modified_rows>
+			</period>
+			<period>
+				<name>2000-02</name>
+				<authors>
+					<author>
+						<name>Owen Taylor</name>
+						<work>----+++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>7559</modified_rows>
+			</period>
+			<period>
+				<name>2000-03</name>
+				<authors>
+					<author>
+						<name>Owen Taylor</name>
+						<work>-----++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>6292</modified_rows>
+			</period>
+			<period>
+				<name>2000-04</name>
+				<authors>
+					<author>
+						<name>Owen Taylor</name>
+						<work>--+++++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Robert Brady</name>
+						<work>-+</work>
+					</author>
+				</authors>
+				<modified_rows>3429</modified_rows>
+			</period>
+			<period>
+				<name>2000-05</name>
+				<authors>
+					<author>
+						<name>Matt Wilson</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>---------+++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>6395</modified_rows>
+			</period>
+			<period>
+				<name>2000-06</name>
+				<authors>
+					<author>
+						<name>Christopher Blizzard</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Elliot Lee</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Havoc Pennington</name>
+						<work>-++</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>-----------+++++++++++++</work>
+					</author>
+					<author>
+						<name>Pablo Saratxaga</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>2930</modified_rows>
+			</period>
+			<period>
+				<name>2000-07</name>
+				<authors>
+					<author>
+						<name>Havoc Pennington</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Martin Baulig</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>++++++</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>----++++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>7293</modified_rows>
+			</period>
+			<period>
+				<name>2000-08</name>
+				<authors>
+					<author>
+						<name>Elliot Lee</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>-++++++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>3654</modified_rows>
+			</period>
+			<period>
+				<name>2000-09</name>
+				<authors>
+					<author>
+						<name>Havoc Pennington</name>
+						<work>+++++++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Jonathan Blandford</name>
+						<work>++++</work>
+					</author>
+					<author>
+						<name>Martin Baulig</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>++</work>
+					</author>
+				</authors>
+				<modified_rows>771</modified_rows>
+			</period>
+			<period>
+				<name>2000-10</name>
+				<authors>
+					<author>
+						<name>Owen Taylor</name>
+						<work>-++++++++++</work>
+					</author>
+					<author>
+						<name>Tim Janik</name>
+						<work>-+</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>--+++++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>217</modified_rows>
+			</period>
+			<period>
+				<name>2000-11</name>
+				<authors>
+					<author>
+						<name>Chookij Vanatham</name>
+						<work>+++++</work>
+					</author>
+					<author>
+						<name>Elliot Lee</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Havoc Pennington</name>
+						<work>-++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>---+++++++</work>
+					</author>
+					<author>
+						<name>Pablo Saratxaga</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Robert Brady</name>
+						<work>---+++++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Sebastian Wilhelmi</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>+</work>
+					</author>
+				</authors>
+				<modified_rows>13881</modified_rows>
+			</period>
+			<period>
+				<name>2000-12</name>
+				<authors>
+					<author>
+						<name>Alexander Larsson</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Elliot Lee</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Havoc Pennington</name>
+						<work>-++</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>+++++++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>23561</modified_rows>
+			</period>
+			<period>
+				<name>2001-01</name>
+				<authors>
+					<author>
+						<name>3</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>8</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Alexander Larsson</name>
+						<work>------------------------</work>
+					</author>
+					<author>
+						<name>Havoc Pennington</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>4773</modified_rows>
+			</period>
+			<period>
+				<name>2001-02</name>
+				<authors>
+					<author>
+						<name>Alexander Larsson</name>
+						<work>++</work>
+					</author>
+					<author>
+						<name>Hans Breuer</name>
+						<work>+++</work>
+					</author>
+					<author>
+						<name>Havoc Pennington</name>
+						<work>-----++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Tim Janik</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>-------+++</work>
+					</author>
+				</authors>
+				<modified_rows>418</modified_rows>
+			</period>
+			<period>
+				<name>2001-03</name>
+				<authors>
+					<author>
+						<name>Havoc Pennington</name>
+						<work>-+</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>-----+++++</work>
+					</author>
+					<author>
+						<name>Sven Neumann</name>
+						<work>--++++++++++</work>
+					</author>
+					<author>
+						<name>Tim Janik</name>
+						<work>----------------++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>38</modified_rows>
+			</period>
+			<period>
+				<name>2001-04</name>
+				<authors>
+					<author>
+						<name>Alexander Larsson</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Anders Carlsson</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Chookij Vanatham</name>
+						<work>+++++</work>
+					</author>
+					<author>
+						<name>Hans Breuer</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Havoc Pennington</name>
+						<work>+++</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>-----++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>3831</modified_rows>
+			</period>
+			<period>
+				<name>2001-05</name>
+				<authors>
+					<author>
+						<name>Alex Larsson</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Chookij Vanatham</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Hans Breuer</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>--------+++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>581</modified_rows>
+			</period>
+			<period>
+				<name>2001-06</name>
+				<authors>
+					<author>
+						<name>Hans Breuer</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>-----------++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>1717</modified_rows>
+			</period>
+			<period>
+				<name>2001-07</name>
+				<authors>
+					<author>
+						<name>Chookij Vanatham</name>
+						<work>---++++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Darin Adler</name>
+						<work>----+++</work>
+					</author>
+					<author>
+						<name>Hans Breuer</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>James Henstridge</name>
+						<work>+++++++++++</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>--++</work>
+					</author>
+					<author>
+						<name>Tim Janik</name>
+						<work>-+</work>
+					</author>
+				</authors>
+				<modified_rows>488</modified_rows>
+			</period>
+			<period>
+				<name>2001-08</name>
+				<authors>
+					<author>
+						<name>Alexander Larsson</name>
+						<work>------------------+++++</work>
+					</author>
+					<author>
+						<name>Chookij Vanatham</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Hans Breuer</name>
+						<work>++++</work>
+					</author>
+					<author>
+						<name>Matthias Clasen</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>----------++++++++++</work>
+					</author>
+					<author>
+						<name>Sven Neumann</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Tim Janik</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>4872</modified_rows>
+			</period>
+			<period>
+				<name>2001-09</name>
+				<authors>
+					<author>
+						<name>Alex Larsson</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Chookij Vanatham</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Hans Breuer</name>
+						<work>-+</work>
+					</author>
+					<author>
+						<name>Havoc Pennington</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>James Henstridge</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Manish Singh</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Matthias Clasen</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>---------+++++++++++++++</work>
+					</author>
+					<author>
+						<name>Sven Neumann</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>5117</modified_rows>
+			</period>
+			<period>
+				<name>2001-10</name>
+				<authors>
+					<author>
+						<name>Havoc Pennington</name>
+						<work>--+++++++++</work>
+					</author>
+					<author>
+						<name>Manish Singh</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Matt Wilson</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Matthias Clasen</name>
+						<work>------++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Sven Neumann</name>
+						<work>-++</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>-++</work>
+					</author>
+				</authors>
+				<modified_rows>1181</modified_rows>
+			</period>
+			<period>
+				<name>2001-11</name>
+				<authors>
+					<author>
+						<name>Alex Larsson</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Alexander Larsson</name>
+						<work>----+++++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Hans Breuer</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Kristian Rietveld</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Manish Singh</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Matthias Clasen</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Padraig OBriain</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>14213</modified_rows>
+			</period>
+			<period>
+				<name>2001-12</name>
+				<authors>
+					<author>
+						<name>Alex Larsson</name>
+						<work>------+++++</work>
+					</author>
+					<author>
+						<name>Alexander Larsson</name>
+						<work>-+</work>
+					</author>
+					<author>
+						<name>Darin Adler</name>
+						<work>-+</work>
+					</author>
+					<author>
+						<name>Hidetoshi Tajima</name>
+						<work>+++++++++</work>
+					</author>
+					<author>
+						<name>Manish Singh</name>
+						<work>-+</work>
+					</author>
+					<author>
+						<name>Matthias Clasen</name>
+						<work>-+</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>------------+++++++++++</work>
+					</author>
+					<author>
+						<name>Sven Neumann</name>
+						<work>+</work>
+					</author>
+				</authors>
+				<modified_rows>208</modified_rows>
+			</period>
+			<period>
+				<name>2002-01</name>
+				<authors>
+					<author>
+						<name>Alex Larsson</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Alexander Larsson</name>
+						<work>++</work>
+					</author>
+					<author>
+						<name>Chookij Vanatham</name>
+						<work>------+++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Dov Grobgeld</name>
+						<work>+++++++</work>
+					</author>
+					<author>
+						<name>Havoc Pennington</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>----------</work>
+					</author>
+					<author>
+						<name>Sven Neumann</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>3829</modified_rows>
+			</period>
+			<period>
+				<name>2002-02</name>
+				<authors>
+					<author>
+						<name>Alex Larsson</name>
+						<work>++</work>
+					</author>
+					<author>
+						<name>Anders Carlsson</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Darin Adler</name>
+						<work>-+</work>
+					</author>
+					<author>
+						<name>Dov Grobgeld</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>------+++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>+</work>
+					</author>
+				</authors>
+				<modified_rows>572</modified_rows>
+			</period>
+			<period>
+				<name>2002-03</name>
+				<authors>
+					<author>
+						<name>Alex Larsson</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Dov Grobgeld</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Matthias Clasen</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>--------+++++++++++++++</work>
+					</author>
+					<author>
+						<name>Sven Neumann</name>
+						<work>++</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>1591</modified_rows>
+			</period>
+			<period>
+				<name>2002-04</name>
+				<authors>
+					<author>
+						<name>Owen Taylor</name>
+						<work>-+++++++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>39</modified_rows>
+			</period>
+			<period>
+				<name>2002-05</name>
+				<authors>
+					<author>
+						<name>Eric Mader</name>
+						<work>++++++++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Matthias Clasen</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>+++</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>2373</modified_rows>
+			</period>
+			<period>
+				<name>2002-06</name>
+				<authors>
+					<author>
+						<name>Matthias Clasen</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>-----------------------+</work>
+					</author>
+					<author>
+						<name>Sven Neumann</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>10062</modified_rows>
+			</period>
+			<period>
+				<name>2002-07</name>
+				<authors>
+					<author>
+						<name>Matthias Warkus</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>------+++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Sven Neumann</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>3890</modified_rows>
+			</period>
+			<period>
+				<name>2002-08</name>
+				<authors>
+					<author>
+						<name>Changwoo Ryu</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Dov Grobgeld</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Eric Mader</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>-------------++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>4224</modified_rows>
+			</period>
+			<period>
+				<name>2002-09</name>
+				<authors>
+					<author>
+						<name>Eric Mader</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Matthias Clasen</name>
+						<work>++</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>--------+++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>1280</modified_rows>
+			</period>
+			<period>
+				<name>2002-10</name>
+				<authors>
+					<author>
+						<name>Alexander Larsson</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Changwoo Ryu</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Manish Singh</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>-++++++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>1310</modified_rows>
+			</period>
+			<period>
+				<name>2002-11</name>
+				<authors>
+					<author>
+						<name>Changwoo Ryu</name>
+						<work>------+++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Hidetoshi Tajima</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Matthias Clasen</name>
+						<work>+++</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Soeren Sandmann</name>
+						<work>-+</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>701</modified_rows>
+			</period>
+			<period>
+				<name>2002-12</name>
+				<authors>
+					<author>
+						<name>Matthias Clasen</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>-----++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>1031</modified_rows>
+			</period>
+			<period>
+				<name>2003-01</name>
+				<authors>
+					<author>
+						<name>Owen Taylor</name>
+						<work>--+++++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Padraig OBriain</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>169</modified_rows>
+			</period>
+			<period>
+				<name>2003-02</name>
+				<authors>
+					<author>
+						<name>Chema Celorio</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>-------------++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>238</modified_rows>
+			</period>
+			<period>
+				<name>2003-03</name>
+				<authors>
+					<author>
+						<name>Dov Grobgeld</name>
+						<work>---++++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Sven Neumann</name>
+						<work>---+++</work>
+					</author>
+				</authors>
+				<modified_rows>17</modified_rows>
+			</period>
+			<period>
+				<name>2003-04</name>
+				<authors>
+					<author>
+						<name>Owen Taylor</name>
+						<work>-------------------++++</work>
+					</author>
+					<author>
+						<name>Sven Neumann</name>
+						<work>-</work>
+					</author>
+				</authors>
+				<modified_rows>4511</modified_rows>
+			</period>
+			<period>
+				<name>2003-05</name>
+				<authors>
+					<author>
+						<name>Owen Taylor</name>
+						<work>---++++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Sven Neumann</name>
+						<work>-+++</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>479</modified_rows>
+			</period>
+			<period>
+				<name>2003-06</name>
+				<authors>
+					<author>
+						<name>Keith Packard</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Matthias Clasen</name>
+						<work>---------+++++++++</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>-----------+++++++++++++</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>230</modified_rows>
+			</period>
+			<period>
+				<name>2003-07</name>
+				<authors>
+					<author>
+						<name>Hans Breuer</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>----+++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Sven Neumann</name>
+						<work>+</work>
+					</author>
+				</authors>
+				<modified_rows>1085</modified_rows>
+			</period>
+			<period>
+				<name>2003-08</name>
+				<authors>
+					<author>
+						<name>Noah Levitt</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>-----------------+++++++</work>
+					</author>
+					<author>
+						<name>Soeren Sandmann</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>13206</modified_rows>
+			</period>
+			<period>
+				<name>2003-09</name>
+				<authors>
+					<author>
+						<name>Matthias Clasen</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>-------++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>3300</modified_rows>
+			</period>
+			<period>
+				<name>2003-10</name>
+				<authors>
+					<author>
+						<name>Owen Taylor</name>
+						<work>------------+++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>21</modified_rows>
+			</period>
+			<period>
+				<name>2003-11</name>
+				<authors>
+					<author>
+						<name>Manish Singh</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Morten Welinder</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Noah Levitt</name>
+						<work>----------+++++++++++++</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>-</work>
+					</author>
+					<author>
+						<name>Padraig OBriain</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Sven Neumann</name>
+						<work>-</work>
+					</author>
+				</authors>
+				<modified_rows>1077</modified_rows>
+			</period>
+			<period>
+				<name>2003-12</name>
+				<authors>
+					<author>
+						<name>Hans Breuer</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Matthias Clasen</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Noah Levitt</name>
+						<work>-+++++++++</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Sven Neumann</name>
+						<work>+++</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>-------------+++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>118</modified_rows>
+			</period>
+			<period>
+				<name>2004-01</name>
+				<authors>
+					<author>
+						<name>Owen Taylor</name>
+						<work>----------+++++++++++++</work>
+					</author>
+					<author>
+						<name>Roozbeh Pournader</name>
+						<work>-+</work>
+					</author>
+				</authors>
+				<modified_rows>36</modified_rows>
+			</period>
+			<period>
+				<name>2004-02</name>
+				<authors>
+					<author>
+						<name>Hans Breuer</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Manish Singh</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Noah Levitt</name>
+						<work>+++</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>-----------+++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>3195</modified_rows>
+			</period>
+			<period>
+				<name>2004-03</name>
+				<authors>
+					<author>
+						<name>Dov Grobgeld</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Manish Singh</name>
+						<work>----++++++++++</work>
+					</author>
+					<author>
+						<name>Murray Cumming</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>------+++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>572</modified_rows>
+			</period>
+			<period>
+				<name>2004-04</name>
+				<authors>
+					<author>
+						<name>Anders Carlsson</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Changwoo Ryu</name>
+						<work>---+++++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Theppitak Karoonboonyanan</name>
+						<work>--++</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>+</work>
+					</author>
+				</authors>
+				<modified_rows>41</modified_rows>
+			</period>
+			<period>
+				<name>2004-05</name>
+				<authors>
+					<author>
+						<name>Jody Goldberg</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>--+++++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Theppitak Karoonboonyanan</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>1604</modified_rows>
+			</period>
+			<period>
+				<name>2004-06</name>
+				<authors>
+					<author>
+						<name>Christopher Blizzard</name>
+						<work>++++++++</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>-------+++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Theppitak Karoonboonyanan</name>
+						<work>++++</work>
+					</author>
+				</authors>
+				<modified_rows>1724</modified_rows>
+			</period>
+			<period>
+				<name>2004-07</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Changwoo Ryu</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Manish Singh</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Morten Welinder</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>----------++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>3925</modified_rows>
+			</period>
+			<period>
+				<name>2004-08</name>
+				<authors>
+					<author>
+						<name>Dov Grobgeld</name>
+						<work>+++++++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Hans Breuer</name>
+						<work>-++</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>-++++++++++</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>+</work>
+					</author>
+				</authors>
+				<modified_rows>312</modified_rows>
+			</period>
+			<period>
+				<name>2004-09</name>
+				<authors>
+					<author>
+						<name>Owen Taylor</name>
+						<work>------+++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>4241</modified_rows>
+			</period>
+			<period>
+				<name>2004-10</name>
+				<authors>
+					<author>
+						<name>Manish Singh</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Theppitak Karoonboonyanan</name>
+						<work>------------+++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>440</modified_rows>
+			</period>
+			<period>
+				<name>2004-11</name>
+				<authors>
+					<author>
+						<name>Hans Breuer</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Matthias Clasen</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>---++++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Theppitak Karoonboonyanan</name>
+						<work>-----++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>1799</modified_rows>
+			</period>
+			<period>
+				<name>2004-12</name>
+				<authors>
+					<author>
+						<name>Owen Taylor</name>
+						<work>-++++++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>++</work>
+					</author>
+				</authors>
+				<modified_rows>989</modified_rows>
+			</period>
+			<period>
+				<name>2005-01</name>
+				<authors>
+					<author>
+						<name>Matthias Clasen</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>-+++++++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>2176</modified_rows>
+			</period>
+			<period>
+				<name>2005-02</name>
+				<authors>
+					<author>
+						<name>Manish Singh</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>-------+++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>1794</modified_rows>
+			</period>
+			<period>
+				<name>2005-03</name>
+				<authors>
+					<author>
+						<name>Hans Breuer</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Manish Singh</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>--------++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Theppitak Karoonboonyanan</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>2781</modified_rows>
+			</period>
+			<period>
+				<name>2005-04</name>
+				<authors>
+					<author>
+						<name>Carl Worth</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Changwoo Ryu</name>
+						<work>-++</work>
+					</author>
+					<author>
+						<name>Hans Breuer</name>
+						<work>--+++++</work>
+					</author>
+					<author>
+						<name>Manish Singh</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>----------+++++++++++++</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>-----++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>882</modified_rows>
+			</period>
+			<period>
+				<name>2005-05</name>
+				<authors>
+					<author>
+						<name>5</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Manish Singh</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>----------+++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>228</modified_rows>
+			</period>
+			<period>
+				<name>2005-06</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>---+++++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>1668</modified_rows>
+			</period>
+			<period>
+				<name>2005-07</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Hans Breuer</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Manish Singh</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>------++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>2615</modified_rows>
+			</period>
+			<period>
+				<name>2005-08</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>----++++</work>
+					</author>
+					<author>
+						<name>Keith Packard</name>
+						<work>---++</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>-----+++++++++++++</work>
+					</author>
+					<author>
+						<name>Roozbeh Pournader</name>
+						<work>---------++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>640</modified_rows>
+			</period>
+			<period>
+				<name>2005-09</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>---------</work>
+					</author>
+					<author>
+						<name>Jean Brefort</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Matthias Clasen</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>------+++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>467</modified_rows>
+			</period>
+			<period>
+				<name>2005-10</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>--------++++++++</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>--++++++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>20</modified_rows>
+			</period>
+			<period>
+				<name>2005-11</name>
+				<authors>
+					<author>
+						<name>Anders Carlsson</name>
+						<work>++</work>
+					</author>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>----------------++++++++</work>
+					</author>
+					<author>
+						<name>Federico Mena Quintero</name>
+						<work>++++++++++++++</work>
+					</author>
+					<author>
+						<name>Matthias Clasen</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>26123</modified_rows>
+			</period>
+			<period>
+				<name>2005-12</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>-----------++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>254</modified_rows>
+			</period>
+			<period>
+				<name>2006-01</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>----------+++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>4159</modified_rows>
+			</period>
+			<period>
+				<name>2006-02</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>-----------+++++++++++++</work>
+					</author>
+					<author>
+						<name>Hans Breuer</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>6353</modified_rows>
+			</period>
+			<period>
+				<name>2006-03</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>------------++++++++++++</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>32857</modified_rows>
+			</period>
+			<period>
+				<name>2006-04</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>------------+++++++++++</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>985</modified_rows>
+			</period>
+			<period>
+				<name>2006-05</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>--------+++++++++++++++</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>-</work>
+					</author>
+				</authors>
+				<modified_rows>450</modified_rows>
+			</period>
+			<period>
+				<name>2006-06</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>----------+++++++++++++</work>
+					</author>
+					<author>
+						<name>Hans Breuer</name>
+						<work>++++</work>
+					</author>
+				</authors>
+				<modified_rows>529</modified_rows>
+			</period>
+			<period>
+				<name>2006-07</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>-----------+++++++++++++</work>
+					</author>
+					<author>
+						<name>Richard Hult</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>2747</modified_rows>
+			</period>
+			<period>
+				<name>2006-08</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>------+++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Hans Breuer</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>1468</modified_rows>
+			</period>
+			<period>
+				<name>2006-09</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>------+++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>1357</modified_rows>
+			</period>
+			<period>
+				<name>2006-10</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>---++++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>247</modified_rows>
+			</period>
+			<period>
+				<name>2006-11</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>-------++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Roozbeh Pournader</name>
+						<work>++</work>
+					</author>
+				</authors>
+				<modified_rows>440</modified_rows>
+			</period>
+			<period>
+				<name>2006-12</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>----++++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Changwoo Ryu</name>
+						<work>-++</work>
+					</author>
+				</authors>
+				<modified_rows>1374</modified_rows>
+			</period>
+			<period>
+				<name>2007-01</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>--------++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Changwoo Ryu</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>3099</modified_rows>
+			</period>
+			<period>
+				<name>2007-02</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Owen Taylor</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>------+++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>680</modified_rows>
+			</period>
+			<period>
+				<name>2007-03</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Richard Hult</name>
+						<work>-++</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>----------------+++++++</work>
+					</author>
+				</authors>
+				<modified_rows>739</modified_rows>
+			</period>
+			<period>
+				<name>2007-04</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>------++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Richard Hult</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>200</modified_rows>
+			</period>
+			<period>
+				<name>2007-05</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>----------+++++++++++++</work>
+					</author>
+					<author>
+						<name>Mathias Hasselmann</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Richard Hult</name>
+						<work>+</work>
+					</author>
+				</authors>
+				<modified_rows>6810</modified_rows>
+			</period>
+			<period>
+				<name>2007-06</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>----------+++++++++++++</work>
+					</author>
+					<author>
+						<name>Richard Hult</name>
+						<work>---++</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>---</work>
+					</author>
+				</authors>
+				<modified_rows>3178</modified_rows>
+			</period>
+			<period>
+				<name>2007-07</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>-------------------++++</work>
+					</author>
+				</authors>
+				<modified_rows>693</modified_rows>
+			</period>
+			<period>
+				<name>2007-08</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>---------------------+++</work>
+					</author>
+				</authors>
+				<modified_rows>4089</modified_rows>
+			</period>
+			<period>
+				<name>2007-09</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>-----------++++++++++++</work>
+					</author>
+					<author>
+						<name>Mathias Hasselmann</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>69</modified_rows>
+			</period>
+			<period>
+				<name>2007-10</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>-----------++++++++++++</work>
+					</author>
+					<author>
+						<name>Dov Grobgeld</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>8838</modified_rows>
+			</period>
+			<period>
+				<name>2007-11</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>--------------+++++++++</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>--+++</work>
+					</author>
+				</authors>
+				<modified_rows>1633</modified_rows>
+			</period>
+			<period>
+				<name>2007-12</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>--------+++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>739</modified_rows>
+			</period>
+			<period>
+				<name>2008-01</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>-------++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Wouter Bolsterlee</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>1316</modified_rows>
+			</period>
+			<period>
+				<name>2008-02</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>--+++++++++</work>
+					</author>
+					<author>
+						<name>Dominic Lachowicz</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Kristian Rietveld</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Sven Neumann</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>---++++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>180</modified_rows>
+			</period>
+			<period>
+				<name>2008-03</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>---++++++++++++</work>
+					</author>
+					<author>
+						<name>Richard Hult</name>
+						<work>---++++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>22</modified_rows>
+			</period>
+			<period>
+				<name>2008-04</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>-----++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>1673</modified_rows>
+			</period>
+			<period>
+				<name>2008-05</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Christian Persch</name>
+						<work>----+</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>---------++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>1042</modified_rows>
+			</period>
+			<period>
+				<name>2008-06</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>---+++++++++</work>
+					</author>
+					<author>
+						<name>Johan Dahlin</name>
+						<work>------------++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>295</modified_rows>
+			</period>
+			<period>
+				<name>2008-07</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>------------++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>2</modified_rows>
+			</period>
+			<period>
+				<name>2008-08</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>------++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Murray Cumming</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Richard Hult</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Sven Herzberg</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>2958</modified_rows>
+			</period>
+			<period>
+				<name>2008-09</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>------+++++++++++++++</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>-------++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>101</modified_rows>
+			</period>
+			<period>
+				<name>2008-10</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>------+++++++++++++</work>
+					</author>
+					<author>
+						<name>Christian Persch</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Kjartan Maraas</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Richard Hult</name>
+						<work>----+++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>62</modified_rows>
+			</period>
+			<period>
+				<name>2008-11</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>-------++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Chris Wilson</name>
+						<work>----------++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>109</modified_rows>
+			</period>
+			<period>
+				<name>2008-12</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>---------++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>800</modified_rows>
+			</period>
+			<period>
+				<name>2009-01</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>------------+++++++++++</work>
+					</author>
+					<author>
+						<name>Johan Dahlin</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>3773</modified_rows>
+			</period>
+			<period>
+				<name>2009-02</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>------------------+++++</work>
+					</author>
+				</authors>
+				<modified_rows>63</modified_rows>
+			</period>
+			<period>
+				<name>2009-03</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>------------++++++++++++</work>
+					</author>
+					<author>
+						<name>Chris Wilson</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Sebastian Dröge</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>-</work>
+					</author>
+				</authors>
+				<modified_rows>2428</modified_rows>
+			</period>
+			<period>
+				<name>2009-04</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>-----+++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>3949</modified_rows>
+			</period>
+			<period>
+				<name>2009-05</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>------------------+++++</work>
+					</author>
+				</authors>
+				<modified_rows>28550</modified_rows>
+			</period>
+			<period>
+				<name>2009-06</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>----------+++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>337</modified_rows>
+			</period>
+			<period>
+				<name>2009-07</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>--------+++++++++++++++</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>1172</modified_rows>
+			</period>
+			<period>
+				<name>2009-08</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>-------++++++++++++++++</work>
+					</author>
+					<author>
+						<name>David E Hollingsworth</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>4674</modified_rows>
+			</period>
+			<period>
+				<name>2009-09</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>--------------++++++++++</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>--++</work>
+					</author>
+				</authors>
+				<modified_rows>71</modified_rows>
+			</period>
+			<period>
+				<name>2009-10</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>------++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>20</modified_rows>
+			</period>
+			<period>
+				<name>2009-11</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>---------------------+++</work>
+					</author>
+				</authors>
+				<modified_rows>3873</modified_rows>
+			</period>
+			<period>
+				<name>2009-12</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>--------+++++++++++++++</work>
+					</author>
+					<author>
+						<name>Kristian Rietveld</name>
+						<work>---++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>161</modified_rows>
+			</period>
+			<period>
+				<name>2010-01</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>--------++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>12</modified_rows>
+			</period>
+			<period>
+				<name>2010-02</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>--++</work>
+					</author>
+					<author>
+						<name>Kristian Rietveld</name>
+						<work>-++</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>++++++++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>120</modified_rows>
+			</period>
+			<period>
+				<name>2010-03</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Kristian Rietveld</name>
+						<work>-++++++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>2555</modified_rows>
+			</period>
+			<period>
+				<name>2010-04</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>-----++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>46</modified_rows>
+			</period>
+			<period>
+				<name>2010-05</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>------------+++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>225</modified_rows>
+			</period>
+			<period>
+				<name>2010-06</name>
+				<authors>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>---------++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>86</modified_rows>
+			</period>
+			<period>
+				<name>2010-07</name>
+				<authors>
+					<author>
+						<name>Owen W Taylor</name>
+						<work>--------+++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>26</modified_rows>
+			</period>
+			<period>
+				<name>2010-08</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>-++++++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Robert Ancell</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>52</modified_rows>
+			</period>
+			<period>
+				<name>2010-09</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>--</work>
+					</author>
+					<author>
+						<name>Colin Walters</name>
+						<work>-+</work>
+					</author>
+					<author>
+						<name>Tor Lillqvist</name>
+						<work>----------------------+</work>
+					</author>
+				</authors>
+				<modified_rows>105</modified_rows>
+			</period>
+			<period>
+				<name>2010-10</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>-----------------------</work>
+					</author>
+				</authors>
+				<modified_rows>1602</modified_rows>
+			</period>
+			<period>
+				<name>2010-12</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>++++++++</work>
+					</author>
+					<author>
+						<name>Paolo Borelli</name>
+						<work>------------++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>8</modified_rows>
+			</period>
+			<period>
+				<name>2011-02</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>+++++</work>
+					</author>
+					<author>
+						<name>John J5 Palmieri</name>
+						<work>-----------+++++++++++++</work>
+					</author>
+					<author>
+						<name>Laszlo Pandy</name>
+						<work>--++</work>
+					</author>
+				</authors>
+				<modified_rows>86</modified_rows>
+			</period>
+			<period>
+				<name>2011-03</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>---------++++++++++++++</work>
+					</author>
+					<author>
+						<name>Kristian Rietveld</name>
+						<work>-+</work>
+					</author>
+				</authors>
+				<modified_rows>71</modified_rows>
+			</period>
+			<period>
+				<name>2011-04</name>
+				<authors>
+					<author>
+						<name>Alberto Ruiz</name>
+						<work>---------+++++++++</work>
+					</author>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>-+</work>
+					</author>
+					<author>
+						<name>Benjamin Otte</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Javier Jardón</name>
+						<work>------------------+++++</work>
+					</author>
+					<author>
+						<name>John Ralls</name>
+						<work>-++</work>
+					</author>
+				</authors>
+				<modified_rows>1143</modified_rows>
+			</period>
+			<period>
+				<name>2011-05</name>
+				<authors>
+					<author>
+						<name>Alessandro Pignotti</name>
+						<work>---+++++</work>
+					</author>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>-----------++++++++++++</work>
+					</author>
+					<author>
+						<name>John Ralls</name>
+						<work>-----++++</work>
+					</author>
+					<author>
+						<name>Matej Knopp</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Matthias Clasen</name>
+						<work>++++++</work>
+					</author>
+				</authors>
+				<modified_rows>490</modified_rows>
+			</period>
+			<period>
+				<name>2011-06</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>--------++++</work>
+					</author>
+					<author>
+						<name>Colin Walters</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Javier Jardon</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Javier Jardón</name>
+						<work>-+</work>
+					</author>
+					<author>
+						<name>Matthias Clasen</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Ryan Lortie</name>
+						<work>------------++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>142</modified_rows>
+			</period>
+			<period>
+				<name>2011-07</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>------------------+++++</work>
+					</author>
+					<author>
+						<name>Kalev Lember</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Kristian Rietveld</name>
+						<work>-+++++</work>
+					</author>
+				</authors>
+				<modified_rows>49</modified_rows>
+			</period>
+			<period>
+				<name>2011-08</name>
+				<authors>
+					<author>
+						<name>Khaled Hosny</name>
+						<work>++++++</work>
+					</author>
+					<author>
+						<name>Michael Vogt</name>
+						<work>------------++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>5</modified_rows>
+			</period>
+			<period>
+				<name>2011-09</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>------++++++</work>
+					</author>
+					<author>
+						<name>Chunwei Fan</name>
+						<work>-----++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Kristian Rietveld</name>
+						<work>+++++++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>55</modified_rows>
+			</period>
+			<period>
+				<name>2011-10</name>
+				<authors>
+					<author>
+						<name>Kristian Rietveld</name>
+						<work>------+++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Matthias Clasen</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>1581</modified_rows>
+			</period>
+			<period>
+				<name>2011-11</name>
+				<authors>
+					<author>
+						<name>Kristian Rietveld</name>
+						<work>------------++++++++++++</work>
+					</author>
+					<author>
+						<name>Matthias Clasen</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>60</modified_rows>
+			</period>
+			<period>
+				<name>2012-01</name>
+				<authors>
+					<author>
+						<name>Colin Walters</name>
+						<work>-++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Kristian Rietveld</name>
+						<work>---++++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>133</modified_rows>
+			</period>
+			<period>
+				<name>2012-02</name>
+				<authors>
+					<author>
+						<name>Kristian Rietveld</name>
+						<work>----++++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>389</modified_rows>
+			</period>
+			<period>
+				<name>2012-03</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>----+++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Kristian Rietveld</name>
+						<work>+++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>19</modified_rows>
+			</period>
+			<period>
+				<name>2012-04</name>
+				<authors>
+					<author>
+						<name>Khaled Hosny</name>
+						<work>---++++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>60</modified_rows>
+			</period>
+			<period>
+				<name>2012-05</name>
+				<authors>
+					<author>
+						<name>Kristian Rietveld</name>
+						<work>--------++++++++++++</work>
+					</author>
+					<author>
+						<name>Matthias Clasen</name>
+						<work>-----------++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>32</modified_rows>
+			</period>
+			<period>
+				<name>2012-06</name>
+				<authors>
+					<author>
+						<name>Fabian Groffen</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Kristian Rietveld</name>
+						<work>---++++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Pavel Holejsovsky</name>
+						<work>-----++++++</work>
+					</author>
+					<author>
+						<name>Robert Ancell</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>167</modified_rows>
+			</period>
+			<period>
+				<name>2012-07</name>
+				<authors>
+					<author>
+						<name>Jasper St Pierre</name>
+						<work>------+++++++++++++++++</work>
+					</author>
+					<author>
+						<name>John Ralls</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>242</modified_rows>
+			</period>
+			<period>
+				<name>2012-08</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>---------------------++</work>
+					</author>
+					<author>
+						<name>Colin Walters</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Evan Nemerson</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>John Ralls</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Kristian Rietveld</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Matthias Clasen</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>18052</modified_rows>
+			</period>
+			<period>
+				<name>2012-09</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>-----+++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Chunwei Fan</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>John Ralls</name>
+						<work>-+</work>
+					</author>
+					<author>
+						<name>Matthias Clasen</name>
+						<work>--------+++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>274</modified_rows>
+			</period>
+			<period>
+				<name>2012-10</name>
+				<authors>
+					<author>
+						<name>Chunwei Fan</name>
+						<work>++++++++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>157</modified_rows>
+			</period>
+			<period>
+				<name>2012-11</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Benjamin Otte</name>
+						<work>------------++++++++++++</work>
+					</author>
+					<author>
+						<name>John Ralls</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Matthias Clasen</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>1245</modified_rows>
+			</period>
+			<period>
+				<name>2012-12</name>
+				<authors>
+					<author>
+						<name>Alexander Larsson</name>
+						<work>-++++++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>----+++++++++++++++</work>
+					</author>
+					<author>
+						<name>Colin Walters</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Jasper St Pierre</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>John Ralls</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Theppitak Karoonboonyanan</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>695</modified_rows>
+			</period>
+			<period>
+				<name>2013-01</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>-----------+++++++++++++</work>
+					</author>
+					<author>
+						<name>Matthias Clasen</name>
+						<work>+</work>
+					</author>
+				</authors>
+				<modified_rows>686</modified_rows>
+			</period>
+			<period>
+				<name>2013-02</name>
+				<authors>
+					<author>
+						<name>Alexander Larsson</name>
+						<work>+++++++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>-------+++++++</work>
+					</author>
+				</authors>
+				<modified_rows>153</modified_rows>
+			</period>
+			<period>
+				<name>2013-03</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>---------------++++++</work>
+					</author>
+					<author>
+						<name>Chunwei Fan</name>
+						<work>++++++++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>292</modified_rows>
+			</period>
+			<period>
+				<name>2013-04</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>------+++++++++++</work>
+					</author>
+					<author>
+						<name>José Aliste</name>
+						<work>---------------------++</work>
+					</author>
+				</authors>
+				<modified_rows>33</modified_rows>
+			</period>
+			<period>
+				<name>2013-05</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>++++++++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>2</modified_rows>
+			</period>
+		</periods>
+	</timeline>
+	<extensions>
+		<message>The extensions below were found in the repository history</message>
+		<used>
+			<extension>py</extension>
+			<extension>c</extension>
+			<extension>h</extension>
+		</used>
+		<unused>
+			<extension>GPL</extension>
+			<extension>ac</extension>
+			<extension>cc</extension>
+			<extension>modules</extension>
+			<extension>vsprops</extension>
+			<extension>am</extension>
+			<extension>l</extension>
+			<extension>pre-1-8</extension>
+			<extension>mingw</extension>
+			<extension>pre-1-2</extension>
+			<extension>filters</extension>
+			<extension>in</extension>
+			<extension>pre-1-0</extension>
+			<extension>txt</extension>
+			<extension>pre-1-4</extension>
+			<extension>aliases</extension>
+			<extension>xml</extension>
+			<extension>pre-1-14</extension>
+			<extension>cI</extension>
+			<extension>pre-1-16</extension>
+			<extension>pre-1-10</extension>
+			<extension>filtersin</extension>
+			<extension>pre-1-18</extension>
+			<extension>utf8</extension>
+			<extension>1</extension>
+			<extension>m4</extension>
+			<extension>fig</extension>
+			<extension>template</extension>
+			<extension>props</extension>
+			<extension>README</extension>
+			<extension>pre-1-6</extension>
+			<extension>msc</extension>
+			<extension>pl</extension>
+			<extension>defs</extension>
+			<extension>C</extension>
+			<extension>docs</extension>
+			<extension>doap</extension>
+			<extension>bat</extension>
+			<extension>vspropsin</extension>
+			<extension>hh</extension>
+			<extension>bdf</extension>
+			<extension>propsin</extension>
+			<extension>vcxproj</extension>
+			<extension>FTL</extension>
+			<extension>types</extension>
+			<extension>TXT</extension>
+			<extension>utf</extension>
+			<extension>vcproj</extension>
+			<extension>i</extension>
+			<extension>markup</extension>
+			<extension>pre-1-20</extension>
+			<extension>sgml</extension>
+			<extension>mk</extension>
+			<extension>patch</extension>
+			<extension>win32</extension>
+			<extension>sln</extension>
+			<extension>sh</extension>
+			<extension>vcxprojin</extension>
+			<extension>y</extension>
+			<extension>eps</extension>
+			<extension>vcprojin</extension>
+			<extension>def</extension>
+		</unused>
+	</extensions>
+</gitinspector>
