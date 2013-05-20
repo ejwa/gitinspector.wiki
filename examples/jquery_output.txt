@@ -3,7 +3,7 @@ repository:
 
 Author               Commits   Insertions   Deletions   % of changes
 Adam Coulombe              1           50           2           0.02
-Adam J Sontag              5           20           7           0.01
+Adam J. Sontag             5           20           7           0.01
 Akintayo Akinwunmi         1            9           3           0.00
 Alex Sexton                5           23          17           0.01
 Alexander Farkas           5           92          79           0.06
@@ -15,14 +15,14 @@ Andrew Plummer             1           16           2           0.01
 Anton Kovalyov             1            7           2           0.00
 Anton Matzneller          31          253       14091           5.11
 Anton Ryzhov               2           15           2           0.01
-Ariel Flesler            189        14567        3099           6.30
+Ariel Flesler            192        14569        3101           6.30
 Arne de Bree               2           31           3           0.01
 Batiste Bieler             1           19           3           0.01
 Ben Alman                 12          288         133           0.15
 Benjamin Truyman           2           49           4           0.02
 Bennett Sorbo              1           13           3           0.01
 Berker Peksag              1            2           7           0.00
-Brandon Aaron            239         5916        4372           3.67
+Brandon Aaron            239         5912        4368           3.67
 Brandon Sterne             1           21          11           0.01
 Brian Brennan              2           38           4           0.01
 Carl Danley                1           54          43           0.03
@@ -30,8 +30,8 @@ Carl Fürstenberg           1           15           0           0.01
 Chad Killingsworth         1          585         575           0.41
 Charles McNulty            5           47          22           0.02
 Chris Faulkner             1           19          19           0.01
-Colin Snover              52         4436         632           1.81
-Corey Frang               47         1967         945           1.04
+Colin Snover              52         4435         631           1.81
+Corey Frang               48         1970         946           1.04
 Corey Jewett               6           43          14           0.02
 Dan Heberden              14          158          94           0.09
 Daniel Chatfield           2           27           7           0.01
@@ -39,7 +39,7 @@ Daniel Gálvez              2           67          37           0.04
 Daniel Herman              2            2           2           0.00
 Daniel Pihlstrom           1           18           7           0.01
 Danil Somsikov             1           17           1           0.01
-Dave Methvin             342         5082        5415           3.74
+Dave Methvin             341         5053        5411           3.73
 Dave Reed                  5          154          78           0.08
 David Benjamin             1            6           3           0.00
 David Bonner               1          105         107           0.08
@@ -51,7 +51,7 @@ Denis Knauf                1            1           1           0.00
 Devin Cooper               1           20           2           0.01
 Digitalxero                1           51           0           0.02
 Dmitry Gusev               1           27          27           0.02
-Dominik D Geyer            1            1           1           0.00
+Dominik D. Geyer           1            1           1           0.00
 Earle Castledine           1           20           3           0.01
 Ed Engelhardt              7           25          21           0.02
 Elijah Manor               8          650         553           0.43
@@ -59,15 +59,15 @@ Erick Ruiz de Chávez       4          531         222           0.27
 Filipe Fortes              1           11           6           0.01
 Franck Marcia              3          328           7           0.12
 Gianni Alessandro Ch       6           77          33           0.04
-Gilles van den Hoven      22          659         261           0.33
+Gilles van den Hoven      24          661         263           0.33
 Gilmore Davidson           1            5           0           0.00
 Greg Hazel                 1            1           1           0.00
 Greg Lavallee              1           68          38           0.04
 Heungsub Lee               1            1           1           0.00
 Iraê Carvalho              3           49           8           0.02
-Isaac Z Schlueter          1           10           2           0.00
+Isaac Z. Schlueter         1           10           2           0.00
 Ismail Khair               2            5           7           0.00
-J Ryan Stinnett            1            1           1           0.00
+J. Ryan Stinnett           1            1           1           0.00
 Jacob Wright               1            6           3           0.00
 James Burke                5          112          41           0.05
 James Huston               7          112          11           0.04
@@ -82,20 +82,20 @@ Jephte Clain               3            8           4           0.00
 Jess Thrysoee              2            3           3           0.00
 Joe Presbrey               1            1           1           0.00
 John Firebaugh             1            5           2           0.00
-John Resig              1368        55897       45252          36.07
+John Resig              1373        55870       45246          36.06
 Jonathan Sampson           1            1           1           0.00
 Jordan Boesch             10          165         146           0.11
 Josh Varner                1            7           0           0.00
 Julian Aubourg           291        14048       11781           9.21
 Justin                     1            3           3           0.00
 Justin Meyer               4          316          49           0.13
-Jörn Zaefferer           280         6800        5032           4.22
+Jörn Zaefferer           284         6830        5041           4.23
 Karl Swedberg             12          247         178           0.15
 Klaus Hartl                2           15           8           0.01
 Kyle Robinson Young        1            1           1           0.00
 Lee Carpenter              1           19           1           0.01
 Li Xudong                  2            2           2           0.00
-LouisRémi Babé            42         1376        1268           0.94
+Louis-Rémi Babé           42         1376        1268           0.94
 MORGAN                     1           10           1           0.00
 Marcel Greter              1           10           2           0.00
 Mark Raddatz               1           13           2           0.01
@@ -120,7 +120,7 @@ Nowres Rafid               1            5           2           0.00
 Oleg Gaidarenko          100         1755        1227           1.06
 Oskari                     1            1           1           0.00
 Pascal Borreli             1            2           2           0.00
-Paul Bakaus                9          343          22           0.13
+Paul Bakaus                9          340          19           0.13
 Paul Irish                 2           10           2           0.00
 Paul Mclanahan             1            5           5           0.00
 Paul Ramos                 3          357         211           0.20
@@ -128,9 +128,9 @@ Pinhook                    1            4           4           0.00
 Rafaël Blais Masson        1            4           5           0.00
 Renato Oliveira dos        1           69           1           0.02
 Rich Dougherty             1            8           3           0.00
-Richard D Worth            3           53           7           0.02
-Richard Gibson           114         4799        4076           3.16
-Rick Waldron             240         5016       10903           5.68
+Richard D. Worth           3           53           7           0.02
+Richard Gibson           115         4793        4073           3.16
+Rick Waldron             242         5065       10909           5.70
 Robert Katić              22          198          89           0.10
 Rod Vagg                   1           31          16           0.02
 Roland Eckl                1            1           1           0.00
@@ -142,17 +142,17 @@ Sam Bisbee                 1           10           7           0.01
 Schalk Neethling           1            1           1           0.00
 Scott González            20           88          58           0.05
 Scott Hughes               1            2           0           0.00
-Scott Jehl                 3            8           5           0.00
+Scott Jehl                 4            9           6           0.01
 Sean Catchpole             5            8           5           0.00
 Sebastian Burkhard         2           19           6           0.01
 Shi Chuan                  1            1           1           0.00
-Sindre Sorhus              5           36          15           0.02
+Sindre Sorhus              6           65          19           0.03
 Steen Nielsen              1            4           3           0.00
 Stefan Petre               7          226         204           0.15
 Sylvester Keil             1           31           3           0.01
 TJ Holowaychuk             1            4           4           0.00
 Timmy Willison           247         4414        3505           2.82
-Timo Tijhof               16          481         303           0.28
+Timo Tijhof               15          435         299           0.26
 Toby Brain                 1           32           3           0.01
 Tom H Fuertes              1           10           1           0.00
 Tom Viner                  1            1           1           0.00
@@ -348,13 +348,13 @@ Brandon Aaron                 .          .          +
 David Serduke          -+++++++  --+++++++          +                       
 John Resig                    .          .   ---+++++   -+++++++   -+++++++ 
 Jörn Zaefferer                           .          +                       
-Richard D Worth                          .                                  
+Richard D. Worth                         .                                  
 Scott González                                                 .            
 Yehuda Katz                              .          .                       
 Modified Rows:              435      10207        304        177         41 
 
 Author                  2008-04    2008-05    2008-06    2008-07    2008-08 
-Ariel Flesler          ---+++++  -++++++++   ---+++++   --++++++        --+ 
+Ariel Flesler           --+++++  -++++++++   ---+++++   --++++++          + 
 Brandon Aaron         --+++++++          .                                  
 Ed Engelhardt                            .                                  
 John Resig                                                                . 
@@ -363,7 +363,7 @@ Paul Bakaus                              .      ---++
 Scott González                .          .          .                       
 Sean Catchpole                .                                             
 Yehuda Katz                   .                                             
-Modified Rows:              757      13587         77       1672        483 
+Modified Rows:              757      13587         77       1759        396 
 
 Author                  2008-10    2008-11    2008-12    2009-01    2009-02 
 Ariel Flesler          ---+++++                 --+++          .          . 
@@ -396,7 +396,7 @@ John Resig             ---+++++   ---+++++  ---------    --+++++   ---+++++
 Justin Meyer                                                              . 
 Jörn Zaefferer                           .                                . 
 Karl Swedberg                                          ----+++++          . 
-LouisRémi Babé                                                 +          . 
+Louis-Rémi Babé                                                +          . 
 Rich Dougherty                                                 .            
 Robert Katić                                               --+++          . 
 Scott González                                                 .            
@@ -404,267 +404,260 @@ TJ Holowaychuk                                      .
 Yehuda Katz                              +                     .          . 
 Modified Rows:               30       1929       8096        702       4262 
 
-Author                  2010-01    2010-02    2010-03    2010-04    2010-05 
+Author                  2010-01    2010-02    2010-03    2010-04    2010-06 
+Adam J. Sontag                                                            . 
 Ben Alman                     .          .                                  
 Brandon Aaron                            .          .                       
 Filipe Fortes                 .                                             
 Iraê Carvalho                 .                                             
-J Ryan Stinnett                                                    ----++++ 
-John Resig             --++++++  ---++++++   ++++++++   ---+++++            
+John Resig             --++++++   ---+++++   ++++++++   ---+++++   ---+++++ 
 Justin Meyer                             .                                  
 Karl Swedberg                 .                                             
 Matt Curry                    .                                             
 Michael Monteleone            .                                             
-Mike Alsup                    .                             ++++            
+Mike Alsup                    .                                           . 
 Neeraj Singh                  .          .                                  
 Noah Sloan                               .                                  
 Paul Irish                    .                                             
 Rick Waldron                  .                                             
-Robert Katić                  .          .          .          .            
+Robert Katić                  .                                             
 Tom Viner                                .                                  
 Yehuda Katz                   .                                             
-Modified Rows:             2848       4938       6967         52          2 
+Modified Rows:             2830       4932       6629         16        352 
 
-Author                  2010-06    2010-07    2010-08    2010-09    2010-10 
-Adam J Sontag          --++++++                                             
-Alex Sexton                                                               . 
-Anton Matzneller                                                          . 
-Brandon Aaron                                                  .            
-Colin Snover                                                   .      -++++ 
-Dan Heberden                                                              . 
-Dave Methvin                  .                     .          .          . 
-Dave Reed                              -++                     .            
-David Petersen                                                 .            
-Heungsub Lee                             .                                  
-Jacob Wright                                                   .            
-Jared Grippe                                                              + 
-Jephte Clain                                                              . 
-John Resig             -+++++++          .  ---++++++   ---+++++   ---+++++ 
-Justin Meyer                                                              . 
-Jörn Zaefferer                   ----+++++                                  
-Karl Swedberg                                                  .          . 
-LouisRémi Babé                +                                           . 
-Paul Irish                                                                . 
-Pinhook                                                                   . 
-Rick Waldron                                                              . 
-Robert Katić                                        .          .            
-Ron Otten                                                                 . 
-Scott González                                                            . 
-Yehuda Katz                                                               . 
-temp01                                                         .            
-unknown                                                        .            
-Modified Rows:               51        273        254       8284       1768 
+Author                  2010-07    2010-08    2010-09    2010-10    2010-11 
+Adam J. Sontag                                                            . 
+Alex Sexton                                                    .            
+Anton Matzneller                                               .        +++ 
+Brandon Aaron                                       .                       
+Colin Snover                                        .      -++++          . 
+Dan Heberden                                                   .          . 
+Dave Methvin                                        .          .            
+Dave Reed                    ++                     .                       
+David Petersen                                      .                       
+Heungsub Lee                                        .                       
+J. Ryan Stinnett                                    .                       
+Jacob Wright                                        .                       
+Jephte Clain                                                   .          . 
+John Resig                    .  ---++++++ ----+++++++   ---+++++   ---+++++ 
+Justin Meyer                                                   .            
+Jörn Zaefferer         ----++++                                             
+Karl Swedberg                                       .          .            
+Louis-Rémi Babé                                     .          .            
+Paul Irish                                                     .            
+Pinhook                                                        .            
+Rick Waldron                                                   .       ++++ 
+Robert Katić                                        .                       
+Ron Otten                                                      .            
+Russell Holbrook                                                          . 
+Scott González                                                 .            
+Yehuda Katz                                                    .            
+temp01                                              .                       
+unknown                                             .                       
+Modified Rows:              271        219       8420       1662        627 
 
-Author                  2010-11    2010-12    2011-01    2011-02    2011-03 
-Adam J Sontag                 .                     .                       
-Alex Sexton                                         .          .            
-Anton Kovalyov                                                 .            
-Anton Matzneller            +++          .          . ----------            
-Ben Alman                                .                                . 
-Brandon Sterne                                      .                       
-Charles McNulty                                                .          . 
-Colin Snover                  .          .   ++++++++          .            
-Corey Frang                                         .          .            
-Dan Heberden                  .                     .          .          . 
-Dave Methvin                             .          .          .          . 
-David Murdoch                                                  .            
-Digitalxero                                         .                       
-Gianni Alessandro Ch                     .          .                       
-James Burke                              .                     .            
-Jephte Clain                  .                                             
-Jess Thrysoee                                                             . 
-John Resig             ---+++++          .          .          .        -++ 
-Jordan Boesch                                                  .          . 
-Josh Varner                                                    .            
-Julian Aubourg                   ----+++++    ---++++          .     ---+++ 
-Lee Carpenter                                       .                       
-LouisRémi Babé                           .          .          .          . 
-Mathias Bynens                                      .                       
-Michael Murray                                                            . 
-Richard D Worth                                                           . 
-Rick Waldron               ++++          .          .          .          . 
-Russell Holbrook              .                                             
-Scott González                                      .                       
-Scott Jehl                                          .                       
-Sylvester Keil                                      .                       
-Timmy Willison                                      .          .  ----+++++ 
-Xavi Ramirez                                        .                       
-Yehuda Katz                                         .                       
-Modified Rows:              627      10496       8505      16295       2804 
-
-Author                  2011-04    2011-05    2011-06    2011-07    2011-08 
-Alexander Farkas              .                                             
-Alexis Abril                  .                                             
-Anton Ryzhov                                                              . 
-Brian Brennan                 .                                             
-Carl Fürstenberg              .                                             
-Corey Frang                              .          +          .            
-Dan Heberden                  .                                             
-Daniel Pihlstrom                         .                                  
-Dave Methvin                  .                         ----++++  ----+++++ 
-Denis Knauf                                                    .            
-Gilmore Davidson              .                                             
-Greg Hazel                                          .                       
-James Burke                   .                                             
-John Firebaugh                .                                             
-John Resig             ---+++++       -+++          .                       
-Jordan Boesch                 .                                             
-Julian Aubourg              -++          +          .          +          . 
-LouisRémi Babé         ----++++          .                                  
-Mathias Bynens                           .                                  
-Mike Sherov                                      -+++                       
-Rick Waldron                  +          .     -+++++          .          + 
-Sahab Yazdani                            .                                  
-Sam Bisbee                    .                                             
-Schalk Neethling                                    .                       
-Scott Hughes                             .                                  
-Scott Jehl                                                                . 
-Steen Nielsen                                                  .            
-Timmy Willison              -++  ---++++++   ----++++          .        -++ 
-Timo Tijhof                                                    .            
-avaly                                    .                                  
-Modified Rows:             7902       1631        511       1257        997 
-
-Author                  2011-09    2011-10    2011-11    2011-12    2012-01 
-Berker Peksag                                       .                       
-Corey Frang                 +++          +          .                       
-Daniel Herman                                       .                       
-Dave Methvin             ---+++   ---+++++          .          .          + 
-James Burke                                         .                       
-Joe Presbrey                                                              . 
-Julian Aubourg         --++++++          .          .                     . 
-Justin                                              .                       
-Mathias Bynens                .          .                                  
-Matt Mueller                             .                                  
-Mike Sherov                              . -----+++++  -----++++  ---++++++ 
-Oleg Gaidarenko                                     .                    ++ 
-Rafaël Blais Masson                                            .            
-Richard Gibson                                                 .          . 
-Rick Waldron               -+++         ++          .          .          + 
-Shi Chuan                                .                                  
-Timmy Willison           --++++    ---++++          +          .          + 
-Toby Brain                                          .                       
-cmc3cn                                                                    . 
-Modified Rows:             3722       1249       4841      10822        510 
-
-Author                  2012-02    2012-03    2012-04    2012-05    2012-06 
-Andrew E Monat                           .                                  
-Arne de Bree                  .                     .                       
-Ben Alman                                                      .            
-Charles McNulty                                     .                       
-Corey Frang                                   ---++++        -++          . 
-Dave Methvin                  .  -++++++++    ---++++          .          . 
-Dominik D Geyer                                     .                       
-Jason Moon                                                     .            
-Jeffery To                                                                . 
-Julian Aubourg                     +++++++       --++          +          . 
-Jörn Zaefferer                                                 .          . 
-LouisRémi Babé                           .                                  
-Mathias Bynens                .                                             
-Matt Farmer                                                    .            
-Mike Sherov           ----+++++          .         -+         -+          . 
-Oleg Gaidarenko                          .          .          +          . 
-Oskari                                   .                                  
-Richard Gibson                .                    -+   ---+++++          . 
-Rick Waldron                  .      +++++   ----++++          .   -------- 
-Robert Katić                             -                                  
-Scott González                .                                .            
-Sindre Sorhus                 .          .          .          .            
-Timmy Willison                           +                     +          . 
-Timo Tijhof                                         .          .          . 
-Vladimir Zhuravlev                                                        . 
-Vladislav Zarakovsky          .                                             
-Yehuda Katz                                         .                       
-tsinha                                              .                       
-Modified Rows:              355        286       4931       2935      10915 
-
-Author                  2012-07    2012-08    2012-09    2012-10    2012-11 
-Akintayo Akinwunmi                                             .            
+Author                  2010-12    2011-01    2011-02    2011-03    2011-04 
+Adam J. Sontag                           .                                  
+Alex Sexton                   .          .          .                       
 Alexander Farkas                                                          . 
-Allen J Schmidt Jr                                             .            
-Benjamin Truyman                                               .            
-Carl Danley                                                    .            
-Chad Killingsworth   -----+++++                                             
-Chris Faulkner                .                                             
-Corey Frang                   .          .                                . 
-Daniel Chatfield              .                                             
-Daniel Gálvez                            .                     .            
-Dave Methvin                 -+       --++     --++++        --+          . 
-David Benjamin                .                                             
-David Bonner                                                  -+            
-David Fox                                                      .            
-Devin Cooper                                        +                       
-Elijah Manor                  .  ----+++++                                  
-Erick Ruiz de Chávez                                    --++++++            
-Greg Lavallee                                                  .            
-Ismail Khair                                                   .            
-James Huston                                                   +            
-Jay Merrifield                                                 .            
-Jonathan Sampson                                               .            
-Julian Aubourg             --++          .          +          -  ------+++ 
-MORGAN                                                         .            
-Marcel Greter                 .                                             
-Matt Farmer                                                               . 
-Matthias Jäggli                          .                                  
-Mike Pennisi                             .                                  
-Mike Petrovich                                                 .            
-Mike Sherov                  -+          .          +       --++            
-Nikita Govorov                           .                                  
-Nowres Rafid                  .                                             
-Oleg Gaidarenko               .          .         -+          +          . 
-Richard Gibson               -+          .   ----++++          .   ----++++ 
-Rick Waldron                  .          .                --++++            
-Roland Eckl                                                    .            
-Sai Lung Wong                                                  +            
-Scott González                                                            . 
-Timmy Willison                .          .          .          .            
-Timo Tijhof                                              ---++++          . 
-Uri Gilad                     .                                             
-Wesley Walser                            .                                  
-Yiming He                                                      .            
-Modified Rows:             3017       2145        307       3855       7026 
+Alexis Abril                                                              . 
+Anton Kovalyov                                      .                       
+Anton Matzneller              .          . -----------                       
+Ben Alman                     .                                .            
+Brandon Sterne                           .                                  
+Brian Brennan                                                             . 
+Carl Fürstenberg                                                          . 
+Charles McNulty                                     .          .            
+Colin Snover                  . ++++++++++          .                       
+Corey Frang                              .          .                       
+Dan Heberden                             .          .          .          . 
+Dave Methvin                  .          .          .          .          . 
+David Murdoch                                       .                       
+Digitalxero                              .                                  
+Gianni Alessandro Ch          .          .                                  
+Gilmore Davidson                                                          . 
+James Burke                   .                     .                     . 
+Jared Grippe                             .                                  
+Jess Thrysoee                                                  .            
+John Firebaugh                                                            . 
+John Resig                    .          .          .          +   ---+++++ 
+Jordan Boesch                                       .          .          . 
+Josh Varner                                         .                       
+Julian Aubourg       ----++++++  ----+++++          .  ----+++++        -++ 
+Lee Carpenter                                                             . 
+Louis-Rémi Babé               .                     .          .   ----++++ 
+Mathias Bynens                           .          .                       
+Michael Murray                                                 .            
+Richard D. Worth                                               .            
+Rick Waldron                  .          .          .          .          + 
+Sam Bisbee                                                                . 
+Scott González                           .                                  
+Scott Jehl                    .          .                                  
+Sylvester Keil                           .                                  
+Timmy Willison                           .          .          +      --+++ 
+Xavi Ramirez                             .                                  
+Yehuda Katz                              .                                  
+Modified Rows:            10499       8562      16122       1629       9296 
 
-Author                  2012-12    2013-01    2013-02    2013-03    2013-04 
-Adam Coulombe                            .                                  
-Andrew Plummer                           .                                  
-Bennett Sorbo                 .                                             
-Corey Frang                              +                                . 
-Danil Somsikov                           .                                  
-Dave Methvin               ----   -----+++          .                     . 
-Dmitry Gusev                                        .                       
-Isaac Z Schlueter                                   .                       
+Author                  2011-05    2011-06    2011-07    2011-08    2011-09 
+Anton Ryzhov                                                   .            
+Corey Frang                   .          +          +                     + 
+Daniel Pihlstrom              .                                             
+Dave Methvin                                                 -++   ----++++ 
+Denis Knauf                                         .                       
+Greg Hazel                               .                                  
+John Resig                -++++          .                                  
+Julian Aubourg                +              -+++++++          .       -+++ 
+Louis-Rémi Babé               .                                             
+Mathias Bynens                .                                           . 
+Mike Sherov                           -+++                                  
+Rick Waldron                  +     -+++++    --+++++       ++++          + 
+Sahab Yazdani                 .                                             
+Schalk Neethling                         .                                  
+Scott Hughes                  .                                             
+Scott Jehl                                                     .            
+Steen Nielsen                                       .                       
+Timmy Willison        ---++++++   ----++++          .   ----++++        -++ 
+avaly                         .                                             
+Modified Rows:             1580        509        385        512       5132 
+
+Author                  2011-10    2011-11    2011-12    2012-01    2012-02 
+Arne de Bree                                                              . 
+Berker Peksag                            .                                  
+Corey Frang                   +          .                                  
+Daniel Herman                            .                                  
+Dave Methvin           ---+++++          +          .          +          . 
 James Burke                              .                                  
-Jean Boussier                            .                                  
-Julian Aubourg         ----++++        --+          .                       
-Kyle Robinson Young                                                       . 
-Li Xudong                                                      .            
-Mark Raddatz                                        .                       
-Michał Gołębiowski                                     ----+++++       --++ 
-Mike Sherov                   .          .                                  
-Nguyen Phuc Lam                                     .          .            
-Oleg Gaidarenko             --+         -+          .          +          . 
-Pascal Borreli                                      .                       
-Paul Ramos                    +                                             
-Renato Oliveira dos                                            .            
-Richard Gibson               -+       --++   ---+++++         -+        -++ 
-Rick Waldron                 -+             ----+++++         -+          . 
-Rod Vagg                      .                                             
-Scott González                .                     .                       
-Sebastian Burkhard            .                                             
-Timmy Willison                -          .                     .  ----+++++ 
-Timo Tijhof                   .                     .                       
-Tom H Fuertes                                                  .            
-nanto_vi                                 .                                  
-ros3cin                                                                   . 
-Modified Rows:             9494       3182       2001       1447       2889 
+Joe Presbrey                                                   .            
+Julian Aubourg                .          .                     .            
+Justin                                   .                                  
+Mathias Bynens                .                                             
+Matt Mueller                             .                                  
+Mike Sherov                   . -----+++++  -----++++  ---++++++  -----++++ 
+Oleg Gaidarenko                          .                     +            
+Rafaël Blais Masson                                 .                       
+Richard Gibson                                      .          .          + 
+Rick Waldron                 ++          .          .          +            
+Scott González                                                            . 
+Shi Chuan                     .                                             
+Sindre Sorhus                                                             . 
+Timmy Willison          ---++++          +          .          .            
+Toby Brain                               .                                  
+Vladislav Zarakovsky                                                     -+ 
+cmc3cn                                                         .            
+Modified Rows:             1234       4854      10800        522        289 
 
-Author                  2013-05 
-Dave Methvin           --++++++ 
-Jason Bedard                  . 
-Richard Gibson                . 
-Rick Waldron                +++ 
-Timmy Willison                + 
-Modified Rows:              158 
+Author                  2012-03    2012-04    2012-05    2012-06    2012-07 
+Andrew E Monat                           .                                  
+Arne de Bree                             .                                  
+Ben Alman                                           .                       
+Chad Killingsworth                                                 ----++++ 
+Charles McNulty                          .                                  
+Chris Faulkner                                                            . 
+Corey Frang                        ---++++        -++          .          . 
+Daniel Chatfield                                                          . 
+Dave Methvin           -+++++++    ---++++          .          .          + 
+David Benjamin                                                            . 
+Dominik D. Geyer                         .                                  
+Elijah Manor                                                              . 
+Jason Moon                                          .                       
+Jeffery To                                                     .            
+Julian Aubourg          +++++++      --+++          +          .        -++ 
+Jörn Zaefferer                                      .          .            
+Louis-Rémi Babé               .                                             
+Mathias Bynens                .                                             
+Matt Farmer                                         .                       
+Mike Sherov                 +++        -++         -+          .         -+ 
+Nowres Rafid                                                              . 
+Oleg Gaidarenko                          .          +                     . 
+Oskari                                   .                                  
+Richard Gibson                          -+   ---+++++          .         -+ 
+Rick Waldron             -+++++  ----+++++          .   --------          . 
+Robert Katić                             .                                  
+Scott González                                      .                       
+Sindre Sorhus                 +          .          .          .            
+Timmy Willison                +                     +          .          . 
+Timo Tijhof                              .          .          .            
+Uri Gilad                                                                 . 
+Vladimir Zhuravlev                                             .            
+Yehuda Katz                              .                                  
+tsinha                                   .                                  
+Modified Rows:              320       4975       2922      10818       3056 
+
+Author                  2012-08    2012-09    2012-10    2012-11    2012-12 
+Akintayo Akinwunmi                                  .                       
+Alexander Farkas                                               .            
+Allen J Schmidt Jr                                  .                       
+Benjamin Truyman                                    .                       
+Bennett Sorbo                                                             . 
+Carl Danley                                         .                       
+Corey Frang                   .                                .            
+Daniel Gálvez                                       .                       
+Dave Methvin                -++   ---+++++       ---+          .        --- 
+David Bonner                                       -+                       
+David Fox                                           .                       
+Devin Cooper                                                   .            
+Elijah Manor          ----+++++                                             
+Erick Ruiz de Chávez                        --+++++++                       
+Greg Lavallee                                       .                       
+Ismail Khair                                        .                       
+James Huston                                        +                       
+Jay Merrifield                                      .                       
+Jonathan Sampson                                    .                       
+Julian Aubourg                .          +          -  ------+++   ----++++ 
+MORGAN                                              .                       
+Marcel Greter                                       .                       
+Matt Farmer                                                    .            
+Matthias Jäggli                                     .                       
+Mike Pennisi                  .                                             
+Mike Petrovich                                      .                       
+Mike Sherov                   .          +       --++                     . 
+Nikita Govorov                .                                             
+Oleg Gaidarenko               .                     +          .       --++ 
+Paul Ramos                                                                + 
+Richard Gibson                .     ---+++          .   ----++++         -+ 
+Rick Waldron                  .                --++++                    -+ 
+Rod Vagg                                                                  . 
+Roland Eckl                                         .                       
+Sai Lung Wong                                       +                       
+Scott González                                                 .          . 
+Sebastian Burkhard                                                        . 
+Timmy Willison                .          .          .                     - 
+Timo Tijhof                                   ---++++          .          . 
+Wesley Walser                 .                                             
+Yiming He                                           .                       
+Modified Rows:             2042        215       4036       6751       9743 
+
+Author                  2013-01    2013-02    2013-03    2013-04    2013-05 
+Adam Coulombe                 .                                             
+Andrew Plummer                .                                             
+Corey Frang                   +                                .            
+Danil Somsikov                .                                             
+Dave Methvin         ------++++          .                     .  --+++++++ 
+Dmitry Gusev                             .                                  
+Isaac Z. Schlueter                       .                                  
+James Burke                              .                                  
+Jason Bedard                                                              . 
+Jean Boussier                 .                                             
+Julian Aubourg              --+          .                                  
+Kyle Robinson Young                                                       . 
+Li Xudong                                           .                       
+Mark Raddatz                             .                                  
+Michał Gołębiowski                           ----++++       --++            
+Mike Sherov                   .                                             
+Nguyen Phuc Lam                          .          .                       
+Oleg Gaidarenko              -+          .                     +            
+Pascal Borreli                           .                                  
+Renato Oliveira dos                                            .            
+Richard Gibson             --++  ---++++++          .      --+++          . 
+Rick Waldron                     ----+++++         -+          .        +++ 
+Scott González                           .                                  
+Timmy Willison                .                     .   ----++++          + 
+Timo Tijhof                              .                                  
+Tom H Fuertes                                       .                       
+nanto_vi                      .                                             
+ros3cin                                                        .            
+Modified Rows:             3011       2172        914       3531        160 
 
 The extensions below were found in the repository history (extensions used
 during statistical analysis are marked):

@@ -1,5 +1,5 @@
 <gitinspector>
-	<version>0.2.1</version>
+	<version>0.2.2</version>
 	<changes>
 		<message>The following historical commit information, by author, was found in the repository</message>
 		<authors>
@@ -11,7 +11,7 @@
 				<percentage-of-changes>0.02</percentage-of-changes>
 			</author>
 			<author>
-				<name>Adam J Sontag</name>
+				<name>Adam J. Sontag</name>
 				<commits>5</commits>
 				<insertions>20</insertions>
 				<deletions>7</deletions>
@@ -96,9 +96,9 @@
 			</author>
 			<author>
 				<name>Ariel Flesler</name>
-				<commits>189</commits>
-				<insertions>14567</insertions>
-				<deletions>3099</deletions>
+				<commits>192</commits>
+				<insertions>14569</insertions>
+				<deletions>3101</deletions>
 				<percentage-of-changes>6.30</percentage-of-changes>
 			</author>
 			<author>
@@ -146,8 +146,8 @@
 			<author>
 				<name>Brandon Aaron</name>
 				<commits>239</commits>
-				<insertions>5916</insertions>
-				<deletions>4372</deletions>
+				<insertions>5912</insertions>
+				<deletions>4368</deletions>
 				<percentage-of-changes>3.67</percentage-of-changes>
 			</author>
 			<author>
@@ -202,15 +202,15 @@
 			<author>
 				<name>Colin Snover</name>
 				<commits>52</commits>
-				<insertions>4436</insertions>
-				<deletions>632</deletions>
+				<insertions>4435</insertions>
+				<deletions>631</deletions>
 				<percentage-of-changes>1.81</percentage-of-changes>
 			</author>
 			<author>
 				<name>Corey Frang</name>
-				<commits>47</commits>
-				<insertions>1967</insertions>
-				<deletions>945</deletions>
+				<commits>48</commits>
+				<insertions>1970</insertions>
+				<deletions>946</deletions>
 				<percentage-of-changes>1.04</percentage-of-changes>
 			</author>
 			<author>
@@ -264,10 +264,10 @@
 			</author>
 			<author>
 				<name>Dave Methvin</name>
-				<commits>342</commits>
-				<insertions>5082</insertions>
-				<deletions>5415</deletions>
-				<percentage-of-changes>3.74</percentage-of-changes>
+				<commits>341</commits>
+				<insertions>5053</insertions>
+				<deletions>5411</deletions>
+				<percentage-of-changes>3.73</percentage-of-changes>
 			</author>
 			<author>
 				<name>Dave Reed</name>
@@ -347,7 +347,7 @@
 				<percentage-of-changes>0.02</percentage-of-changes>
 			</author>
 			<author>
-				<name>Dominik D Geyer</name>
+				<name>Dominik D. Geyer</name>
 				<commits>1</commits>
 				<insertions>1</insertions>
 				<deletions>1</deletions>
@@ -404,9 +404,9 @@
 			</author>
 			<author>
 				<name>Gilles van den Hoven</name>
-				<commits>22</commits>
-				<insertions>659</insertions>
-				<deletions>261</deletions>
+				<commits>24</commits>
+				<insertions>661</insertions>
+				<deletions>263</deletions>
 				<percentage-of-changes>0.33</percentage-of-changes>
 			</author>
 			<author>
@@ -445,7 +445,7 @@
 				<percentage-of-changes>0.02</percentage-of-changes>
 			</author>
 			<author>
-				<name>Isaac Z Schlueter</name>
+				<name>Isaac Z. Schlueter</name>
 				<commits>1</commits>
 				<insertions>10</insertions>
 				<deletions>2</deletions>
@@ -459,7 +459,7 @@
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
-				<name>J Ryan Stinnett</name>
+				<name>J. Ryan Stinnett</name>
 				<commits>1</commits>
 				<insertions>1</insertions>
 				<deletions>1</deletions>
@@ -565,10 +565,10 @@
 			</author>
 			<author>
 				<name>John Resig</name>
-				<commits>1368</commits>
-				<insertions>55897</insertions>
-				<deletions>45252</deletions>
-				<percentage-of-changes>36.07</percentage-of-changes>
+				<commits>1373</commits>
+				<insertions>55870</insertions>
+				<deletions>45246</deletions>
+				<percentage-of-changes>36.06</percentage-of-changes>
 			</author>
 			<author>
 				<name>Jonathan Sampson</name>
@@ -614,10 +614,10 @@
 			</author>
 			<author>
 				<name>Jörn Zaefferer</name>
-				<commits>280</commits>
-				<insertions>6800</insertions>
-				<deletions>5032</deletions>
-				<percentage-of-changes>4.22</percentage-of-changes>
+				<commits>284</commits>
+				<insertions>6830</insertions>
+				<deletions>5041</deletions>
+				<percentage-of-changes>4.23</percentage-of-changes>
 			</author>
 			<author>
 				<name>Karl Swedberg</name>
@@ -655,7 +655,7 @@
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
-				<name>LouisRémi Babé</name>
+				<name>Louis-Rémi Babé</name>
 				<commits>42</commits>
 				<insertions>1376</insertions>
 				<deletions>1268</deletions>
@@ -832,8 +832,8 @@
 			<author>
 				<name>Paul Bakaus</name>
 				<commits>9</commits>
-				<insertions>343</insertions>
-				<deletions>22</deletions>
+				<insertions>340</insertions>
+				<deletions>19</deletions>
 				<percentage-of-changes>0.13</percentage-of-changes>
 			</author>
 			<author>
@@ -886,7 +886,7 @@
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
-				<name>Richard D Worth</name>
+				<name>Richard D. Worth</name>
 				<commits>3</commits>
 				<insertions>53</insertions>
 				<deletions>7</deletions>
@@ -894,17 +894,17 @@
 			</author>
 			<author>
 				<name>Richard Gibson</name>
-				<commits>114</commits>
-				<insertions>4799</insertions>
-				<deletions>4076</deletions>
+				<commits>115</commits>
+				<insertions>4793</insertions>
+				<deletions>4073</deletions>
 				<percentage-of-changes>3.16</percentage-of-changes>
 			</author>
 			<author>
 				<name>Rick Waldron</name>
-				<commits>240</commits>
-				<insertions>5016</insertions>
-				<deletions>10903</deletions>
-				<percentage-of-changes>5.68</percentage-of-changes>
+				<commits>242</commits>
+				<insertions>5065</insertions>
+				<deletions>10909</deletions>
+				<percentage-of-changes>5.70</percentage-of-changes>
 			</author>
 			<author>
 				<name>Robert Katić</name>
@@ -985,10 +985,10 @@
 			</author>
 			<author>
 				<name>Scott Jehl</name>
-				<commits>3</commits>
-				<insertions>8</insertions>
-				<deletions>5</deletions>
-				<percentage-of-changes>0.00</percentage-of-changes>
+				<commits>4</commits>
+				<insertions>9</insertions>
+				<deletions>6</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
 			</author>
 			<author>
 				<name>Sean Catchpole</name>
@@ -1013,10 +1013,10 @@
 			</author>
 			<author>
 				<name>Sindre Sorhus</name>
-				<commits>5</commits>
-				<insertions>36</insertions>
-				<deletions>15</deletions>
-				<percentage-of-changes>0.02</percentage-of-changes>
+				<commits>6</commits>
+				<insertions>65</insertions>
+				<deletions>19</deletions>
+				<percentage-of-changes>0.03</percentage-of-changes>
 			</author>
 			<author>
 				<name>Steen Nielsen</name>
@@ -1055,10 +1055,10 @@
 			</author>
 			<author>
 				<name>Timo Tijhof</name>
-				<commits>16</commits>
-				<insertions>481</insertions>
-				<deletions>303</deletions>
-				<percentage-of-changes>0.28</percentage-of-changes>
+				<commits>15</commits>
+				<insertions>435</insertions>
+				<deletions>299</deletions>
+				<percentage-of-changes>0.26</percentage-of-changes>
 			</author>
 			<author>
 				<name>Toby Brain</name>
@@ -2008,7 +2008,7 @@
 					</author>
 					<author>
 						<name>John Resig</name>
-						<work>-------------++++++++++</work>
+						<work>--------------++++++++++</work>
 					</author>
 					<author>
 						<name>Jörn Zaefferer</name>
@@ -2110,7 +2110,7 @@
 					</author>
 					<author>
 						<name>John Resig</name>
-						<work>+++++++++++++++++++++++</work>
+						<work>-+++++++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Jörn Zaefferer</name>
@@ -2241,7 +2241,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Richard D Worth</name>
+						<name>Richard D. Worth</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -2387,14 +2387,14 @@
 						<work>------+++++++++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>1672</modified_rows>
+				<modified_rows>1759</modified_rows>
 			</period>
 			<period>
 				<name>2008-08</name>
 				<authors>
 					<author>
 						<name>Ariel Flesler</name>
-						<work>------++++</work>
+						<work>--++</work>
 					</author>
 					<author>
 						<name>John Resig</name>
@@ -2405,7 +2405,7 @@
 						<work>------------------------</work>
 					</author>
 				</authors>
-				<modified_rows>483</modified_rows>
+				<modified_rows>396</modified_rows>
 			</period>
 			<period>
 				<name>2008-10</name>
@@ -2657,7 +2657,7 @@
 						<work>----------+++++++++++++</work>
 					</author>
 					<author>
-						<name>LouisRémi Babé</name>
+						<name>Louis-Rémi Babé</name>
 						<work>++</work>
 					</author>
 					<author>
@@ -2723,7 +2723,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>LouisRémi Babé</name>
+						<name>Louis-Rémi Babé</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -2754,7 +2754,7 @@
 					</author>
 					<author>
 						<name>John Resig</name>
-						<work>-------++++++++++++++++++</work>
+						<work>-------+++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Karl Swedberg</name>
@@ -2793,7 +2793,7 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>2848</modified_rows>
+				<modified_rows>2830</modified_rows>
 			</period>
 			<period>
 				<name>2010-02</name>
@@ -2808,7 +2808,7 @@
 					</author>
 					<author>
 						<name>John Resig</name>
-						<work>--------+++++++++++++++</work>
+						<work>--------++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Justin Meyer</name>
@@ -2823,15 +2823,11 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Robert Katić</name>
-						<work>.</work>
-					</author>
-					<author>
 						<name>Tom Viner</name>
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>4938</modified_rows>
+				<modified_rows>4932</modified_rows>
 			</period>
 			<period>
 				<name>2010-03</name>
@@ -2844,12 +2840,8 @@
 						<name>John Resig</name>
 						<work>-++++++++++++++++++++++</work>
 					</author>
-					<author>
-						<name>Robert Katić</name>
-						<work>.</work>
-					</author>
 				</authors>
-				<modified_rows>6967</modified_rows>
+				<modified_rows>6629</modified_rows>
 			</period>
 			<period>
 				<name>2010-04</name>
@@ -2858,48 +2850,26 @@
 						<name>John Resig</name>
 						<work>---------+++++++++++++++</work>
 					</author>
-					<author>
-						<name>Mike Alsup</name>
-						<work>-++++++++++++</work>
-					</author>
-					<author>
-						<name>Robert Katić</name>
-						<work>.</work>
-					</author>
 				</authors>
-				<modified_rows>52</modified_rows>
-			</period>
-			<period>
-				<name>2010-05</name>
-				<authors>
-					<author>
-						<name>J Ryan Stinnett</name>
-						<work>------------++++++++++++</work>
-					</author>
-				</authors>
-				<modified_rows>2</modified_rows>
+				<modified_rows>16</modified_rows>
 			</period>
 			<period>
 				<name>2010-06</name>
 				<authors>
 					<author>
-						<name>Adam J Sontag</name>
-						<work>------++++++++++++++++</work>
-					</author>
-					<author>
-						<name>Dave Methvin</name>
-						<work>--++</work>
+						<name>Adam J. Sontag</name>
+						<work>+</work>
 					</author>
 					<author>
 						<name>John Resig</name>
-						<work>---++++++++++++++++++++</work>
+						<work>---------++++++++++++++</work>
 					</author>
 					<author>
-						<name>LouisRémi Babé</name>
-						<work>--++++</work>
+						<name>Mike Alsup</name>
+						<work>+</work>
 					</author>
 				</authors>
-				<modified_rows>51</modified_rows>
+				<modified_rows>352</modified_rows>
 			</period>
 			<period>
 				<name>2010-07</name>
@@ -2909,37 +2879,25 @@
 						<work>--+++++++</work>
 					</author>
 					<author>
-						<name>Heungsub Lee</name>
-						<work>.</work>
-					</author>
-					<author>
 						<name>John Resig</name>
 						<work>+</work>
 					</author>
 					<author>
 						<name>Jörn Zaefferer</name>
-						<work>-----------+++++++++++++</work>
+						<work>-----------++++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>273</modified_rows>
+				<modified_rows>271</modified_rows>
 			</period>
 			<period>
 				<name>2010-08</name>
 				<authors>
 					<author>
-						<name>Dave Methvin</name>
-						<work>+</work>
-					</author>
-					<author>
 						<name>John Resig</name>
 						<work>--------+++++++++++++++</work>
 					</author>
-					<author>
-						<name>Robert Katić</name>
-						<work>+</work>
-					</author>
 				</authors>
-				<modified_rows>254</modified_rows>
+				<modified_rows>219</modified_rows>
 			</period>
 			<period>
 				<name>2010-09</name>
@@ -2965,15 +2923,27 @@
 						<work>.</work>
 					</author>
 					<author>
+						<name>Heungsub Lee</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>J. Ryan Stinnett</name>
+						<work>.</work>
+					</author>
+					<author>
 						<name>Jacob Wright</name>
 						<work>.</work>
 					</author>
 					<author>
 						<name>John Resig</name>
-						<work>--------++++++++++++++++</work>
+						<work>--------+++++++++++++++</work>
 					</author>
 					<author>
 						<name>Karl Swedberg</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Louis-Rémi Babé</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -2989,7 +2959,7 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>8284</modified_rows>
+				<modified_rows>8420</modified_rows>
 			</period>
 			<period>
 				<name>2010-10</name>
@@ -3015,10 +2985,6 @@
 						<work>+</work>
 					</author>
 					<author>
-						<name>Jared Grippe</name>
-						<work>+++</work>
-					</author>
-					<author>
 						<name>Jephte Clain</name>
 						<work>.</work>
 					</author>
@@ -3035,7 +3001,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>LouisRémi Babé</name>
+						<name>Louis-Rémi Babé</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -3063,13 +3029,13 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>1768</modified_rows>
+				<modified_rows>1662</modified_rows>
 			</period>
 			<period>
 				<name>2010-11</name>
 				<authors>
 					<author>
-						<name>Adam J Sontag</name>
+						<name>Adam J. Sontag</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -3107,6 +3073,10 @@
 				<name>2010-12</name>
 				<authors>
 					<author>
+						<name>Alex Sexton</name>
+						<work>.</work>
+					</author>
+					<author>
 						<name>Anton Matzneller</name>
 						<work>.</work>
 					</author>
@@ -3136,24 +3106,28 @@
 					</author>
 					<author>
 						<name>Julian Aubourg</name>
-						<work>-----------++++++++++++++</work>
+						<work>-----------+++++++++++++</work>
 					</author>
 					<author>
-						<name>LouisRémi Babé</name>
+						<name>Louis-Rémi Babé</name>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Rick Waldron</name>
 						<work>.</work>
 					</author>
+					<author>
+						<name>Scott Jehl</name>
+						<work>.</work>
+					</author>
 				</authors>
-				<modified_rows>10496</modified_rows>
+				<modified_rows>10499</modified_rows>
 			</period>
 			<period>
 				<name>2011-01</name>
 				<authors>
 					<author>
-						<name>Adam J Sontag</name>
+						<name>Adam J. Sontag</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -3170,7 +3144,7 @@
 					</author>
 					<author>
 						<name>Colin Snover</name>
-						<work>-++++++++++++++++++++++</work>
+						<work>-+++++++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Corey Frang</name>
@@ -3193,20 +3167,16 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>John Resig</name>
+						<name>Jared Grippe</name>
 						<work>.</work>
+					</author>
+					<author>
+						<name>John Resig</name>
+						<work>+</work>
 					</author>
 					<author>
 						<name>Julian Aubourg</name>
-						<work>---------++++++++++++</work>
-					</author>
-					<author>
-						<name>Lee Carpenter</name>
-						<work>.</work>
-					</author>
-					<author>
-						<name>LouisRémi Babé</name>
-						<work>.</work>
+						<work>---------+++++++++++++</work>
 					</author>
 					<author>
 						<name>Mathias Bynens</name>
@@ -3241,7 +3211,7 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>8505</modified_rows>
+				<modified_rows>8562</modified_rows>
 			</period>
 			<period>
 				<name>2011-02</name>
@@ -3256,7 +3226,7 @@
 					</author>
 					<author>
 						<name>Anton Matzneller</name>
-						<work>-------------------------</work>
+						<work>--------------------------</work>
 					</author>
 					<author>
 						<name>Charles McNulty</name>
@@ -3288,7 +3258,7 @@
 					</author>
 					<author>
 						<name>John Resig</name>
-						<work>.</work>
+						<work>-</work>
 					</author>
 					<author>
 						<name>Jordan Boesch</name>
@@ -3303,7 +3273,11 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>LouisRémi Babé</name>
+						<name>Louis-Rémi Babé</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Mathias Bynens</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -3315,14 +3289,14 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>16295</modified_rows>
+				<modified_rows>16122</modified_rows>
 			</period>
 			<period>
 				<name>2011-03</name>
 				<authors>
 					<author>
 						<name>Ben Alman</name>
-						<work>+</work>
+						<work>++</work>
 					</author>
 					<author>
 						<name>Charles McNulty</name>
@@ -3330,11 +3304,11 @@
 					</author>
 					<author>
 						<name>Dan Heberden</name>
-						<work>.</work>
+						<work>+</work>
 					</author>
 					<author>
 						<name>Dave Methvin</name>
-						<work>-++</work>
+						<work>++</work>
 					</author>
 					<author>
 						<name>Jess Thrysoee</name>
@@ -3342,7 +3316,7 @@
 					</author>
 					<author>
 						<name>John Resig</name>
-						<work>---++++++</work>
+						<work>--++++</work>
 					</author>
 					<author>
 						<name>Jordan Boesch</name>
@@ -3350,10 +3324,10 @@
 					</author>
 					<author>
 						<name>Julian Aubourg</name>
-						<work>---------+++++++++</work>
+						<work>------------++++++++++++</work>
 					</author>
 					<author>
-						<name>LouisRémi Babé</name>
+						<name>Louis-Rémi Babé</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -3361,7 +3335,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Richard D Worth</name>
+						<name>Richard D. Worth</name>
 						<work>+</work>
 					</author>
 					<author>
@@ -3370,10 +3344,10 @@
 					</author>
 					<author>
 						<name>Timmy Willison</name>
-						<work>----------++++++++++++++</work>
+						<work>-+++</work>
 					</author>
 				</authors>
-				<modified_rows>2804</modified_rows>
+				<modified_rows>1629</modified_rows>
 			</period>
 			<period>
 				<name>2011-04</name>
@@ -3400,7 +3374,7 @@
 					</author>
 					<author>
 						<name>Dave Methvin</name>
-						<work>+</work>
+						<work>-+</work>
 					</author>
 					<author>
 						<name>Gilmore Davidson</name>
@@ -3424,11 +3398,15 @@
 					</author>
 					<author>
 						<name>Julian Aubourg</name>
-						<work>---++++++</work>
+						<work>--++++++</work>
 					</author>
 					<author>
-						<name>LouisRémi Babé</name>
-						<work>------------++++++++++++</work>
+						<name>Lee Carpenter</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Louis-Rémi Babé</name>
+						<work>-----------+++++++++++</work>
 					</author>
 					<author>
 						<name>Rick Waldron</name>
@@ -3440,17 +3418,17 @@
 					</author>
 					<author>
 						<name>Timmy Willison</name>
-						<work>----+++++</work>
+						<work>-------+++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>7902</modified_rows>
+				<modified_rows>9296</modified_rows>
 			</period>
 			<period>
 				<name>2011-05</name>
 				<authors>
 					<author>
 						<name>Corey Frang</name>
-						<work>.</work>
+						<work>+</work>
 					</author>
 					<author>
 						<name>Daniel Pihlstrom</name>
@@ -3458,14 +3436,14 @@
 					</author>
 					<author>
 						<name>John Resig</name>
-						<work>---+++++++++</work>
+						<work>---++++++++++</work>
 					</author>
 					<author>
 						<name>Julian Aubourg</name>
 						<work>+++</work>
 					</author>
 					<author>
-						<name>LouisRémi Babé</name>
+						<name>Louis-Rémi Babé</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -3486,14 +3464,14 @@
 					</author>
 					<author>
 						<name>Timmy Willison</name>
-						<work>--------++++++++++++++++</work>
+						<work>--------+++++++++++++++</work>
 					</author>
 					<author>
 						<name>avaly</name>
 						<work>+</work>
 					</author>
 				</authors>
-				<modified_rows>1631</modified_rows>
+				<modified_rows>1580</modified_rows>
 			</period>
 			<period>
 				<name>2011-06</name>
@@ -3508,10 +3486,6 @@
 					</author>
 					<author>
 						<name>John Resig</name>
-						<work>.</work>
-					</author>
-					<author>
-						<name>Julian Aubourg</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -3531,18 +3505,14 @@
 						<work>------------++++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>511</modified_rows>
+				<modified_rows>509</modified_rows>
 			</period>
 			<period>
 				<name>2011-07</name>
 				<authors>
 					<author>
 						<name>Corey Frang</name>
-						<work>.</work>
-					</author>
-					<author>
-						<name>Dave Methvin</name>
-						<work>------------++++++++++++</work>
+						<work>++</work>
 					</author>
 					<author>
 						<name>Denis Knauf</name>
@@ -3550,11 +3520,11 @@
 					</author>
 					<author>
 						<name>Julian Aubourg</name>
-						<work>++++</work>
+						<work>----+++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Rick Waldron</name>
-						<work>-+</work>
+						<work>-------+++++++++++++</work>
 					</author>
 					<author>
 						<name>Steen Nielsen</name>
@@ -3562,25 +3532,21 @@
 					</author>
 					<author>
 						<name>Timmy Willison</name>
-						<work>.</work>
-					</author>
-					<author>
-						<name>Timo Tijhof</name>
-						<work>+</work>
+						<work>-++</work>
 					</author>
 				</authors>
-				<modified_rows>1257</modified_rows>
+				<modified_rows>385</modified_rows>
 			</period>
 			<period>
 				<name>2011-08</name>
 				<authors>
 					<author>
 						<name>Anton Ryzhov</name>
-						<work>.</work>
+						<work>+</work>
 					</author>
 					<author>
 						<name>Dave Methvin</name>
-						<work>----------+++++++++++++</work>
+						<work>--+++++</work>
 					</author>
 					<author>
 						<name>Julian Aubourg</name>
@@ -3588,7 +3554,7 @@
 					</author>
 					<author>
 						<name>Rick Waldron</name>
-						<work>++++</work>
+						<work>--++++++++++</work>
 					</author>
 					<author>
 						<name>Scott Jehl</name>
@@ -3596,25 +3562,25 @@
 					</author>
 					<author>
 						<name>Timmy Willison</name>
-						<work>----+++++</work>
+						<work>----------+++++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>997</modified_rows>
+				<modified_rows>512</modified_rows>
 			</period>
 			<period>
 				<name>2011-09</name>
 				<authors>
 					<author>
 						<name>Corey Frang</name>
-						<work>--++++++++</work>
+						<work>-++++</work>
 					</author>
 					<author>
 						<name>Dave Methvin</name>
-						<work>---------++++++++</work>
+						<work>------------++++++++++++</work>
 					</author>
 					<author>
 						<name>Julian Aubourg</name>
-						<work>-------+++++++++++++++++</work>
+						<work>---++++++++</work>
 					</author>
 					<author>
 						<name>Mathias Bynens</name>
@@ -3622,14 +3588,14 @@
 					</author>
 					<author>
 						<name>Rick Waldron</name>
-						<work>---++++++++</work>
+						<work>-++++</work>
 					</author>
 					<author>
 						<name>Timmy Willison</name>
-						<work>-------+++++++++++</work>
+						<work>---++++++</work>
 					</author>
 				</authors>
-				<modified_rows>3722</modified_rows>
+				<modified_rows>5132</modified_rows>
 			</period>
 			<period>
 				<name>2011-10</name>
@@ -3651,10 +3617,6 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Matt Mueller</name>
-						<work>.</work>
-					</author>
-					<author>
 						<name>Mike Sherov</name>
 						<work>+</work>
 					</author>
@@ -3671,7 +3633,7 @@
 						<work>--------++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>1249</modified_rows>
+				<modified_rows>1234</modified_rows>
 			</period>
 			<period>
 				<name>2011-11</name>
@@ -3705,6 +3667,10 @@
 						<work>.</work>
 					</author>
 					<author>
+						<name>Matt Mueller</name>
+						<work>.</work>
+					</author>
+					<author>
 						<name>Mike Sherov</name>
 						<work>------------++++++++++++</work>
 					</author>
@@ -3725,7 +3691,7 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>4841</modified_rows>
+				<modified_rows>4854</modified_rows>
 			</period>
 			<period>
 				<name>2011-12</name>
@@ -3755,7 +3721,7 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>10822</modified_rows>
+				<modified_rows>10800</modified_rows>
 			</period>
 			<period>
 				<name>2012-01</name>
@@ -3778,7 +3744,7 @@
 					</author>
 					<author>
 						<name>Oleg Gaidarenko</name>
-						<work>+++++</work>
+						<work>++++</work>
 					</author>
 					<author>
 						<name>Richard Gibson</name>
@@ -3797,7 +3763,7 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>510</modified_rows>
+				<modified_rows>522</modified_rows>
 			</period>
 			<period>
 				<name>2012-02</name>
@@ -3811,20 +3777,12 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Mathias Bynens</name>
-						<work>.</work>
-					</author>
-					<author>
 						<name>Mike Sherov</name>
-						<work>-----------++++++++++++</work>
+						<work>--------------++++++++++</work>
 					</author>
 					<author>
 						<name>Richard Gibson</name>
-						<work>+</work>
-					</author>
-					<author>
-						<name>Rick Waldron</name>
-						<work>-+</work>
+						<work>+++</work>
 					</author>
 					<author>
 						<name>Scott González</name>
@@ -3832,68 +3790,60 @@
 					</author>
 					<author>
 						<name>Sindre Sorhus</name>
-						<work>+</work>
+						<work>.</work>
 					</author>
 					<author>
 						<name>Vladislav Zarakovsky</name>
 						<work>--++</work>
 					</author>
 				</authors>
-				<modified_rows>355</modified_rows>
+				<modified_rows>289</modified_rows>
 			</period>
 			<period>
 				<name>2012-03</name>
 				<authors>
 					<author>
-						<name>Andrew E Monat</name>
-						<work>-</work>
-					</author>
-					<author>
 						<name>Dave Methvin</name>
-						<work>---+++++++++++++++++++++</work>
+						<work>---++++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Julian Aubourg</name>
 						<work>-+++++++++++++++++++</work>
 					</author>
 					<author>
-						<name>LouisRémi Babé</name>
+						<name>Louis-Rémi Babé</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Mathias Bynens</name>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Mike Sherov</name>
-						<work>-</work>
-					</author>
-					<author>
-						<name>Oleg Gaidarenko</name>
-						<work>-++</work>
-					</author>
-					<author>
-						<name>Oskari</name>
-						<work>.</work>
+						<work>--++++++++++</work>
 					</author>
 					<author>
 						<name>Rick Waldron</name>
-						<work>++++++++++++</work>
-					</author>
-					<author>
-						<name>Robert Katić</name>
-						<work>--</work>
+						<work>---+++++++++++++++</work>
 					</author>
 					<author>
 						<name>Sindre Sorhus</name>
-						<work>-+</work>
+						<work>++</work>
 					</author>
 					<author>
 						<name>Timmy Willison</name>
 						<work>-++++</work>
 					</author>
 				</authors>
-				<modified_rows>286</modified_rows>
+				<modified_rows>320</modified_rows>
 			</period>
 			<period>
 				<name>2012-04</name>
 				<authors>
+					<author>
+						<name>Andrew E Monat</name>
+						<work>.</work>
+					</author>
 					<author>
 						<name>Arne de Bree</name>
 						<work>.</work>
@@ -3911,7 +3861,7 @@
 						<work>---------+++++++++++</work>
 					</author>
 					<author>
-						<name>Dominik D Geyer</name>
+						<name>Dominik D. Geyer</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -3924,6 +3874,10 @@
 					</author>
 					<author>
 						<name>Oleg Gaidarenko</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Oskari</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -3933,6 +3887,10 @@
 					<author>
 						<name>Rick Waldron</name>
 						<work>-----------++++++++++++</work>
+					</author>
+					<author>
+						<name>Robert Katić</name>
+						<work>.</work>
 					</author>
 					<author>
 						<name>Sindre Sorhus</name>
@@ -3951,7 +3909,7 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>4931</modified_rows>
+				<modified_rows>4975</modified_rows>
 			</period>
 			<period>
 				<name>2012-05</name>
@@ -4017,7 +3975,7 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>2935</modified_rows>
+				<modified_rows>2922</modified_rows>
 			</period>
 			<period>
 				<name>2012-06</name>
@@ -4047,16 +4005,16 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Oleg Gaidarenko</name>
-						<work>.</work>
-					</author>
-					<author>
 						<name>Richard Gibson</name>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Rick Waldron</name>
 						<work>----------------------++</work>
+					</author>
+					<author>
+						<name>Sindre Sorhus</name>
+						<work>.</work>
 					</author>
 					<author>
 						<name>Timmy Willison</name>
@@ -4071,14 +4029,14 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>10915</modified_rows>
+				<modified_rows>10818</modified_rows>
 			</period>
 			<period>
 				<name>2012-07</name>
 				<authors>
 					<author>
 						<name>Chad Killingsworth</name>
-						<work>-----------++++++++++++</work>
+						<work>------------++++++++++++</work>
 					</author>
 					<author>
 						<name>Chris Faulkner</name>
@@ -4106,11 +4064,7 @@
 					</author>
 					<author>
 						<name>Julian Aubourg</name>
-						<work>----+++++</work>
-					</author>
-					<author>
-						<name>Marcel Greter</name>
-						<work>.</work>
+						<work>-----+++++</work>
 					</author>
 					<author>
 						<name>Mike Sherov</name>
@@ -4126,7 +4080,7 @@
 					</author>
 					<author>
 						<name>Richard Gibson</name>
-						<work>--+++</work>
+						<work>---++++</work>
 					</author>
 					<author>
 						<name>Rick Waldron</name>
@@ -4141,7 +4095,7 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>3017</modified_rows>
+				<modified_rows>3056</modified_rows>
 			</period>
 			<period>
 				<name>2012-08</name>
@@ -4151,24 +4105,16 @@
 						<work>+</work>
 					</author>
 					<author>
-						<name>Daniel Gálvez</name>
-						<work>.</work>
-					</author>
-					<author>
 						<name>Dave Methvin</name>
 						<work>-----++++++</work>
 					</author>
 					<author>
 						<name>Elijah Manor</name>
-						<work>------------+++++++++++++</work>
+						<work>-----------+++++++++++++</work>
 					</author>
 					<author>
 						<name>Julian Aubourg</name>
 						<work>+</work>
-					</author>
-					<author>
-						<name>Matthias Jäggli</name>
-						<work>.</work>
 					</author>
 					<author>
 						<name>Mike Pennisi</name>
@@ -4184,7 +4130,7 @@
 					</author>
 					<author>
 						<name>Oleg Gaidarenko</name>
-						<work>+</work>
+						<work>.</work>
 					</author>
 					<author>
 						<name>Richard Gibson</name>
@@ -4203,41 +4149,33 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>2145</modified_rows>
+				<modified_rows>2042</modified_rows>
 			</period>
 			<period>
 				<name>2012-09</name>
 				<authors>
 					<author>
 						<name>Dave Methvin</name>
-						<work>-------++++++++++++</work>
-					</author>
-					<author>
-						<name>Devin Cooper</name>
-						<work>++++</work>
+						<work>---------++++++++++++++</work>
 					</author>
 					<author>
 						<name>Julian Aubourg</name>
-						<work>++++</work>
+						<work>+++++</work>
 					</author>
 					<author>
 						<name>Mike Sherov</name>
-						<work>-++++</work>
-					</author>
-					<author>
-						<name>Oleg Gaidarenko</name>
-						<work>--++++</work>
+						<work>-+++++</work>
 					</author>
 					<author>
 						<name>Richard Gibson</name>
-						<work>------------+++++++++++</work>
+						<work>----------++++++++</work>
 					</author>
 					<author>
 						<name>Timmy Willison</name>
 						<work>+</work>
 					</author>
 				</authors>
-				<modified_rows>307</modified_rows>
+				<modified_rows>215</modified_rows>
 			</period>
 			<period>
 				<name>2012-10</name>
@@ -4260,7 +4198,7 @@
 					</author>
 					<author>
 						<name>Daniel Gálvez</name>
-						<work>+</work>
+						<work>-++</work>
 					</author>
 					<author>
 						<name>Dave Methvin</name>
@@ -4300,10 +4238,18 @@
 					</author>
 					<author>
 						<name>Julian Aubourg</name>
-						<work>--++</work>
+						<work>--+</work>
 					</author>
 					<author>
 						<name>MORGAN</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Marcel Greter</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Matthias Jäggli</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -4312,19 +4258,19 @@
 					</author>
 					<author>
 						<name>Mike Sherov</name>
-						<work>-----++++++</work>
+						<work>-----+++++</work>
 					</author>
 					<author>
 						<name>Oleg Gaidarenko</name>
-						<work>+++</work>
+						<work>-++++</work>
 					</author>
 					<author>
 						<name>Richard Gibson</name>
-						<work>-</work>
+						<work>--+</work>
 					</author>
 					<author>
 						<name>Rick Waldron</name>
-						<work>------++++++++++</work>
+						<work>-----+++++++++</work>
 					</author>
 					<author>
 						<name>Roland Eckl</name>
@@ -4347,7 +4293,7 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>3855</modified_rows>
+				<modified_rows>4036</modified_rows>
 			</period>
 			<period>
 				<name>2012-11</name>
@@ -4365,6 +4311,10 @@
 						<work>--+</work>
 					</author>
 					<author>
+						<name>Devin Cooper</name>
+						<work>.</work>
+					</author>
+					<author>
 						<name>Julian Aubourg</name>
 						<work>---------------+++++++++</work>
 					</author>
@@ -4374,11 +4324,11 @@
 					</author>
 					<author>
 						<name>Oleg Gaidarenko</name>
-						<work>-+</work>
+						<work>.</work>
 					</author>
 					<author>
 						<name>Richard Gibson</name>
-						<work>-----------+++++++++++</work>
+						<work>-----------++++++++++++</work>
 					</author>
 					<author>
 						<name>Scott González</name>
@@ -4389,7 +4339,7 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>7026</modified_rows>
+				<modified_rows>6751</modified_rows>
 			</period>
 			<period>
 				<name>2012-12</name>
@@ -4412,7 +4362,7 @@
 					</author>
 					<author>
 						<name>Oleg Gaidarenko</name>
-						<work>----++++</work>
+						<work>-----++++++</work>
 					</author>
 					<author>
 						<name>Paul Ramos</name>
@@ -4420,7 +4370,7 @@
 					</author>
 					<author>
 						<name>Richard Gibson</name>
-						<work>----++++</work>
+						<work>----+++</work>
 					</author>
 					<author>
 						<name>Rick Waldron</name>
@@ -4440,14 +4390,14 @@
 					</author>
 					<author>
 						<name>Timmy Willison</name>
-						<work>---</work>
+						<work>----</work>
 					</author>
 					<author>
 						<name>Timo Tijhof</name>
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>9494</modified_rows>
+				<modified_rows>9743</modified_rows>
 			</period>
 			<period>
 				<name>2013-01</name>
@@ -4473,10 +4423,6 @@
 						<work>--------------+++++++++</work>
 					</author>
 					<author>
-						<name>James Burke</name>
-						<work>.</work>
-					</author>
-					<author>
 						<name>Jean Boussier</name>
 						<work>.</work>
 					</author>
@@ -4494,7 +4440,7 @@
 					</author>
 					<author>
 						<name>Richard Gibson</name>
-						<work>------+++++++</work>
+						<work>----+++++</work>
 					</author>
 					<author>
 						<name>Timmy Willison</name>
@@ -4505,7 +4451,7 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>3182</modified_rows>
+				<modified_rows>3011</modified_rows>
 			</period>
 			<period>
 				<name>2013-02</name>
@@ -4519,7 +4465,11 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Isaac Z Schlueter</name>
+						<name>Isaac Z. Schlueter</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>James Burke</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -4544,7 +4494,7 @@
 					</author>
 					<author>
 						<name>Richard Gibson</name>
-						<work>-------+++++++++++++</work>
+						<work>---------+++++++++++++++</work>
 					</author>
 					<author>
 						<name>Rick Waldron</name>
@@ -4559,7 +4509,7 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>2001</modified_rows>
+				<modified_rows>2172</modified_rows>
 			</period>
 			<period>
 				<name>2013-03</name>
@@ -4574,23 +4524,15 @@
 					</author>
 					<author>
 						<name>Nguyen Phuc Lam</name>
-						<work>.</work>
-					</author>
-					<author>
-						<name>Oleg Gaidarenko</name>
-						<work>++++</work>
-					</author>
-					<author>
-						<name>Renato Oliveira dos Santos</name>
-						<work>++</work>
+						<work>+</work>
 					</author>
 					<author>
 						<name>Richard Gibson</name>
-						<work>---++++</work>
+						<work>.</work>
 					</author>
 					<author>
 						<name>Rick Waldron</name>
-						<work>--+++</work>
+						<work>---++++</work>
 					</author>
 					<author>
 						<name>Timmy Willison</name>
@@ -4601,7 +4543,7 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>1447</modified_rows>
+				<modified_rows>914</modified_rows>
 			</period>
 			<period>
 				<name>2013-04</name>
@@ -4615,20 +4557,20 @@
 						<work>-++</work>
 					</author>
 					<author>
-						<name>Kyle Robinson Young</name>
-						<work>.</work>
-					</author>
-					<author>
 						<name>Michał Gołębiowski</name>
-						<work>------++++++</work>
+						<work>-------+++++++</work>
 					</author>
 					<author>
 						<name>Oleg Gaidarenko</name>
-						<work>-++</work>
+						<work>-+++++</work>
+					</author>
+					<author>
+						<name>Renato Oliveira dos Santos</name>
+						<work>+</work>
 					</author>
 					<author>
 						<name>Richard Gibson</name>
-						<work>--+++++</work>
+						<work>-----+++++++++</work>
 					</author>
 					<author>
 						<name>Rick Waldron</name>
@@ -4636,14 +4578,14 @@
 					</author>
 					<author>
 						<name>Timmy Willison</name>
-						<work>----------+++++++++++++</work>
+						<work>-----------+++++++++++++</work>
 					</author>
 					<author>
 						<name>ros3cin</name>
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>2889</modified_rows>
+				<modified_rows>3531</modified_rows>
 			</period>
 			<period>
 				<name>2013-05</name>
@@ -4655,6 +4597,10 @@
 					<author>
 						<name>Jason Bedard</name>
 						<work>-</work>
+					</author>
+					<author>
+						<name>Kyle Robinson Young</name>
+						<work>.</work>
 					</author>
 					<author>
 						<name>Richard Gibson</name>
@@ -4669,7 +4615,7 @@
 						<work>+++</work>
 					</author>
 				</authors>
-				<modified_rows>158</modified_rows>
+				<modified_rows>160</modified_rows>
 			</period>
 		</periods>
 	</timeline>

@@ -19,10 +19,10 @@ Chookij Vanatham          11         3450         720           1.02
 Chris Wilson               2          132          75           0.05
 Christian Persch           2           40         153           0.05
 Christopher Blizzard       3          419          25           0.11
-Chunwei Fan                5          331           6           0.08
+Chun-wei Fan               5          331           6           0.08
 Colin Walters              5           62          16           0.02
 Darin Adler                4           57          63           0.03
-David E Hollingswort       1            6           7           0.00
+David E. Hollingswor       1            6           7           0.00
 Dominic Lachowicz          1            1           1           0.00
 Dov Grobgeld              11          830          22           0.21
 Elliot Lee                11          200          70           0.07
@@ -34,13 +34,13 @@ Hans Breuer               22         1289         373           0.41
 Havoc Pennington          47         8060        2116           2.48
 Hidetoshi Tajima           2           39           6           0.01
 James Henstridge           2          123           0           0.03
-Jasper St Pierre           3          181          76           0.06
+Jasper St. Pierre          3          181          76           0.06
 Javier Jardon              1            2           2           0.00
 Javier Jardón             16          134         434           0.14
 Jean Brefort               1            1           1           0.00
 Jody Goldberg              1           22           3           0.01
 Johan Dahlin               2          108         105           0.05
-John J5 Palmieri           1           31          27           0.01
+John (J5) Palmieri         1           31          27           0.01
 John Ralls                12          141         141           0.07
 Jonathan Blandford         1          107           8           0.03
 José Aliste                1            2          17           0.00
@@ -62,9 +62,9 @@ Morten Welinder            4           13           7           0.00
 Murray Cumming             2            3           3           0.00
 Noah Levitt               13          964         428           0.34
 Owen Taylor              562        94453       50521          35.36
-Owen W Taylor              1           17           9           0.01
+Owen W. Taylor             1           17           9           0.01
 Pablo Saratxaga            2           21           5           0.01
-Padraig OBriain            3           15           6           0.01
+Padraig O'Briain           3           15           6           0.01
 Paolo Borelli              1            3           3           0.00
 Pavel Holejsovsky          4           28          25           0.01
 Richard Hult              15          671         412           0.26
@@ -218,7 +218,7 @@ Manish Singh                  .          .          .          .
 Matt Wilson                              .                                  
 Matthias Clasen               .  --+++++++          .          .            
 Owen Taylor            ---+++++          .          .  -----++++        --- 
-Padraig OBriain                                     .                       
+Padraig O'Briain                                    .                       
 Sven Neumann                  .          +                     .          . 
 Tor Lillqvist                            .          .                     . 
 Modified Rows:             5117       1181      14213        208       3829 
@@ -255,7 +255,7 @@ Chema Celorio                                       .
 Dov Grobgeld                                            -+++++++            
 Matthias Clasen               .                                             
 Owen Taylor           --+++++++   ++++++++  -----++++              -------+ 
-Padraig OBriain                          .                                  
+Padraig O'Briain                         .                                  
 Sven Neumann                                                  -+          . 
 Tor Lillqvist                            .                                  
 Modified Rows:             1031        169        238         17       4511 
@@ -278,7 +278,7 @@ Matthias Clasen                                     .
 Morten Welinder                          .                                  
 Noah Levitt                      ----+++++        +++                     + 
 Owen Taylor            ----++++          .          .  ----+++++  ----+++++ 
-Padraig OBriain                          .                                  
+Padraig O'Briain                         .                                  
 Roozbeh Pournader                                              .            
 Sven Neumann                             .          +                       
 Tor Lillqvist                                ----++++                       
@@ -382,13 +382,12 @@ Modified Rows:              739       1316        180         22       1673
 
 Author                  2008-05    2008-06    2008-07    2008-08    2008-09 
 Behdad Esfahbod               .       -+++   ----++++   --++++++    --+++++ 
-Christian Persch              -                                             
 Johan Dahlin                      ----++++                                  
 Murray Cumming                                                 .            
 Richard Hult                                                   .            
 Sven Herzberg                                                  .            
 Tor Lillqvist          ---+++++                                .   --++++++ 
-Modified Rows:             1042        295          2       2958        101 
+Modified Rows:              851        295          2       2958        101 
 
 Author                  2008-10    2008-11    2008-12    2009-01    2009-02 
 Behdad Esfahbod         --+++++   --++++++   ---+++++   ----++++  -------++ 
@@ -401,101 +400,100 @@ Tor Lillqvist                                                  .
 Modified Rows:               62        109        800       3773         63 
 
 Author                  2009-03    2009-04    2009-05    2009-06    2009-07 
-Behdad Esfahbod        ----++++   -+++++++  -------++   ---+++++  ---++++++ 
+Behdad Esfahbod        ----++++  ---++++++   ------++   ---+++++  ---++++++ 
 Chris Wilson                  .                                             
 Sebastian Dröge               .                                             
 Tor Lillqvist                 .                                           . 
-Modified Rows:             2428       3949      28550        337       1172 
+Modified Rows:             2428        150      32349        337       1172 
 
 Author                  2009-08    2009-09    2009-10    2009-11    2009-12 
 Behdad Esfahbod       ---++++++   -----+++   --++++++  --------+  ---++++++ 
-David E Hollingswort          .                                             
+David E. Hollingswor          .                                             
 Kristian Rietveld                                                      -+++ 
 Tor Lillqvist                            +                                  
-Modified Rows:             4674         71         20       3873        161 
+Modified Rows:             4674         71         20       3871        163 
 
 Author                  2010-01    2010-02    2010-03    2010-04    2010-05 
-Behdad Esfahbod       ---++++++          .          .  --+++++++   ----++++ 
-Kristian Rietveld                        .   ++++++++                       
-Tor Lillqvist                    +++++++++          .                       
-Modified Rows:               12        120       2555         46        225 
+Behdad Esfahbod       ---++++++          .     -+++++  --+++++++   ----++++ 
+Kristian Rietveld                 ---+++++         -+                       
+Tor Lillqvist                               ---++++++                       
+Modified Rows:               12         17        329         46        225 
 
 Author                  2010-06    2010-07    2010-08    2010-09    2010-10 
 Behdad Esfahbod                              ++++++++          .  --------- 
 Colin Walters                                                  .            
-Owen W Taylor                    ---++++++                                  
+Owen W. Taylor                   ---++++++                                  
 Robert Ancell                                       .                       
 Tor Lillqvist          ---+++++                         --------            
 Modified Rows:               86         26         52        105       1602 
 
-Author                  2010-12    2011-02    2011-03    2011-04    2011-05 
-Alberto Ruiz                                              ---+++            
-Alessandro Pignotti                                                      -+ 
-Behdad Esfahbod             +++         ++   ---+++++          .   ----++++ 
-Benjamin Otte                                                  .            
-Javier Jardón                                           ------++            
-John J5 Palmieri                  ----++++                                  
-John Ralls                                                     .         -+ 
-Kristian Rietveld                                   .                       
-Laszlo Pandy                             .                                  
-Matej Knopp                                                               . 
-Matthias Clasen                                                          ++ 
-Paolo Borelli          ----++++                                             
-Modified Rows:                8         86         71       1143        490 
+Author                  2010-11    2010-12    2011-02    2011-03    2011-04 
+Alberto Ruiz                                                              . 
+Behdad Esfahbod                        +++         ++   ---+++++          . 
+Christian Persch       -------+                                             
+Javier Jardón                                                             - 
+John (J5) Palmieri                           ----++++                       
+John Ralls                                                                . 
+Kristian Rietveld                                                 +++++++++ 
+Laszlo Pandy                                        .                       
+Paolo Borelli                     ----++++                                  
+Modified Rows:              191          8         86         65       3475 
 
-Author                  2011-06    2011-07    2011-08    2011-09    2011-10 
-Behdad Esfahbod            ---+   ------++                  --++            
-Chunwei Fan                                            --+++++++            
-Colin Walters                 .                                             
-Javier Jardon                 .                                             
-Javier Jardón                 .                                             
-Kalev Lember                             .                                  
-Khaled Hosny                                       ++                       
-Kristian Rietveld                        +              ++++++++   --++++++ 
-Matthias Clasen               .                                           . 
-Michael Vogt                                 ----++++                       
-Ryan Lortie            ----++++                                             
-Modified Rows:              142         49          5         55       1581 
+Author                  2011-05    2011-06    2011-07    2011-08    2011-09 
+Behdad Esfahbod       ----+++++       ---+   -----+++              ------++ 
+Benjamin Otte                            .                                  
+Chun-wei Fan                                                          -++++ 
+Colin Walters                            .                                  
+Javier Jardon                            .                                  
+Javier Jardón                            .                                  
+John Ralls                  --+                                             
+Kalev Lember                                        .                       
+Khaled Hosny                                                  ++            
+Kristian Rietveld                               -++++                       
+Matej Knopp                   .                                             
+Matthias Clasen              ++          .                                  
+Michael Vogt                                            ----++++            
+Ryan Lortie                       ----++++                                  
+Modified Rows:              403        145         30          5         53 
 
-Author                  2011-11    2012-01    2012-02    2012-03    2012-04 
-Behdad Esfahbod                                         -+++++++            
-Colin Walters                       ++++++                                  
-Khaled Hosny                                                       -+++++++ 
-Kristian Rietveld      ----++++   -+++++++   -+++++++     ++++++            
-Matthias Clasen               .                                             
-Modified Rows:               60        133        389         19         60 
+Author                  2011-10    2011-11    2012-01    2012-02    2012-03 
+Behdad Esfahbod                                                    -+++++++ 
+Kristian Rietveld                 -+++++++   --++++++   -+++++++     ++++++ 
+Matthias Clasen       +++++++++          .                                  
+Modified Rows:               40         39       1658        389         19 
 
-Author                  2012-05    2012-06    2012-07    2012-08    2012-09 
-Behdad Esfahbod                                       ---------+   -+++++++ 
-Chunwei Fan                                                               . 
+Author                  2012-04    2012-05    2012-06    2012-07    2012-08 
+Alessandro Pignotti                                                       . 
+Behdad Esfahbod                                                  ---------+ 
+Colin Walters           +++++++                                           . 
+Evan Nemerson                                                             . 
+Fabian Groffen                                      .                       
+John Ralls                                              ----++++          . 
+Khaled Hosny           -+++++++                                             
+Kristian Rietveld                  ---++++  -++++++++                     . 
+Matthias Clasen                   ----++++                                . 
+Pavel Holejsovsky                                --++                       
+Robert Ancell                                       .                       
+Modified Rows:              118         32        167          4      18139 
+
+Author                  2012-09    2012-10    2012-11    2012-12    2013-01 
+Alexander Larsson                                       ++++++++            
+Behdad Esfahbod        -+++++++                     .     -+++++  ----+++++ 
+Benjamin Otte                                ----++++                       
+Chun-wei Fan                  .  +++++++++                                  
 Colin Walters                                                  .            
-Evan Nemerson                                                  .            
-Fabian Groffen                           .                                  
-Jasper St Pierre                             --++++++                       
-John Ralls                                          .          .          . 
-Kristian Rietveld       ---++++  -++++++++                     .            
-Matthias Clasen        ----++++                                .   ---+++++ 
-Pavel Holejsovsky                     --++                                  
-Robert Ancell                            .                                  
-Modified Rows:               32        167        242      18052        274 
+Jasper St. Pierre                                          -++++            
+John Ralls                    .                     .          .            
+Matthias Clasen        ---+++++                     .                     . 
+Theppitak Karoonboon                                           .            
+Modified Rows:              274        157       1235        943        686 
 
-Author                  2012-10    2012-11    2012-12    2013-01    2013-02 
-Alexander Larsson                            ++++++++             +++++++++ 
-Behdad Esfahbod                          .     -+++++  ----+++++       --++ 
-Benjamin Otte                    ----+++++                                  
-Chunwei Fan           +++++++++                                             
-Colin Walters                                       .                       
-Jasper St Pierre                                    .                       
-John Ralls                               .          .                       
-Matthias Clasen                          .                     .            
-Theppitak Karoonboon                                .                       
-Modified Rows:              157       1245        695        686        153 
-
-Author                  2013-03    2013-04    2013-05 
-Behdad Esfahbod         -----++     --++++  +++++++++ 
-Chunwei Fan           +++++++++                       
-José Aliste                       --------            
-Modified Rows:              292         33          2 
+Author                  2013-02    2013-03    2013-04    2013-05 
+Alexander Larsson     +++++++++                                  
+Behdad Esfahbod            --++    -----++   ---+++++          . 
+Chun-wei Fan                     +++++++++                       
+José Aliste                                             -------- 
+Modified Rows:              153        292         14         21 
 
 The extensions below were found in the repository history (extensions used
 during statistical analysis are marked):

@@ -1,5 +1,5 @@
 <gitinspector>
-	<version>0.2.1</version>
+	<version>0.2.2</version>
 	<changes>
 		<message>The following historical commit information, by author, was found in the repository</message>
 		<authors>
@@ -123,7 +123,7 @@
 				<percentage-of-changes>0.01</percentage-of-changes>
 			</author>
 			<author>
-				<name>Anton I Sipos</name>
+				<name>Anton I. Sipos</name>
 				<commits>2</commits>
 				<insertions>41</insertions>
 				<deletions>2</deletions>
@@ -515,7 +515,7 @@
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
-				<name>Jacob KaplanMoss</name>
+				<name>Jacob Kaplan-Moss</name>
 				<commits>631</commits>
 				<insertions>34270</insertions>
 				<deletions>15578</deletions>
@@ -977,7 +977,7 @@
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
-				<name>Russell KeithMagee</name>
+				<name>Russell Keith-Magee</name>
 				<commits>1133</commits>
 				<insertions>79559</insertions>
 				<deletions>47157</deletions>
@@ -998,7 +998,7 @@
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
-				<name>Sebastian Magri</name>
+				<name>Sebastián Magrí</name>
 				<commits>1</commits>
 				<insertions>53</insertions>
 				<deletions>9</deletions>
@@ -1201,7 +1201,7 @@
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
-				<name>martinbohacek</name>
+				<name>martin.bohacek</name>
 				<commits>1</commits>
 				<insertions>7</insertions>
 				<deletions>2</deletions>
@@ -2142,7 +2142,7 @@
 						<work>-++++++++++++++++++++++</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -2160,7 +2160,7 @@
 						<work>---------++++++++++++++</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>-----+++</work>
 					</author>
 				</authors>
@@ -2174,7 +2174,7 @@
 						<work>---------++++++++++++++</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>-++++++++++++</work>
 					</author>
 				</authors>
@@ -2188,7 +2188,7 @@
 						<work>---------++++++++++++++</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>.</work>
 					</author>
 				</authors>
@@ -2206,7 +2206,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>+++++</work>
 					</author>
 				</authors>
@@ -2224,7 +2224,7 @@
 						<work>-++++++</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>.</work>
 					</author>
 				</authors>
@@ -2242,7 +2242,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>.</work>
 					</author>
 				</authors>
@@ -2260,7 +2260,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -2303,14 +2303,14 @@
 				<authors>
 					<author>
 						<name>Adrian Holovaty</name>
-						<work>---------+++++++++++++++</work>
+						<work>---------++++++++++++++</work>
 					</author>
 					<author>
 						<name>Georg Bauer</name>
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -2336,7 +2336,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>+++++++++++++++++++++++</work>
 					</author>
 					<author>
@@ -2348,7 +2348,7 @@
 						<work>++++</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>++</work>
 					</author>
 				</authors>
@@ -2366,7 +2366,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>--++</work>
 					</author>
 					<author>
@@ -2374,7 +2374,7 @@
 						<work>-+++</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>---++++++++++</work>
 					</author>
 				</authors>
@@ -2385,10 +2385,10 @@
 				<authors>
 					<author>
 						<name>Adrian Holovaty</name>
-						<work>++</work>
+						<work>+</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -2396,8 +2396,8 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
-						<work>------------------++++++</work>
+						<name>Russell Keith-Magee</name>
+						<work>-----------------++++++</work>
 					</author>
 				</authors>
 				<modified_rows>5854</modified_rows>
@@ -2414,7 +2414,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -2426,7 +2426,7 @@
 						<work>------++++++++++++++++++</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>---+++++++++++++++++</work>
 					</author>
 				</authors>
@@ -2444,11 +2444,11 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>.</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>+</work>
 					</author>
 				</authors>
@@ -2459,14 +2459,14 @@
 				<authors>
 					<author>
 						<name>Adrian Holovaty</name>
-						<work>----++++++++++++++++++++</work>
+						<work>----+++++++++++++++++++</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>+</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>.</work>
 					</author>
 				</authors>
@@ -2480,11 +2480,11 @@
 						<work>----------+++++++++++++</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>.</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>.</work>
 					</author>
 				</authors>
@@ -2498,11 +2498,11 @@
 						<work>----++++++++++++++++++++</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>+++</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>++++++++++</work>
 					</author>
 				</authors>
@@ -2513,10 +2513,10 @@
 				<authors>
 					<author>
 						<name>Adrian Holovaty</name>
-						<work>-+++++++++++++++++++++</work>
+						<work>-++++++++++++++++++++++</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>----+++++++++++++++++++</work>
 					</author>
 					<author>
@@ -2524,7 +2524,7 @@
 						<work>++++++</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>+++</work>
 					</author>
 				</authors>
@@ -2538,7 +2538,7 @@
 						<work>-++++++++++</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>+</work>
 					</author>
 					<author>
@@ -2546,7 +2546,7 @@
 						<work>--+++++++++++++++++++++</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>-++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -2560,7 +2560,7 @@
 						<work>++++</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -2572,7 +2572,7 @@
 						<work>--------++++++++++++++++</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>++++</work>
 					</author>
 				</authors>
@@ -2586,7 +2586,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -2594,7 +2594,7 @@
 						<work>-+++++++++++++++++++++++</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>--+++++</work>
 					</author>
 				</authors>
@@ -2608,7 +2608,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>+</work>
 					</author>
 					<author>
@@ -2620,7 +2620,7 @@
 						<work>------++++++++++++++++++</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>+</work>
 					</author>
 					<author>
@@ -2646,7 +2646,7 @@
 						<work>--------+++++++++++++++</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>+</work>
 					</author>
 					<author>
@@ -2676,7 +2676,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>+</work>
 					</author>
 				</authors>
@@ -2698,7 +2698,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>-----------+++++++++++++</work>
 					</author>
 					<author>
@@ -2710,7 +2710,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>+</work>
 					</author>
 				</authors>
@@ -2728,7 +2728,7 @@
 						<work>---+++++++++++</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>++</work>
 					</author>
 					<author>
@@ -2762,7 +2762,7 @@
 						<work>----+++++++++++++++++++</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>.</work>
 					</author>
 				</authors>
@@ -2784,7 +2784,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>++</work>
 					</author>
 					<author>
@@ -2818,7 +2818,7 @@
 						<work>++++++</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>-+++++++++++++++</work>
 					</author>
 					<author>
@@ -2830,7 +2830,7 @@
 						<work>+++</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>.</work>
 					</author>
 				</authors>
@@ -2848,7 +2848,7 @@
 						<work>++++++++</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>-++</work>
 					</author>
 					<author>
@@ -2856,7 +2856,7 @@
 						<work>--------++++++++++++++++</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>+</work>
 					</author>
 				</authors>
@@ -2878,7 +2878,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>----++++++++++++++++++</work>
 					</author>
 					<author>
@@ -2886,7 +2886,7 @@
 						<work>-------+++++++++++</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>.</work>
 					</author>
 				</authors>
@@ -2922,7 +2922,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>--++</work>
 					</author>
 					<author>
@@ -2930,8 +2930,8 @@
 						<work>-++</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
-						<work>--++++++++++++++++++++++</work>
+						<name>Russell Keith-Magee</name>
+						<work>-++++++++++++++++++++++</work>
 					</author>
 				</authors>
 				<modified_rows>197</modified_rows>
@@ -2952,7 +2952,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>---+++++++++++</work>
 					</author>
 					<author>
@@ -2964,7 +2964,7 @@
 						<work>----+++++++++++++++++++</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>---+++++++++++++++</work>
 					</author>
 				</authors>
@@ -2990,7 +2990,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>-++++++++</work>
 					</author>
 					<author>
@@ -3006,7 +3006,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>+++++++</work>
 					</author>
 				</authors>
@@ -3024,7 +3024,7 @@
 						<work>------+</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>----++++++++</work>
 					</author>
 					<author>
@@ -3044,7 +3044,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>-++</work>
 					</author>
 				</authors>
@@ -3066,7 +3066,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>-----++++++++++++++</work>
 					</author>
 					<author>
@@ -3090,7 +3090,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -3112,7 +3112,7 @@
 						<work>-+</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>--++++</work>
 					</author>
 					<author>
@@ -3132,7 +3132,7 @@
 						<work>----++++++++++++++++++++</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>-</work>
 					</author>
 				</authors>
@@ -3150,7 +3150,7 @@
 						<work>-</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>--+++++++++</work>
 					</author>
 					<author>
@@ -3170,7 +3170,7 @@
 						<work>-+++</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>--++++++++</work>
 					</author>
 				</authors>
@@ -3216,7 +3216,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>--++</work>
 					</author>
 				</authors>
@@ -3230,7 +3230,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>--+++++++</work>
 					</author>
 					<author>
@@ -3250,7 +3250,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>---+++++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -3268,7 +3268,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>++++</work>
 					</author>
 					<author>
@@ -3292,7 +3292,7 @@
 						<work>++</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>--+++++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -3318,7 +3318,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>++++++</work>
 					</author>
 					<author>
@@ -3342,7 +3342,7 @@
 						<work>-++++++++++</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>+</work>
 					</author>
 				</authors>
@@ -3364,7 +3364,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>----+++++++++++++++++++</work>
 					</author>
 					<author>
@@ -3392,7 +3392,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>-++++++</work>
 					</author>
 				</authors>
@@ -3410,7 +3410,7 @@
 						<work>--++++++++</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>-------++++++++++++++++</work>
 					</author>
 					<author>
@@ -3434,7 +3434,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>-+++++++++++++++</work>
 					</author>
 				</authors>
@@ -3464,7 +3464,7 @@
 						<work>-++++</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>-++++++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -3478,7 +3478,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -3490,7 +3490,7 @@
 						<work>+++</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>--+++++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -3526,7 +3526,7 @@
 				<name>2009-09</name>
 				<authors>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -3542,7 +3542,7 @@
 						<work>-------++++++++++++++++</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>.</work>
 					</author>
 				</authors>
@@ -3556,7 +3556,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>--++</work>
 					</author>
 					<author>
@@ -3572,7 +3572,7 @@
 						<work>-------+++++++++++++++++</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>.</work>
 					</author>
 				</authors>
@@ -3590,7 +3590,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -3606,7 +3606,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>-------+++++++++++++++++</work>
 					</author>
 				</authors>
@@ -3624,7 +3624,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>+</work>
 					</author>
 					<author>
@@ -3648,7 +3648,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>----------++++++++++++++</work>
 					</author>
 					<author>
@@ -3678,7 +3678,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -3687,7 +3687,7 @@
 					</author>
 					<author>
 						<name>Jannis Leidel</name>
-						<work>-+++++++++++++++++++++++</work>
+						<work>-++++++++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Joseph Kocherhans</name>
@@ -3710,7 +3710,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>--++++++++</work>
 					</author>
 				</authors>
@@ -3720,7 +3720,7 @@
 				<name>2010-02</name>
 				<authors>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>++</work>
 					</author>
 					<author>
@@ -3748,7 +3748,7 @@
 						<work>---+</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>----+++++++++++</work>
 					</author>
 				</authors>
@@ -3766,7 +3766,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>+</work>
 					</author>
 					<author>
@@ -3794,7 +3794,7 @@
 						<work>+</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>------+++++++++++++++++</work>
 					</author>
 				</authors>
@@ -3812,7 +3812,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -3836,7 +3836,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>----++++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -3854,7 +3854,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>--+</work>
 					</author>
 					<author>
@@ -3878,8 +3878,8 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
-						<work>------------------++++++</work>
+						<name>Russell Keith-Magee</name>
+						<work>-------------------++++++</work>
 					</author>
 				</authors>
 				<modified_rows>6538</modified_rows>
@@ -3888,7 +3888,7 @@
 				<name>2010-06</name>
 				<authors>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -3908,7 +3908,7 @@
 						<work>+</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>-----------+++++++++++++</work>
 					</author>
 				</authors>
@@ -3926,7 +3926,7 @@
 						<work>+</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>-+++</work>
 					</author>
 				</authors>
@@ -3936,7 +3936,7 @@
 				<name>2010-08</name>
 				<authors>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -3948,7 +3948,7 @@
 						<work>--+</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>----+++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -3990,8 +3990,8 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
-						<work>-----------++++++++++++++</work>
+						<name>Russell Keith-Magee</name>
+						<work>----------+++++++++++++</work>
 					</author>
 				</authors>
 				<modified_rows>14389</modified_rows>
@@ -4024,7 +4024,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -4044,8 +4044,8 @@
 						<work>--+++</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
-						<work>----++++++++++++++++++++</work>
+						<name>Russell Keith-Magee</name>
+						<work>----+++++++++++++++++++++</work>
 					</author>
 				</authors>
 				<modified_rows>24467</modified_rows>
@@ -4078,7 +4078,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -4102,7 +4102,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>------------++++++++++++</work>
 					</author>
 				</authors>
@@ -4156,8 +4156,8 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
-						<work>--+++++++</work>
+						<name>Russell Keith-Magee</name>
+						<work>--++++++++</work>
 					</author>
 				</authors>
 				<modified_rows>14217</modified_rows>
@@ -4206,7 +4206,7 @@
 						<work>-++++++++</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>-----+++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -4228,7 +4228,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -4248,7 +4248,7 @@
 						<work>+++</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>-+++++++</work>
 					</author>
 				</authors>
@@ -4278,7 +4278,7 @@
 						<work>-++</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -4306,8 +4306,8 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
-						<work>----------+++++++++++++</work>
+						<name>Russell Keith-Magee</name>
+						<work>-----------+++++++++++++</work>
 					</author>
 					<author>
 						<name>Simon Meers</name>
@@ -4344,7 +4344,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>+++</work>
 					</author>
 					<author>
@@ -4360,7 +4360,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>--------------+++++</work>
 					</author>
 				</authors>
@@ -4444,7 +4444,7 @@
 						<work>+</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>-----+++++</work>
 					</author>
 				</authors>
@@ -4512,7 +4512,7 @@
 						<work>-----+++</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>-------------+++++++++++</work>
 					</author>
 				</authors>
@@ -4542,7 +4542,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -4571,10 +4571,10 @@
 					</author>
 					<author>
 						<name>Ramiro Morales</name>
-						<work>---------+++++++++++++++</work>
+						<work>---------++++++++++++++</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>++</work>
 					</author>
 				</authors>
@@ -4738,7 +4738,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -4881,7 +4881,7 @@
 					</author>
 					<author>
 						<name>Anssi Kääriäinen</name>
-						<work>+++</work>
+						<work>++</work>
 					</author>
 					<author>
 						<name>Aviral Dasgupta</name>
@@ -4897,7 +4897,7 @@
 					</author>
 					<author>
 						<name>Claude Paroz</name>
-						<work>------------------+++++</work>
+						<work>------------------++++++</work>
 					</author>
 					<author>
 						<name>Julien Phalip</name>
@@ -4905,10 +4905,6 @@
 					</author>
 					<author>
 						<name>Karen Tracey</name>
-						<work>.</work>
-					</author>
-					<author>
-						<name>Marc Neuwirth</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -4928,7 +4924,7 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>7490</modified_rows>
+				<modified_rows>7347</modified_rows>
 			</period>
 			<period>
 				<name>2012-05</name>
@@ -4947,7 +4943,7 @@
 					</author>
 					<author>
 						<name>Anssi Kääriäinen</name>
-						<work>--+++++</work>
+						<work>+</work>
 					</author>
 					<author>
 						<name>Aymeric Augustin</name>
@@ -4959,7 +4955,7 @@
 					</author>
 					<author>
 						<name>Claude Paroz</name>
-						<work>---------------++++++++</work>
+						<work>----------------++++++++</work>
 					</author>
 					<author>
 						<name>Jannis Leidel</name>
@@ -4974,6 +4970,10 @@
 						<work>.</work>
 					</author>
 					<author>
+						<name>Marc Neuwirth</name>
+						<work>.</work>
+					</author>
+					<author>
 						<name>Michael Newman</name>
 						<work>.</work>
 					</author>
@@ -4983,7 +4983,7 @@
 					</author>
 					<author>
 						<name>Simon Charette</name>
-						<work>+</work>
+						<work>.</work>
 					</author>
 					<author>
 						<name>Travis Swicegood</name>
@@ -4998,7 +4998,7 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>6646</modified_rows>
+				<modified_rows>5600</modified_rows>
 			</period>
 			<period>
 				<name>2012-06</name>
@@ -5064,11 +5064,11 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Preston Holmes</name>
+						<name>Ramiro Morales</name>
 						<work>.</work>
 					</author>
 					<author>
-						<name>Ramiro Morales</name>
+						<name>Simon Charette</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -5076,11 +5076,11 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>martinbohacek</name>
+						<name>martin.bohacek</name>
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>15210</modified_rows>
+				<modified_rows>15135</modified_rows>
 			</period>
 			<period>
 				<name>2012-07</name>
@@ -5095,15 +5095,15 @@
 					</author>
 					<author>
 						<name>Anssi Kääriäinen</name>
-						<work>.</work>
+						<work>-++++</work>
 					</author>
 					<author>
 						<name>Aymeric Augustin</name>
-						<work>----------+++++++++++++++</work>
+						<work>---------++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Claude Paroz</name>
-						<work>+</work>
+						<work>-+</work>
 					</author>
 					<author>
 						<name>Florian Apolloner</name>
@@ -5115,7 +5115,7 @@
 					</author>
 					<author>
 						<name>Jannis Leidel</name>
-						<work>.</work>
+						<work>+</work>
 					</author>
 					<author>
 						<name>Jeroen Dekkers</name>
@@ -5127,14 +5127,10 @@
 					</author>
 					<author>
 						<name>Luke Plant</name>
-						<work>+</work>
+						<work>-++</work>
 					</author>
 					<author>
 						<name>Marc Tamlyn</name>
-						<work>.</work>
-					</author>
-					<author>
-						<name>Michael Farrell</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -5154,10 +5150,6 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Ulrich Petri</name>
-						<work>.</work>
-					</author>
-					<author>
 						<name>Vebjorn Ljosa</name>
 						<work>.</work>
 					</author>
@@ -5166,7 +5158,7 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>5565</modified_rows>
+				<modified_rows>4375</modified_rows>
 			</period>
 			<period>
 				<name>2012-08</name>
@@ -5177,7 +5169,7 @@
 					</author>
 					<author>
 						<name>Alex Gaynor</name>
-						<work>-+</work>
+						<work>+</work>
 					</author>
 					<author>
 						<name>Alexey Boriskin</name>
@@ -5185,7 +5177,7 @@
 					</author>
 					<author>
 						<name>Andrei Antoukh</name>
-						<work>+</work>
+						<work>.</work>
 					</author>
 					<author>
 						<name>Andrews Medina</name>
@@ -5193,11 +5185,11 @@
 					</author>
 					<author>
 						<name>Anssi Kääriäinen</name>
-						<work>----+++++++++</work>
+						<work>+</work>
 					</author>
 					<author>
 						<name>Aymeric Augustin</name>
-						<work>--------++++++++++++++++</work>
+						<work>---------+++++++++++++++</work>
 					</author>
 					<author>
 						<name>Brendan MacDonell</name>
@@ -5209,7 +5201,7 @@
 					</author>
 					<author>
 						<name>Claude Paroz</name>
-						<work>----------++++++++++++</work>
+						<work>-------++++++++</work>
 					</author>
 					<author>
 						<name>David Fischer</name>
@@ -5256,7 +5248,7 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>9090</modified_rows>
+				<modified_rows>9213</modified_rows>
 			</period>
 			<period>
 				<name>2012-09</name>
@@ -5291,7 +5283,7 @@
 					</author>
 					<author>
 						<name>Claude Paroz</name>
-						<work>--------++++++++++++++++</work>
+						<work>--------+++++++++++++++</work>
 					</author>
 					<author>
 						<name>Collin Anderson</name>
@@ -5318,10 +5310,6 @@
 						<work>+</work>
 					</author>
 					<author>
-						<name>Ian Clelland</name>
-						<work>-++</work>
-					</author>
-					<author>
 						<name>Jeremy Dunck</name>
 						<work>.</work>
 					</author>
@@ -5342,8 +5330,8 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Michael Manfre</name>
-						<work>+</work>
+						<name>Michael Farrell</name>
+						<work>.</work>
 					</author>
 					<author>
 						<name>Mike Grouchy</name>
@@ -5358,7 +5346,7 @@
 						<work>+</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>---+++++++++++++</work>
 					</author>
 					<author>
@@ -5370,7 +5358,7 @@
 						<work>+++</work>
 					</author>
 				</authors>
-				<modified_rows>5748</modified_rows>
+				<modified_rows>5429</modified_rows>
 			</period>
 			<period>
 				<name>2012-10</name>
@@ -5389,7 +5377,7 @@
 					</author>
 					<author>
 						<name>Anssi Kääriäinen</name>
-						<work>-++</work>
+						<work>--++</work>
 					</author>
 					<author>
 						<name>Aymeric Augustin</name>
@@ -5456,8 +5444,8 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
-						<work>++</work>
+						<name>Russell Keith-Magee</name>
+						<work>+</work>
 					</author>
 					<author>
 						<name>Stephen Burrows</name>
@@ -5472,26 +5460,26 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>12897</modified_rows>
+				<modified_rows>13040</modified_rows>
 			</period>
 			<period>
 				<name>2012-11</name>
 				<authors>
 					<author>
 						<name>Alex Gaynor</name>
-						<work>++</work>
+						<work>-+++</work>
 					</author>
 					<author>
 						<name>Anssi Kääriäinen</name>
 						<work>-------++++++++++++++++++</work>
 					</author>
 					<author>
-						<name>Anton I Sipos</name>
+						<name>Anton I. Sipos</name>
 						<work>+</work>
 					</author>
 					<author>
 						<name>Aymeric Augustin</name>
-						<work>---+++++</work>
+						<work>----++++++</work>
 					</author>
 					<author>
 						<name>Brandon Adams</name>
@@ -5499,7 +5487,7 @@
 					</author>
 					<author>
 						<name>Chris Beaven</name>
-						<work>++</work>
+						<work>+++</work>
 					</author>
 					<author>
 						<name>Chris Khoo</name>
@@ -5507,7 +5495,7 @@
 					</author>
 					<author>
 						<name>Claude Paroz</name>
-						<work>-------+++++++++++</work>
+						<work>---------++++++++++++++</work>
 					</author>
 					<author>
 						<name>Danilo Bargen</name>
@@ -5523,7 +5511,7 @@
 					</author>
 					<author>
 						<name>Florian Apolloner</name>
-						<work>-++++</work>
+						<work>.</work>
 					</author>
 					<author>
 						<name>Gabriel Hurley</name>
@@ -5539,7 +5527,7 @@
 					</author>
 					<author>
 						<name>Jannis Leidel</name>
-						<work>++</work>
+						<work>+++</work>
 					</author>
 					<author>
 						<name>Julien Phalip</name>
@@ -5551,7 +5539,7 @@
 					</author>
 					<author>
 						<name>Preston Holmes</name>
-						<work>++++</work>
+						<work>+++++</work>
 					</author>
 					<author>
 						<name>Ramiro Morales</name>
@@ -5566,7 +5554,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>++</work>
 					</author>
 					<author>
@@ -5578,15 +5566,15 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Sebastian Magri</name>
-						<work>+</work>
-					</author>
-					<author>
 						<name>Tai Lee</name>
 						<work>+</work>
 					</author>
 					<author>
 						<name>Tim Graham</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Ulrich Petri</name>
 						<work>+</work>
 					</author>
 					<author>
@@ -5598,7 +5586,7 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>3715</modified_rows>
+				<modified_rows>3299</modified_rows>
 			</period>
 			<period>
 				<name>2012-12</name>
@@ -5609,15 +5597,11 @@
 					</author>
 					<author>
 						<name>Anssi Kääriäinen</name>
-						<work>-+</work>
-					</author>
-					<author>
-						<name>Anton Baklanov</name>
-						<work>.</work>
+						<work>--++</work>
 					</author>
 					<author>
 						<name>Aymeric Augustin</name>
-						<work>--------------------------</work>
+						<work>-------------------------</work>
 					</author>
 					<author>
 						<name>Baptiste Mispelon</name>
@@ -5629,6 +5613,10 @@
 					</author>
 					<author>
 						<name>Florian Apolloner</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Ian Clelland</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -5660,11 +5648,11 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>.</work>
 					</author>
 					<author>
-						<name>Thomas Bartelmess</name>
+						<name>Sebastián Magrí</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -5676,15 +5664,11 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>mpaolini</name>
-						<work>.</work>
-					</author>
-					<author>
 						<name>orblivion</name>
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>14874</modified_rows>
+				<modified_rows>16301</modified_rows>
 			</period>
 			<period>
 				<name>2013-01</name>
@@ -5695,11 +5679,15 @@
 					</author>
 					<author>
 						<name>Anssi Kääriäinen</name>
-						<work>-+</work>
+						<work>--+++</work>
+					</author>
+					<author>
+						<name>Anton Baklanov</name>
+						<work>.</work>
 					</author>
 					<author>
 						<name>Aymeric Augustin</name>
-						<work>----++++++</work>
+						<work>--+++++</work>
 					</author>
 					<author>
 						<name>Carl Meyer</name>
@@ -5747,11 +5735,11 @@
 					</author>
 					<author>
 						<name>Ramiro Morales</name>
-						<work>--++++</work>
+						<work>---+++++</work>
 					</author>
 					<author>
 						<name>Simon Charette</name>
-						<work>+</work>
+						<work>.</work>
 					</author>
 					<author>
 						<name>Simon Kerr</name>
@@ -5762,11 +5750,19 @@
 						<work>.</work>
 					</author>
 					<author>
+						<name>Thomas Bartelmess</name>
+						<work>.</work>
+					</author>
+					<author>
 						<name>Tim Graham</name>
 						<work>.</work>
 					</author>
+					<author>
+						<name>mpaolini</name>
+						<work>.</work>
+					</author>
 				</authors>
-				<modified_rows>4804</modified_rows>
+				<modified_rows>4458</modified_rows>
 			</period>
 			<period>
 				<name>2013-02</name>
@@ -5809,7 +5805,7 @@
 					</author>
 					<author>
 						<name>Claude Paroz</name>
-						<work>---------++++++++++++++++</work>
+						<work>--------+++++++++++++++</work>
 					</author>
 					<author>
 						<name>Diederik van der Boor</name>
@@ -5856,15 +5852,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Javier Mansilla</name>
-						<work>.</work>
-					</author>
-					<author>
 						<name>Joeri Bekker</name>
-						<work>.</work>
-					</author>
-					<author>
-						<name>Juan Pedro Fisanotti</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -5884,15 +5872,15 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Luke Plant</name>
-						<work>.</work>
-					</author>
-					<author>
 						<name>Marcin Biernat</name>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Mathijs de Bruin</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Matt Robenolt</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -5912,7 +5900,7 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -5948,15 +5936,11 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>matiasb</name>
-						<work>.</work>
-					</author>
-					<author>
 						<name>Łukasz Langa</name>
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>20371</modified_rows>
+				<modified_rows>20139</modified_rows>
 			</period>
 			<period>
 				<name>2013-03</name>
@@ -5987,7 +5971,7 @@
 					</author>
 					<author>
 						<name>Anssi Kääriäinen</name>
-						<work>----++++++++++</work>
+						<work>-------+++++++++++++++</work>
 					</author>
 					<author>
 						<name>Aymeric Augustin</name>
@@ -6011,7 +5995,7 @@
 					</author>
 					<author>
 						<name>Claude Paroz</name>
-						<work>--++++</work>
+						<work>---++++++</work>
 					</author>
 					<author>
 						<name>Daniele Procida</name>
@@ -6038,7 +6022,11 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jacob KaplanMoss</name>
+						<name>Jacob Kaplan-Moss</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Javier Mansilla</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -6050,12 +6038,12 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Julien Phalip</name>
+						<name>Juan Pedro Fisanotti</name>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Loic Bistuer</name>
-						<work>--++++</work>
+						<work>--+++++</work>
 					</author>
 					<author>
 						<name>Marc Tamlyn</name>
@@ -6082,12 +6070,16 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Russell KeithMagee</name>
+						<name>Russell Keith-Magee</name>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Simon Charette</name>
 						<work>+</work>
+					</author>
+					<author>
+						<name>Stephan Jaekel</name>
+						<work>.</work>
 					</author>
 					<author>
 						<name>konarkmodi</name>
@@ -6098,7 +6090,7 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>8574</modified_rows>
+				<modified_rows>10114</modified_rows>
 			</period>
 			<period>
 				<name>2013-04</name>
@@ -6112,6 +6104,10 @@
 						<work>.</work>
 					</author>
 					<author>
+						<name>Andrew Jesaitis</name>
+						<work>.</work>
+					</author>
+					<author>
 						<name>Anton Baklanov</name>
 						<work>.</work>
 					</author>
@@ -6121,7 +6117,7 @@
 					</author>
 					<author>
 						<name>Baptiste Mispelon</name>
-						<work>-+++</work>
+						<work>--++++</work>
 					</author>
 					<author>
 						<name>Carl Meyer</name>
@@ -6129,7 +6125,7 @@
 					</author>
 					<author>
 						<name>Claude Paroz</name>
-						<work>+</work>
+						<work>++</work>
 					</author>
 					<author>
 						<name>Donald Stufft</name>
@@ -6137,6 +6133,14 @@
 					</author>
 					<author>
 						<name>Florian Apolloner</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Juan Catalano</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Julien Phalip</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -6157,7 +6161,7 @@
 					</author>
 					<author>
 						<name>Preston Timmons</name>
-						<work>---------------+++++++++</work>
+						<work>----------------+++++++++</work>
 					</author>
 					<author>
 						<name>Simon Charette</name>
@@ -6168,41 +6172,41 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>3319</modified_rows>
+				<modified_rows>3311</modified_rows>
 			</period>
 			<period>
 				<name>2013-05</name>
 				<authors>
 					<author>
 						<name>Alex Gaynor</name>
-						<work>----++++</work>
+						<work>.</work>
 					</author>
 					<author>
 						<name>Aymeric Augustin</name>
-						<work>--++++++++++</work>
+						<work>+</work>
 					</author>
 					<author>
 						<name>Claude Paroz</name>
-						<work>-++++++</work>
+						<work>+</work>
 					</author>
 					<author>
 						<name>Florian Apolloner</name>
-						<work>--+++</work>
+						<work>--++</work>
 					</author>
 					<author>
 						<name>Luke Plant</name>
-						<work>-----------------------+</work>
+						<work>--------++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Mike Fogel</name>
-						<work>----</work>
+						<work>.</work>
 					</author>
 					<author>
 						<name>Tai Lee</name>
-						<work>-+++</work>
+						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>299</modified_rows>
+				<modified_rows>841</modified_rows>
 			</period>
 		</periods>
 	</timeline>

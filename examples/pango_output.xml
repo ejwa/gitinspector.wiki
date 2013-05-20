@@ -1,5 +1,5 @@
 <gitinspector>
-	<version>0.2.1</version>
+	<version>0.2.2</version>
 	<changes>
 		<message>The following historical commit information, by author, was found in the repository</message>
 		<authors>
@@ -123,7 +123,7 @@
 				<percentage-of-changes>0.11</percentage-of-changes>
 			</author>
 			<author>
-				<name>Chunwei Fan</name>
+				<name>Chun-wei Fan</name>
 				<commits>5</commits>
 				<insertions>331</insertions>
 				<deletions>6</deletions>
@@ -144,7 +144,7 @@
 				<percentage-of-changes>0.03</percentage-of-changes>
 			</author>
 			<author>
-				<name>David E Hollingsworth</name>
+				<name>David E. Hollingsworth</name>
 				<commits>1</commits>
 				<insertions>6</insertions>
 				<deletions>7</deletions>
@@ -228,7 +228,7 @@
 				<percentage-of-changes>0.03</percentage-of-changes>
 			</author>
 			<author>
-				<name>Jasper St Pierre</name>
+				<name>Jasper St. Pierre</name>
 				<commits>3</commits>
 				<insertions>181</insertions>
 				<deletions>76</deletions>
@@ -270,7 +270,7 @@
 				<percentage-of-changes>0.05</percentage-of-changes>
 			</author>
 			<author>
-				<name>John J5 Palmieri</name>
+				<name>John (J5) Palmieri</name>
 				<commits>1</commits>
 				<insertions>31</insertions>
 				<deletions>27</deletions>
@@ -424,7 +424,7 @@
 				<percentage-of-changes>35.36</percentage-of-changes>
 			</author>
 			<author>
-				<name>Owen W Taylor</name>
+				<name>Owen W. Taylor</name>
 				<commits>1</commits>
 				<insertions>17</insertions>
 				<deletions>9</deletions>
@@ -438,7 +438,7 @@
 				<percentage-of-changes>0.01</percentage-of-changes>
 			</author>
 			<author>
-				<name>Padraig OBriain</name>
+				<name>Padraig O'Briain</name>
 				<commits>3</commits>
 				<insertions>15</insertions>
 				<deletions>6</deletions>
@@ -1430,7 +1430,7 @@
 						<work>+</work>
 					</author>
 					<author>
-						<name>Padraig OBriain</name>
+						<name>Padraig O'Briain</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -1759,10 +1759,10 @@
 				<authors>
 					<author>
 						<name>Owen Taylor</name>
-						<work>--+++++++++++++++++++++</work>
+						<work>--++++++++++++++++++++++</work>
 					</author>
 					<author>
-						<name>Padraig OBriain</name>
+						<name>Padraig O'Briain</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -1938,7 +1938,7 @@
 						<work>-</work>
 					</author>
 					<author>
-						<name>Padraig OBriain</name>
+						<name>Padraig O'Briain</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -2850,15 +2850,11 @@
 						<work>+</work>
 					</author>
 					<author>
-						<name>Christian Persch</name>
-						<work>----+</work>
-					</author>
-					<author>
 						<name>Tor Lillqvist</name>
 						<work>---------++++++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>1042</modified_rows>
+				<modified_rows>851</modified_rows>
 			</period>
 			<period>
 				<name>2008-06</name>
@@ -3025,20 +3021,20 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
-						<work>-----+++++++++++++++++++</work>
+						<work>--------++++++++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>3949</modified_rows>
+				<modified_rows>150</modified_rows>
 			</period>
 			<period>
 				<name>2009-05</name>
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
-						<work>------------------+++++</work>
+						<work>----------------+++++++</work>
 					</author>
 				</authors>
-				<modified_rows>28550</modified_rows>
+				<modified_rows>32349</modified_rows>
 			</period>
 			<period>
 				<name>2009-06</name>
@@ -3072,7 +3068,7 @@
 						<work>-------++++++++++++++++</work>
 					</author>
 					<author>
-						<name>David E Hollingsworth</name>
+						<name>David E. Hollingsworth</name>
 						<work>.</work>
 					</author>
 				</authors>
@@ -3110,7 +3106,7 @@
 						<work>---------------------+++</work>
 					</author>
 				</authors>
-				<modified_rows>3873</modified_rows>
+				<modified_rows>3871</modified_rows>
 			</period>
 			<period>
 				<name>2009-12</name>
@@ -3124,7 +3120,7 @@
 						<work>---++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>161</modified_rows>
+				<modified_rows>163</modified_rows>
 			</period>
 			<period>
 				<name>2010-01</name>
@@ -3141,36 +3137,32 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
-						<work>--++</work>
+						<work>-+</work>
 					</author>
 					<author>
 						<name>Kristian Rietveld</name>
-						<work>-++</work>
-					</author>
-					<author>
-						<name>Tor Lillqvist</name>
-						<work>++++++++++++++++++++++++</work>
+						<work>---------++++++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>120</modified_rows>
+				<modified_rows>17</modified_rows>
 			</period>
 			<period>
 				<name>2010-03</name>
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
-						<work>.</work>
+						<work>---+++++++++++++</work>
 					</author>
 					<author>
 						<name>Kristian Rietveld</name>
-						<work>-++++++++++++++++++++++</work>
+						<work>---++++</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
-						<work>.</work>
+						<work>--------+++++++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>2555</modified_rows>
+				<modified_rows>329</modified_rows>
 			</period>
 			<period>
 				<name>2010-04</name>
@@ -3206,7 +3198,7 @@
 				<name>2010-07</name>
 				<authors>
 					<author>
-						<name>Owen W Taylor</name>
+						<name>Owen W. Taylor</name>
 						<work>--------+++++++++++++++</work>
 					</author>
 				</authors>
@@ -3255,6 +3247,16 @@
 				<modified_rows>1602</modified_rows>
 			</period>
 			<period>
+				<name>2010-11</name>
+				<authors>
+					<author>
+						<name>Christian Persch</name>
+						<work>-------------------++++</work>
+					</author>
+				</authors>
+				<modified_rows>191</modified_rows>
+			</period>
+			<period>
 				<name>2010-12</name>
 				<authors>
 					<author>
@@ -3276,7 +3278,7 @@
 						<work>+++++</work>
 					</author>
 					<author>
-						<name>John J5 Palmieri</name>
+						<name>John (J5) Palmieri</name>
 						<work>-----------+++++++++++++</work>
 					</author>
 					<author>
@@ -3293,46 +3295,38 @@
 						<name>Behdad Esfahbod</name>
 						<work>---------++++++++++++++</work>
 					</author>
-					<author>
-						<name>Kristian Rietveld</name>
-						<work>-+</work>
-					</author>
 				</authors>
-				<modified_rows>71</modified_rows>
+				<modified_rows>65</modified_rows>
 			</period>
 			<period>
 				<name>2011-04</name>
 				<authors>
 					<author>
 						<name>Alberto Ruiz</name>
-						<work>---------+++++++++</work>
+						<work>--++</work>
 					</author>
 					<author>
 						<name>Behdad Esfahbod</name>
-						<work>-+</work>
-					</author>
-					<author>
-						<name>Benjamin Otte</name>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Javier Jardón</name>
-						<work>------------------+++++</work>
+						<work>----+</work>
 					</author>
 					<author>
 						<name>John Ralls</name>
-						<work>-++</work>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Kristian Rietveld</name>
+						<work>+++++++++++++++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>1143</modified_rows>
+				<modified_rows>3475</modified_rows>
 			</period>
 			<period>
 				<name>2011-05</name>
 				<authors>
-					<author>
-						<name>Alessandro Pignotti</name>
-						<work>---+++++</work>
-					</author>
 					<author>
 						<name>Behdad Esfahbod</name>
 						<work>-----------++++++++++++</work>
@@ -3350,7 +3344,7 @@
 						<work>++++++</work>
 					</author>
 				</authors>
-				<modified_rows>490</modified_rows>
+				<modified_rows>403</modified_rows>
 			</period>
 			<period>
 				<name>2011-06</name>
@@ -3358,6 +3352,10 @@
 					<author>
 						<name>Behdad Esfahbod</name>
 						<work>--------++++</work>
+					</author>
+					<author>
+						<name>Benjamin Otte</name>
+						<work>.</work>
 					</author>
 					<author>
 						<name>Colin Walters</name>
@@ -3380,25 +3378,25 @@
 						<work>------------++++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>142</modified_rows>
+				<modified_rows>145</modified_rows>
 			</period>
 			<period>
 				<name>2011-07</name>
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
-						<work>------------------+++++</work>
+						<work>--------------+++++++++</work>
 					</author>
 					<author>
 						<name>Kalev Lember</name>
-						<work>.</work>
+						<work>-+</work>
 					</author>
 					<author>
 						<name>Kristian Rietveld</name>
-						<work>-+++++</work>
+						<work>--++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>49</modified_rows>
+				<modified_rows>30</modified_rows>
 			</period>
 			<period>
 				<name>2011-08</name>
@@ -3419,60 +3417,48 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
-						<work>------++++++</work>
+						<work>------------------++++++</work>
 					</author>
 					<author>
-						<name>Chunwei Fan</name>
-						<work>-----++++++++++++++++++</work>
-					</author>
-					<author>
-						<name>Kristian Rietveld</name>
-						<work>+++++++++++++++++++++++</work>
+						<name>Chun-wei Fan</name>
+						<work>---+++++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>55</modified_rows>
+				<modified_rows>53</modified_rows>
 			</period>
 			<period>
 				<name>2011-10</name>
 				<authors>
 					<author>
-						<name>Kristian Rietveld</name>
-						<work>------+++++++++++++++++</work>
-					</author>
-					<author>
 						<name>Matthias Clasen</name>
-						<work>.</work>
+						<work>++++++++++++++++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>1581</modified_rows>
+				<modified_rows>40</modified_rows>
 			</period>
 			<period>
 				<name>2011-11</name>
 				<authors>
 					<author>
 						<name>Kristian Rietveld</name>
-						<work>------------++++++++++++</work>
+						<work>---++++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Matthias Clasen</name>
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>60</modified_rows>
+				<modified_rows>39</modified_rows>
 			</period>
 			<period>
 				<name>2012-01</name>
 				<authors>
 					<author>
-						<name>Colin Walters</name>
-						<work>-++++++++++++++++</work>
-					</author>
-					<author>
 						<name>Kristian Rietveld</name>
-						<work>---++++++++++++++++++++</work>
+						<work>------+++++++++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>133</modified_rows>
+				<modified_rows>1658</modified_rows>
 			</period>
 			<period>
 				<name>2012-02</name>
@@ -3502,11 +3488,15 @@
 				<name>2012-04</name>
 				<authors>
 					<author>
+						<name>Colin Walters</name>
+						<work>--++++++++++++++++++++</work>
+					</author>
+					<author>
 						<name>Khaled Hosny</name>
 						<work>---++++++++++++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>60</modified_rows>
+				<modified_rows>118</modified_rows>
 			</period>
 			<period>
 				<name>2012-05</name>
@@ -3548,22 +3538,22 @@
 				<name>2012-07</name>
 				<authors>
 					<author>
-						<name>Jasper St Pierre</name>
-						<work>------+++++++++++++++++</work>
-					</author>
-					<author>
 						<name>John Ralls</name>
-						<work>.</work>
+						<work>------------++++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>242</modified_rows>
+				<modified_rows>4</modified_rows>
 			</period>
 			<period>
 				<name>2012-08</name>
 				<authors>
 					<author>
+						<name>Alessandro Pignotti</name>
+						<work>.</work>
+					</author>
+					<author>
 						<name>Behdad Esfahbod</name>
-						<work>---------------------++</work>
+						<work>----------------------++</work>
 					</author>
 					<author>
 						<name>Colin Walters</name>
@@ -3586,7 +3576,7 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>18052</modified_rows>
+				<modified_rows>18139</modified_rows>
 			</period>
 			<period>
 				<name>2012-09</name>
@@ -3596,7 +3586,7 @@
 						<work>-----+++++++++++++++++++</work>
 					</author>
 					<author>
-						<name>Chunwei Fan</name>
+						<name>Chun-wei Fan</name>
 						<work>.</work>
 					</author>
 					<author>
@@ -3614,7 +3604,7 @@
 				<name>2012-10</name>
 				<authors>
 					<author>
-						<name>Chunwei Fan</name>
+						<name>Chun-wei Fan</name>
 						<work>++++++++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -3640,7 +3630,7 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>1245</modified_rows>
+				<modified_rows>1235</modified_rows>
 			</period>
 			<period>
 				<name>2012-12</name>
@@ -3658,8 +3648,8 @@
 						<work>.</work>
 					</author>
 					<author>
-						<name>Jasper St Pierre</name>
-						<work>.</work>
+						<name>Jasper St. Pierre</name>
+						<work>-----++++++++++++</work>
 					</author>
 					<author>
 						<name>John Ralls</name>
@@ -3670,7 +3660,7 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>695</modified_rows>
+				<modified_rows>943</modified_rows>
 			</period>
 			<period>
 				<name>2013-01</name>
@@ -3691,7 +3681,7 @@
 				<authors>
 					<author>
 						<name>Alexander Larsson</name>
-						<work>+++++++++++++++++++++++</work>
+						<work>++++++++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Behdad Esfahbod</name>
@@ -3708,7 +3698,7 @@
 						<work>---------------++++++</work>
 					</author>
 					<author>
-						<name>Chunwei Fan</name>
+						<name>Chun-wei Fan</name>
 						<work>++++++++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -3719,24 +3709,24 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
-						<work>------+++++++++++</work>
-					</author>
-					<author>
-						<name>José Aliste</name>
-						<work>---------------------++</work>
+						<work>--------+++++++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>33</modified_rows>
+				<modified_rows>14</modified_rows>
 			</period>
 			<period>
 				<name>2013-05</name>
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
-						<work>++++++++++++++++++++++++</work>
+						<work>++</work>
+					</author>
+					<author>
+						<name>José Aliste</name>
+						<work>---------------------++</work>
 					</author>
 				</authors>
-				<modified_rows>2</modified_rows>
+				<modified_rows>21</modified_rows>
 			</period>
 		</periods>
 	</timeline>
