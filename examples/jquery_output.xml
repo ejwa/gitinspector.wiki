@@ -1,5 +1,5 @@
 <gitinspector>
-	<version>0.2.2</version>
+	<version>0.3.0</version>
 	<changes>
 		<message>The following historical commit information, by author, was found in the repository</message>
 		<authors>
@@ -85,7 +85,7 @@
 				<commits>31</commits>
 				<insertions>253</insertions>
 				<deletions>14091</deletions>
-				<percentage-of-changes>5.11</percentage-of-changes>
+				<percentage-of-changes>5.08</percentage-of-changes>
 			</author>
 			<author>
 				<name>Anton Ryzhov</name>
@@ -99,7 +99,7 @@
 				<commits>192</commits>
 				<insertions>14569</insertions>
 				<deletions>3101</deletions>
-				<percentage-of-changes>6.30</percentage-of-changes>
+				<percentage-of-changes>6.26</percentage-of-changes>
 			</author>
 			<author>
 				<name>Arne de Bree</name>
@@ -148,7 +148,7 @@
 				<commits>239</commits>
 				<insertions>5912</insertions>
 				<deletions>4368</deletions>
-				<percentage-of-changes>3.67</percentage-of-changes>
+				<percentage-of-changes>3.64</percentage-of-changes>
 			</author>
 			<author>
 				<name>Brandon Sterne</name>
@@ -200,18 +200,25 @@
 				<percentage-of-changes>0.01</percentage-of-changes>
 			</author>
 			<author>
+				<name>Chris Talkington</name>
+				<commits>2</commits>
+				<insertions>32</insertions>
+				<deletions>6</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
 				<name>Colin Snover</name>
 				<commits>52</commits>
 				<insertions>4435</insertions>
 				<deletions>631</deletions>
-				<percentage-of-changes>1.81</percentage-of-changes>
+				<percentage-of-changes>1.79</percentage-of-changes>
 			</author>
 			<author>
 				<name>Corey Frang</name>
 				<commits>48</commits>
 				<insertions>1970</insertions>
 				<deletions>946</deletions>
-				<percentage-of-changes>1.04</percentage-of-changes>
+				<percentage-of-changes>1.03</percentage-of-changes>
 			</author>
 			<author>
 				<name>Corey Jewett</name>
@@ -264,10 +271,10 @@
 			</author>
 			<author>
 				<name>Dave Methvin</name>
-				<commits>341</commits>
-				<insertions>5053</insertions>
-				<deletions>5411</deletions>
-				<percentage-of-changes>3.73</percentage-of-changes>
+				<commits>348</commits>
+				<insertions>5091</insertions>
+				<deletions>5453</deletions>
+				<percentage-of-changes>3.74</percentage-of-changes>
 			</author>
 			<author>
 				<name>Dave Reed</name>
@@ -316,7 +323,7 @@
 				<commits>63</commits>
 				<insertions>6886</insertions>
 				<deletions>2465</deletions>
-				<percentage-of-changes>3.33</percentage-of-changes>
+				<percentage-of-changes>3.31</percentage-of-changes>
 			</author>
 			<author>
 				<name>Denis Knauf</name>
@@ -366,6 +373,13 @@
 				<insertions>25</insertions>
 				<deletions>21</deletions>
 				<percentage-of-changes>0.02</percentage-of-changes>
+			</author>
+			<author>
+				<name>Eddie Monge</name>
+				<commits>1</commits>
+				<insertions>1</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
 				<name>Elijah Manor</name>
@@ -502,9 +516,16 @@
 			</author>
 			<author>
 				<name>Jason Bedard</name>
-				<commits>2</commits>
-				<insertions>3</insertions>
-				<deletions>4</deletions>
+				<commits>3</commits>
+				<insertions>17</insertions>
+				<deletions>11</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Jason Merino</name>
+				<commits>1</commits>
+				<insertions>5</insertions>
+				<deletions>1</deletions>
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
@@ -565,10 +586,10 @@
 			</author>
 			<author>
 				<name>John Resig</name>
-				<commits>1373</commits>
-				<insertions>55870</insertions>
+				<commits>1374</commits>
+				<insertions>57112</insertions>
 				<deletions>45246</deletions>
-				<percentage-of-changes>36.06</percentage-of-changes>
+				<percentage-of-changes>36.27</percentage-of-changes>
 			</author>
 			<author>
 				<name>Jonathan Sampson</name>
@@ -593,10 +614,10 @@
 			</author>
 			<author>
 				<name>Julian Aubourg</name>
-				<commits>291</commits>
-				<insertions>14048</insertions>
-				<deletions>11781</deletions>
-				<percentage-of-changes>9.21</percentage-of-changes>
+				<commits>292</commits>
+				<insertions>14072</insertions>
+				<deletions>11782</deletions>
+				<percentage-of-changes>9.16</percentage-of-changes>
 			</author>
 			<author>
 				<name>Justin</name>
@@ -614,10 +635,10 @@
 			</author>
 			<author>
 				<name>Jörn Zaefferer</name>
-				<commits>284</commits>
-				<insertions>6830</insertions>
-				<deletions>5041</deletions>
-				<percentage-of-changes>4.23</percentage-of-changes>
+				<commits>285</commits>
+				<insertions>6854</insertions>
+				<deletions>5054</deletions>
+				<percentage-of-changes>4.22</percentage-of-changes>
 			</author>
 			<author>
 				<name>Karl Swedberg</name>
@@ -740,10 +761,10 @@
 			</author>
 			<author>
 				<name>Michał Gołębiowski</name>
-				<commits>18</commits>
-				<insertions>720</insertions>
-				<deletions>704</deletions>
-				<percentage-of-changes>0.51</percentage-of-changes>
+				<commits>19</commits>
+				<insertions>768</insertions>
+				<deletions>708</deletions>
+				<percentage-of-changes>0.52</percentage-of-changes>
 			</author>
 			<author>
 				<name>Mike Alsup</name>
@@ -771,7 +792,7 @@
 				<commits>78</commits>
 				<insertions>8011</insertions>
 				<deletions>8595</deletions>
-				<percentage-of-changes>5.92</percentage-of-changes>
+				<percentage-of-changes>5.88</percentage-of-changes>
 			</author>
 			<author>
 				<name>Neeraj Singh</name>
@@ -782,9 +803,9 @@
 			</author>
 			<author>
 				<name>Nguyen Phuc Lam</name>
-				<commits>2</commits>
-				<insertions>35</insertions>
-				<deletions>12</deletions>
+				<commits>3</commits>
+				<insertions>38</insertions>
+				<deletions>14</deletions>
 				<percentage-of-changes>0.02</percentage-of-changes>
 			</author>
 			<author>
@@ -810,9 +831,9 @@
 			</author>
 			<author>
 				<name>Oleg Gaidarenko</name>
-				<commits>100</commits>
-				<insertions>1755</insertions>
-				<deletions>1227</deletions>
+				<commits>103</commits>
+				<insertions>1763</insertions>
+				<deletions>1232</deletions>
 				<percentage-of-changes>1.06</percentage-of-changes>
 			</author>
 			<author>
@@ -894,17 +915,17 @@
 			</author>
 			<author>
 				<name>Richard Gibson</name>
-				<commits>115</commits>
-				<insertions>4793</insertions>
-				<deletions>4073</deletions>
-				<percentage-of-changes>3.16</percentage-of-changes>
+				<commits>120</commits>
+				<insertions>4975</insertions>
+				<deletions>4129</deletions>
+				<percentage-of-changes>3.23</percentage-of-changes>
 			</author>
 			<author>
 				<name>Rick Waldron</name>
-				<commits>242</commits>
-				<insertions>5065</insertions>
-				<deletions>10909</deletions>
-				<percentage-of-changes>5.70</percentage-of-changes>
+				<commits>244</commits>
+				<insertions>5102</insertions>
+				<deletions>10928</deletions>
+				<percentage-of-changes>5.68</percentage-of-changes>
 			</author>
 			<author>
 				<name>Robert Katić</name>
@@ -1047,11 +1068,18 @@
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
+				<name>Terry Jones</name>
+				<commits>1</commits>
+				<insertions>1</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
 				<name>Timmy Willison</name>
 				<commits>247</commits>
 				<insertions>4414</insertions>
 				<deletions>3505</deletions>
-				<percentage-of-changes>2.82</percentage-of-changes>
+				<percentage-of-changes>2.81</percentage-of-changes>
 			</author>
 			<author>
 				<name>Timo Tijhof</name>
@@ -1190,7 +1218,7 @@
 				<percentage-in-comments>4.00</percentage-in-comments>
 			</author>
 			<author>
-				<name>Adam J Sontag</name>
+				<name>Adam J. Sontag</name>
 				<rows>5</rows>
 				<percentage-in-comments>40.00</percentage-in-comments>
 			</author>
@@ -1251,8 +1279,8 @@
 			</author>
 			<author>
 				<name>Benjamin Truyman</name>
-				<rows>21</rows>
-				<percentage-in-comments>14.29</percentage-in-comments>
+				<rows>18</rows>
+				<percentage-in-comments>11.11</percentage-in-comments>
 			</author>
 			<author>
 				<name>Bennett Sorbo</name>
@@ -1300,14 +1328,19 @@
 				<percentage-in-comments>100.00</percentage-in-comments>
 			</author>
 			<author>
+				<name>Chris Talkington</name>
+				<rows>18</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
 				<name>Colin Snover</name>
 				<rows>380</rows>
 				<percentage-in-comments>11.84</percentage-in-comments>
 			</author>
 			<author>
 				<name>Corey Frang</name>
-				<rows>1385</rows>
-				<percentage-in-comments>6.21</percentage-in-comments>
+				<rows>1351</rows>
+				<percentage-in-comments>6.29</percentage-in-comments>
 			</author>
 			<author>
 				<name>Dan Heberden</name>
@@ -1341,8 +1374,8 @@
 			</author>
 			<author>
 				<name>Dave Methvin</name>
-				<rows>2081</rows>
-				<percentage-in-comments>10.72</percentage-in-comments>
+				<rows>2087</rows>
+				<percentage-in-comments>10.92</percentage-in-comments>
 			</author>
 			<author>
 				<name>Dave Reed</name>
@@ -1368,6 +1401,11 @@
 				<name>Dmitry Gusev</name>
 				<rows>26</rows>
 				<percentage-in-comments>19.23</percentage-in-comments>
+			</author>
+			<author>
+				<name>Eddie Monge</name>
+				<rows>1</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Elijah Manor</name>
@@ -1405,12 +1443,12 @@
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
-				<name>Isaac Z Schlueter</name>
-				<rows>8</rows>
-				<percentage-in-comments>50.00</percentage-in-comments>
+				<name>Isaac Z. Schlueter</name>
+				<rows>7</rows>
+				<percentage-in-comments>57.14</percentage-in-comments>
 			</author>
 			<author>
-				<name>J Ryan Stinnett</name>
+				<name>J. Ryan Stinnett</name>
 				<rows>1</rows>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
@@ -1441,7 +1479,12 @@
 			</author>
 			<author>
 				<name>Jason Bedard</name>
-				<rows>3</rows>
+				<rows>17</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Jason Merino</name>
+				<rows>5</rows>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -1456,13 +1499,13 @@
 			</author>
 			<author>
 				<name>Jean Boussier</name>
-				<rows>27</rows>
-				<percentage-in-comments>11.11</percentage-in-comments>
+				<rows>38</rows>
+				<percentage-in-comments>7.89</percentage-in-comments>
 			</author>
 			<author>
 				<name>Jeffery To</name>
-				<rows>30</rows>
-				<percentage-in-comments>20.00</percentage-in-comments>
+				<rows>27</rows>
+				<percentage-in-comments>14.81</percentage-in-comments>
 			</author>
 			<author>
 				<name>Jephte Clain</name>
@@ -1486,7 +1529,7 @@
 			</author>
 			<author>
 				<name>John Resig</name>
-				<rows>8627</rows>
+				<rows>8617</rows>
 				<percentage-in-comments>10.05</percentage-in-comments>
 			</author>
 			<author>
@@ -1496,8 +1539,8 @@
 			</author>
 			<author>
 				<name>Julian Aubourg</name>
-				<rows>3568</rows>
-				<percentage-in-comments>8.07</percentage-in-comments>
+				<rows>3579</rows>
+				<percentage-in-comments>8.05</percentage-in-comments>
 			</author>
 			<author>
 				<name>Justin Meyer</name>
@@ -1506,8 +1549,8 @@
 			</author>
 			<author>
 				<name>Jörn Zaefferer</name>
-				<rows>251</rows>
-				<percentage-in-comments>3.59</percentage-in-comments>
+				<rows>264</rows>
+				<percentage-in-comments>3.79</percentage-in-comments>
 			</author>
 			<author>
 				<name>Karl Swedberg</name>
@@ -1530,7 +1573,7 @@
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
-				<name>LouisRémi Babé</name>
+				<name>Louis-Rémi Babé</name>
 				<rows>334</rows>
 				<percentage-in-comments>1.50</percentage-in-comments>
 			</author>
@@ -1571,8 +1614,8 @@
 			</author>
 			<author>
 				<name>Michał Gołębiowski</name>
-				<rows>392</rows>
-				<percentage-in-comments>9.69</percentage-in-comments>
+				<rows>440</rows>
+				<percentage-in-comments>10.91</percentage-in-comments>
 			</author>
 			<author>
 				<name>Mike Alsup</name>
@@ -1601,8 +1644,8 @@
 			</author>
 			<author>
 				<name>Nguyen Phuc Lam</name>
-				<rows>34</rows>
-				<percentage-in-comments>2.94</percentage-in-comments>
+				<rows>37</rows>
+				<percentage-in-comments>2.70</percentage-in-comments>
 			</author>
 			<author>
 				<name>Nikita Govorov</name>
@@ -1621,8 +1664,8 @@
 			</author>
 			<author>
 				<name>Oleg Gaidarenko</name>
-				<rows>923</rows>
-				<percentage-in-comments>5.09</percentage-in-comments>
+				<rows>915</rows>
+				<percentage-in-comments>5.03</percentage-in-comments>
 			</author>
 			<author>
 				<name>Pascal Borreli</name>
@@ -1650,19 +1693,19 @@
 				<percentage-in-comments>10.77</percentage-in-comments>
 			</author>
 			<author>
-				<name>Richard D Worth</name>
+				<name>Richard D. Worth</name>
 				<rows>13</rows>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Richard Gibson</name>
-				<rows>2999</rows>
-				<percentage-in-comments>8.27</percentage-in-comments>
+				<rows>3158</rows>
+				<percentage-in-comments>7.98</percentage-in-comments>
 			</author>
 			<author>
 				<name>Rick Waldron</name>
-				<rows>1771</rows>
-				<percentage-in-comments>12.93</percentage-in-comments>
+				<rows>1803</rows>
+				<percentage-in-comments>12.76</percentage-in-comments>
 			</author>
 			<author>
 				<name>Robert Katić</name>
@@ -1720,9 +1763,14 @@
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
+				<name>Terry Jones</name>
+				<rows>1</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
 				<name>Timmy Willison</name>
-				<rows>1741</rows>
-				<percentage-in-comments>8.67</percentage-in-comments>
+				<rows>1740</rows>
+				<percentage-in-comments>8.68</percentage-in-comments>
 			</author>
 			<author>
 				<name>Timo Tijhof</name>
@@ -1785,11 +1833,6 @@
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
-				<name>ros3cin</name>
-				<rows>3</rows>
-				<percentage-in-comments>0.00</percentage-in-comments>
-			</author>
-			<author>
 				<name>tsinha</name>
 				<rows>6</rows>
 				<percentage-in-comments>0.00</percentage-in-comments>
@@ -1804,10 +1847,10 @@
 				<authors>
 					<author>
 						<name>John Resig</name>
-						<work>-------++++++++++++++++</work>
+						<work>-++++++++++++++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>334</modified_rows>
+				<modified_rows>1576</modified_rows>
 			</period>
 			<period>
 				<name>2006-04</name>
@@ -4591,31 +4634,95 @@
 				<name>2013-05</name>
 				<authors>
 					<author>
+						<name>Chris Talkington</name>
+						<work>+++</work>
+					</author>
+					<author>
 						<name>Dave Methvin</name>
-						<work>------++++++++++++++++++</work>
+						<work>-----+++++++++</work>
+					</author>
+					<author>
+						<name>Eddie Monge</name>
+						<work>.</work>
 					</author>
 					<author>
 						<name>Jason Bedard</name>
-						<work>-</work>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Julian Aubourg</name>
+						<work>++</work>
 					</author>
 					<author>
 						<name>Kyle Robinson Young</name>
 						<work>.</work>
 					</author>
 					<author>
+						<name>Michał Gołębiowski</name>
+						<work>++++</work>
+					</author>
+					<author>
+						<name>Oleg Gaidarenko</name>
+						<work>.</work>
+					</author>
+					<author>
 						<name>Richard Gibson</name>
-						<work>+</work>
+						<work>-----++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Rick Waldron</name>
-						<work>++++++++</work>
+						<work>--+++++</work>
 					</author>
 					<author>
 						<name>Timmy Willison</name>
-						<work>+++</work>
+						<work>+</work>
 					</author>
 				</authors>
-				<modified_rows>160</modified_rows>
+				<modified_rows>619</modified_rows>
+			</period>
+			<period>
+				<name>2013-06</name>
+				<authors>
+					<author>
+						<name>Jason Bedard</name>
+						<work>----+++++++++</work>
+					</author>
+					<author>
+						<name>Jörn Zaefferer</name>
+						<work>--------+++++++++++++++</work>
+					</author>
+					<author>
+						<name>Rick Waldron</name>
+						<work>+++++++++++</work>
+					</author>
+					<author>
+						<name>Terry Jones</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>78</modified_rows>
+			</period>
+			<period>
+				<name>2013-07</name>
+				<authors>
+					<author>
+						<name>Dave Methvin</name>
+						<work>------------++++++++++++</work>
+					</author>
+					<author>
+						<name>Jason Merino</name>
+						<work>-++++++</work>
+					</author>
+					<author>
+						<name>Nguyen Phuc Lam</name>
+						<work>--++++</work>
+					</author>
+					<author>
+						<name>Oleg Gaidarenko</name>
+						<work>--+++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>38</modified_rows>
 			</period>
 		</periods>
 	</timeline>

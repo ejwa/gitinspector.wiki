@@ -1,155 +1,155 @@
 The following historical commit information, by author, was found in the
 repository:
 
-Author               Commits   Insertions   Deletions   % of changes
-3                          2           24           8           0.01
-5                          1            3           1           0.00
-8                          1            4           4           0.00
-Alberto Ruiz              96          226         207           0.11
-Alessandro Pignotti        9           52          35           0.02
-Alex Larsson              11          186          74           0.06
-Alexander Larsson         25        11778        8381           4.92
-Anders Carlsson            5         1634           9           0.40
-Behdad Esfahbod         1182        72489      100047          42.08
-Benjamin Otte              3          610         601           0.30
-Carl Worth                 1            3           1           0.00
-Changwoo Ryu              15          677         281           0.23
-Chema Celorio              1            1           1           0.00
-Chookij Vanatham          11         3450         720           1.02
-Chris Wilson               2          132          75           0.05
-Christian Persch           2           40         153           0.05
-Christopher Blizzard       3          419          25           0.11
-Chun-wei Fan               5          331           6           0.08
-Colin Walters              5           62          16           0.02
-Darin Adler                4           57          63           0.03
-David E. Hollingswor       1            6           7           0.00
-Dominic Lachowicz          1            1           1           0.00
-Dov Grobgeld              11          830          22           0.21
-Elliot Lee                11          200          70           0.07
-Eric Mader                 4         2077          54           0.52
-Evan Nemerson              1          141         121           0.06
-Fabian Groffen             1            1           0           0.00
-Federico Mena Quinte       3         8867         316           2.24
-Hans Breuer               22         1289         373           0.41
-Havoc Pennington          47         8060        2116           2.48
-Hidetoshi Tajima           2           39           6           0.01
-James Henstridge           2          123           0           0.03
-Jasper St. Pierre          3          181          76           0.06
-Javier Jardon              1            2           2           0.00
-Javier Jardón             16          134         434           0.14
-Jean Brefort               1            1           1           0.00
-Jody Goldberg              1           22           3           0.01
-Johan Dahlin               2          108         105           0.05
-John (J5) Palmieri         1           31          27           0.01
-John Ralls                12          141         141           0.07
-Jonathan Blandford         1          107           8           0.03
-José Aliste                1            2          17           0.00
-Kalev Lember               1            1           1           0.00
-Keith Packard              2           31          37           0.02
-Khaled Hosny               2           52           9           0.01
-Kjartan Maraas             1            1           1           0.00
-Kristian Rietveld         30         4039         677           1.15
-Laszlo Pandy               2            6           6           0.00
-Manish Singh              19          278         158           0.11
-Martin Baulig              2            4           1           0.00
-Matej Knopp                1            4           6           0.00
-Mathias Hasselmann         3           29           5           0.01
-Matt Wilson                2           10           8           0.00
-Matthias Clasen           58         1380         695           0.51
-Matthias Warkus            1            1           1           0.00
-Michael Vogt               1            2           2           0.00
-Morten Welinder            4           13           7           0.00
-Murray Cumming             2            3           3           0.00
-Noah Levitt               13          964         428           0.34
-Owen Taylor              562        94453       50521          35.36
-Owen W. Taylor             1           17           9           0.01
-Pablo Saratxaga            2           21           5           0.01
-Padraig O'Briain           3           15           6           0.01
-Paolo Borelli              1            3           3           0.00
-Pavel Holejsovsky          4           28          25           0.01
-Richard Hult              15          671         412           0.26
-Robert Ancell              2            3           1           0.00
-Robert Brady               6         4823         880           1.39
-Roozbeh Pournader          3          206         113           0.08
-Ryan Lortie                1           39          39           0.02
-Sebastian Dröge            1            5           1           0.00
-Sebastian Wilhelmi         1           33          33           0.02
-Soeren Sandmann            4          115          98           0.05
-Sven Herzberg              1           17          23           0.01
-Sven Neumann              24          587         432           0.25
-Theppitak Karoonboon      12          857         477           0.33
-Tim Janik                  5           39          45           0.02
-Tor Lillqvist            112        12803        4138           4.13
-Wouter Bolsterlee          1           10          10           0.00
+Author                     Commits    Insertions      Deletions    % of changes
+3                                2            24              8            0.01
+5                                1             3              1            0.00
+8                                1             4              4            0.00
+Alberto Ruiz                    96           226            207            0.11
+Alessandro Pignotti              9            52             35            0.02
+Alex Larsson                    11           186             74            0.06
+Alexander Larsson               25         11778           8381            4.91
+Anders Carlsson                  5          1634              9            0.40
+Behdad Esfahbod               1184         72496         100054           42.06
+Benjamin Otte                    3           610            601            0.30
+Carl Worth                       1             3              1            0.00
+Changwoo Ryu                    15           677            281            0.23
+Chema Celorio                    1             1              1            0.00
+Chookij Vanatham                11          3450            720            1.02
+Chris Wilson                     2           132             75            0.05
+Christian Persch                 2            40            153            0.05
+Christopher Blizzard             3           419             25            0.11
+Chun-wei Fan                     5           331              6            0.08
+Colin Walters                    5            62             16            0.02
+Darin Adler                      4            57             63            0.03
+David E. Hollingswor             1             6              7            0.00
+Dominic Lachowicz                1             1              1            0.00
+Dov Grobgeld                    11           830             22            0.21
+Elliot Lee                      11           200             70            0.07
+Eric Mader                       4          2077             54            0.52
+Evan Nemerson                    1           141            121            0.06
+Fabian Groffen                   1             1              0            0.00
+Federico Mena Quinte             3          8867            316            2.24
+Hans Breuer                     22          1289            373            0.41
+Havoc Pennington                47          8060           2116            2.48
+Hidetoshi Tajima                 2            39              6            0.01
+James Henstridge                 2           123              0            0.03
+Jasper St. Pierre                3           181             76            0.06
+Javier Jardon                    1             2              2            0.00
+Javier Jardón                   16           134            434            0.14
+Jean Brefort                     1             1              1            0.00
+Jody Goldberg                    1            22              3            0.01
+Johan Dahlin                     2           108            105            0.05
+John (J5) Palmieri               1            31             27            0.01
+John Ralls                      12           141            141            0.07
+Jonathan Blandford               1           107              8            0.03
+José Aliste                      1             2             17            0.00
+Kalev Lember                     1             1              1            0.00
+Keith Packard                    2            31             37            0.02
+Khaled Hosny                     2            52              9            0.01
+Kjartan Maraas                   1             1              1            0.00
+Kristian Rietveld               30          4039            677            1.15
+Laszlo Pandy                     2             6              6            0.00
+Manish Singh                    19           278            158            0.11
+Martin Baulig                    2             4              1            0.00
+Matej Knopp                      1             4              6            0.00
+Mathias Hasselmann               3            29              5            0.01
+Matt Wilson                      2            10              8            0.00
+Matthias Clasen                 60          1495            746            0.55
+Matthias Warkus                  1             1              1            0.00
+Michael Vogt                     1             2              2            0.00
+Morten Welinder                  4            13              7            0.00
+Murray Cumming                   2             3              3            0.00
+Noah Levitt                     13           964            428            0.34
+Owen Taylor                    563         94453          50521           35.34
+Owen W. Taylor                   1            17              9            0.01
+Pablo Saratxaga                  2            21              5            0.01
+Padraig O'Briain                 3            15              6            0.01
+Paolo Borelli                    1             3              3            0.00
+Pavel Holejsovsky                4            28             25            0.01
+Richard Hult                    15           671            412            0.26
+Robert Ancell                    2             3              1            0.00
+Robert Brady                     6          4823            880            1.39
+Roozbeh Pournader                3           206            113            0.08
+Ryan Lortie                      1            39             39            0.02
+Sebastian Dröge                  1             5              1            0.00
+Sebastian Wilhelmi               1            33             33            0.02
+Soeren Sandmann                  4           115             98            0.05
+Sven Herzberg                    1            17             23            0.01
+Sven Neumann                    24           587            432            0.25
+Theppitak Karoonboon            12           857            477            0.33
+Tim Janik                        5            39             45            0.02
+Tor Lillqvist                  112         12803           4138            4.13
+Wouter Bolsterlee                1            10             10            0.00
 
 Below are the number of rows from each author that have survived and are still
 intact in the current revision:
 
-Author                     Rows   % in comments
-3                             6            0.00
-Alberto Ruiz                176          100.00
-Alessandro Pignotti          47            4.26
-Alex Larsson                 72           18.06
-Alexander Larsson          1674           10.16
-Anders Carlsson              90            8.89
-Behdad Esfahbod           19194           21.21
-Benjamin Otte               603            0.17
-Carl Worth                    3            0.00
-Chris Wilson                 72           12.50
-Christian Persch             40            2.50
-Christopher Blizzard        286           32.52
-Chunwei Fan                 318            7.23
-Colin Walters                38           31.58
-Darin Adler                  21            0.00
-Dominic Lachowicz             1            0.00
-Dov Grobgeld                 10          100.00
-Elliot Lee                   56            8.93
-Eric Mader                   13            0.00
-Evan Nemerson               141           97.87
-Fabian Groffen                1            0.00
-Federico Mena Quinte         16            6.25
-Hans Breuer                 624           11.38
-Havoc Pennington           4853           18.75
-James Henstridge             41           17.07
-Jasper St Pierre            114           30.70
-Javier Jardon                 2          100.00
-Javier Jardón                92            5.43
-Jean Brefort                  1            0.00
-Jody Goldberg                13           15.38
-Johan Dahlin                 80            8.75
-John J5 Palmieri             10          100.00
-John Ralls                  120            3.33
-Jonathan Blandford          100           17.00
-José Aliste                   2          100.00
-Kalev Lember                  1            0.00
-Keith Packard                11            0.00
-Kristian Rietveld          2648            7.52
-Laszlo Pandy                  6          100.00
-Manish Singh                179            2.79
-Matej Knopp                   3            0.00
-Mathias Hasselmann           20           20.00
-Matthias Clasen             747           57.83
-Michael Vogt                  2          100.00
-Morten Welinder              10            0.00
-Murray Cumming                2           50.00
-Noah Levitt                 667           23.39
-Owen Taylor               26654           26.86
-Owen W Taylor                12            0.00
-Padraig OBriain              11           36.36
-Paolo Borelli                 3          100.00
-Pavel Holejsovsky            28          100.00
-Richard Hult                 60           15.00
-Robert Brady                  1          100.00
-Roozbeh Pournader            53           64.15
-Ryan Lortie                  36            0.00
-Sebastian Dröge               1            0.00
-Sebastian Wilhelmi           34            5.88
-Soeren Sandmann              65           21.54
-Sven Herzberg                14          100.00
-Sven Neumann                209           25.36
-Tim Janik                     3            0.00
-Tor Lillqvist              4136           10.93
-Wouter Bolsterlee             4          100.00
+Author                     Rows       % in comments
+3                             6                0.00
+Alberto Ruiz                176              100.00
+Alessandro Pignotti          47                4.26
+Alex Larsson                 72               18.06
+Alexander Larsson          1674               10.16
+Anders Carlsson              90                8.89
+Behdad Esfahbod           19174               21.24
+Benjamin Otte               603                0.17
+Carl Worth                    3                0.00
+Chris Wilson                 72               12.50
+Christian Persch             40                2.50
+Christopher Blizzard        286               32.52
+Chun-wei Fan                318                7.23
+Colin Walters                38               31.58
+Darin Adler                  21                0.00
+Dominic Lachowicz             1                0.00
+Dov Grobgeld                 10              100.00
+Elliot Lee                   56                8.93
+Eric Mader                   13                0.00
+Evan Nemerson               141               97.87
+Fabian Groffen                1                0.00
+Federico Mena Quinte         16                6.25
+Hans Breuer                 624               11.38
+Havoc Pennington           4853               18.75
+James Henstridge             41               17.07
+Jasper St. Pierre           114               30.70
+Javier Jardon                 2              100.00
+Javier Jardón                92                5.43
+Jean Brefort                  1                0.00
+Jody Goldberg                13               15.38
+Johan Dahlin                 80                8.75
+John (J5) Palmieri           10              100.00
+John Ralls                  120                3.33
+Jonathan Blandford          100               17.00
+José Aliste                   2              100.00
+Kalev Lember                  1                0.00
+Keith Packard                11                0.00
+Kristian Rietveld          2648                7.52
+Laszlo Pandy                  6              100.00
+Manish Singh                179                2.79
+Matej Knopp                   3                0.00
+Mathias Hasselmann           20               20.00
+Matthias Clasen             841               51.37
+Michael Vogt                  2              100.00
+Morten Welinder              10                0.00
+Murray Cumming                2               50.00
+Noah Levitt                 667               23.39
+Owen Taylor               26644               26.87
+Owen W. Taylor               12                0.00
+Padraig O'Briain             11               36.36
+Paolo Borelli                 3              100.00
+Pavel Holejsovsky            28              100.00
+Richard Hult                 60               15.00
+Robert Brady                  1              100.00
+Roozbeh Pournader            53               64.15
+Ryan Lortie                  36                0.00
+Sebastian Dröge               1                0.00
+Sebastian Wilhelmi           34                5.88
+Soeren Sandmann              65               21.54
+Sven Herzberg                14              100.00
+Sven Neumann                209               25.36
+Tim Janik                     3                0.00
+Tor Lillqvist              4136               10.93
+Wouter Bolsterlee             4              100.00
 
 The following history timeline has been gathered from the repository:
 
@@ -488,13 +488,14 @@ Matthias Clasen        ---+++++                     .                     .
 Theppitak Karoonboon                                           .            
 Modified Rows:              274        157       1235        943        686 
 
-Author                  2013-02    2013-03    2013-04    2013-05 
-Alexander Larsson     +++++++++                                  
-Behdad Esfahbod            --++    -----++   ---+++++          . 
-Chun-wei Fan                     +++++++++                       
-José Aliste                                             -------- 
-Modified Rows:              153        292         14         21 
+Author                  2013-02    2013-03    2013-04    2013-05    2013-06 
+Alexander Larsson     +++++++++                                             
+Behdad Esfahbod            --++    -----++   ---+++++          .       --++ 
+Chun-wei Fan                     +++++++++                                  
+José Aliste                                                    -            
+Matthias Clasen                                        ---++++++  +++++++++ 
+Modified Rows:              153        292         14        168         33 
 
 The extensions below were found in the repository history (extensions used
 during statistical analysis are marked):
-GPL ac cc modules vsprops am l pre-1-8 mingw pre-1-2 filters in pre-1-0 txt pre-1-4 aliases xml pre-1-14 cI pre-1-16 pre-1-10 filtersin [py] pre-1-18 utf8 1 m4 fig template props README pre-1-6 msc pl defs C docs doap bat vspropsin hh bdf propsin vcxproj FTL types [c] TXT utf vcproj i [h] markup pre-1-20 sgml mk patch win32 sln sh vcxprojin y eps vcprojin def 
+GPL ac cc modules vsprops am l pre-1-8 mingw pre-1-2 filters in pre-1-0 txt pre-1-4 aliases xml pre-1-14 cI pre-1-16 pre-1-10 filtersin [py] pre-1-18 utf8 1 m4 fig template props README pre-1-6 msc pl defs C docs doap [c] vspropsin hh bdf propsin vcxproj FTL types bat TXT utf vcproj i [h] markup pre-1-20 sgml mk patch win32 sln sh vcxprojin y eps vcprojin def 

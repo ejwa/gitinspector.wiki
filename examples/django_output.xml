@@ -1,5 +1,5 @@
 <gitinspector>
-	<version>0.2.2</version>
+	<version>0.3.0</version>
 	<changes>
 		<message>The following historical commit information, by author, was found in the repository</message>
 		<authors>
@@ -15,7 +15,7 @@
 				<commits>1613</commits>
 				<insertions>67662</insertions>
 				<deletions>35079</deletions>
-				<percentage-of-changes>16.01</percentage-of-changes>
+				<percentage-of-changes>15.48</percentage-of-changes>
 			</author>
 			<author>
 				<name>Adrien Lemaire</name>
@@ -33,10 +33,10 @@
 			</author>
 			<author>
 				<name>Alex Gaynor</name>
-				<commits>267</commits>
-				<insertions>14917</insertions>
-				<deletions>13016</deletions>
-				<percentage-of-changes>4.35</percentage-of-changes>
+				<commits>279</commits>
+				<insertions>15242</insertions>
+				<deletions>13112</deletions>
+				<percentage-of-changes>4.27</percentage-of-changes>
 			</author>
 			<author>
 				<name>Alexey Boriskin</name>
@@ -60,6 +60,13 @@
 				<percentage-of-changes>0.01</percentage-of-changes>
 			</author>
 			<author>
+				<name>Andrea Crotti</name>
+				<commits>1</commits>
+				<insertions>2</insertions>
+				<deletions>0</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
 				<name>Andreas</name>
 				<commits>1</commits>
 				<insertions>5</insertions>
@@ -81,11 +88,18 @@
 				<percentage-of-changes>0.06</percentage-of-changes>
 			</author>
 			<author>
+				<name>Andrew Clark</name>
+				<commits>1</commits>
+				<insertions>17</insertions>
+				<deletions>2</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
 				<name>Andrew Godwin</name>
-				<commits>20</commits>
-				<insertions>207</insertions>
-				<deletions>119</deletions>
-				<percentage-of-changes>0.05</percentage-of-changes>
+				<commits>25</commits>
+				<insertions>824</insertions>
+				<deletions>134</deletions>
+				<percentage-of-changes>0.14</percentage-of-changes>
 			</author>
 			<author>
 				<name>Andrew Gorcester</name>
@@ -96,9 +110,9 @@
 			</author>
 			<author>
 				<name>Andrew Jesaitis</name>
-				<commits>5</commits>
-				<insertions>22</insertions>
-				<deletions>30</deletions>
+				<commits>6</commits>
+				<insertions>28</insertions>
+				<deletions>31</deletions>
 				<percentage-of-changes>0.01</percentage-of-changes>
 			</author>
 			<author>
@@ -110,16 +124,16 @@
 			</author>
 			<author>
 				<name>Anssi Kääriäinen</name>
-				<commits>165</commits>
-				<insertions>7334</insertions>
-				<deletions>3549</deletions>
-				<percentage-of-changes>1.70</percentage-of-changes>
+				<commits>187</commits>
+				<insertions>7784</insertions>
+				<deletions>3919</deletions>
+				<percentage-of-changes>1.76</percentage-of-changes>
 			</author>
 			<author>
 				<name>Anton Baklanov</name>
-				<commits>2</commits>
-				<insertions>40</insertions>
-				<deletions>0</deletions>
+				<commits>3</commits>
+				<insertions>76</insertions>
+				<deletions>10</deletions>
 				<percentage-of-changes>0.01</percentage-of-changes>
 			</author>
 			<author>
@@ -137,18 +151,39 @@
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
+				<name>Axel Haustant</name>
+				<commits>1</commits>
+				<insertions>26</insertions>
+				<deletions>2</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Axel Hecht</name>
+				<commits>1</commits>
+				<insertions>1</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
 				<name>Aymeric Augustin</name>
-				<commits>524</commits>
-				<insertions>17297</insertions>
-				<deletions>20956</deletions>
-				<percentage-of-changes>5.96</percentage-of-changes>
+				<commits>569</commits>
+				<insertions>18448</insertions>
+				<deletions>24479</deletions>
+				<percentage-of-changes>6.47</percentage-of-changes>
+			</author>
+			<author>
+				<name>Baptiste Darthenay</name>
+				<commits>1</commits>
+				<insertions>2</insertions>
+				<deletions>2</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
 				<name>Baptiste Mispelon</name>
-				<commits>17</commits>
-				<insertions>470</insertions>
-				<deletions>206</deletions>
-				<percentage-of-changes>0.11</percentage-of-changes>
+				<commits>27</commits>
+				<insertions>835</insertions>
+				<deletions>367</deletions>
+				<percentage-of-changes>0.18</percentage-of-changes>
 			</author>
 			<author>
 				<name>Bas Peschier</name>
@@ -165,6 +200,27 @@
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
+				<name>Benjamin Kagia</name>
+				<commits>1</commits>
+				<insertions>55</insertions>
+				<deletions>16</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Bojan Mihelac</name>
+				<commits>1</commits>
+				<insertions>19</insertions>
+				<deletions>2</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Bozidar Benko</name>
+				<commits>1</commits>
+				<insertions>72</insertions>
+				<deletions>30</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
+			</author>
+			<author>
 				<name>Brandon Adams</name>
 				<commits>1</commits>
 				<insertions>1</insertions>
@@ -179,6 +235,13 @@
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
+				<name>Brendon Crawford</name>
+				<commits>1</commits>
+				<insertions>7</insertions>
+				<deletions>3</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
 				<name>Brian Galey</name>
 				<commits>2</commits>
 				<insertions>11</insertions>
@@ -190,7 +253,14 @@
 				<commits>99</commits>
 				<insertions>9841</insertions>
 				<deletions>4106</deletions>
-				<percentage-of-changes>2.17</percentage-of-changes>
+				<percentage-of-changes>2.10</percentage-of-changes>
+			</author>
+			<author>
+				<name>CHI Cheng</name>
+				<commits>1</commits>
+				<insertions>4</insertions>
+				<deletions>0</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
 				<name>Caleb Smith</name>
@@ -201,10 +271,10 @@
 			</author>
 			<author>
 				<name>Carl Meyer</name>
-				<commits>103</commits>
-				<insertions>5510</insertions>
-				<deletions>2243</deletions>
-				<percentage-of-changes>1.21</percentage-of-changes>
+				<commits>106</commits>
+				<insertions>6329</insertions>
+				<deletions>2995</deletions>
+				<percentage-of-changes>1.40</percentage-of-changes>
 			</author>
 			<author>
 				<name>Carny Cheng</name>
@@ -218,7 +288,7 @@
 				<commits>52</commits>
 				<insertions>1488</insertions>
 				<deletions>382</deletions>
-				<percentage-of-changes>0.29</percentage-of-changes>
+				<percentage-of-changes>0.28</percentage-of-changes>
 			</author>
 			<author>
 				<name>Chris Khoo</name>
@@ -235,6 +305,27 @@
 				<percentage-of-changes>0.01</percentage-of-changes>
 			</author>
 			<author>
+				<name>Chris Streeter</name>
+				<commits>1</commits>
+				<insertions>23</insertions>
+				<deletions>0</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Chris Wilson</name>
+				<commits>1</commits>
+				<insertions>26</insertions>
+				<deletions>2</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Christian Metts</name>
+				<commits>1</commits>
+				<insertions>1</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
 				<name>Christoph Sieghart</name>
 				<commits>1</commits>
 				<insertions>19</insertions>
@@ -243,17 +334,17 @@
 			</author>
 			<author>
 				<name>Christopher Medrela</name>
-				<commits>1</commits>
-				<insertions>15</insertions>
-				<deletions>2</deletions>
+				<commits>2</commits>
+				<insertions>18</insertions>
+				<deletions>3</deletions>
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
 				<name>Claude Paroz</name>
-				<commits>514</commits>
-				<insertions>24373</insertions>
-				<deletions>21683</deletions>
-				<percentage-of-changes>7.18</percentage-of-changes>
+				<commits>563</commits>
+				<insertions>25862</insertions>
+				<deletions>22265</deletions>
+				<percentage-of-changes>7.25</percentage-of-changes>
 			</author>
 			<author>
 				<name>Collin Anderson</name>
@@ -263,10 +354,17 @@
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
-				<name>Dan Loewenherz</name>
+				<name>Craig Blaszczyk</name>
 				<commits>1</commits>
-				<insertions>1</insertions>
-				<deletions>1</deletions>
+				<insertions>73</insertions>
+				<deletions>10</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Dan Loewenherz</name>
+				<commits>2</commits>
+				<insertions>3</insertions>
+				<deletions>5</deletions>
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
@@ -277,6 +375,13 @@
 				<percentage-of-changes>0.01</percentage-of-changes>
 			</author>
 			<author>
+				<name>Daniel Lindsley</name>
+				<commits>3</commits>
+				<insertions>411</insertions>
+				<deletions>61</deletions>
+				<percentage-of-changes>0.07</percentage-of-changes>
+			</author>
+			<author>
 				<name>Daniele Procida</name>
 				<commits>2</commits>
 				<insertions>1</insertions>
@@ -285,9 +390,9 @@
 			</author>
 			<author>
 				<name>Danilo Bargen</name>
-				<commits>1</commits>
-				<insertions>5</insertions>
-				<deletions>2</deletions>
+				<commits>2</commits>
+				<insertions>6</insertions>
+				<deletions>4</deletions>
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
@@ -295,7 +400,7 @@
 				<commits>1</commits>
 				<insertions>15</insertions>
 				<deletions>18</deletions>
-				<percentage-of-changes>0.01</percentage-of-changes>
+				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
 				<name>David Cramer</name>
@@ -312,6 +417,13 @@
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
+				<name>Deni Bertovic</name>
+				<commits>1</commits>
+				<insertions>16</insertions>
+				<deletions>0</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
 				<name>Deric Crago</name>
 				<commits>1</commits>
 				<insertions>29</insertions>
@@ -320,9 +432,9 @@
 			</author>
 			<author>
 				<name>Diederik van der Boor</name>
-				<commits>2</commits>
-				<insertions>45</insertions>
-				<deletions>12</deletions>
+				<commits>3</commits>
+				<insertions>56</insertions>
+				<deletions>14</deletions>
 				<percentage-of-changes>0.01</percentage-of-changes>
 			</author>
 			<author>
@@ -341,10 +453,10 @@
 			</author>
 			<author>
 				<name>Donald Stufft</name>
-				<commits>2</commits>
-				<insertions>62</insertions>
-				<deletions>5</deletions>
-				<percentage-of-changes>0.01</percentage-of-changes>
+				<commits>7</commits>
+				<insertions>227</insertions>
+				<deletions>22</deletions>
+				<percentage-of-changes>0.04</percentage-of-changes>
 			</author>
 			<author>
 				<name>Eduardo Cereto Carvalho</name>
@@ -361,11 +473,32 @@
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
-				<name>Erik Romijn</name>
-				<commits>2</commits>
-				<insertions>56</insertions>
+				<name>Emil Stenström</name>
+				<commits>1</commits>
+				<insertions>154</insertions>
+				<deletions>130</deletions>
+				<percentage-of-changes>0.04</percentage-of-changes>
+			</author>
+			<author>
+				<name>Eric Urban</name>
+				<commits>1</commits>
+				<insertions>5</insertions>
 				<deletions>4</deletions>
-				<percentage-of-changes>0.01</percentage-of-changes>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Erik Romijn</name>
+				<commits>10</commits>
+				<insertions>243</insertions>
+				<deletions>67</deletions>
+				<percentage-of-changes>0.05</percentage-of-changes>
+			</author>
+			<author>
+				<name>Filipa Andrade</name>
+				<commits>1</commits>
+				<insertions>4</insertions>
+				<deletions>0</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
 				<name>Flavio Curella</name>
@@ -376,16 +509,23 @@
 			</author>
 			<author>
 				<name>Florian Apolloner</name>
-				<commits>59</commits>
-				<insertions>1186</insertions>
-				<deletions>914</deletions>
-				<percentage-of-changes>0.33</percentage-of-changes>
+				<commits>73</commits>
+				<insertions>1921</insertions>
+				<deletions>1596</deletions>
+				<percentage-of-changes>0.53</percentage-of-changes>
 			</author>
 			<author>
 				<name>Florian Hahn</name>
-				<commits>2</commits>
-				<insertions>72</insertions>
-				<deletions>1</deletions>
+				<commits>3</commits>
+				<insertions>153</insertions>
+				<deletions>20</deletions>
+				<percentage-of-changes>0.03</percentage-of-changes>
+			</author>
+			<author>
+				<name>Gabe Jackson</name>
+				<commits>1</commits>
+				<insertions>26</insertions>
+				<deletions>27</deletions>
 				<percentage-of-changes>0.01</percentage-of-changes>
 			</author>
 			<author>
@@ -400,14 +540,14 @@
 				<commits>207</commits>
 				<insertions>5556</insertions>
 				<deletions>5547</deletions>
-				<percentage-of-changes>1.73</percentage-of-changes>
+				<percentage-of-changes>1.67</percentage-of-changes>
 			</author>
 			<author>
 				<name>Gavin Wahl</name>
-				<commits>1</commits>
-				<insertions>13</insertions>
-				<deletions>13</deletions>
-				<percentage-of-changes>0.00</percentage-of-changes>
+				<commits>4</commits>
+				<insertions>175</insertions>
+				<deletions>34</deletions>
+				<percentage-of-changes>0.03</percentage-of-changes>
 			</author>
 			<author>
 				<name>Georg Bauer</name>
@@ -429,6 +569,13 @@
 				<insertions>9</insertions>
 				<deletions>1</deletions>
 				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Gilberto Gonçalves</name>
+				<commits>2</commits>
+				<insertions>71</insertions>
+				<deletions>3</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
 			</author>
 			<author>
 				<name>Grzegorz Nosek</name>
@@ -467,10 +614,10 @@
 			</author>
 			<author>
 				<name>Honza Kral</name>
-				<commits>9</commits>
-				<insertions>109</insertions>
-				<deletions>56</deletions>
-				<percentage-of-changes>0.03</percentage-of-changes>
+				<commits>10</commits>
+				<insertions>536</insertions>
+				<deletions>498</deletions>
+				<percentage-of-changes>0.16</percentage-of-changes>
 			</author>
 			<author>
 				<name>Honza Král</name>
@@ -498,7 +645,7 @@
 				<commits>84</commits>
 				<insertions>1131</insertions>
 				<deletions>550</deletions>
-				<percentage-of-changes>0.26</percentage-of-changes>
+				<percentage-of-changes>0.25</percentage-of-changes>
 			</author>
 			<author>
 				<name>Idan Gazit</name>
@@ -515,11 +662,32 @@
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
+				<name>Jaap Roes</name>
+				<commits>1</commits>
+				<insertions>21</insertions>
+				<deletions>8</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Jacob Burch</name>
+				<commits>3</commits>
+				<insertions>85</insertions>
+				<deletions>36</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
+			</author>
+			<author>
 				<name>Jacob Kaplan-Moss</name>
-				<commits>631</commits>
-				<insertions>34270</insertions>
-				<deletions>15578</deletions>
-				<percentage-of-changes>7.77</percentage-of-changes>
+				<commits>633</commits>
+				<insertions>34275</insertions>
+				<deletions>15583</deletions>
+				<percentage-of-changes>7.51</percentage-of-changes>
+			</author>
+			<author>
+				<name>James Aylett</name>
+				<commits>1</commits>
+				<insertions>0</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
 				<name>James Bennett</name>
@@ -552,9 +720,9 @@
 			<author>
 				<name>Jannis Leidel</name>
 				<commits>594</commits>
-				<insertions>38838</insertions>
-				<deletions>9928</deletions>
-				<percentage-of-changes>7.60</percentage-of-changes>
+				<insertions>38822</insertions>
+				<deletions>9921</deletions>
+				<percentage-of-changes>7.34</percentage-of-changes>
 			</author>
 			<author>
 				<name>Jarek Zgoda</name>
@@ -565,10 +733,10 @@
 			</author>
 			<author>
 				<name>Javier Mansilla</name>
-				<commits>1</commits>
-				<insertions>87</insertions>
-				<deletions>3</deletions>
-				<percentage-of-changes>0.01</percentage-of-changes>
+				<commits>2</commits>
+				<insertions>104</insertions>
+				<deletions>10</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
 			</author>
 			<author>
 				<name>Jens Page</name>
@@ -586,9 +754,9 @@
 			</author>
 			<author>
 				<name>Jeroen Dekkers</name>
-				<commits>1</commits>
-				<insertions>1</insertions>
-				<deletions>1</deletions>
+				<commits>2</commits>
+				<insertions>26</insertions>
+				<deletions>2</deletions>
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
@@ -600,17 +768,24 @@
 			</author>
 			<author>
 				<name>Joeri Bekker</name>
-				<commits>1</commits>
-				<insertions>6</insertions>
-				<deletions>1</deletions>
-				<percentage-of-changes>0.00</percentage-of-changes>
+				<commits>2</commits>
+				<insertions>43</insertions>
+				<deletions>4</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Jorge Bastida</name>
+				<commits>2</commits>
+				<insertions>72</insertions>
+				<deletions>17</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
 			</author>
 			<author>
 				<name>Joseph Kocherhans</name>
 				<commits>55</commits>
 				<insertions>3497</insertions>
 				<deletions>1046</deletions>
-				<percentage-of-changes>0.71</percentage-of-changes>
+				<percentage-of-changes>0.68</percentage-of-changes>
 			</author>
 			<author>
 				<name>Josh Smeaton</name>
@@ -638,21 +813,28 @@
 				<commits>126</commits>
 				<insertions>7853</insertions>
 				<deletions>2297</deletions>
-				<percentage-of-changes>1.58</percentage-of-changes>
+				<percentage-of-changes>1.53</percentage-of-changes>
 			</author>
 			<author>
 				<name>Justin Bronn</name>
 				<commits>236</commits>
 				<insertions>25445</insertions>
 				<deletions>5621</deletions>
-				<percentage-of-changes>4.84</percentage-of-changes>
+				<percentage-of-changes>4.68</percentage-of-changes>
 			</author>
 			<author>
 				<name>Karen Tracey</name>
 				<commits>185</commits>
-				<insertions>4843</insertions>
-				<deletions>1029</deletions>
-				<percentage-of-changes>0.92</percentage-of-changes>
+				<insertions>4803</insertions>
+				<deletions>1010</deletions>
+				<percentage-of-changes>0.88</percentage-of-changes>
+			</author>
+			<author>
+				<name>Karol Sikora</name>
+				<commits>2</commits>
+				<insertions>142</insertions>
+				<deletions>23</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
 			</author>
 			<author>
 				<name>Kaspars Sprogis</name>
@@ -683,6 +865,13 @@
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
+				<name>Krzysztof Jurewicz</name>
+				<commits>1</commits>
+				<insertions>10</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
 				<name>Lennart Regebro</name>
 				<commits>1</commits>
 				<insertions>20</insertions>
@@ -691,10 +880,10 @@
 			</author>
 			<author>
 				<name>Loic Bistuer</name>
-				<commits>3</commits>
-				<insertions>616</insertions>
-				<deletions>255</deletions>
-				<percentage-of-changes>0.14</percentage-of-changes>
+				<commits>13</commits>
+				<insertions>1618</insertions>
+				<deletions>517</deletions>
+				<percentage-of-changes>0.32</percentage-of-changes>
 			</author>
 			<author>
 				<name>Loic Raucy</name>
@@ -712,17 +901,17 @@
 			</author>
 			<author>
 				<name>Luke Plant</name>
-				<commits>315</commits>
-				<insertions>13792</insertions>
-				<deletions>4431</deletions>
-				<percentage-of-changes>2.84</percentage-of-changes>
+				<commits>317</commits>
+				<insertions>13853</insertions>
+				<deletions>4447</deletions>
+				<percentage-of-changes>2.76</percentage-of-changes>
 			</author>
 			<author>
 				<name>Malcolm Tredinnick</name>
-				<commits>1221</commits>
+				<commits>1222</commits>
 				<insertions>39618</insertions>
 				<deletions>12130</deletions>
-				<percentage-of-changes>8.06</percentage-of-changes>
+				<percentage-of-changes>7.80</percentage-of-changes>
 			</author>
 			<author>
 				<name>Marc Aymerich</name>
@@ -740,10 +929,10 @@
 			</author>
 			<author>
 				<name>Marc Tamlyn</name>
-				<commits>9</commits>
-				<insertions>173</insertions>
-				<deletions>37</deletions>
-				<percentage-of-changes>0.03</percentage-of-changes>
+				<commits>13</commits>
+				<insertions>317</insertions>
+				<deletions>142</deletions>
+				<percentage-of-changes>0.07</percentage-of-changes>
 			</author>
 			<author>
 				<name>Marcin Biernat</name>
@@ -751,6 +940,13 @@
 				<insertions>55</insertions>
 				<deletions>2</deletions>
 				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Mark Huang</name>
+				<commits>1</commits>
+				<insertions>22</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
 				<name>Martey Dodoo</name>
@@ -761,9 +957,9 @@
 			</author>
 			<author>
 				<name>Marti Raudsepp</name>
-				<commits>1</commits>
-				<insertions>1</insertions>
-				<deletions>1</deletions>
+				<commits>2</commits>
+				<insertions>4</insertions>
+				<deletions>4</deletions>
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
@@ -774,24 +970,38 @@
 				<percentage-of-changes>0.01</percentage-of-changes>
 			</author>
 			<author>
-				<name>Mathijs de Bruin</name>
+				<name>Mathias Andre</name>
 				<commits>1</commits>
-				<insertions>3</insertions>
-				<deletions>0</deletions>
+				<insertions>1</insertions>
+				<deletions>1</deletions>
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
+				<name>Mathijs de Bruin</name>
+				<commits>2</commits>
+				<insertions>60</insertions>
+				<deletions>13</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
 				<name>Matt Boersma</name>
-				<commits>28</commits>
-				<insertions>279</insertions>
-				<deletions>186</deletions>
-				<percentage-of-changes>0.07</percentage-of-changes>
+				<commits>29</commits>
+				<insertions>319</insertions>
+				<deletions>205</deletions>
+				<percentage-of-changes>0.08</percentage-of-changes>
 			</author>
 			<author>
 				<name>Matt Robenolt</name>
-				<commits>2</commits>
-				<insertions>24</insertions>
-				<deletions>14</deletions>
+				<commits>3</commits>
+				<insertions>29</insertions>
+				<deletions>16</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Matthew Somerville</name>
+				<commits>1</commits>
+				<insertions>33</insertions>
+				<deletions>2</deletions>
 				<percentage-of-changes>0.01</percentage-of-changes>
 			</author>
 			<author>
@@ -817,10 +1027,10 @@
 			</author>
 			<author>
 				<name>Michael Manfre</name>
-				<commits>2</commits>
-				<insertions>71</insertions>
-				<deletions>26</deletions>
-				<percentage-of-changes>0.02</percentage-of-changes>
+				<commits>3</commits>
+				<insertions>49</insertions>
+				<deletions>5</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
 			</author>
 			<author>
 				<name>Michael Newman</name>
@@ -838,10 +1048,10 @@
 			</author>
 			<author>
 				<name>Mike Fogel</name>
-				<commits>1</commits>
-				<insertions>0</insertions>
-				<deletions>21</deletions>
-				<percentage-of-changes>0.00</percentage-of-changes>
+				<commits>3</commits>
+				<insertions>27</insertions>
+				<deletions>48</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
 			</author>
 			<author>
 				<name>Mike Grouchy</name>
@@ -855,7 +1065,7 @@
 				<commits>2</commits>
 				<insertions>29</insertions>
 				<deletions>4</deletions>
-				<percentage-of-changes>0.01</percentage-of-changes>
+				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
 				<name>Mitar</name>
@@ -893,11 +1103,25 @@
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
-				<name>Pablo Recio</name>
+				<name>Oliver Beattie</name>
 				<commits>1</commits>
-				<insertions>1</insertions>
-				<deletions>0</deletions>
-				<percentage-of-changes>0.00</percentage-of-changes>
+				<insertions>33</insertions>
+				<deletions>2</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Olivier Sels</name>
+				<commits>1</commits>
+				<insertions>35</insertions>
+				<deletions>28</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Pablo Recio</name>
+				<commits>2</commits>
+				<insertions>36</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
 			</author>
 			<author>
 				<name>Patryk Zawadzki</name>
@@ -918,7 +1142,14 @@
 				<commits>35</commits>
 				<insertions>1189</insertions>
 				<deletions>271</deletions>
-				<percentage-of-changes>0.23</percentage-of-changes>
+				<percentage-of-changes>0.22</percentage-of-changes>
+			</author>
+			<author>
+				<name>Peter Inglesby</name>
+				<commits>1</commits>
+				<insertions>1</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
 				<name>Piet Delport</name>
@@ -929,17 +1160,17 @@
 			</author>
 			<author>
 				<name>Preston Holmes</name>
-				<commits>29</commits>
-				<insertions>775</insertions>
-				<deletions>118</deletions>
-				<percentage-of-changes>0.14</percentage-of-changes>
+				<commits>31</commits>
+				<insertions>1113</insertions>
+				<deletions>187</deletions>
+				<percentage-of-changes>0.20</percentage-of-changes>
 			</author>
 			<author>
 				<name>Preston Timmons</name>
 				<commits>18</commits>
 				<insertions>779</insertions>
 				<deletions>1346</deletions>
-				<percentage-of-changes>0.33</percentage-of-changes>
+				<percentage-of-changes>0.32</percentage-of-changes>
 			</author>
 			<author>
 				<name>Rafal Stozek</name>
@@ -950,10 +1181,17 @@
 			</author>
 			<author>
 				<name>Ramiro Morales</name>
-				<commits>256</commits>
-				<insertions>8981</insertions>
-				<deletions>4861</deletions>
-				<percentage-of-changes>2.16</percentage-of-changes>
+				<commits>279</commits>
+				<insertions>9538</insertions>
+				<deletions>5674</deletions>
+				<percentage-of-changes>2.29</percentage-of-changes>
+			</author>
+			<author>
+				<name>René Fleschenberg</name>
+				<commits>1</commits>
+				<insertions>1</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
 				<name>Rigel Di Scala</name>
@@ -978,16 +1216,16 @@
 			</author>
 			<author>
 				<name>Russell Keith-Magee</name>
-				<commits>1133</commits>
-				<insertions>79559</insertions>
-				<deletions>47157</deletions>
-				<percentage-of-changes>19.75</percentage-of-changes>
+				<commits>1136</commits>
+				<insertions>79591</insertions>
+				<deletions>47171</deletions>
+				<percentage-of-changes>19.10</percentage-of-changes>
 			</author>
 			<author>
 				<name>Ryan Kaskel</name>
-				<commits>1</commits>
-				<insertions>1</insertions>
-				<deletions>1</deletions>
+				<commits>2</commits>
+				<insertions>21</insertions>
+				<deletions>2</deletions>
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
@@ -1005,11 +1243,32 @@
 				<percentage-of-changes>0.01</percentage-of-changes>
 			</author>
 			<author>
+				<name>Selwin Ong</name>
+				<commits>1</commits>
+				<insertions>57</insertions>
+				<deletions>0</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Senko Rasic</name>
+				<commits>5</commits>
+				<insertions>85</insertions>
+				<deletions>18</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
+			</author>
+			<author>
+				<name>Shai Berger</name>
+				<commits>13</commits>
+				<insertions>175</insertions>
+				<deletions>37</deletions>
+				<percentage-of-changes>0.03</percentage-of-changes>
+			</author>
+			<author>
 				<name>Simon Charette</name>
-				<commits>19</commits>
-				<insertions>629</insertions>
-				<deletions>236</deletions>
-				<percentage-of-changes>0.13</percentage-of-changes>
+				<commits>23</commits>
+				<insertions>718</insertions>
+				<deletions>276</deletions>
+				<percentage-of-changes>0.15</percentage-of-changes>
 			</author>
 			<author>
 				<name>Simon Kerr</name>
@@ -1041,17 +1300,24 @@
 			</author>
 			<author>
 				<name>Stephen Burrows</name>
-				<commits>1</commits>
-				<insertions>31</insertions>
-				<deletions>5</deletions>
+				<commits>2</commits>
+				<insertions>72</insertions>
+				<deletions>7</deletions>
 				<percentage-of-changes>0.01</percentage-of-changes>
 			</author>
 			<author>
+				<name>SusanTan</name>
+				<commits>1</commits>
+				<insertions>2</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
 				<name>Tai Lee</name>
-				<commits>2</commits>
-				<insertions>64</insertions>
-				<deletions>8</deletions>
-				<percentage-of-changes>0.01</percentage-of-changes>
+				<commits>3</commits>
+				<insertions>119</insertions>
+				<deletions>16</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
 			</author>
 			<author>
 				<name>Thomas Bartelmess</name>
@@ -1062,10 +1328,10 @@
 			</author>
 			<author>
 				<name>Tim Graham</name>
-				<commits>15</commits>
-				<insertions>104</insertions>
-				<deletions>47</deletions>
-				<percentage-of-changes>0.02</percentage-of-changes>
+				<commits>52</commits>
+				<insertions>1113</insertions>
+				<deletions>326</deletions>
+				<percentage-of-changes>0.22</percentage-of-changes>
 			</author>
 			<author>
 				<name>Tobias McNulty</name>
@@ -1076,9 +1342,9 @@
 			</author>
 			<author>
 				<name>Tom Christie</name>
-				<commits>2</commits>
+				<commits>3</commits>
 				<insertions>15</insertions>
-				<deletions>1</deletions>
+				<deletions>3</deletions>
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
@@ -1096,25 +1362,46 @@
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
+				<name>Tomasz Jaskowski</name>
+				<commits>1</commits>
+				<insertions>14</insertions>
+				<deletions>0</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
 				<name>Tomasz Rybak</name>
 				<commits>1</commits>
 				<insertions>92</insertions>
 				<deletions>5</deletions>
-				<percentage-of-changes>0.02</percentage-of-changes>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Tome Cvitan</name>
+				<commits>1</commits>
+				<insertions>21</insertions>
+				<deletions>2</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
 				<name>Tomek Paczkowski</name>
-				<commits>4</commits>
-				<insertions>103</insertions>
-				<deletions>11</deletions>
-				<percentage-of-changes>0.02</percentage-of-changes>
+				<commits>5</commits>
+				<insertions>173</insertions>
+				<deletions>35</deletions>
+				<percentage-of-changes>0.03</percentage-of-changes>
+			</author>
+			<author>
+				<name>Tomáš Ehrlich</name>
+				<commits>1</commits>
+				<insertions>4</insertions>
+				<deletions>0</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
 				<name>Travis Swicegood</name>
 				<commits>6</commits>
 				<insertions>261</insertions>
 				<deletions>29</deletions>
-				<percentage-of-changes>0.05</percentage-of-changes>
+				<percentage-of-changes>0.04</percentage-of-changes>
 			</author>
 			<author>
 				<name>Tyler Ball</name>
@@ -1152,11 +1439,25 @@
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
-				<name>Wiktor Kolodziej</name>
-				<commits>2</commits>
-				<insertions>70</insertions>
-				<deletions>20</deletions>
+				<name>Vlastimil Zíma</name>
+				<commits>1</commits>
+				<insertions>38</insertions>
+				<deletions>1</deletions>
 				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Wiktor Kolodziej</name>
+				<commits>3</commits>
+				<insertions>92</insertions>
+				<deletions>22</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
+			</author>
+			<author>
+				<name>Wilfred Hughes</name>
+				<commits>1</commits>
+				<insertions>18</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
 				<name>Wilson Miner</name>
@@ -1177,6 +1478,13 @@
 				<commits>1</commits>
 				<insertions>3</insertions>
 				<deletions>2</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>ersran9</name>
+				<commits>1</commits>
+				<insertions>10</insertions>
+				<deletions>7</deletions>
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
@@ -1243,11 +1551,18 @@
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
+				<name>zyegfryed</name>
+				<commits>1</commits>
+				<insertions>37</insertions>
+				<deletions>31</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
 				<name>Łukasz Langa</name>
-				<commits>5</commits>
-				<insertions>173</insertions>
-				<deletions>42</deletions>
-				<percentage-of-changes>0.03</percentage-of-changes>
+				<commits>14</commits>
+				<insertions>430</insertions>
+				<deletions>249</deletions>
+				<percentage-of-changes>0.10</percentage-of-changes>
 			</author>
 		</authors>
 	</changes>
@@ -1261,8 +1576,8 @@
 			</author>
 			<author>
 				<name>Adrian Holovaty</name>
-				<rows>16245</rows>
-				<percentage-in-comments>32.02</percentage-in-comments>
+				<rows>15988</rows>
+				<percentage-in-comments>13.58</percentage-in-comments>
 			</author>
 			<author>
 				<name>Adrien Lemaire</name>
@@ -1276,13 +1591,13 @@
 			</author>
 			<author>
 				<name>Alex Gaynor</name>
-				<rows>6595</rows>
-				<percentage-in-comments>9.23</percentage-in-comments>
+				<rows>6747</rows>
+				<percentage-in-comments>6.18</percentage-in-comments>
 			</author>
 			<author>
 				<name>Alexey Boriskin</name>
-				<rows>88</rows>
-				<percentage-in-comments>3.41</percentage-in-comments>
+				<rows>84</rows>
+				<percentage-in-comments>3.57</percentage-in-comments>
 			</author>
 			<author>
 				<name>Alisson</name>
@@ -1295,6 +1610,11 @@
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
+				<name>Andrea Crotti</name>
+				<rows>2</rows>
+				<percentage-in-comments>100.00</percentage-in-comments>
+			</author>
+			<author>
 				<name>Andreas</name>
 				<rows>5</rows>
 				<percentage-in-comments>40.00</percentage-in-comments>
@@ -1302,7 +1622,7 @@
 			<author>
 				<name>Andreas Hug</name>
 				<rows>19</rows>
-				<percentage-in-comments>15.79</percentage-in-comments>
+				<percentage-in-comments>10.53</percentage-in-comments>
 			</author>
 			<author>
 				<name>Andrei Antoukh</name>
@@ -1310,19 +1630,24 @@
 				<percentage-in-comments>3.36</percentage-in-comments>
 			</author>
 			<author>
+				<name>Andrew Clark</name>
+				<rows>16</rows>
+				<percentage-in-comments>25.00</percentage-in-comments>
+			</author>
+			<author>
 				<name>Andrew Godwin</name>
-				<rows>128</rows>
-				<percentage-in-comments>12.50</percentage-in-comments>
+				<rows>735</rows>
+				<percentage-in-comments>5.85</percentage-in-comments>
 			</author>
 			<author>
 				<name>Andrew Gorcester</name>
-				<rows>86</rows>
-				<percentage-in-comments>34.88</percentage-in-comments>
+				<rows>89</rows>
+				<percentage-in-comments>33.71</percentage-in-comments>
 			</author>
 			<author>
 				<name>Andrew Jesaitis</name>
-				<rows>15</rows>
-				<percentage-in-comments>13.33</percentage-in-comments>
+				<rows>21</rows>
+				<percentage-in-comments>14.29</percentage-in-comments>
 			</author>
 			<author>
 				<name>Andrews Medina</name>
@@ -1331,43 +1656,68 @@
 			</author>
 			<author>
 				<name>Anssi Kääriäinen</name>
-				<rows>6104</rows>
-				<percentage-in-comments>24.13</percentage-in-comments>
+				<rows>6442</rows>
+				<percentage-in-comments>12.99</percentage-in-comments>
 			</author>
 			<author>
 				<name>Anton Baklanov</name>
-				<rows>36</rows>
-				<percentage-in-comments>16.67</percentage-in-comments>
+				<rows>71</rows>
+				<percentage-in-comments>8.45</percentage-in-comments>
 			</author>
 			<author>
-				<name>Anton I Sipos</name>
+				<name>Anton I. Sipos</name>
 				<rows>35</rows>
-				<percentage-in-comments>22.86</percentage-in-comments>
+				<percentage-in-comments>20.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Aviral Dasgupta</name>
 				<rows>13</rows>
-				<percentage-in-comments>38.46</percentage-in-comments>
+				<percentage-in-comments>15.38</percentage-in-comments>
+			</author>
+			<author>
+				<name>Axel Hecht</name>
+				<rows>1</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Aymeric Augustin</name>
-				<rows>13792</rows>
-				<percentage-in-comments>15.65</percentage-in-comments>
+				<rows>14572</rows>
+				<percentage-in-comments>9.20</percentage-in-comments>
+			</author>
+			<author>
+				<name>Baptiste Darthenay</name>
+				<rows>2</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Baptiste Mispelon</name>
-				<rows>450</rows>
-				<percentage-in-comments>16.67</percentage-in-comments>
+				<rows>758</rows>
+				<percentage-in-comments>6.86</percentage-in-comments>
 			</author>
 			<author>
 				<name>Bas Peschier</name>
-				<rows>20</rows>
-				<percentage-in-comments>10.00</percentage-in-comments>
+				<rows>19</rows>
+				<percentage-in-comments>10.53</percentage-in-comments>
 			</author>
 			<author>
 				<name>Ben Spaulding</name>
 				<rows>8</rows>
-				<percentage-in-comments>87.50</percentage-in-comments>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Benjamin Kagia</name>
+				<rows>55</rows>
+				<percentage-in-comments>5.45</percentage-in-comments>
+			</author>
+			<author>
+				<name>Bojan Mihelac</name>
+				<rows>19</rows>
+				<percentage-in-comments>10.53</percentage-in-comments>
+			</author>
+			<author>
+				<name>Bozidar Benko</name>
+				<rows>59</rows>
+				<percentage-in-comments>5.08</percentage-in-comments>
 			</author>
 			<author>
 				<name>Brandon Adams</name>
@@ -1380,24 +1730,34 @@
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
+				<name>Brendon Crawford</name>
+				<rows>7</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
 				<name>Brian Galey</name>
 				<rows>9</rows>
 				<percentage-in-comments>33.33</percentage-in-comments>
 			</author>
 			<author>
 				<name>Brian Rosner</name>
-				<rows>4123</rows>
-				<percentage-in-comments>14.60</percentage-in-comments>
+				<rows>4025</rows>
+				<percentage-in-comments>10.26</percentage-in-comments>
+			</author>
+			<author>
+				<name>CHI Cheng</name>
+				<rows>4</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Caleb Smith</name>
 				<rows>21</rows>
-				<percentage-in-comments>19.05</percentage-in-comments>
+				<percentage-in-comments>9.52</percentage-in-comments>
 			</author>
 			<author>
 				<name>Carl Meyer</name>
-				<rows>4083</rows>
-				<percentage-in-comments>15.09</percentage-in-comments>
+				<rows>4546</rows>
+				<percentage-in-comments>8.10</percentage-in-comments>
 			</author>
 			<author>
 				<name>Carny Cheng</name>
@@ -1406,12 +1766,12 @@
 			</author>
 			<author>
 				<name>Chris Beaven</name>
-				<rows>1145</rows>
-				<percentage-in-comments>22.88</percentage-in-comments>
+				<rows>1098</rows>
+				<percentage-in-comments>10.47</percentage-in-comments>
 			</author>
 			<author>
 				<name>Chris Khoo</name>
-				<rows>4</rows>
+				<rows>3</rows>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -1420,19 +1780,34 @@
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
+				<name>Chris Streeter</name>
+				<rows>14</rows>
+				<percentage-in-comments>7.14</percentage-in-comments>
+			</author>
+			<author>
+				<name>Chris Wilson</name>
+				<rows>26</rows>
+				<percentage-in-comments>15.38</percentage-in-comments>
+			</author>
+			<author>
+				<name>Christian Metts</name>
+				<rows>1</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
 				<name>Christoph Sieghart</name>
-				<rows>15</rows>
-				<percentage-in-comments>33.33</percentage-in-comments>
+				<rows>18</rows>
+				<percentage-in-comments>16.67</percentage-in-comments>
 			</author>
 			<author>
 				<name>Christopher Medrela</name>
-				<rows>7</rows>
-				<percentage-in-comments>28.57</percentage-in-comments>
+				<rows>10</rows>
+				<percentage-in-comments>40.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Claude Paroz</name>
-				<rows>18753</rows>
-				<percentage-in-comments>12.45</percentage-in-comments>
+				<rows>19625</rows>
+				<percentage-in-comments>9.94</percentage-in-comments>
 			</author>
 			<author>
 				<name>Collin Anderson</name>
@@ -1446,13 +1821,18 @@
 			</author>
 			<author>
 				<name>Dan Loewenherz</name>
-				<rows>1</rows>
+				<rows>3</rows>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Daniel Hepper</name>
 				<rows>50</rows>
-				<percentage-in-comments>12.00</percentage-in-comments>
+				<percentage-in-comments>8.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Daniel Lindsley</name>
+				<rows>353</rows>
+				<percentage-in-comments>16.43</percentage-in-comments>
 			</author>
 			<author>
 				<name>Daniele Procida</name>
@@ -1461,8 +1841,8 @@
 			</author>
 			<author>
 				<name>Danilo Bargen</name>
-				<rows>5</rows>
-				<percentage-in-comments>20.00</percentage-in-comments>
+				<rows>6</rows>
+				<percentage-in-comments>16.67</percentage-in-comments>
 			</author>
 			<author>
 				<name>Dave Hall</name>
@@ -1477,7 +1857,12 @@
 			<author>
 				<name>David Fischer</name>
 				<rows>1</rows>
-				<percentage-in-comments>100.00</percentage-in-comments>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Deni Bertovic</name>
+				<rows>13</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Deric Crago</name>
@@ -1486,13 +1871,13 @@
 			</author>
 			<author>
 				<name>Diederik van der Boor</name>
-				<rows>44</rows>
-				<percentage-in-comments>31.82</percentage-in-comments>
+				<rows>55</rows>
+				<percentage-in-comments>34.55</percentage-in-comments>
 			</author>
 			<author>
 				<name>Dmitry Medvinsky</name>
 				<rows>37</rows>
-				<percentage-in-comments>24.32</percentage-in-comments>
+				<percentage-in-comments>5.41</percentage-in-comments>
 			</author>
 			<author>
 				<name>Dmitry Shevchenko</name>
@@ -1501,68 +1886,93 @@
 			</author>
 			<author>
 				<name>Donald Stufft</name>
-				<rows>57</rows>
-				<percentage-in-comments>31.58</percentage-in-comments>
+				<rows>213</rows>
+				<percentage-in-comments>18.31</percentage-in-comments>
 			</author>
 			<author>
 				<name>Eduardo Cereto Carvalho</name>
 				<rows>15</rows>
-				<percentage-in-comments>26.67</percentage-in-comments>
+				<percentage-in-comments>13.33</percentage-in-comments>
 			</author>
 			<author>
 				<name>Edward Tjörnhammar</name>
 				<rows>19</rows>
-				<percentage-in-comments>15.79</percentage-in-comments>
+				<percentage-in-comments>10.53</percentage-in-comments>
+			</author>
+			<author>
+				<name>Emil Stenström</name>
+				<rows>154</rows>
+				<percentage-in-comments>9.09</percentage-in-comments>
+			</author>
+			<author>
+				<name>Eric Urban</name>
+				<rows>5</rows>
+				<percentage-in-comments>60.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Erik Romijn</name>
-				<rows>31</rows>
-				<percentage-in-comments>22.58</percentage-in-comments>
+				<rows>207</rows>
+				<percentage-in-comments>10.14</percentage-in-comments>
+			</author>
+			<author>
+				<name>Filipa Andrade</name>
+				<rows>4</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Flavio Curella</name>
-				<rows>36</rows>
-				<percentage-in-comments>16.67</percentage-in-comments>
+				<rows>35</rows>
+				<percentage-in-comments>17.14</percentage-in-comments>
 			</author>
 			<author>
 				<name>Florian Apolloner</name>
-				<rows>1077</rows>
-				<percentage-in-comments>11.51</percentage-in-comments>
+				<rows>1394</rows>
+				<percentage-in-comments>5.24</percentage-in-comments>
 			</author>
 			<author>
 				<name>Florian Hahn</name>
-				<rows>61</rows>
-				<percentage-in-comments>59.02</percentage-in-comments>
+				<rows>142</rows>
+				<percentage-in-comments>14.08</percentage-in-comments>
+			</author>
+			<author>
+				<name>Gabe Jackson</name>
+				<rows>24</rows>
+				<percentage-in-comments>4.17</percentage-in-comments>
 			</author>
 			<author>
 				<name>Gabriel Hurley</name>
 				<rows>54</rows>
-				<percentage-in-comments>16.67</percentage-in-comments>
+				<percentage-in-comments>5.56</percentage-in-comments>
 			</author>
 			<author>
 				<name>Gary Wilson Jr</name>
-				<rows>2851</rows>
-				<percentage-in-comments>37.18</percentage-in-comments>
+				<rows>2787</rows>
+				<percentage-in-comments>20.38</percentage-in-comments>
 			</author>
 			<author>
 				<name>Gavin Wahl</name>
-				<rows>13</rows>
-				<percentage-in-comments>100.00</percentage-in-comments>
+				<rows>175</rows>
+				<percentage-in-comments>6.86</percentage-in-comments>
 			</author>
 			<author>
 				<name>Georg Bauer</name>
-				<rows>236</rows>
-				<percentage-in-comments>41.53</percentage-in-comments>
+				<rows>235</rows>
+				<percentage-in-comments>11.91</percentage-in-comments>
 			</author>
 			<author>
 				<name>George Hickman</name>
 				<rows>11</rows>
-				<percentage-in-comments>36.36</percentage-in-comments>
+				<percentage-in-comments>18.18</percentage-in-comments>
 			</author>
 			<author>
 				<name>George Song</name>
 				<rows>8</rows>
 				<percentage-in-comments>12.50</percentage-in-comments>
+			</author>
+			<author>
+				<name>Gilberto Gonçalves</name>
+				<rows>68</rows>
+				<percentage-in-comments>4.41</percentage-in-comments>
 			</author>
 			<author>
 				<name>Grzegorz Nosek</name>
@@ -1576,8 +1986,8 @@
 			</author>
 			<author>
 				<name>Hannes Struss</name>
-				<rows>48</rows>
-				<percentage-in-comments>10.42</percentage-in-comments>
+				<rows>47</rows>
+				<percentage-in-comments>8.51</percentage-in-comments>
 			</author>
 			<author>
 				<name>Hernan Lozano</name>
@@ -1586,53 +1996,63 @@
 			</author>
 			<author>
 				<name>Hiroki Kiyohara</name>
-				<rows>70</rows>
-				<percentage-in-comments>1.43</percentage-in-comments>
+				<rows>61</rows>
+				<percentage-in-comments>1.64</percentage-in-comments>
 			</author>
 			<author>
 				<name>Honza Kral</name>
-				<rows>62</rows>
-				<percentage-in-comments>9.68</percentage-in-comments>
+				<rows>339</rows>
+				<percentage-in-comments>3.24</percentage-in-comments>
 			</author>
 			<author>
 				<name>Honza Král</name>
-				<rows>600</rows>
-				<percentage-in-comments>11.33</percentage-in-comments>
+				<rows>571</rows>
+				<percentage-in-comments>6.83</percentage-in-comments>
 			</author>
 			<author>
 				<name>Horst Gutmann</name>
-				<rows>49</rows>
-				<percentage-in-comments>26.53</percentage-in-comments>
+				<rows>48</rows>
+				<percentage-in-comments>22.92</percentage-in-comments>
 			</author>
 			<author>
 				<name>Ian Clelland</name>
-				<rows>136</rows>
-				<percentage-in-comments>5.15</percentage-in-comments>
+				<rows>129</rows>
+				<percentage-in-comments>3.10</percentage-in-comments>
 			</author>
 			<author>
 				<name>Ian Kelly</name>
-				<rows>614</rows>
-				<percentage-in-comments>42.51</percentage-in-comments>
+				<rows>607</rows>
+				<percentage-in-comments>10.87</percentage-in-comments>
 			</author>
 			<author>
 				<name>Idan Gazit</name>
-				<rows>12</rows>
+				<rows>11</rows>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Igor Támara</name>
 				<rows>13</rows>
-				<percentage-in-comments>69.23</percentage-in-comments>
+				<percentage-in-comments>23.08</percentage-in-comments>
 			</author>
 			<author>
-				<name>Jacob KaplanMoss</name>
-				<rows>14094</rows>
-				<percentage-in-comments>24.30</percentage-in-comments>
+				<name>Jaap Roes</name>
+				<rows>18</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Jacob Burch</name>
+				<rows>80</rows>
+				<percentage-in-comments>6.25</percentage-in-comments>
+			</author>
+			<author>
+				<name>Jacob Kaplan-Moss</name>
+				<rows>13648</rows>
+				<percentage-in-comments>14.20</percentage-in-comments>
 			</author>
 			<author>
 				<name>James Bennett</name>
-				<rows>254</rows>
-				<percentage-in-comments>75.59</percentage-in-comments>
+				<rows>252</rows>
+				<percentage-in-comments>18.65</percentage-in-comments>
 			</author>
 			<author>
 				<name>Jan Bednařík</name>
@@ -1647,17 +2067,17 @@
 			<author>
 				<name>Jann Kleen</name>
 				<rows>35</rows>
-				<percentage-in-comments>14.29</percentage-in-comments>
+				<percentage-in-comments>11.43</percentage-in-comments>
 			</author>
 			<author>
 				<name>Jannis Leidel</name>
-				<rows>20358</rows>
-				<percentage-in-comments>19.05</percentage-in-comments>
+				<rows>20198</rows>
+				<percentage-in-comments>13.25</percentage-in-comments>
 			</author>
 			<author>
 				<name>Javier Mansilla</name>
-				<rows>77</rows>
-				<percentage-in-comments>11.69</percentage-in-comments>
+				<rows>89</rows>
+				<percentage-in-comments>7.87</percentage-in-comments>
 			</author>
 			<author>
 				<name>Jens Page</name>
@@ -1671,8 +2091,8 @@
 			</author>
 			<author>
 				<name>Jeroen Dekkers</name>
-				<rows>1</rows>
-				<percentage-in-comments>0.00</percentage-in-comments>
+				<rows>23</rows>
+				<percentage-in-comments>13.04</percentage-in-comments>
 			</author>
 			<author>
 				<name>Joe Friedl</name>
@@ -1681,43 +2101,53 @@
 			</author>
 			<author>
 				<name>Joeri Bekker</name>
-				<rows>6</rows>
-				<percentage-in-comments>50.00</percentage-in-comments>
+				<rows>43</rows>
+				<percentage-in-comments>11.63</percentage-in-comments>
+			</author>
+			<author>
+				<name>Jorge Bastida</name>
+				<rows>71</rows>
+				<percentage-in-comments>25.35</percentage-in-comments>
 			</author>
 			<author>
 				<name>Joseph Kocherhans</name>
-				<rows>2033</rows>
-				<percentage-in-comments>14.07</percentage-in-comments>
+				<rows>1976</rows>
+				<percentage-in-comments>10.07</percentage-in-comments>
 			</author>
 			<author>
 				<name>Josh Smeaton</name>
 				<rows>21</rows>
-				<percentage-in-comments>90.48</percentage-in-comments>
+				<percentage-in-comments>47.62</percentage-in-comments>
 			</author>
 			<author>
 				<name>Juan Catalano</name>
 				<rows>33</rows>
-				<percentage-in-comments>27.27</percentage-in-comments>
+				<percentage-in-comments>12.12</percentage-in-comments>
 			</author>
 			<author>
 				<name>Juan Pedro Fisanotti</name>
 				<rows>70</rows>
-				<percentage-in-comments>15.71</percentage-in-comments>
+				<percentage-in-comments>11.43</percentage-in-comments>
 			</author>
 			<author>
 				<name>Julien Phalip</name>
-				<rows>4909</rows>
-				<percentage-in-comments>24.89</percentage-in-comments>
+				<rows>4771</rows>
+				<percentage-in-comments>14.48</percentage-in-comments>
 			</author>
 			<author>
 				<name>Justin Bronn</name>
-				<rows>16922</rows>
-				<percentage-in-comments>24.65</percentage-in-comments>
+				<rows>16571</rows>
+				<percentage-in-comments>16.43</percentage-in-comments>
 			</author>
 			<author>
 				<name>Karen Tracey</name>
-				<rows>2681</rows>
-				<percentage-in-comments>20.85</percentage-in-comments>
+				<rows>2657</rows>
+				<percentage-in-comments>11.93</percentage-in-comments>
+			</author>
+			<author>
+				<name>Karol Sikora</name>
+				<rows>123</rows>
+				<percentage-in-comments>10.57</percentage-in-comments>
 			</author>
 			<author>
 				<name>Kaspars Sprogis</name>
@@ -1740,14 +2170,19 @@
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
+				<name>Krzysztof Jurewicz</name>
+				<rows>6</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
 				<name>Lennart Regebro</name>
 				<rows>20</rows>
 				<percentage-in-comments>5.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Loic Bistuer</name>
-				<rows>609</rows>
-				<percentage-in-comments>12.48</percentage-in-comments>
+				<rows>1572</rows>
+				<percentage-in-comments>4.64</percentage-in-comments>
 			</author>
 			<author>
 				<name>Loic Raucy</name>
@@ -1761,13 +2196,13 @@
 			</author>
 			<author>
 				<name>Luke Plant</name>
-				<rows>8918</rows>
-				<percentage-in-comments>25.62</percentage-in-comments>
+				<rows>8810</rows>
+				<percentage-in-comments>15.60</percentage-in-comments>
 			</author>
 			<author>
 				<name>Malcolm Tredinnick</name>
-				<rows>11599</rows>
-				<percentage-in-comments>29.43</percentage-in-comments>
+				<rows>11338</rows>
+				<percentage-in-comments>16.22</percentage-in-comments>
 			</author>
 			<author>
 				<name>Marc Aymerich</name>
@@ -1781,63 +2216,78 @@
 			</author>
 			<author>
 				<name>Marc Tamlyn</name>
-				<rows>149</rows>
-				<percentage-in-comments>14.09</percentage-in-comments>
+				<rows>266</rows>
+				<percentage-in-comments>2.63</percentage-in-comments>
 			</author>
 			<author>
 				<name>Marcin Biernat</name>
 				<rows>26</rows>
-				<percentage-in-comments>30.77</percentage-in-comments>
+				<percentage-in-comments>19.23</percentage-in-comments>
+			</author>
+			<author>
+				<name>Mark Huang</name>
+				<rows>22</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Martey Dodoo</name>
 				<rows>2</rows>
-				<percentage-in-comments>100.00</percentage-in-comments>
+				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Marti Raudsepp</name>
-				<rows>1</rows>
-				<percentage-in-comments>100.00</percentage-in-comments>
+				<rows>4</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Mateusz Haligowski</name>
-				<rows>72</rows>
-				<percentage-in-comments>23.61</percentage-in-comments>
+				<rows>71</rows>
+				<percentage-in-comments>15.49</percentage-in-comments>
+			</author>
+			<author>
+				<name>Mathias Andre</name>
+				<rows>1</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Mathijs de Bruin</name>
-				<rows>3</rows>
-				<percentage-in-comments>33.33</percentage-in-comments>
+				<rows>59</rows>
+				<percentage-in-comments>6.78</percentage-in-comments>
 			</author>
 			<author>
 				<name>Matt Boersma</name>
-				<rows>151</rows>
-				<percentage-in-comments>49.01</percentage-in-comments>
+				<rows>149</rows>
+				<percentage-in-comments>13.42</percentage-in-comments>
 			</author>
 			<author>
 				<name>Matt Robenolt</name>
-				<rows>19</rows>
-				<percentage-in-comments>15.79</percentage-in-comments>
+				<rows>24</rows>
+				<percentage-in-comments>4.17</percentage-in-comments>
+			</author>
+			<author>
+				<name>Matthew Somerville</name>
+				<rows>33</rows>
+				<percentage-in-comments>6.06</percentage-in-comments>
 			</author>
 			<author>
 				<name>Matthew Tretter</name>
-				<rows>100</rows>
-				<percentage-in-comments>30.00</percentage-in-comments>
+				<rows>101</rows>
+				<percentage-in-comments>2.97</percentage-in-comments>
 			</author>
 			<author>
 				<name>Matthew Wood</name>
 				<rows>66</rows>
-				<percentage-in-comments>28.79</percentage-in-comments>
+				<percentage-in-comments>12.12</percentage-in-comments>
 			</author>
 			<author>
 				<name>Michael Farrell</name>
-				<rows>38</rows>
-				<percentage-in-comments>26.32</percentage-in-comments>
+				<rows>37</rows>
+				<percentage-in-comments>16.22</percentage-in-comments>
 			</author>
 			<author>
 				<name>Michael Manfre</name>
-				<rows>22</rows>
-				<percentage-in-comments>9.09</percentage-in-comments>
+				<rows>25</rows>
+				<percentage-in-comments>8.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Michael Newman</name>
@@ -1850,6 +2300,11 @@
 				<percentage-in-comments>5.26</percentage-in-comments>
 			</author>
 			<author>
+				<name>Mike Fogel</name>
+				<rows>25</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
 				<name>Mike Grouchy</name>
 				<rows>32</rows>
 				<percentage-in-comments>9.38</percentage-in-comments>
@@ -1857,7 +2312,7 @@
 			<author>
 				<name>Mike Johnson</name>
 				<rows>27</rows>
-				<percentage-in-comments>22.22</percentage-in-comments>
+				<percentage-in-comments>18.52</percentage-in-comments>
 			</author>
 			<author>
 				<name>Mitar</name>
@@ -1866,8 +2321,8 @@
 			</author>
 			<author>
 				<name>Nick Sandford</name>
-				<rows>178</rows>
-				<percentage-in-comments>14.04</percentage-in-comments>
+				<rows>171</rows>
+				<percentage-in-comments>11.11</percentage-in-comments>
 			</author>
 			<author>
 				<name>Nicola Larosa</name>
@@ -1882,22 +2337,42 @@
 			<author>
 				<name>Nuno Maltez</name>
 				<rows>16</rows>
-				<percentage-in-comments>56.25</percentage-in-comments>
+				<percentage-in-comments>12.50</percentage-in-comments>
+			</author>
+			<author>
+				<name>Oliver Beattie</name>
+				<rows>33</rows>
+				<percentage-in-comments>15.15</percentage-in-comments>
+			</author>
+			<author>
+				<name>Olivier Sels</name>
+				<rows>24</rows>
+				<percentage-in-comments>8.33</percentage-in-comments>
+			</author>
+			<author>
+				<name>Pablo Recio</name>
+				<rows>33</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Patryk Zawadzki</name>
-				<rows>25</rows>
-				<percentage-in-comments>4.00</percentage-in-comments>
+				<rows>24</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Paul Collins</name>
-				<rows>51</rows>
-				<percentage-in-comments>31.37</percentage-in-comments>
+				<rows>48</rows>
+				<percentage-in-comments>4.17</percentage-in-comments>
 			</author>
 			<author>
 				<name>Paul McMillan</name>
-				<rows>878</rows>
-				<percentage-in-comments>20.16</percentage-in-comments>
+				<rows>827</rows>
+				<percentage-in-comments>10.64</percentage-in-comments>
+			</author>
+			<author>
+				<name>Peter Inglesby</name>
+				<rows>1</rows>
+				<percentage-in-comments>100.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Piet Delport</name>
@@ -1906,13 +2381,13 @@
 			</author>
 			<author>
 				<name>Preston Holmes</name>
-				<rows>648</rows>
-				<percentage-in-comments>21.76</percentage-in-comments>
+				<rows>926</rows>
+				<percentage-in-comments>13.71</percentage-in-comments>
 			</author>
 			<author>
 				<name>Preston Timmons</name>
-				<rows>189</rows>
-				<percentage-in-comments>6.35</percentage-in-comments>
+				<rows>124</rows>
+				<percentage-in-comments>6.45</percentage-in-comments>
 			</author>
 			<author>
 				<name>Rafal Stozek</name>
@@ -1921,13 +2396,18 @@
 			</author>
 			<author>
 				<name>Ramiro Morales</name>
-				<rows>5945</rows>
-				<percentage-in-comments>17.34</percentage-in-comments>
+				<rows>5926</rows>
+				<percentage-in-comments>10.78</percentage-in-comments>
+			</author>
+			<author>
+				<name>René Fleschenberg</name>
+				<rows>1</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Rigel Di Scala</name>
 				<rows>1</rows>
-				<percentage-in-comments>100.00</percentage-in-comments>
+				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Riley Strong</name>
@@ -1940,13 +2420,13 @@
 				<percentage-in-comments>100.00</percentage-in-comments>
 			</author>
 			<author>
-				<name>Russell KeithMagee</name>
-				<rows>49228</rows>
-				<percentage-in-comments>15.88</percentage-in-comments>
+				<name>Russell Keith-Magee</name>
+				<rows>45894</rows>
+				<percentage-in-comments>10.60</percentage-in-comments>
 			</author>
 			<author>
 				<name>Ryan Kaskel</name>
-				<rows>1</rows>
+				<rows>17</rows>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -1955,19 +2435,34 @@
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
-				<name>Sebastian Magri</name>
+				<name>Sebastián Magrí</name>
 				<rows>41</rows>
-				<percentage-in-comments>17.07</percentage-in-comments>
+				<percentage-in-comments>9.76</percentage-in-comments>
+			</author>
+			<author>
+				<name>Selwin Ong</name>
+				<rows>57</rows>
+				<percentage-in-comments>8.77</percentage-in-comments>
+			</author>
+			<author>
+				<name>Senko Rasic</name>
+				<rows>56</rows>
+				<percentage-in-comments>19.64</percentage-in-comments>
+			</author>
+			<author>
+				<name>Shai Berger</name>
+				<rows>151</rows>
+				<percentage-in-comments>15.23</percentage-in-comments>
 			</author>
 			<author>
 				<name>Simon Charette</name>
-				<rows>567</rows>
-				<percentage-in-comments>11.64</percentage-in-comments>
+				<rows>636</rows>
+				<percentage-in-comments>8.18</percentage-in-comments>
 			</author>
 			<author>
 				<name>Simon Kerr</name>
 				<rows>2</rows>
-				<percentage-in-comments>100.00</percentage-in-comments>
+				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Simon Meers</name>
@@ -1982,17 +2477,22 @@
 			<author>
 				<name>Stephan Jaekel</name>
 				<rows>61</rows>
-				<percentage-in-comments>13.11</percentage-in-comments>
+				<percentage-in-comments>6.56</percentage-in-comments>
 			</author>
 			<author>
 				<name>Stephen Burrows</name>
-				<rows>30</rows>
-				<percentage-in-comments>16.67</percentage-in-comments>
+				<rows>64</rows>
+				<percentage-in-comments>4.69</percentage-in-comments>
+			</author>
+			<author>
+				<name>SusanTan</name>
+				<rows>2</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Tai Lee</name>
-				<rows>58</rows>
-				<percentage-in-comments>15.52</percentage-in-comments>
+				<rows>97</rows>
+				<percentage-in-comments>7.22</percentage-in-comments>
 			</author>
 			<author>
 				<name>Thomas Bartelmess</name>
@@ -2001,18 +2501,18 @@
 			</author>
 			<author>
 				<name>Tim Graham</name>
-				<rows>84</rows>
-				<percentage-in-comments>46.43</percentage-in-comments>
+				<rows>994</rows>
+				<percentage-in-comments>9.26</percentage-in-comments>
 			</author>
 			<author>
 				<name>Timo Graham</name>
 				<rows>7</rows>
-				<percentage-in-comments>14.29</percentage-in-comments>
+				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Tobias McNulty</name>
 				<rows>16</rows>
-				<percentage-in-comments>25.00</percentage-in-comments>
+				<percentage-in-comments>18.75</percentage-in-comments>
 			</author>
 			<author>
 				<name>Tom Christie</name>
@@ -2021,28 +2521,43 @@
 			</author>
 			<author>
 				<name>Tom Insam</name>
-				<rows>8</rows>
-				<percentage-in-comments>25.00</percentage-in-comments>
+				<rows>7</rows>
+				<percentage-in-comments>14.29</percentage-in-comments>
 			</author>
 			<author>
 				<name>Tom Terrace</name>
 				<rows>2</rows>
-				<percentage-in-comments>100.00</percentage-in-comments>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Tomasz Jaskowski</name>
+				<rows>14</rows>
+				<percentage-in-comments>7.14</percentage-in-comments>
 			</author>
 			<author>
 				<name>Tomasz Rybak</name>
-				<rows>54</rows>
-				<percentage-in-comments>11.11</percentage-in-comments>
+				<rows>50</rows>
+				<percentage-in-comments>6.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Tome Cvitan</name>
+				<rows>21</rows>
+				<percentage-in-comments>9.52</percentage-in-comments>
 			</author>
 			<author>
 				<name>Tomek Paczkowski</name>
-				<rows>95</rows>
-				<percentage-in-comments>11.58</percentage-in-comments>
+				<rows>158</rows>
+				<percentage-in-comments>6.33</percentage-in-comments>
+			</author>
+			<author>
+				<name>Tomáš Ehrlich</name>
+				<rows>4</rows>
+				<percentage-in-comments>50.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Travis Swicegood</name>
 				<rows>192</rows>
-				<percentage-in-comments>9.38</percentage-in-comments>
+				<percentage-in-comments>4.69</percentage-in-comments>
 			</author>
 			<author>
 				<name>Ulrich Petri</name>
@@ -2056,8 +2571,8 @@
 			</author>
 			<author>
 				<name>Vladimir A Filonov</name>
-				<rows>88</rows>
-				<percentage-in-comments>42.05</percentage-in-comments>
+				<rows>86</rows>
+				<percentage-in-comments>4.65</percentage-in-comments>
 			</author>
 			<author>
 				<name>Vladimír Macek</name>
@@ -2065,9 +2580,19 @@
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
+				<name>Vlastimil Zíma</name>
+				<rows>34</rows>
+				<percentage-in-comments>20.59</percentage-in-comments>
+			</author>
+			<author>
 				<name>Wiktor Kolodziej</name>
-				<rows>70</rows>
-				<percentage-in-comments>15.71</percentage-in-comments>
+				<rows>92</rows>
+				<percentage-in-comments>13.04</percentage-in-comments>
+			</author>
+			<author>
+				<name>Wilfred Hughes</name>
+				<rows>18</rows>
+				<percentage-in-comments>22.22</percentage-in-comments>
 			</author>
 			<author>
 				<name>Wilson Miner</name>
@@ -2077,7 +2602,7 @@
 			<author>
 				<name>Zbigniew Siciarz</name>
 				<rows>47</rows>
-				<percentage-in-comments>29.79</percentage-in-comments>
+				<percentage-in-comments>12.77</percentage-in-comments>
 			</author>
 			<author>
 				<name>danger</name>
@@ -2085,8 +2610,13 @@
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
+				<name>ersran9</name>
+				<rows>7</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
 				<name>konarkmodi</name>
-				<rows>85</rows>
+				<rows>80</rows>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2095,7 +2625,7 @@
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
-				<name>martinbohacek</name>
+				<name>martin.bohacek</name>
 				<rows>7</rows>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
@@ -2117,17 +2647,17 @@
 			<author>
 				<name>orblivion</name>
 				<rows>1</rows>
-				<percentage-in-comments>100.00</percentage-in-comments>
+				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
-				<name>vanschelven</name>
-				<rows>2</rows>
+				<name>zyegfryed</name>
+				<rows>4</rows>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Łukasz Langa</name>
-				<rows>142</rows>
-				<percentage-in-comments>7.75</percentage-in-comments>
+				<rows>355</rows>
+				<percentage-in-comments>4.79</percentage-in-comments>
 			</author>
 		</authors>
 	</blame>
@@ -3201,7 +3731,7 @@
 					</author>
 					<author>
 						<name>Karen Tracey</name>
-						<work>---++++++++++++++++++</work>
+						<work>-+++++++++++++++</work>
 					</author>
 					<author>
 						<name>Luke Plant</name>
@@ -3213,7 +3743,7 @@
 					</author>
 					<author>
 						<name>Matt Boersma</name>
-						<work>.</work>
+						<work>--++++</work>
 					</author>
 					<author>
 						<name>Russell Keith-Magee</name>
@@ -5698,6 +6228,10 @@
 						<work>---------+++++++++++++++</work>
 					</author>
 					<author>
+						<name>Craig Blaszczyk</name>
+						<work>.</work>
+					</author>
+					<author>
 						<name>David Cramer</name>
 						<work>.</work>
 					</author>
@@ -5971,11 +6505,11 @@
 					</author>
 					<author>
 						<name>Anssi Kääriäinen</name>
-						<work>-------+++++++++++++++</work>
+						<work>-------+++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Aymeric Augustin</name>
-						<work>---------+++++++++++++++</work>
+						<work>----------++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Baptiste Mispelon</name>
@@ -5995,7 +6529,7 @@
 					</author>
 					<author>
 						<name>Claude Paroz</name>
-						<work>---++++++</work>
+						<work>---+++++++</work>
 					</author>
 					<author>
 						<name>Daniele Procida</name>
@@ -6063,7 +6597,7 @@
 					</author>
 					<author>
 						<name>Ramiro Morales</name>
-						<work>.</work>
+						<work>+</work>
 					</author>
 					<author>
 						<name>Rocky Meza</name>
@@ -6117,7 +6651,11 @@
 					</author>
 					<author>
 						<name>Baptiste Mispelon</name>
-						<work>--++++</work>
+						<work>-++++</work>
+					</author>
+					<author>
+						<name>Brendon Crawford</name>
+						<work>.</work>
 					</author>
 					<author>
 						<name>Carl Meyer</name>
@@ -6156,6 +6694,10 @@
 						<work>-+</work>
 					</author>
 					<author>
+						<name>Michael Manfre</name>
+						<work>.</work>
+					</author>
+					<author>
 						<name>Preston Holmes</name>
 						<work>.</work>
 					</author>
@@ -6172,7 +6714,7 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>3311</modified_rows>
+				<modified_rows>3332</modified_rows>
 			</period>
 			<period>
 				<name>2013-05</name>
@@ -6182,31 +6724,451 @@
 						<work>.</work>
 					</author>
 					<author>
+						<name>Andrea Crotti</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Andrew Godwin</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Andrew Jesaitis</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Anssi Kääriäinen</name>
+						<work>----+++</work>
+					</author>
+					<author>
+						<name>Axel Hecht</name>
+						<work>.</work>
+					</author>
+					<author>
 						<name>Aymeric Augustin</name>
+						<work>--++++</work>
+					</author>
+					<author>
+						<name>Baptiste Mispelon</name>
+						<work>-++++</work>
+					</author>
+					<author>
+						<name>Bozidar Benko</name>
 						<work>+</work>
+					</author>
+					<author>
+						<name>Carl Meyer</name>
+						<work>------------+++++++++++++</work>
 					</author>
 					<author>
 						<name>Claude Paroz</name>
-						<work>+</work>
+						<work>----+++++++++++++++++</work>
 					</author>
 					<author>
-						<name>Florian Apolloner</name>
+						<name>Daniel Lindsley</name>
+						<work>+++</work>
+					</author>
+					<author>
+						<name>Deni Bertovic</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Diederik van der Boor</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Donald Stufft</name>
+						<work>++</work>
+					</author>
+					<author>
+						<name>Emil Stenström</name>
 						<work>--++</work>
 					</author>
 					<author>
+						<name>Eric Urban</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Erik Romijn</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Filipa Andrade</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Florian Apolloner</name>
+						<work>-++</work>
+					</author>
+					<author>
+						<name>Gavin Wahl</name>
+						<work>++</work>
+					</author>
+					<author>
+						<name>Honza Kral</name>
+						<work>-------++++++</work>
+					</author>
+					<author>
+						<name>Jacob Burch</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Jeroen Dekkers</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Jorge Bastida</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Karol Sikora</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Krzysztof Jurewicz</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Loic Bistuer</name>
+						<work>.</work>
+					</author>
+					<author>
 						<name>Luke Plant</name>
-						<work>--------++++++++++++++++</work>
+						<work>---+++++++</work>
+					</author>
+					<author>
+						<name>Marc Tamlyn</name>
+						<work>-+</work>
+					</author>
+					<author>
+						<name>Mark Huang</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Mathijs de Bruin</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Matthew Somerville</name>
+						<work>.</work>
 					</author>
 					<author>
 						<name>Mike Fogel</name>
 						<work>.</work>
 					</author>
 					<author>
+						<name>Olivier Sels</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Pablo Recio</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Peter Inglesby</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Preston Holmes</name>
+						<work>-+++++</work>
+					</author>
+					<author>
+						<name>Ramiro Morales</name>
+						<work>----+++++</work>
+					</author>
+					<author>
+						<name>René Fleschenberg</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Ryan Kaskel</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Selwin Ong</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Senko Rasic</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Shai Berger</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Simon Charette</name>
+						<work>.</work>
+					</author>
+					<author>
 						<name>Tai Lee</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Tim Graham</name>
+						<work>++++++++++</work>
+					</author>
+					<author>
+						<name>Tomasz Jaskowski</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Tome Cvitan</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Vlastimil Zíma</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Wiktor Kolodziej</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>zyegfryed</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Łukasz Langa</name>
+						<work>---++++</work>
+					</author>
+				</authors>
+				<modified_rows>10678</modified_rows>
+			</period>
+			<period>
+				<name>2013-06</name>
+				<authors>
+					<author>
+						<name>Alex Gaynor</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Andrew Clark</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Andrew Godwin</name>
+						<work>++++++++++</work>
+					</author>
+					<author>
+						<name>Anssi Kääriäinen</name>
+						<work>-+++++</work>
+					</author>
+					<author>
+						<name>Anton Baklanov</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Axel Haustant</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Aymeric Augustin</name>
+						<work>---------+++++++++++++</work>
+					</author>
+					<author>
+						<name>Baptiste Darthenay</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Baptiste Mispelon</name>
+						<work>-++</work>
+					</author>
+					<author>
+						<name>Bojan Mihelac</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>CHI Cheng</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Chris Streeter</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Chris Wilson</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Christian Metts</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Claude Paroz</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Dan Loewenherz</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Daniel Lindsley</name>
+						<work>+++</work>
+					</author>
+					<author>
+						<name>Danilo Bargen</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Erik Romijn</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Florian Apolloner</name>
+						<work>-----------++++++++++++</work>
+					</author>
+					<author>
+						<name>Florian Hahn</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Gabe Jackson</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Gavin Wahl</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Gilberto Gonçalves</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Jaap Roes</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Jacob Kaplan-Moss</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>James Aylett</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Javier Mansilla</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Loic Bistuer</name>
+						<work>----+++++++++++++++</work>
+					</author>
+					<author>
+						<name>Marc Tamlyn</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Matt Robenolt</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Oliver Beattie</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Ramiro Morales</name>
+						<work>--------+</work>
+					</author>
+					<author>
+						<name>Russell Keith-Magee</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Shai Berger</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Simon Charette</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Stephen Burrows</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Tim Graham</name>
+						<work>-++++</work>
+					</author>
+					<author>
+						<name>Tom Christie</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Tomek Paczkowski</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Wilfred Hughes</name>
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>841</modified_rows>
+				<modified_rows>7121</modified_rows>
+			</period>
+			<period>
+				<name>2013-07</name>
+				<authors>
+					<author>
+						<name>Alex Gaynor</name>
+						<work>++</work>
+					</author>
+					<author>
+						<name>Aymeric Augustin</name>
+						<work>-----------------------++</work>
+					</author>
+					<author>
+						<name>Benjamin Kagia</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Christopher Medrela</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Claude Paroz</name>
+						<work>--++</work>
+					</author>
+					<author>
+						<name>Joeri Bekker</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Karol Sikora</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Loic Bistuer</name>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Mathias Andre</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Shai Berger</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Simon Charette</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>SusanTan</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Tim Graham</name>
+						<work>-+</work>
+					</author>
+					<author>
+						<name>Tomáš Ehrlich</name>
+						<work>.</work>
+					</author>
+					<author>
+						<name>ersran9</name>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>5012</modified_rows>
 			</period>
 		</periods>
 	</timeline>
@@ -6235,15 +7197,16 @@
 			<extension>html</extension>
 			<extension>TXT</extension>
 			<extension>po</extension>
-			<extension>graffle</extension>
+			<extension>css</extension>
 			<extension>vrt</extension>
 			<extension>thtml</extension>
 			<extension>rst</extension>
 			<extension>bat</extension>
 			<extension>csv</extension>
 			<extension>svg</extension>
+			<extension>djtpl</extension>
 			<extension>sh</extension>
-			<extension>css</extension>
+			<extension>graffle</extension>
 			<extension>eot</extension>
 		</unused>
 	</extensions>

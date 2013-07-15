@@ -1,5 +1,5 @@
 <gitinspector>
-	<version>0.2.2</version>
+	<version>0.3.0</version>
 	<changes>
 		<message>The following historical commit information, by author, was found in the repository</message>
 		<authors>
@@ -50,7 +50,7 @@
 				<commits>25</commits>
 				<insertions>11778</insertions>
 				<deletions>8381</deletions>
-				<percentage-of-changes>4.92</percentage-of-changes>
+				<percentage-of-changes>4.91</percentage-of-changes>
 			</author>
 			<author>
 				<name>Anders Carlsson</name>
@@ -61,10 +61,10 @@
 			</author>
 			<author>
 				<name>Behdad Esfahbod</name>
-				<commits>1182</commits>
-				<insertions>72489</insertions>
-				<deletions>100047</deletions>
-				<percentage-of-changes>42.08</percentage-of-changes>
+				<commits>1184</commits>
+				<insertions>72496</insertions>
+				<deletions>100054</deletions>
+				<percentage-of-changes>42.06</percentage-of-changes>
 			</author>
 			<author>
 				<name>Benjamin Otte</name>
@@ -376,10 +376,10 @@
 			</author>
 			<author>
 				<name>Matthias Clasen</name>
-				<commits>58</commits>
-				<insertions>1380</insertions>
-				<deletions>695</deletions>
-				<percentage-of-changes>0.51</percentage-of-changes>
+				<commits>60</commits>
+				<insertions>1495</insertions>
+				<deletions>746</deletions>
+				<percentage-of-changes>0.55</percentage-of-changes>
 			</author>
 			<author>
 				<name>Matthias Warkus</name>
@@ -418,10 +418,10 @@
 			</author>
 			<author>
 				<name>Owen Taylor</name>
-				<commits>562</commits>
+				<commits>563</commits>
 				<insertions>94453</insertions>
 				<deletions>50521</deletions>
-				<percentage-of-changes>35.36</percentage-of-changes>
+				<percentage-of-changes>35.34</percentage-of-changes>
 			</author>
 			<author>
 				<name>Owen W. Taylor</name>
@@ -593,8 +593,8 @@
 			</author>
 			<author>
 				<name>Behdad Esfahbod</name>
-				<rows>19194</rows>
-				<percentage-in-comments>21.21</percentage-in-comments>
+				<rows>19174</rows>
+				<percentage-in-comments>21.24</percentage-in-comments>
 			</author>
 			<author>
 				<name>Benjamin Otte</name>
@@ -622,7 +622,7 @@
 				<percentage-in-comments>32.52</percentage-in-comments>
 			</author>
 			<author>
-				<name>Chunwei Fan</name>
+				<name>Chun-wei Fan</name>
 				<rows>318</rows>
 				<percentage-in-comments>7.23</percentage-in-comments>
 			</author>
@@ -687,7 +687,7 @@
 				<percentage-in-comments>17.07</percentage-in-comments>
 			</author>
 			<author>
-				<name>Jasper St Pierre</name>
+				<name>Jasper St. Pierre</name>
 				<rows>114</rows>
 				<percentage-in-comments>30.70</percentage-in-comments>
 			</author>
@@ -717,7 +717,7 @@
 				<percentage-in-comments>8.75</percentage-in-comments>
 			</author>
 			<author>
-				<name>John J5 Palmieri</name>
+				<name>John (J5) Palmieri</name>
 				<rows>10</rows>
 				<percentage-in-comments>100.00</percentage-in-comments>
 			</author>
@@ -773,8 +773,8 @@
 			</author>
 			<author>
 				<name>Matthias Clasen</name>
-				<rows>747</rows>
-				<percentage-in-comments>57.83</percentage-in-comments>
+				<rows>841</rows>
+				<percentage-in-comments>51.37</percentage-in-comments>
 			</author>
 			<author>
 				<name>Michael Vogt</name>
@@ -798,16 +798,16 @@
 			</author>
 			<author>
 				<name>Owen Taylor</name>
-				<rows>26654</rows>
-				<percentage-in-comments>26.86</percentage-in-comments>
+				<rows>26644</rows>
+				<percentage-in-comments>26.87</percentage-in-comments>
 			</author>
 			<author>
-				<name>Owen W Taylor</name>
+				<name>Owen W. Taylor</name>
 				<rows>12</rows>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
-				<name>Padraig OBriain</name>
+				<name>Padraig O'Briain</name>
 				<rows>11</rows>
 				<percentage-in-comments>36.36</percentage-in-comments>
 			</author>
@@ -3719,14 +3719,32 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
-						<work>++</work>
+						<work>.</work>
 					</author>
 					<author>
 						<name>José Aliste</name>
-						<work>---------------------++</work>
+						<work>--</work>
+					</author>
+					<author>
+						<name>Matthias Clasen</name>
+						<work>--------+++++++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>21</modified_rows>
+				<modified_rows>168</modified_rows>
+			</period>
+			<period>
+				<name>2013-06</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<work>------++++++</work>
+					</author>
+					<author>
+						<name>Matthias Clasen</name>
+						<work>++++++++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>33</modified_rows>
 			</period>
 		</periods>
 	</timeline>
@@ -3775,7 +3793,6 @@
 			<extension>C</extension>
 			<extension>docs</extension>
 			<extension>doap</extension>
-			<extension>bat</extension>
 			<extension>vspropsin</extension>
 			<extension>hh</extension>
 			<extension>bdf</extension>
@@ -3783,6 +3800,7 @@
 			<extension>vcxproj</extension>
 			<extension>FTL</extension>
 			<extension>types</extension>
+			<extension>bat</extension>
 			<extension>TXT</extension>
 			<extension>utf</extension>
 			<extension>vcproj</extension>

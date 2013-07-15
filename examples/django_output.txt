@@ -1,365 +1,453 @@
 The following historical commit information, by author, was found in the
 repository:
 
-Author               Commits   Insertions   Deletions   % of changes
-Adam Wentz                 1            8           3           0.00
-Adrian Holovaty         1613        67662       35079          16.01
-Adrien Lemaire             1           32          32           0.01
-Aleksandra Sendecka        1            9           1           0.00
-Alex Gaynor              267        14917       13016           4.35
-Alexey Boriskin            5           87          34           0.02
-Alisson                    1            1          12           0.00
-Aljosa Mohorovic           1           34          10           0.01
-Andreas                    1            5           1           0.00
-Andreas Hug                1           23           3           0.00
-Andrei Antoukh             3          379          19           0.06
-Andrew Godwin             20          207         119           0.05
-Andrew Gorcester           1          103          27           0.02
-Andrew Jesaitis            5           22          30           0.01
-Andrews Medina             1            1           1           0.00
-Anssi Kääriäinen         165         7334        3549           1.70
-Anton Baklanov             2           40           0           0.01
-Anton I. Sipos             2           41           2           0.01
-Aviral Dasgupta            2           20           5           0.00
-Aymeric Augustin         524        17297       20956           5.96
-Baptiste Mispelon         17          470         206           0.11
-Bas Peschier               1           20           0           0.00
-Ben Spaulding              1            8           8           0.00
-Brandon Adams              1            1           1           0.00
-Brendan MacDonell          1            6           1           0.00
-Brian Galey                2           11           8           0.00
-Brian Rosner              99         9841        4106           2.17
-Caleb Smith                1           22           0           0.00
-Carl Meyer               103         5510        2243           1.21
-Carny Cheng                1           15           0           0.00
-Chris Beaven              52         1488         382           0.29
-Chris Khoo                 1            5           1           0.00
-Chris Lawlor               1           41          34           0.01
-Christoph Sieghart         1           19           1           0.00
-Christopher Medrela        1           15           2           0.00
-Claude Paroz             514        24373       21683           7.18
-Collin Anderson            1            1           1           0.00
-Dan Loewenherz             1            1           1           0.00
-Daniel Hepper              2           54           2           0.01
-Daniele Procida            2            1           2           0.00
-Danilo Bargen              1            5           2           0.00
-Dave Hall                  1           15          18           0.01
-David Cramer               4           39          19           0.01
-David Fischer              1            1           1           0.00
-Deric Crago                1           29           1           0.00
-Diederik van der Boo       2           45          12           0.01
-Dmitry Medvinsky           1           38           3           0.01
-Dmitry Shevchenko          1            1           1           0.00
-Donald Stufft              2           62           5           0.01
-Eduardo Cereto Carva       1           15           0           0.00
-Edward Tjörnhammar         1           23           5           0.00
-Erik Romijn                2           56           4           0.01
-Flavio Curella             2           51           7           0.01
-Florian Apolloner         59         1186         914           0.33
-Florian Hahn               2           72           1           0.01
-Gabriel Hurley             3           69          13           0.01
-Gary Wilson Jr           207         5556        5547           1.73
-Gavin Wahl                 1           13          13           0.00
-Georg Bauer               70          583         219           0.12
-George Hickman             1           14           3           0.00
-George Song                1            9           1           0.00
-Grzegorz Nosek             1           19           2           0.00
-Guilherme Gondim           1            1           1           0.00
-Hannes Struss              1           50           2           0.01
-Hernan Lozano              1            7           5           0.00
-Hiroki Kiyohara            1           70          66           0.02
-Honza Kral                 9          109          56           0.03
-Honza Král                22          778         121           0.14
-Horst Gutmann              2           58          36           0.01
-Ian Clelland              11          140          70           0.03
-Ian Kelly                 84         1131         550           0.26
-Idan Gazit                 1           12           7           0.00
-Igor Támara                1           13           4           0.00
-Jacob Kaplan-Moss        631        34270       15578           7.77
-James Bennett             56          580         125           0.11
-Jan Bednařík               2           24           2           0.00
-Jani Tiainen               1            5           4           0.00
-Jann Kleen                 1           36           3           0.01
-Jannis Leidel            594        38838        9928           7.60
-Jarek Zgoda                1            1           1           0.00
-Javier Mansilla            1           87           3           0.01
-Jens Page                  1           19          10           0.00
-Jeremy Dunck               1           11           0           0.00
-Jeroen Dekkers             1            1           1           0.00
-Joe Friedl                 1           15           2           0.00
-Joeri Bekker               1            6           1           0.00
-Joseph Kocherhans         55         3497        1046           0.71
-Josh Smeaton               1           21           3           0.00
-Juan Catalano              4           35          11           0.01
-Juan Pedro Fisanotti       1           70           0           0.01
-Julien Phalip            126         7853        2297           1.58
-Justin Bronn             236        25445        5621           4.84
-Karen Tracey             185         4843        1029           0.92
-Kaspars Sprogis            1           18          13           0.00
-Kent Hauser                1            5           1           0.00
-Klaas van Schelven         2            5           1           0.00
-Konrad Hałas               2           25           4           0.00
-Lennart Regebro            1           20           3           0.00
-Loic Bistuer               3          616         255           0.14
-Loic Raucy                 1           11           4           0.00
-Ludovic Delaveau           1           15           1           0.00
-Luke Plant               315        13792        4431           2.84
-Malcolm Tredinnick      1221        39618       12130           8.06
-Marc Aymerich              1            5           1           0.00
-Marc Neuwirth              1           11          11           0.00
-Marc Tamlyn                9          173          37           0.03
-Marcin Biernat             2           55           2           0.01
-Martey Dodoo               1            2           4           0.00
-Marti Raudsepp             1            1           1           0.00
-Mateusz Haligowski         1           77           5           0.01
-Mathijs de Bruin           1            3           0           0.00
-Matt Boersma              28          279         186           0.07
-Matt Robenolt              2           24          14           0.01
-Matthew Tretter            2          109          96           0.03
-Matthew Wood               1           66          23           0.01
-Michael Farrell            1           38           2           0.01
-Michael Manfre             2           71          26           0.02
-Michael Newman             1           17           2           0.00
-Michael van Tellinge       1           22           1           0.00
-Mike Fogel                 1            0          21           0.00
-Mike Grouchy               3           32           8           0.01
-Mike Johnson               2           29           4           0.01
-Mitar                      4           11           2           0.00
-Nick Sandford              6          265          80           0.05
-Nicola Larosa              1           35          12           0.01
-Not Carl                   2            7           8           0.00
-Nuno Maltez                1           22           0           0.00
-Pablo Recio                1            1           0           0.00
-Patryk Zawadzki            1           33           2           0.01
-Paul Collins               1           52           1           0.01
-Paul McMillan             35         1189         271           0.23
-Piet Delport               1            1           1           0.00
-Preston Holmes            29          775         118           0.14
-Preston Timmons           18          779        1346           0.33
-Rafal Stozek               1            1           1           0.00
-Ramiro Morales           256         8981        4861           2.16
-Rigel Di Scala             1            1           1           0.00
-Riley Strong               1            1           1           0.00
-Rocky Meza                 1            1           1           0.00
-Russell Keith-Magee     1133        79559       47157          19.75
-Ryan Kaskel                1            1           1           0.00
-Sean Breant                1           16           1           0.00
-Sebastián Magrí          1           53           9           0.01
-Simon Charette            19          629         236           0.13
-Simon Kerr                 1            2           2           0.00
-Simon Meers                4           19          15           0.01
-Simon Willison             3           39           4           0.01
-Stephan Jaekel             3           78          17           0.01
-Stephen Burrows            1           31           5           0.01
-Tai Lee                    2           64           8           0.01
-Thomas Bartelmess          1            2           0           0.00
-Tim Graham                15          104          47           0.02
-Tobias McNulty             1           17           0           0.00
-Tom Christie               2           15           1           0.00
-Tom Insam                  2            8           0           0.00
-Tom Terrace                1            2           2           0.00
-Tomasz Rybak               1           92           5           0.02
-Tomek Paczkowski           4          103          11           0.02
-Travis Swicegood           6          261          29           0.05
-Tyler Ball                 1            2           2           0.00
-Ulrich Petri               1           45           1           0.01
-Vebjorn Ljosa              1            5           1           0.00
-Vladimir A Filonov         1           98          19           0.02
-Vladimír Macek             1           18          10           0.00
-Wiktor Kolodziej           2           70          20           0.01
-Wilson Miner               4            6           5           0.00
-Zbigniew Siciarz           2           62           3           0.01
-danger                     1            3           2           0.00
-fako                       1            1           1           0.00
-konarkmodi                 2           85          52           0.02
-kspi                       1            1           1           0.00
-martin.bohacek             1            7           2           0.00
-matiasb                    4           31           6           0.01
-maurizio                   1            5           4           0.00
-mpaolini                   1            1           1           0.00
-orblivion                  1            1           1           0.00
-vanschelven                1            2           2           0.00
-Łukasz Langa               5          173          42           0.03
+Author                     Commits    Insertions      Deletions    % of changes
+Adam Wentz                       1             8              3            0.00
+Adrian Holovaty               1613         67662          35079           15.48
+Adrien Lemaire                   1            32             32            0.01
+Aleksandra Sendecka              1             9              1            0.00
+Alex Gaynor                    279         15242          13112            4.27
+Alexey Boriskin                  5            87             34            0.02
+Alisson                          1             1             12            0.00
+Aljosa Mohorovic                 1            34             10            0.01
+Andrea Crotti                    1             2              0            0.00
+Andreas                          1             5              1            0.00
+Andreas Hug                      1            23              3            0.00
+Andrei Antoukh                   3           379             19            0.06
+Andrew Clark                     1            17              2            0.00
+Andrew Godwin                   25           824            134            0.14
+Andrew Gorcester                 1           103             27            0.02
+Andrew Jesaitis                  6            28             31            0.01
+Andrews Medina                   1             1              1            0.00
+Anssi Kääriäinen               187          7784           3919            1.76
+Anton Baklanov                   3            76             10            0.01
+Anton I. Sipos                   2            41              2            0.01
+Aviral Dasgupta                  2            20              5            0.00
+Axel Haustant                    1            26              2            0.00
+Axel Hecht                       1             1              1            0.00
+Aymeric Augustin               569         18448          24479            6.47
+Baptiste Darthenay               1             2              2            0.00
+Baptiste Mispelon               27           835            367            0.18
+Bas Peschier                     1            20              0            0.00
+Ben Spaulding                    1             8              8            0.00
+Benjamin Kagia                   1            55             16            0.01
+Bojan Mihelac                    1            19              2            0.00
+Bozidar Benko                    1            72             30            0.02
+Brandon Adams                    1             1              1            0.00
+Brendan MacDonell                1             6              1            0.00
+Brendon Crawford                 1             7              3            0.00
+Brian Galey                      2            11              8            0.00
+Brian Rosner                    99          9841           4106            2.10
+CHI Cheng                        1             4              0            0.00
+Caleb Smith                      1            22              0            0.00
+Carl Meyer                     106          6329           2995            1.40
+Carny Cheng                      1            15              0            0.00
+Chris Beaven                    52          1488            382            0.28
+Chris Khoo                       1             5              1            0.00
+Chris Lawlor                     1            41             34            0.01
+Chris Streeter                   1            23              0            0.00
+Chris Wilson                     1            26              2            0.00
+Christian Metts                  1             1              1            0.00
+Christoph Sieghart               1            19              1            0.00
+Christopher Medrela              2            18              3            0.00
+Claude Paroz                   563         25862          22265            7.25
+Collin Anderson                  1             1              1            0.00
+Craig Blaszczyk                  1            73             10            0.01
+Dan Loewenherz                   2             3              5            0.00
+Daniel Hepper                    2            54              2            0.01
+Daniel Lindsley                  3           411             61            0.07
+Daniele Procida                  2             1              2            0.00
+Danilo Bargen                    2             6              4            0.00
+Dave Hall                        1            15             18            0.00
+David Cramer                     4            39             19            0.01
+David Fischer                    1             1              1            0.00
+Deni Bertovic                    1            16              0            0.00
+Deric Crago                      1            29              1            0.00
+Diederik van der Boo             3            56             14            0.01
+Dmitry Medvinsky                 1            38              3            0.01
+Dmitry Shevchenko                1             1              1            0.00
+Donald Stufft                    7           227             22            0.04
+Eduardo Cereto Carva             1            15              0            0.00
+Edward Tjörnhammar               1            23              5            0.00
+Emil Stenström                  1           154            130            0.04
+Eric Urban                       1             5              4            0.00
+Erik Romijn                     10           243             67            0.05
+Filipa Andrade                   1             4              0            0.00
+Flavio Curella                   2            51              7            0.01
+Florian Apolloner               73          1921           1596            0.53
+Florian Hahn                     3           153             20            0.03
+Gabe Jackson                     1            26             27            0.01
+Gabriel Hurley                   3            69             13            0.01
+Gary Wilson Jr                 207          5556           5547            1.67
+Gavin Wahl                       4           175             34            0.03
+Georg Bauer                     70           583            219            0.12
+George Hickman                   1            14              3            0.00
+George Song                      1             9              1            0.00
+Gilberto Gonçalves               2            71              3            0.01
+Grzegorz Nosek                   1            19              2            0.00
+Guilherme Gondim                 1             1              1            0.00
+Hannes Struss                    1            50              2            0.01
+Hernan Lozano                    1             7              5            0.00
+Hiroki Kiyohara                  1            70             66            0.02
+Honza Kral                      10           536            498            0.16
+Honza Král                      22           778            121            0.14
+Horst Gutmann                    2            58             36            0.01
+Ian Clelland                    11           140             70            0.03
+Ian Kelly                       84          1131            550            0.25
+Idan Gazit                       1            12              7            0.00
+Igor Támara                      1            13              4            0.00
+Jaap Roes                        1            21              8            0.00
+Jacob Burch                      3            85             36            0.02
+Jacob Kaplan-Moss              633         34275          15583            7.51
+James Aylett                     1             0              1            0.00
+James Bennett                   56           580            125            0.11
+Jan Bednařík                     2            24              2            0.00
+Jani Tiainen                     1             5              4            0.00
+Jann Kleen                       1            36              3            0.01
+Jannis Leidel                  594         38822           9921            7.34
+Jarek Zgoda                      1             1              1            0.00
+Javier Mansilla                  2           104             10            0.02
+Jens Page                        1            19             10            0.00
+Jeremy Dunck                     1            11              0            0.00
+Jeroen Dekkers                   2            26              2            0.00
+Joe Friedl                       1            15              2            0.00
+Joeri Bekker                     2            43              4            0.01
+Jorge Bastida                    2            72             17            0.01
+Joseph Kocherhans               55          3497           1046            0.68
+Josh Smeaton                     1            21              3            0.00
+Juan Catalano                    4            35             11            0.01
+Juan Pedro Fisanotti             1            70              0            0.01
+Julien Phalip                  126          7853           2297            1.53
+Justin Bronn                   236         25445           5621            4.68
+Karen Tracey                   185          4803           1010            0.88
+Karol Sikora                     2           142             23            0.02
+Kaspars Sprogis                  1            18             13            0.00
+Kent Hauser                      1             5              1            0.00
+Klaas van Schelven               2             5              1            0.00
+Konrad Hałas                     2            25              4            0.00
+Krzysztof Jurewicz               1            10              1            0.00
+Lennart Regebro                  1            20              3            0.00
+Loic Bistuer                    13          1618            517            0.32
+Loic Raucy                       1            11              4            0.00
+Ludovic Delaveau                 1            15              1            0.00
+Luke Plant                     317         13853           4447            2.76
+Malcolm Tredinnick            1222         39618          12130            7.80
+Marc Aymerich                    1             5              1            0.00
+Marc Neuwirth                    1            11             11            0.00
+Marc Tamlyn                     13           317            142            0.07
+Marcin Biernat                   2            55              2            0.01
+Mark Huang                       1            22              1            0.00
+Martey Dodoo                     1             2              4            0.00
+Marti Raudsepp                   2             4              4            0.00
+Mateusz Haligowski               1            77              5            0.01
+Mathias Andre                    1             1              1            0.00
+Mathijs de Bruin                 2            60             13            0.01
+Matt Boersma                    29           319            205            0.08
+Matt Robenolt                    3            29             16            0.01
+Matthew Somerville               1            33              2            0.01
+Matthew Tretter                  2           109             96            0.03
+Matthew Wood                     1            66             23            0.01
+Michael Farrell                  1            38              2            0.01
+Michael Manfre                   3            49              5            0.01
+Michael Newman                   1            17              2            0.00
+Michael van Tellinge             1            22              1            0.00
+Mike Fogel                       3            27             48            0.01
+Mike Grouchy                     3            32              8            0.01
+Mike Johnson                     2            29              4            0.00
+Mitar                            4            11              2            0.00
+Nick Sandford                    6           265             80            0.05
+Nicola Larosa                    1            35             12            0.01
+Not Carl                         2             7              8            0.00
+Nuno Maltez                      1            22              0            0.00
+Oliver Beattie                   1            33              2            0.01
+Olivier Sels                     1            35             28            0.01
+Pablo Recio                      2            36              1            0.01
+Patryk Zawadzki                  1            33              2            0.01
+Paul Collins                     1            52              1            0.01
+Paul McMillan                   35          1189            271            0.22
+Peter Inglesby                   1             1              1            0.00
+Piet Delport                     1             1              1            0.00
+Preston Holmes                  31          1113            187            0.20
+Preston Timmons                 18           779           1346            0.32
+Rafal Stozek                     1             1              1            0.00
+Ramiro Morales                 279          9538           5674            2.29
+René Fleschenberg                1             1              1            0.00
+Rigel Di Scala                   1             1              1            0.00
+Riley Strong                     1             1              1            0.00
+Rocky Meza                       1             1              1            0.00
+Russell Keith-Magee           1136         79591          47171           19.10
+Ryan Kaskel                      2            21              2            0.00
+Sean Breant                      1            16              1            0.00
+Sebastián Magrí                1            53              9            0.01
+Selwin Ong                       1            57              0            0.01
+Senko Rasic                      5            85             18            0.02
+Shai Berger                     13           175             37            0.03
+Simon Charette                  23           718            276            0.15
+Simon Kerr                       1             2              2            0.00
+Simon Meers                      4            19             15            0.01
+Simon Willison                   3            39              4            0.01
+Stephan Jaekel                   3            78             17            0.01
+Stephen Burrows                  2            72              7            0.01
+SusanTan                         1             2              1            0.00
+Tai Lee                          3           119             16            0.02
+Thomas Bartelmess                1             2              0            0.00
+Tim Graham                      52          1113            326            0.22
+Tobias McNulty                   1            17              0            0.00
+Tom Christie                     3            15              3            0.00
+Tom Insam                        2             8              0            0.00
+Tom Terrace                      1             2              2            0.00
+Tomasz Jaskowski                 1            14              0            0.00
+Tomasz Rybak                     1            92              5            0.01
+Tome Cvitan                      1            21              2            0.00
+Tomek Paczkowski                 5           173             35            0.03
+Tomáš Ehrlich                    1             4              0            0.00
+Travis Swicegood                 6           261             29            0.04
+Tyler Ball                       1             2              2            0.00
+Ulrich Petri                     1            45              1            0.01
+Vebjorn Ljosa                    1             5              1            0.00
+Vladimir A Filonov               1            98             19            0.02
+Vladimír Macek                   1            18             10            0.00
+Vlastimil Zíma                   1            38              1            0.01
+Wiktor Kolodziej                 3            92             22            0.02
+Wilfred Hughes                   1            18              1            0.00
+Wilson Miner                     4             6              5            0.00
+Zbigniew Siciarz                 2            62              3            0.01
+danger                           1             3              2            0.00
+ersran9                          1            10              7            0.00
+fako                             1             1              1            0.00
+konarkmodi                       2            85             52            0.02
+kspi                             1             1              1            0.00
+martin.bohacek                   1             7              2            0.00
+matiasb                          4            31              6            0.01
+maurizio                         1             5              4            0.00
+mpaolini                         1             1              1            0.00
+orblivion                        1             1              1            0.00
+vanschelven                      1             2              2            0.00
+zyegfryed                        1            37             31            0.01
+Łukasz Langa                    14           430            249            0.10
 
 Below are the number of rows from each author that have survived and are still
 intact in the current revision:
 
-Author                     Rows   % in comments
-Adam Wentz                    8            0.00
-Adrian Holovaty           16245           32.02
-Adrien Lemaire               16           31.25
-Aleksandra Sendecka           4            0.00
-Alex Gaynor                6595            9.23
-Alexey Boriskin              88            3.41
-Alisson                       1            0.00
-Aljosa Mohorovic             27            0.00
-Andreas                       5           40.00
-Andreas Hug                  19           15.79
-Andrei Antoukh              357            3.36
-Andrew Godwin               128           12.50
-Andrew Gorcester             86           34.88
-Andrew Jesaitis              15           13.33
-Andrews Medina                1            0.00
-Anssi Kääriäinen           6104           24.13
-Anton Baklanov               36           16.67
-Anton I Sipos                35           22.86
-Aviral Dasgupta              13           38.46
-Aymeric Augustin          13792           15.65
-Baptiste Mispelon           450           16.67
-Bas Peschier                 20           10.00
-Ben Spaulding                 8           87.50
-Brandon Adams                 1          100.00
-Brendan MacDonell             5            0.00
-Brian Galey                   9           33.33
-Brian Rosner               4123           14.60
-Caleb Smith                  21           19.05
-Carl Meyer                 4083           15.09
-Carny Cheng                  15            0.00
-Chris Beaven               1145           22.88
-Chris Khoo                    4            0.00
-Chris Lawlor                 37            0.00
-Christoph Sieghart           15           33.33
-Christopher Medrela           7           28.57
-Claude Paroz              18753           12.45
-Collin Anderson               1          100.00
-Craig Blaszczyk              52            0.00
-Dan Loewenherz                1            0.00
-Daniel Hepper                50           12.00
-Daniele Procida               1            0.00
-Danilo Bargen                 5           20.00
-Dave Hall                    15            0.00
-David Cramer                 21            0.00
-David Fischer                 1          100.00
-Deric Crago                  15           33.33
-Diederik van der Boo         44           31.82
-Dmitry Medvinsky             37           24.32
-Dmitry Shevchenko             1            0.00
-Donald Stufft                57           31.58
-Eduardo Cereto Carva         15           26.67
-Edward Tjörnhammar           19           15.79
-Erik Romijn                  31           22.58
-Flavio Curella               36           16.67
-Florian Apolloner          1077           11.51
-Florian Hahn                 61           59.02
-Gabriel Hurley               54           16.67
-Gary Wilson Jr             2851           37.18
-Gavin Wahl                   13          100.00
-Georg Bauer                 236           41.53
-George Hickman               11           36.36
-George Song                   8           12.50
-Grzegorz Nosek                1            0.00
-Guilherme Gondim              1          100.00
-Hannes Struss                48           10.42
-Hernan Lozano                 7            0.00
-Hiroki Kiyohara              70            1.43
-Honza Kral                   62            9.68
-Honza Král                  600           11.33
-Horst Gutmann                49           26.53
-Ian Clelland                136            5.15
-Ian Kelly                   614           42.51
-Idan Gazit                   12            0.00
-Igor Támara                  13           69.23
-Jacob KaplanMoss          14094           24.30
-James Bennett               254           75.59
-Jan Bednařík                  9           22.22
-Jani Tiainen                  5           40.00
-Jann Kleen                   35           14.29
-Jannis Leidel             20358           19.05
-Javier Mansilla              77           11.69
-Jens Page                    18            0.00
-Jeremy Dunck                 10            0.00
-Jeroen Dekkers                1            0.00
-Joe Friedl                   15            6.67
-Joeri Bekker                  6           50.00
-Joseph Kocherhans          2033           14.07
-Josh Smeaton                 21           90.48
-Juan Catalano                33           27.27
-Juan Pedro Fisanotti         70           15.71
-Julien Phalip              4909           24.89
-Justin Bronn              16922           24.65
-Karen Tracey               2681           20.85
-Kaspars Sprogis              18            0.00
-Kent Hauser                   5           20.00
-Klaas van Schelven            5            0.00
-Konrad Hałas                  8            0.00
-Lennart Regebro              20            5.00
-Loic Bistuer                609           12.48
-Loic Raucy                    2           50.00
-Ludovic Delaveau             15            6.67
-Luke Plant                 8918           25.62
-Malcolm Tredinnick        11599           29.43
-Marc Aymerich                 5            0.00
-Marc Neuwirth                11            0.00
-Marc Tamlyn                 149           14.09
-Marcin Biernat               26           30.77
-Martey Dodoo                  2          100.00
-Marti Raudsepp                1          100.00
-Mateusz Haligowski           72           23.61
-Mathijs de Bruin              3           33.33
-Matt Boersma                151           49.01
-Matt Robenolt                19           15.79
-Matthew Tretter             100           30.00
-Matthew Wood                 66           28.79
-Michael Farrell              38           26.32
-Michael Manfre               22            9.09
-Michael Newman                2            0.00
-Michael van Tellinge         19            5.26
-Mike Grouchy                 32            9.38
-Mike Johnson                 27           22.22
-Mitar                        10            0.00
-Nick Sandford               178           14.04
-Nicola Larosa                23            0.00
-Not Carl                      6            0.00
-Nuno Maltez                  16           56.25
-Patryk Zawadzki              25            4.00
-Paul Collins                 51           31.37
-Paul McMillan               878           20.16
-Piet Delport                  1          100.00
-Preston Holmes              648           21.76
-Preston Timmons             189            6.35
-Rafal Stozek                  1            0.00
-Ramiro Morales             5945           17.34
-Rigel Di Scala                1          100.00
-Riley Strong                  1          100.00
-Rocky Meza                    1          100.00
-Russell KeithMagee        49228           15.88
-Ryan Kaskel                   1            0.00
-Sean Breant                  12            0.00
-Sebastian Magri              41           17.07
-Simon Charette              567           11.64
-Simon Kerr                    2          100.00
-Simon Meers                   6            0.00
-Simon Willison               11            9.09
-Stephan Jaekel               61           13.11
-Stephen Burrows              30           16.67
-Tai Lee                      58           15.52
-Thomas Bartelmess             2            0.00
-Tim Graham                   84           46.43
-Timo Graham                   7           14.29
-Tobias McNulty               16           25.00
-Tom Christie                  8            0.00
-Tom Insam                     8           25.00
-Tom Terrace                   2          100.00
-Tomasz Rybak                 54           11.11
-Tomek Paczkowski             95           11.58
-Travis Swicegood            192            9.38
-Ulrich Petri                 45            0.00
-Vebjorn Ljosa                 5           20.00
-Vladimir A Filonov           88           42.05
-Vladimír Macek               14            0.00
-Wiktor Kolodziej             70           15.71
-Wilson Miner                  2            0.00
-Zbigniew Siciarz             47           29.79
-danger                        2            0.00
-konarkmodi                   85            0.00
-kspi                          1            0.00
-martinbohacek                 7            0.00
-matiasb                      31            3.23
-maurizio                      4            0.00
-mpaolini                      1            0.00
-orblivion                     1          100.00
-vanschelven                   2            0.00
-Łukasz Langa                142            7.75
+Author                     Rows       % in comments
+Adam Wentz                    8                0.00
+Adrian Holovaty           15988               13.58
+Adrien Lemaire               16               31.25
+Aleksandra Sendecka           4                0.00
+Alex Gaynor                6747                6.18
+Alexey Boriskin              84                3.57
+Alisson                       1                0.00
+Aljosa Mohorovic             27                0.00
+Andrea Crotti                 2              100.00
+Andreas                       5               40.00
+Andreas Hug                  19               10.53
+Andrei Antoukh              357                3.36
+Andrew Clark                 16               25.00
+Andrew Godwin               735                5.85
+Andrew Gorcester             89               33.71
+Andrew Jesaitis              21               14.29
+Andrews Medina                1                0.00
+Anssi Kääriäinen           6442               12.99
+Anton Baklanov               71                8.45
+Anton I. Sipos               35               20.00
+Aviral Dasgupta              13               15.38
+Axel Hecht                    1                0.00
+Aymeric Augustin          14572                9.20
+Baptiste Darthenay            2                0.00
+Baptiste Mispelon           758                6.86
+Bas Peschier                 19               10.53
+Ben Spaulding                 8                0.00
+Benjamin Kagia               55                5.45
+Bojan Mihelac                19               10.53
+Bozidar Benko                59                5.08
+Brandon Adams                 1              100.00
+Brendan MacDonell             5                0.00
+Brendon Crawford              7                0.00
+Brian Galey                   9               33.33
+Brian Rosner               4025               10.26
+CHI Cheng                     4                0.00
+Caleb Smith                  21                9.52
+Carl Meyer                 4546                8.10
+Carny Cheng                  15                0.00
+Chris Beaven               1098               10.47
+Chris Khoo                    3                0.00
+Chris Lawlor                 37                0.00
+Chris Streeter               14                7.14
+Chris Wilson                 26               15.38
+Christian Metts               1                0.00
+Christoph Sieghart           18               16.67
+Christopher Medrela          10               40.00
+Claude Paroz              19625                9.94
+Collin Anderson               1              100.00
+Craig Blaszczyk              52                0.00
+Dan Loewenherz                3                0.00
+Daniel Hepper                50                8.00
+Daniel Lindsley             353               16.43
+Daniele Procida               1                0.00
+Danilo Bargen                 6               16.67
+Dave Hall                    15                0.00
+David Cramer                 21                0.00
+David Fischer                 1                0.00
+Deni Bertovic                13                0.00
+Deric Crago                  15               33.33
+Diederik van der Boo         55               34.55
+Dmitry Medvinsky             37                5.41
+Dmitry Shevchenko             1                0.00
+Donald Stufft               213               18.31
+Eduardo Cereto Carva         15               13.33
+Edward Tjörnhammar           19               10.53
+Emil Stenström             154                9.09
+Eric Urban                    5               60.00
+Erik Romijn                 207               10.14
+Filipa Andrade                4                0.00
+Flavio Curella               35               17.14
+Florian Apolloner          1394                5.24
+Florian Hahn                142               14.08
+Gabe Jackson                 24                4.17
+Gabriel Hurley               54                5.56
+Gary Wilson Jr             2787               20.38
+Gavin Wahl                  175                6.86
+Georg Bauer                 235               11.91
+George Hickman               11               18.18
+George Song                   8               12.50
+Gilberto Gonçalves           68                4.41
+Grzegorz Nosek                1                0.00
+Guilherme Gondim              1              100.00
+Hannes Struss                47                8.51
+Hernan Lozano                 7                0.00
+Hiroki Kiyohara              61                1.64
+Honza Kral                  339                3.24
+Honza Král                  571                6.83
+Horst Gutmann                48               22.92
+Ian Clelland                129                3.10
+Ian Kelly                   607               10.87
+Idan Gazit                   11                0.00
+Igor Támara                  13               23.08
+Jaap Roes                    18                0.00
+Jacob Burch                  80                6.25
+Jacob Kaplan-Moss         13648               14.20
+James Bennett               252               18.65
+Jan Bednařík                  9               22.22
+Jani Tiainen                  5               40.00
+Jann Kleen                   35               11.43
+Jannis Leidel             20198               13.25
+Javier Mansilla              89                7.87
+Jens Page                    18                0.00
+Jeremy Dunck                 10                0.00
+Jeroen Dekkers               23               13.04
+Joe Friedl                   15                6.67
+Joeri Bekker                 43               11.63
+Jorge Bastida                71               25.35
+Joseph Kocherhans          1976               10.07
+Josh Smeaton                 21               47.62
+Juan Catalano                33               12.12
+Juan Pedro Fisanotti         70               11.43
+Julien Phalip              4771               14.48
+Justin Bronn              16571               16.43
+Karen Tracey               2657               11.93
+Karol Sikora                123               10.57
+Kaspars Sprogis              18                0.00
+Kent Hauser                   5               20.00
+Klaas van Schelven            5                0.00
+Konrad Hałas                  8                0.00
+Krzysztof Jurewicz            6                0.00
+Lennart Regebro              20                5.00
+Loic Bistuer               1572                4.64
+Loic Raucy                    2               50.00
+Ludovic Delaveau             15                6.67
+Luke Plant                 8810               15.60
+Malcolm Tredinnick        11338               16.22
+Marc Aymerich                 5                0.00
+Marc Neuwirth                11                0.00
+Marc Tamlyn                 266                2.63
+Marcin Biernat               26               19.23
+Mark Huang                   22                0.00
+Martey Dodoo                  2                0.00
+Marti Raudsepp                4                0.00
+Mateusz Haligowski           71               15.49
+Mathias Andre                 1                0.00
+Mathijs de Bruin             59                6.78
+Matt Boersma                149               13.42
+Matt Robenolt                24                4.17
+Matthew Somerville           33                6.06
+Matthew Tretter             101                2.97
+Matthew Wood                 66               12.12
+Michael Farrell              37               16.22
+Michael Manfre               25                8.00
+Michael Newman                2                0.00
+Michael van Tellinge         19                5.26
+Mike Fogel                   25                0.00
+Mike Grouchy                 32                9.38
+Mike Johnson                 27               18.52
+Mitar                        10                0.00
+Nick Sandford               171               11.11
+Nicola Larosa                23                0.00
+Not Carl                      6                0.00
+Nuno Maltez                  16               12.50
+Oliver Beattie               33               15.15
+Olivier Sels                 24                8.33
+Pablo Recio                  33                0.00
+Patryk Zawadzki              24                0.00
+Paul Collins                 48                4.17
+Paul McMillan               827               10.64
+Peter Inglesby                1              100.00
+Piet Delport                  1              100.00
+Preston Holmes              926               13.71
+Preston Timmons             124                6.45
+Rafal Stozek                  1                0.00
+Ramiro Morales             5926               10.78
+René Fleschenberg             1                0.00
+Rigel Di Scala                1                0.00
+Riley Strong                  1              100.00
+Rocky Meza                    1              100.00
+Russell Keith-Magee       45894               10.60
+Ryan Kaskel                  17                0.00
+Sean Breant                  12                0.00
+Sebastián Magrí            41                9.76
+Selwin Ong                   57                8.77
+Senko Rasic                  56               19.64
+Shai Berger                 151               15.23
+Simon Charette              636                8.18
+Simon Kerr                    2                0.00
+Simon Meers                   6                0.00
+Simon Willison               11                9.09
+Stephan Jaekel               61                6.56
+Stephen Burrows              64                4.69
+SusanTan                      2                0.00
+Tai Lee                      97                7.22
+Thomas Bartelmess             2                0.00
+Tim Graham                  994                9.26
+Timo Graham                   7                0.00
+Tobias McNulty               16               18.75
+Tom Christie                  8                0.00
+Tom Insam                     7               14.29
+Tom Terrace                   2                0.00
+Tomasz Jaskowski             14                7.14
+Tomasz Rybak                 50                6.00
+Tome Cvitan                  21                9.52
+Tomek Paczkowski            158                6.33
+Tomáš Ehrlich                 4               50.00
+Travis Swicegood            192                4.69
+Ulrich Petri                 45                0.00
+Vebjorn Ljosa                 5               20.00
+Vladimir A Filonov           86                4.65
+Vladimír Macek               14                0.00
+Vlastimil Zíma               34               20.59
+Wiktor Kolodziej             92               13.04
+Wilfred Hughes               18               22.22
+Wilson Miner                  2                0.00
+Zbigniew Siciarz             47               12.77
+danger                        2                0.00
+ersran9                       7                0.00
+konarkmodi                   80                0.00
+kspi                          1                0.00
+martin.bohacek                7                0.00
+matiasb                      31                3.23
+maurizio                      4                0.00
+mpaolini                      1                0.00
+orblivion                     1                0.00
+zyegfryed                     4                0.00
+Łukasz Langa                355                4.79
 
 The following history timeline has been gathered from the repository:
 
@@ -452,10 +540,10 @@ Jacob Kaplan-Moss           +++                   +++          +         ++
 James Bennett                 .          .                     .            
 Joseph Kocherhans                                                         . 
 Justin Bronn                 ++          +          .          .   ---+++++ 
-Karen Tracey           -+++++++   -+++++++          +          +          . 
+Karen Tracey           -+++++++      +++++          +          +          . 
 Luke Plant                        -+++++++                     .          . 
 Malcolm Tredinnick            +   -+++++++      --+++          .        +++ 
-Matt Boersma                             .          .                       
+Matt Boersma                             +          .                       
 Russell Keith-Magee        -+++          .  -++++++++  -++++++++          . 
 Modified Rows:             1057       1042       4953       1814      13461 
 
@@ -722,87 +810,170 @@ Aleksandra Sendecka                      .
 Alex Gaynor                   .          .          .          .          . 
 Alexey Boriskin                          .                                  
 Alisson                                             .                       
+Andrea Crotti                                                             . 
 Andreas                                             .                       
+Andrew Godwin                                                             . 
 Andrew Gorcester                                    .                       
-Andrew Jesaitis                                     .          .            
-Anssi Kääriäinen             -+          . ---+++++++                       
+Andrew Jesaitis                                     .          .          . 
+Anssi Kääriäinen             -+          . ---+++++++                    -+ 
 Anton Baklanov                .                                .            
-Aymeric Augustin            -++          + ----+++++++          .          . 
-Baptiste Mispelon                        .          .          +            
+Axel Hecht                                                                . 
+Aymeric Augustin            -++          + ----++++++          .         -+ 
+Baptiste Mispelon                        .          .          +          + 
 Bas Peschier                             .                                  
-Carl Meyer                    .          .          .          .            
+Bozidar Benko                                                             . 
+Brendon Crawford                                               .            
+Carl Meyer                    .          .          .          .  ----+++++ 
 Carny Cheng                                         .                       
 Christoph Sieghart                                  .                       
 Christopher Medrela                      .                                  
-Claude Paroz          ---++++++ ----+++++++       -+++          .          . 
+Claude Paroz         ----++++++ ----+++++++       -+++          .    -++++++ 
+Craig Blaszczyk               .                                             
+Daniel Lindsley                                                           + 
 Daniele Procida                                     .                       
 David Cramer                  .                                             
+Deni Bertovic                                                             . 
 Deric Crago                                         .                       
-Diederik van der Boo                     .                                  
-Donald Stufft                                       .          .            
-Erik Romijn                              .                                  
+Diederik van der Boo                     .                                . 
+Donald Stufft                                       .          .          + 
+Emil Stenström                                                           . 
+Eric Urban                                                                . 
+Erik Romijn                              .                                . 
+Filipa Andrade                                                            . 
 Florian Apolloner             .          .          .          .          . 
 Florian Hahn                             .                                  
-Gavin Wahl                                          .                       
+Gavin Wahl                                          .                     . 
 George Song                              .                                  
 Grzegorz Nosek                           .                                  
 Hernan Lozano                            .                                  
 Hiroki Kiyohara                          .                                  
-Honza Kral                               .                                  
+Honza Kral                               .                             --++ 
 Horst Gutmann                            .                                  
 Igor Támara                                         .                       
+Jacob Burch                                                               . 
 Jacob Kaplan-Moss                                   .                       
 Jani Tiainen                  .                                             
 Jannis Leidel                            .                                  
 Javier Mansilla                                     .                       
+Jeroen Dekkers                                                            . 
 Joe Friedl                                          .                       
 Joeri Bekker                             .                                  
+Jorge Bastida                                                             . 
 Juan Catalano                                       .          .            
 Juan Pedro Fisanotti                                .                       
 Julien Phalip                            .                     .            
+Karol Sikora                                                              . 
 Kaspars Sprogis                                                .            
 Klaas van Schelven                       .                                  
 Konrad Hałas                             .                                  
+Krzysztof Jurewicz                                                        . 
 Lennart Regebro                          .                                  
-Loic Bistuer                                       ++                       
+Loic Bistuer                                       ++                     . 
 Loic Raucy                    .                                             
-Luke Plant                                                        ---++++++ 
-Marc Tamlyn                   .                     .                       
+Luke Plant                                                              -++ 
+Marc Tamlyn                   .                     .                     . 
 Marcin Biernat                           .                                  
+Mark Huang                                                                . 
 Marti Raudsepp                                                 .            
-Mathijs de Bruin                         .                                  
+Mathijs de Bruin                         .                                . 
 Matt Robenolt                 .          .                                  
+Matthew Somerville                                                        . 
 Matthew Tretter                                                .            
 Matthew Wood                                        .                       
+Michael Manfre                                                 .            
 Michael van Tellinge                     .                                  
 Mike Fogel                                                                . 
 Nick Sandford                 +          .                                  
+Olivier Sels                                                              . 
+Pablo Recio                                                               . 
 Paul Collins                                        .                       
-Preston Holmes                .          .          .          .            
-Preston Timmons                                       -------++++            
+Peter Inglesby                                                            . 
+Preston Holmes                .          .          .          .         ++ 
+Preston Timmons                                         -----+++            
 Rafal Stozek                  .                                             
-Ramiro Morales              -++          .          .                       
+Ramiro Morales              -++          .          .                   -++ 
+René Fleschenberg                                                         . 
 Rocky Meza                                          .                       
 Russell Keith-Magee                      .          .                       
-Simon Charette                .          .          .          .            
+Ryan Kaskel                                                               . 
+Selwin Ong                                                                . 
+Senko Rasic                                                               . 
+Shai Berger                                                               . 
+Simon Charette                .          .          .          .          . 
 Simon Kerr                    .                                             
 Stephan Jaekel                .                     .                       
 Tai Lee                                                                   . 
 Thomas Bartelmess             .                                             
-Tim Graham                    .          .                                  
+Tim Graham                    .          .                             ++++ 
 Tobias McNulty                                                 .            
+Tomasz Jaskowski                                                          . 
 Tomasz Rybak                             .                                  
+Tome Cvitan                                                               . 
 Tomek Paczkowski                         .                                  
 Vladimir A Filonov                       .                                  
-Wiktor Kolodziej                         .                                  
+Vlastimil Zíma                                                            . 
+Wiktor Kolodziej                         .                                . 
 Zbigniew Siciarz                         .                                  
 fako                                     .                                  
 konarkmodi                                          .                       
 matiasb                                             .                       
 mpaolini                      .                                             
-Łukasz Langa                             .                                  
-Modified Rows:             4458      20139      10114       3311        841 
+zyegfryed                                                                 . 
+Łukasz Langa                             .                               -+ 
+Modified Rows:             4458      20139      10114       3332      10678 
+
+Author                  2013-06    2013-07 
+Alex Gaynor                   .          . 
+Andrew Clark                  .            
+Andrew Godwin              ++++            
+Anssi Kääriäinen             ++            
+Anton Baklanov                .            
+Axel Haustant                 .            
+Aymeric Augustin       ---+++++   -------- 
+Baptiste Darthenay            .            
+Baptiste Mispelon             .            
+Benjamin Kagia                           . 
+Bojan Mihelac                 .            
+CHI Cheng                     .            
+Chris Streeter                .            
+Chris Wilson                  .            
+Christian Metts               .            
+Christopher Medrela                      . 
+Claude Paroz                  .          . 
+Dan Loewenherz                .            
+Daniel Lindsley               +            
+Danilo Bargen                 .            
+Erik Romijn                   .            
+Florian Apolloner    -----+++++            
+Florian Hahn                  .            
+Gabe Jackson                  .            
+Gavin Wahl                    .            
+Gilberto Gonçalves            .            
+Jaap Roes                     .            
+Jacob Kaplan-Moss             .            
+James Aylett                  .            
+Javier Mansilla               .            
+Joeri Bekker                             . 
+Karol Sikora                             . 
+Loic Bistuer            -++++++          . 
+Marc Tamlyn                   .            
+Mathias Andre                            . 
+Matt Robenolt                 .            
+Oliver Beattie                .            
+Ramiro Morales              ---            
+Russell Keith-Magee           .            
+Shai Berger                   .          . 
+Simon Charette                .          . 
+Stephen Burrows               .            
+SusanTan                                 . 
+Tim Graham                    +          . 
+Tom Christie                  .            
+Tomek Paczkowski              .            
+Tomáš Ehrlich                            . 
+Wilfred Hughes                .            
+ersran9                                  . 
+Modified Rows:             7121       5012 
 
 The extensions below were found in the repository history (extensions used
 during statistical analysis are marked):
-ignoreme unkn kml cfg prj sample conf in txt wkt xml unknown [py] 1 json html TXT po graffle vrt [js] thtml [sql] rst bat csv svg sh css eot 
+ignoreme unkn kml cfg prj sample conf in txt wkt xml unknown [py] 1 json html TXT po css vrt [js] thtml [sql] rst bat csv svg djtpl sh graffle eot 
