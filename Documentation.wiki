@@ -4,13 +4,13 @@
 = Requirements =
 
   * Git executable defined somewhere in your PATH, otherwise gitinspector will not be able to run git.
-  * A fairly recent Python version; should work with Python 2.6+.
+  * Python 2.6+.
+
 = Running gitinspector =
 
 The program can be executed using two different methods.
   # By _changing directory_ to a GIT repository and running the command <code>gitinspector.py [OPTION]...</code>.
   # By running the command <code>gitinspector.py [OPTION]... [GIT REPOSITORY]</code>
-
 
 = The gitinspector options =
 
@@ -24,16 +24,29 @@ The available options are:
 || *--grading* || New since 0.2.0 || Show statistics and information in a way that is formatted for grading of student project; this is the same as supplying -HlmrTw. ||
 || *-H, --hard* || || Track rows and look for duplicates harder. In essence, this passes additional -C (and -M) options to the git executable. ||
 || *-l, --list-file-types* || || List all the file extensions available in the current branch of the repository. This can be very useful when you want to check what extensions are available in the repository. These can later be passed to gitinspector using the *-f* or *--file-types* options. ||
+|| *-L, --localize-output* || New since 0.3.0 || By default; the generated statistics are always in English. This flag localizes the generated output to the selected system language if a translation is available. ||
 || *-m, --metrics* || || Include checks for certain metrics during the analysis of commits. Currently very simple, but will be expanded. ||
 || *-r, --responsibilities* || || Show which files the different authors seem most responsible for. ||
 || *--since=DATE* || New since 0.2.1 || Show statistics for commits more recent than a specific date. The date format is in approxidate; the same as the format used in git itself. ||
-|| *-T, --timeline* || || Show commit timeline, including author names. the timeline shows a statistical analysis where the amount of changes is calculated in relation to all other changes made by all other authors a specific month. Using the *-w* option, it is possible to get this output specified in weeks instead. ||
+|| *-T, --timeline* || || Show commit timeline, including author names. the timeline shows a statistical analysis where the amount of changes is calculated in relation to all other changes made by all other authors a specific month. Using the *-w* option, it is possible to get this output specified in weeks instead.  ||
 || *--until=DATE* || New since 0.2.1 || Show statistics for commits older than a specific date. The date format is in approxidate; the same as the format used in git itself. ||
 || *--tda367* || Deprecated since 0.2.0 || Show statistics and information in a way that is formatted for the course TDA367/DIT211; this parameter equals -lmrTw. ||
 || *-w* || || Show all statistical information in weeks instead of in months. ||
-|| *-x, --exclude* || || An exclusion pattern describing file names that should be excluded from the statistics. Works in the same manner as an inverted grep, meaning that any matched file names will be excluded from the generated statistics. Can be specified multiple times. ||
+|| *-x, --exclude* || || An exclusion pattern describing file names that should be excluded from the statistics. Works in the same manner as an inverted grep, meaning that any matched file names will be excluded from the generated statistics. Can be specified multiple times. (New since 0.3.0: Support for regular expressions.) ||
 || *-h, --help* || || Display this help and exit. ||
 || *--version* || || Output version information and exit. ||
+
+= Using git config to configure gitinspector (new since 0.3.0) =
+
+Options in gitinspector can be set using git config. Consequently, it is possible to configure gitinspector behavior globally (in all git repositories) or locally (in a specific git repository). It also means that settings will be permanently stored. All the long options that can be given to gitinspector can also be configure via git config (and take the same arguments).
+
+To configure how gitinspector should behave in all git repositories, execute the following git command:
+
+git config --global inspector.*option* *setting*
+
+To configure how gitinspector should behave in a specific git repository, execute the following git command (with the current directory standing inside the repository in question):
+
+git config inspector.*option* *setting*
 
 = Windows support =
 
