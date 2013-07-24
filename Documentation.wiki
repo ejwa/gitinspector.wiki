@@ -14,7 +14,7 @@ The program can be executed using two different methods.
 
 = The gitinspector options =
 
-The gitinspector script itself accepts a number of options that modifies it's behaviour and how statistics are generated. It is possible to get a brief explanation of all available options by supplying *-h* or *--help* when running the program. Boolean options can only be given to long options.
+The gitinspector script itself accepts a number of options that modifies it's behaviour and how statistics are generated. It is possible to get a brief explanation of all available options by supplying *-h* or *--help* when running the program. Boolean arguments can only be given to long options.
 
 The available options are:
 
