@@ -1,0 +1,24 @@
+#summary Documentation covering how to contribute to gitinspector.
+
+= Contributing to gitinspector =
+
+If you want to contribute to gitinspector, there are many ways to help; writing documentation, adding translations and contributing code in the form of new features or bug fixes. Any help is appreciated.
+
+= Contributing documentation =
+
+Contact the the current maintainer and inform that person about the documentation you want to add and why you think it is a good idea. If accepted you will be added as an official contributor to the project and given responsibility for the documentation you add.
+
+= Contributing new translations =
+
+Currently, gitinspector supports the following languages:
+   * Chinese
+   * English
+   * Swedish
+
+If you have good language skills in any unsupported language, you can help with translation of gitinspector to that language. The best way is to simply open a new issue of type "Translation" and tell us about the translation you want to add. If accepted, you will be added as an official contributor to the project. Whenever the translation needs updating; someone will re-open the issue and you will be informed about it if you have "starred" the issue.
+
+= Contributing bug fixes and/or new features =
+
+If you are a developer and want to contribute code to gitinspector, the best first approach is to post patches in the issue tracker. When the patch is accepted; it will be committed under your name to the master branch of the project by one of the developers.
+
+If your work is substantial enough; we might eventually add you to the project as an official code contributor. Consequently; this means that you also get access the the git repository and can push changes on your own.
