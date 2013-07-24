@@ -12,6 +12,8 @@ A: This can easily happen. Luckily, git itself (not gitinspector) offers a solut
 
 A: Probably not. The number of surviving rows will usually be different because the contributions from other authors will interfere with the statistics. Some other author might for example remove lines that you have written, or maybe you moved some of their code from one file to another?
 
+Also, an insertion isn't strictly the same thing as the actual number of rows attributed to an author. When committing code, git will check for duplicates from other files and also check if a newly added file is a copy of some other file. If copies are detected; the author might not get the insertions but may still get some of the rows attributed to him or her.
+
 ----
 
 *Q:* When showing responsibilities (via the -r flag), gitinspector shows that I am responsible for rows in a file (or files) that I have never edited. How can this be?
