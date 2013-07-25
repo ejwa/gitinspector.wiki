@@ -1,4 +1,5 @@
 #summary Documentation covering how to contribute to gitinspector.
+#labels Featured
 
 = Contributing to gitinspector =
 
@@ -19,6 +20,8 @@ If you have good language skills in any unsupported language, you can help with 
 
 = Contributing bug fixes and/or new features =
 
-If you are a developer and want to contribute code to gitinspector, the best first approach is to post patches in the issue tracker. When the patch is accepted; it will be committed under your name to the master branch of the project by one of the developers.
+If you are a developer and want to contribute code to gitinspector, the best first approach is to post patches in the issue tracker. When the patch is accepted; it will be committed under your name to the master branch of the project by one of the developers. Before you start working on a substantial patch, it might be a good idea to start an issue about it to make sure that the maintainer or somebody else isn't already working on the same thing.
+
+If you really want to contribute to gitinspector but can't think of anything to do, you should check out the list of [https://code.google.com/p/gitinspector/issues/list open issues]. Just drop a message in an issue to inform the maintainer that you want to work on that issue and he will assign it to you.
 
 If your work is substantial enough; we might eventually add you to the project as an official code contributor. Consequently; this means that you also get access the the git repository and can push changes on your own.
