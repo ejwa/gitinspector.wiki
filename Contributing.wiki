@@ -25,3 +25,6 @@ If you are a developer and want to contribute code to gitinspector, the best fir
 If you really want to contribute to gitinspector but can't think of anything to do, you should check out the list of [https://code.google.com/p/gitinspector/issues/list open issues]. Just drop a message in an issue to inform the maintainer that you want to work on that issue and he will assign it to you.
 
 If your work is substantial enough; we might eventually add you to the project as an official code contributor. Consequently; this means that you also get access the the git repository and can push changes on your own.
+
+  == What to consider when writing code for new statistics ==
+  When coming up with a new code statistic or code metric to add to gitinspector, always consider the original (and main) use case of gitinspector; *the grading of student projects*. Is the statistics or metric you are about to add of any use when evaluating the performance of an author? If it's not, then it's probbaly not worth adding and won't be accepted into the code base. A good statistic is a statistic that can be used when evaluating someone.
