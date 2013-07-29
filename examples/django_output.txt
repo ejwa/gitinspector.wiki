@@ -3,10 +3,10 @@ repository:
 
 Author                     Commits    Insertions      Deletions    % of changes
 Adam Wentz                       1             8              3            0.00
-Adrian Holovaty               1613         67662          35079           15.48
+Adrian Holovaty               1613         67662          35079           15.45
 Adrien Lemaire                   1            32             32            0.01
 Aleksandra Sendecka              1             9              1            0.00
-Alex Gaynor                    279         15242          13112            4.27
+Alex Gaynor                    279         15242          13112            4.26
 Alexey Boriskin                  5            87             34            0.02
 Alisson                          1             1             12            0.00
 Aljosa Mohorovic                 1            34             10            0.01
@@ -19,13 +19,13 @@ Andrew Godwin                   25           824            134            0.14
 Andrew Gorcester                 1           103             27            0.02
 Andrew Jesaitis                  6            28             31            0.01
 Andrews Medina                   1             1              1            0.00
-Anssi Kääriäinen               187          7784           3919            1.76
+Anssi Kääriäinen               193          7889           3933            1.78
 Anton Baklanov                   3            76             10            0.01
 Anton I. Sipos                   2            41              2            0.01
 Aviral Dasgupta                  2            20              5            0.00
 Axel Haustant                    1            26              2            0.00
 Axel Hecht                       1             1              1            0.00
-Aymeric Augustin               569         18448          24479            6.47
+Aymeric Augustin               570         18475          24481            6.46
 Baptiste Darthenay               1             2              2            0.00
 Baptiste Mispelon               27           835            367            0.18
 Bas Peschier                     1            20              0            0.00
@@ -40,7 +40,7 @@ Brian Galey                      2            11              8            0.00
 Brian Rosner                    99          9841           4106            2.10
 CHI Cheng                        1             4              0            0.00
 Caleb Smith                      1            22              0            0.00
-Carl Meyer                     106          6329           2995            1.40
+Carl Meyer                     107          6356           3025            1.41
 Carny Cheng                      1            15              0            0.00
 Chris Beaven                    52          1488            382            0.28
 Chris Khoo                       1             5              1            0.00
@@ -50,9 +50,10 @@ Chris Wilson                     1            26              2            0.00
 Christian Metts                  1             1              1            0.00
 Christoph Sieghart               1            19              1            0.00
 Christopher Medrela              2            18              3            0.00
-Claude Paroz                   563         25862          22265            7.25
+Claude Paroz                   567         25925          22275            7.25
 Collin Anderson                  1             1              1            0.00
 Craig Blaszczyk                  1            73             10            0.01
+Curtis Maloney                   1            40             25            0.01
 Dan Loewenherz                   2             3              5            0.00
 Daniel Hepper                    2            54              2            0.01
 Daniel Lindsley                  3           411             61            0.07
@@ -98,13 +99,13 @@ Idan Gazit                       1            12              7            0.00
 Igor Támara                      1            13              4            0.00
 Jaap Roes                        1            21              8            0.00
 Jacob Burch                      3            85             36            0.02
-Jacob Kaplan-Moss              633         34275          15583            7.51
+Jacob Kaplan-Moss              633         34275          15583            7.50
 James Aylett                     1             0              1            0.00
 James Bennett                   56           580            125            0.11
 Jan Bednařík                     2            24              2            0.00
 Jani Tiainen                     1             5              4            0.00
 Jann Kleen                       1            36              3            0.01
-Jannis Leidel                  594         38822           9921            7.34
+Jannis Leidel                  594         38822           9921            7.33
 Jarek Zgoda                      1             1              1            0.00
 Javier Mansilla                  2           104             10            0.02
 Jens Page                        1            19             10            0.00
@@ -118,20 +119,21 @@ Josh Smeaton                     1            21              3            0.00
 Juan Catalano                    4            35             11            0.01
 Juan Pedro Fisanotti             1            70              0            0.01
 Julien Phalip                  126          7853           2297            1.53
-Justin Bronn                   236         25445           5621            4.68
-Karen Tracey                   185          4803           1010            0.88
+Justin Bronn                   236         25445           5621            4.67
+Karen Tracey                   186          4865           1014            0.88
 Karol Sikora                     2           142             23            0.02
 Kaspars Sprogis                  1            18             13            0.00
 Kent Hauser                      1             5              1            0.00
+Kirill Fomichev                  1            72              4            0.01
 Klaas van Schelven               2             5              1            0.00
 Konrad Hałas                     2            25              4            0.00
 Krzysztof Jurewicz               1            10              1            0.00
 Lennart Regebro                  1            20              3            0.00
-Loic Bistuer                    13          1618            517            0.32
+Loic Bistuer                    17          1904            664            0.39
 Loic Raucy                       1            11              4            0.00
 Ludovic Delaveau                 1            15              1            0.00
-Luke Plant                     317         13853           4447            2.76
-Malcolm Tredinnick            1222         39618          12130            7.80
+Luke Plant                     317         13853           4447            2.75
+Malcolm Tredinnick            1222         39618          12130            7.78
 Marc Aymerich                    1             5              1            0.00
 Marc Neuwirth                    1            11             11            0.00
 Marc Tamlyn                     13           317            142            0.07
@@ -143,6 +145,7 @@ Mateusz Haligowski               1            77              5            0.01
 Mathias Andre                    1             1              1            0.00
 Mathijs de Bruin                 2            60             13            0.01
 Matt Boersma                    29           319            205            0.08
+Matt Deacalion Steve             1           122             29            0.02
 Matt Robenolt                    3            29             16            0.01
 Matthew Somerville               1            33              2            0.01
 Matthew Tretter                  2           109             96            0.03
@@ -175,14 +178,15 @@ René Fleschenberg                1             1              1            0.00
 Rigel Di Scala                   1             1              1            0.00
 Riley Strong                     1             1              1            0.00
 Rocky Meza                       1             1              1            0.00
-Russell Keith-Magee           1136         79591          47171           19.10
+Russell Keith-Magee           1136         79591          47171           19.06
 Ryan Kaskel                      2            21              2            0.00
 Sean Breant                      1            16              1            0.00
 Sebastián Magrí                1            53              9            0.01
 Selwin Ong                       1            57              0            0.01
 Senko Rasic                      5            85             18            0.02
+Serge G. Spaolonzi               1            72              3            0.01
 Shai Berger                     13           175             37            0.03
-Simon Charette                  23           718            276            0.15
+Simon Charette                  24           738            279            0.15
 Simon Kerr                       1             2              2            0.00
 Simon Meers                      4            19             15            0.01
 Simon Willison                   3            39              4            0.01
@@ -191,7 +195,8 @@ Stephen Burrows                  2            72              7            0.01
 SusanTan                         1             2              1            0.00
 Tai Lee                          3           119             16            0.02
 Thomas Bartelmess                1             2              0            0.00
-Tim Graham                      52          1113            326            0.22
+Thomas Sorrel                    1            54              0            0.01
+Tim Graham                      61          1241            369            0.24
 Tobias McNulty                   1            17              0            0.00
 Tom Christie                     3            15              3            0.00
 Tom Insam                        2             8              0            0.00
@@ -203,6 +208,7 @@ Tomek Paczkowski                 5           173             35            0.03
 Tomáš Ehrlich                    1             4              0            0.00
 Travis Swicegood                 6           261             29            0.04
 Tyler Ball                       1             2              2            0.00
+Tyler Garner                     1             1              1            0.00
 Ulrich Petri                     1            45              1            0.01
 Vebjorn Ljosa                    1             5              1            0.00
 Vladimir A Filonov               1            98             19            0.02
@@ -213,7 +219,7 @@ Wilfred Hughes                   1            18              1            0.00
 Wilson Miner                     4             6              5            0.00
 Zbigniew Siciarz                 2            62              3            0.01
 danger                           1             3              2            0.00
-ersran9                          1            10              7            0.00
+ersran9                          2            11              8            0.00
 fako                             1             1              1            0.00
 konarkmodi                       2            85             52            0.02
 kspi                             1             1              1            0.00
@@ -230,11 +236,11 @@ Below are the number of rows from each author that have survived and are still
 intact in the current revision:
 
 Author                     Rows       % in comments
-Adam Wentz                    8                0.00
-Adrian Holovaty           15988               13.58
+Adam Wentz                    7                0.00
+Adrian Holovaty           15922               13.60
 Adrien Lemaire               16               31.25
 Aleksandra Sendecka           4                0.00
-Alex Gaynor                6747                6.18
+Alex Gaynor                6744                6.18
 Alexey Boriskin              84                3.57
 Alisson                       1                0.00
 Aljosa Mohorovic             27                0.00
@@ -243,18 +249,18 @@ Andreas                       5               40.00
 Andreas Hug                  19               10.53
 Andrei Antoukh              357                3.36
 Andrew Clark                 16               25.00
-Andrew Godwin               735                5.85
+Andrew Godwin               734                5.86
 Andrew Gorcester             89               33.71
 Andrew Jesaitis              21               14.29
 Andrews Medina                1                0.00
-Anssi Kääriäinen           6442               12.99
+Anssi Kääriäinen           6543               12.93
 Anton Baklanov               71                8.45
 Anton I. Sipos               35               20.00
 Aviral Dasgupta              13               15.38
 Axel Hecht                    1                0.00
-Aymeric Augustin          14572                9.20
+Aymeric Augustin          14584                9.22
 Baptiste Darthenay            2                0.00
-Baptiste Mispelon           758                6.86
+Baptiste Mispelon           761                6.96
 Bas Peschier                 19               10.53
 Ben Spaulding                 8                0.00
 Benjamin Kagia               55                5.45
@@ -264,12 +270,12 @@ Brandon Adams                 1              100.00
 Brendan MacDonell             5                0.00
 Brendon Crawford              7                0.00
 Brian Galey                   9               33.33
-Brian Rosner               4025               10.26
+Brian Rosner               4033               10.24
 CHI Cheng                     4                0.00
 Caleb Smith                  21                9.52
-Carl Meyer                 4546                8.10
+Carl Meyer                 4555                8.10
 Carny Cheng                  15                0.00
-Chris Beaven               1098               10.47
+Chris Beaven               1090               10.55
 Chris Khoo                    3                0.00
 Chris Lawlor                 37                0.00
 Chris Streeter               14                7.14
@@ -277,9 +283,10 @@ Chris Wilson                 26               15.38
 Christian Metts               1                0.00
 Christoph Sieghart           18               16.67
 Christopher Medrela          10               40.00
-Claude Paroz              19625                9.94
+Claude Paroz              19678                9.93
 Collin Anderson               1              100.00
 Craig Blaszczyk              52                0.00
+Curtis Maloney               40                0.00
 Dan Loewenherz                3                0.00
 Daniel Hepper                50                8.00
 Daniel Lindsley             353               16.43
@@ -301,11 +308,11 @@ Eric Urban                    5               60.00
 Erik Romijn                 207               10.14
 Filipa Andrade                4                0.00
 Flavio Curella               35               17.14
-Florian Apolloner          1394                5.24
+Florian Apolloner          1393                5.24
 Florian Hahn                142               14.08
-Gabe Jackson                 24                4.17
+Gabe Jackson                 21                4.76
 Gabriel Hurley               54                5.56
-Gary Wilson Jr             2787               20.38
+Gary Wilson Jr             2786               20.39
 Gavin Wahl                  175                6.86
 Georg Bauer                 235               11.91
 George Hickman               11               18.18
@@ -325,12 +332,12 @@ Idan Gazit                   11                0.00
 Igor Támara                  13               23.08
 Jaap Roes                    18                0.00
 Jacob Burch                  80                6.25
-Jacob Kaplan-Moss         13648               14.20
+Jacob Kaplan-Moss         13624               14.22
 James Bennett               252               18.65
 Jan Bednařík                  9               22.22
 Jani Tiainen                  5               40.00
 Jann Kleen                   35               11.43
-Jannis Leidel             20198               13.25
+Jannis Leidel             20192               13.25
 Javier Mansilla              89                7.87
 Jens Page                    18                0.00
 Jeremy Dunck                 10                0.00
@@ -342,21 +349,22 @@ Joseph Kocherhans          1976               10.07
 Josh Smeaton                 21               47.62
 Juan Catalano                33               12.12
 Juan Pedro Fisanotti         70               11.43
-Julien Phalip              4771               14.48
-Justin Bronn              16571               16.43
-Karen Tracey               2657               11.93
-Karol Sikora                123               10.57
+Julien Phalip              4769               14.49
+Justin Bronn              16569               16.43
+Karen Tracey               2716               11.78
+Karol Sikora                118               11.02
 Kaspars Sprogis              18                0.00
 Kent Hauser                   5               20.00
+Kirill Fomichev              72                1.39
 Klaas van Schelven            5                0.00
 Konrad Hałas                  8                0.00
 Krzysztof Jurewicz            6                0.00
 Lennart Regebro              20                5.00
-Loic Bistuer               1572                4.64
+Loic Bistuer               1804                5.76
 Loic Raucy                    2               50.00
 Ludovic Delaveau             15                6.67
-Luke Plant                 8810               15.60
-Malcolm Tredinnick        11338               16.22
+Luke Plant                 8802               15.61
+Malcolm Tredinnick        11309               16.25
 Marc Aymerich                 5                0.00
 Marc Neuwirth                11                0.00
 Marc Tamlyn                 266                2.63
@@ -368,6 +376,7 @@ Mateusz Haligowski           71               15.49
 Mathias Andre                 1                0.00
 Mathijs de Bruin             59                6.78
 Matt Boersma                149               13.42
+Matt Deacalion Steve        116                7.76
 Matt Robenolt                24                4.17
 Matthew Somerville           33                6.06
 Matthew Tretter             101                2.97
@@ -380,7 +389,7 @@ Mike Fogel                   25                0.00
 Mike Grouchy                 32                9.38
 Mike Johnson                 27               18.52
 Mitar                        10                0.00
-Nick Sandford               171               11.11
+Nick Sandford               169               11.24
 Nicola Larosa                23                0.00
 Not Carl                      6                0.00
 Nuno Maltez                  16               12.50
@@ -389,25 +398,26 @@ Olivier Sels                 24                8.33
 Pablo Recio                  33                0.00
 Patryk Zawadzki              24                0.00
 Paul Collins                 48                4.17
-Paul McMillan               827               10.64
+Paul McMillan               826               10.65
 Peter Inglesby                1              100.00
 Piet Delport                  1              100.00
-Preston Holmes              926               13.71
-Preston Timmons             124                6.45
+Preston Holmes              929               13.78
+Preston Timmons             123                6.50
 Rafal Stozek                  1                0.00
-Ramiro Morales             5926               10.78
+Ramiro Morales             5925               10.78
 René Fleschenberg             1                0.00
 Rigel Di Scala                1                0.00
 Riley Strong                  1              100.00
 Rocky Meza                    1              100.00
-Russell Keith-Magee       45894               10.60
+Russell Keith-Magee       45868               10.61
 Ryan Kaskel                  17                0.00
 Sean Breant                  12                0.00
 Sebastián Magrí            41                9.76
-Selwin Ong                   57                8.77
+Selwin Ong                   51                9.80
 Senko Rasic                  56               19.64
+Serge G. Spaolonzi           69                2.90
 Shai Berger                 151               15.23
-Simon Charette              636                8.18
+Simon Charette              651                8.29
 Simon Kerr                    2                0.00
 Simon Meers                   6                0.00
 Simon Willison               11                9.09
@@ -416,7 +426,8 @@ Stephen Burrows              64                4.69
 SusanTan                      2                0.00
 Tai Lee                      97                7.22
 Thomas Bartelmess             2                0.00
-Tim Graham                  994                9.26
+Thomas Sorrel                51               17.65
+Tim Graham                 1115                9.51
 Timo Graham                   7                0.00
 Tobias McNulty               16               18.75
 Tom Christie                  8                0.00
@@ -428,7 +439,8 @@ Tome Cvitan                  21                9.52
 Tomek Paczkowski            158                6.33
 Tomáš Ehrlich                 4               50.00
 Travis Swicegood            192                4.69
-Ulrich Petri                 45                0.00
+Tyler Garner                  1                0.00
+Ulrich Petri                 40                0.00
 Vebjorn Ljosa                 5               20.00
 Vladimir A Filonov           86                4.65
 Vladimír Macek               14                0.00
@@ -438,7 +450,7 @@ Wilfred Hughes               18               22.22
 Wilson Miner                  2                0.00
 Zbigniew Siciarz             47               12.77
 danger                        2                0.00
-ersran9                       7                0.00
+ersran9                       8                0.00
 konarkmodi                   80                0.00
 kspi                          1                0.00
 martin.bohacek                7                0.00
@@ -923,23 +935,25 @@ zyegfryed                                                                 .
 Modified Rows:             4458      20139      10114       3332      10678 
 
 Author                  2013-06    2013-07 
-Alex Gaynor                   .          . 
+Alex Gaynor                   .          + 
 Andrew Clark                  .            
 Andrew Godwin              ++++            
-Anssi Kääriäinen             ++            
+Anssi Kääriäinen             ++          . 
 Anton Baklanov                .            
 Axel Haustant                 .            
-Aymeric Augustin       ---+++++   -------- 
+Aymeric Augustin       ---+++++ ----------+ 
 Baptiste Darthenay            .            
 Baptiste Mispelon             .            
 Benjamin Kagia                           . 
 Bojan Mihelac                 .            
 CHI Cheng                     .            
+Carl Meyer                               . 
 Chris Streeter                .            
 Chris Wilson                  .            
 Christian Metts               .            
 Christopher Medrela                      . 
-Claude Paroz                  .          . 
+Claude Paroz                  .         -+ 
+Curtis Maloney                           . 
 Dan Loewenherz                .            
 Daniel Lindsley               +            
 Danilo Bargen                 .            
@@ -954,26 +968,1385 @@ Jacob Kaplan-Moss             .
 James Aylett                  .            
 Javier Mansilla               .            
 Joeri Bekker                             . 
+Karen Tracey                             . 
 Karol Sikora                             . 
-Loic Bistuer            -++++++          . 
+Kirill Fomichev                          . 
+Loic Bistuer            -++++++          + 
 Marc Tamlyn                   .            
 Mathias Andre                            . 
+Matt Deacalion Steve                     . 
 Matt Robenolt                 .            
 Oliver Beattie                .            
 Ramiro Morales              ---            
 Russell Keith-Magee           .            
+Serge G. Spaolonzi                       . 
 Shai Berger                   .          . 
 Simon Charette                .          . 
 Stephen Burrows               .            
 SusanTan                                 . 
+Thomas Sorrel                            . 
 Tim Graham                    +          . 
 Tom Christie                  .            
 Tomek Paczkowski              .            
 Tomáš Ehrlich                            . 
+Tyler Garner                             . 
 Wilfred Hughes                .            
 ersran9                                  . 
-Modified Rows:             7121       5012 
+Modified Rows:             7121       6408 
+
+The following repsonsibilties, by author, were found in the current revision of
+the repository (comments are exluded from the line count, if possible):
+
+Adam Wentz is mostly responsible for:
+     4 tests/admin_views/tests.py
+     3 django/contrib/admin/models.py
+
+Adrian Holovaty is mostly responsible for:
+  2040 django/test/_doctest.py
+   484 django/template/defaulttags.py
+   353 django/template/base.py
+   320 tests/forms_tests/tests/test_extra.py
+   271 django/db/models/fields/__init__.py
+   244 django/forms/widgets.py
+   243 django/contrib/admindocs/views.py
+   238 django/db/models/fields/related.py
+   228 django/template/defaultfilters.py
+   226 tests/template_tests/tests.py
+
+Adrien Lemaire is mostly responsible for:
+     4 tests/forms_tests/tests/test_fields.py
+     2 tests/test_client_regress/tests.py
+     2 tests/test_client/tests.py
+     1 tests/test_utils/tests.py
+     1 tests/forms_tests/tests/test_extra.py
+     1 django/db/models/fields/__init__.py
+
+Aleksandra Sendecka is mostly responsible for:
+     3 tests/staticfiles_tests/tests.py
+     1 django/contrib/staticfiles/storage.py
+
+Alex Gaynor is mostly responsible for:
+   400 tests/m2m_signals/tests.py
+   234 tests/model_inheritance/tests.py
+   218 tests/or_lookups/tests.py
+   197 tests/m2m_recursive/tests.py
+   169 tests/admin_views/tests.py
+   159 tests/generic_relations/tests.py
+   144 tests/signals/tests.py
+   127 tests/ordering/tests.py
+   121 tests/model_regress/tests.py
+   117 tests/aggregation_regress/tests.py
+
+Alexey Boriskin is mostly responsible for:
+    24 tests/comment_tests/tests/test_moderation_views.py
+     8 django/utils/timesince.py
+     7 django/contrib/comments/admin.py
+     2 tests/i18n/tests.py
+     1 django/forms/widgets.py
+     1 django/conf/locale/zh_TW/formats.py
+     1 django/conf/locale/zh_CN/formats.py
+     1 django/conf/locale/tr/formats.py
+     1 django/conf/locale/th/formats.py
+     1 django/conf/locale/te/formats.py
+
+Alisson is mostly responsible for:
+     1 django/contrib/auth/models.py
+
+Aljosa Mohorovic is mostly responsible for:
+    27 django/conf/locale/hr/formats.py
+
+Andreas is mostly responsible for:
+     3 django/utils/six.py
+
+Andreas Hug is mostly responsible for:
+    15 tests/forms_tests/tests/test_formsets.py
+     2 django/forms/formsets.py
+
+Andrei Antoukh is mostly responsible for:
+   247 tests/update_only_fields/tests.py
+    50 django/db/models/base.py
+    33 tests/update_only_fields/models.py
+    15 tests/multiple_database/tests.py
+
+Andrew Clark is mostly responsible for:
+    11 tests/lookup/tests.py
+     1 django/db/backends/postgresql_psycopg2/operations.py
+
+Andrew Godwin is mostly responsible for:
+   247 tests/field_deconstruction/tests.py
+   180 django/db/models/fields/__init__.py
+    48 django/db/models/fields/related.py
+    32 django/contrib/auth/tests/test_views.py
+    19 tests/foreign_object/tests.py
+    19 django/db/models/fields/files.py
+    17 django/contrib/auth/tests/test_custom_user.py
+    14 tests/forms_tests/tests/test_formsets.py
+    12 tests/validation/test_unique.py
+    10 tests/handlers/tests.py
+
+Andrew Gorcester is mostly responsible for:
+    29 tests/forms_tests/tests/test_formsets.py
+    19 tests/model_formsets/tests.py
+     6 django/forms/formsets.py
+     3 django/forms/models.py
+     2 django/contrib/contenttypes/generic.py
+
+Andrew Jesaitis is mostly responsible for:
+    10 django/contrib/admin/static/admin/js/admin/DateTimeShortcuts.js
+     3 django/core/paginator.py
+     3 django/contrib/admin/static/admin/js/core.js
+     2 tests/pagination/tests.py
+
+Andrews Medina is mostly responsible for:
+     1 django/contrib/auth/hashers.py
+
+Anssi Kääriäinen is mostly responsible for:
+   935 tests/queries/tests.py
+   521 django/db/models/sql/query.py
+   341 django/db/models/fields/related.py
+   318 tests/foreign_object/tests.py
+   188 tests/aggregation_regress/tests.py
+   140 tests/nested_foreign_keys/tests.py
+   132 django/db/models/query.py
+   127 tests/foreign_object/models.py
+   127 django/db/models/sql/compiler.py
+   126 django/db/models/sql/where.py
+
+Anton Baklanov is mostly responsible for:
+    23 django/contrib/auth/tests/test_models.py
+    12 tests/file_storage/tests.py
+    11 django/contrib/auth/models.py
+     7 tests/utils_tests/test_datastructures.py
+     6 django/utils/datastructures.py
+     6 django/core/files/images.py
+
+Anton I. Sipos is mostly responsible for:
+    27 tests/model_forms/tests.py
+     1 django/forms/models.py
+
+Aviral Dasgupta is mostly responsible for:
+    11 tests/admin_views/tests.py
+
+Axel Hecht is mostly responsible for:
+     1 django/conf/global_settings.py
+
+Aymeric Augustin is mostly responsible for:
+   965 tests/timezones/tests.py
+   366 django/utils/six.py
+   332 tests/transactions/tests.py
+   307 django/db/backends/__init__.py
+   244 tests/cache/tests.py
+   233 django/utils/timezone.py
+   219 django/db/transaction.py
+   218 tests/httpwrappers/tests.py
+   218 django/views/generic/dates.py
+   197 tests/middleware/tests.py
+
+Baptiste Darthenay is mostly responsible for:
+     2 django/views/generic/edit.py
+
+Baptiste Mispelon is mostly responsible for:
+   133 django/contrib/auth/tests/test_views.py
+    77 django/forms/widgets.py
+    63 tests/forms_tests/tests/test_formsets.py
+    48 tests/utils_tests/test_safestring.py
+    45 tests/requests/tests.py
+    36 tests/forms_tests/tests/test_forms.py
+    35 tests/text/tests.py
+    31 tests/model_forms/tests.py
+    30 tests/comment_tests/tests/test_templatetags.py
+    29 django/http/request.py
+
+Bas Peschier is mostly responsible for:
+    10 tests/cache/tests.py
+     7 django/core/cache/backends/memcached.py
+
+Ben Spaulding is mostly responsible for:
+     3 django/views/defaults.py
+     3 django/contrib/comments/views/moderation.py
+     1 django/contrib/flatpages/views.py
+     1 django/contrib/comments/views/utils.py
+
+Benjamin Kagia is mostly responsible for:
+    20 tests/file_uploads/tests.py
+    10 tests/file_uploads/views.py
+     7 django/core/files/uploadedfile.py
+     6 django/core/files/uploadhandler.py
+     4 django/test/client.py
+     4 django/http/multipartparser.py
+     1 tests/file_uploads/urls.py
+
+Bojan Mihelac is mostly responsible for:
+    14 tests/generic_relations/tests.py
+     3 django/contrib/contenttypes/generic.py
+
+Bozidar Benko is mostly responsible for:
+    19 django/contrib/admin/options.py
+    16 tests/admin_views/admin.py
+    13 tests/admin_views/tests.py
+     6 tests/admin_views/models.py
+     2 django/contrib/admin/views/main.py
+
+Brendan MacDonell is mostly responsible for:
+     4 tests/model_fields/tests.py
+     1 django/db/models/fields/__init__.py
+
+Brendon Crawford is mostly responsible for:
+     3 django/core/mail/backends/locmem.py
+     3 django/core/mail/backends/console.py
+     1 django/core/mail/backends/dummy.py
+
+Brian Galey is mostly responsible for:
+     4 django/contrib/gis/tests/geoapp/tests.py
+     2 django/contrib/gis/db/models/query.py
+
+Brian Rosner is mostly responsible for:
+   471 tests/admin_views/tests.py
+   375 tests/forms_tests/tests/test_fields.py
+   375 django/contrib/admin/options.py
+   208 django/contrib/admin/helpers.py
+   184 django/forms/models.py
+   148 django/contrib/admin/widgets.py
+   143 tests/forms_tests/tests/test_media.py
+   141 django/contrib/admin/sites.py
+   128 django/forms/formsets.py
+   128 django/contrib/admin/validation.py
+
+CHI Cheng is mostly responsible for:
+     4 django/http/response.py
+
+Caleb Smith is mostly responsible for:
+    12 tests/model_permalink/models.py
+     7 tests/model_permalink/tests.py
+
+Carl Meyer is mostly responsible for:
+   313 tests/test_utils/tests.py
+   237 tests/delete/tests.py
+   183 django/test/html.py
+   179 django/db/models/deletion.py
+   163 tests/forms_tests/tests/test_forms.py
+   153 tests/admin_inlines/tests.py
+   117 tests/delete_regress/tests.py
+    96 django/test/testcases.py
+    90 django/test/runner.py
+    88 tests/delete/models.py
+
+Carny Cheng is mostly responsible for:
+    14 tests/forms_tests/tests/test_fields.py
+     1 django/forms/fields.py
+
+Chris Beaven is mostly responsible for:
+    87 tests/template_tests/tests.py
+    68 django/template/loader_tags.py
+    51 django/template/base.py
+    51 django/contrib/auth/tests/test_management.py
+    50 tests/createsuperuser/tests.py
+    40 tests/utils_tests/test_regex_helper.py
+    38 django/test/utils.py
+    35 django/templatetags/i18n.py
+    33 django/template/defaulttags.py
+    32 django/contrib/auth/management/__init__.py
+
+Chris Khoo is mostly responsible for:
+     3 tests/utils_tests/test_html.py
+
+Chris Lawlor is mostly responsible for:
+    31 tests/model_forms/tests.py
+     6 tests/model_forms/models.py
+
+Chris Streeter is mostly responsible for:
+     7 django/contrib/auth/tests/test_management.py
+     3 django/core/management/validation.py
+     3 django/contrib/auth/tests/test_custom_user.py
+
+Chris Wilson is mostly responsible for:
+    14 tests/test_client_regress/tests.py
+     8 django/test/utils.py
+
+Christian Metts is mostly responsible for:
+     1 django/contrib/admin/actions.py
+
+Christoph Sieghart is mostly responsible for:
+    11 tests/fixtures_regress/tests.py
+     4 django/core/serializers/xml_serializer.py
+
+Christopher Medrela is mostly responsible for:
+     3 django/template/defaulttags.py
+     2 tests/template_tests/tests.py
+     1 django/utils/image.py
+
+Claude Paroz is mostly responsible for:
+  5791 django/contrib/admin/static/admin/js/jquery.js
+   430 tests/forms_tests/tests/test_fields.py
+   348 django/contrib/gis/static/gis/js/OLMapWidget.js
+   338 tests/admin_views/tests.py
+   304 tests/defaultfilters/tests.py
+   210 tests/i18n/tests.py
+   207 tests/forms_tests/tests/test_forms.py
+   184 django/contrib/gis/tests/test_geoforms.py
+   174 django/contrib/gis/geos/tests/test_geos.py
+   168 tests/requests/tests.py
+
+Craig Blaszczyk is mostly responsible for:
+    23 tests/i18n/commands/extraction.py
+    18 tests/i18n/commands/compilation.py
+     9 django/core/management/commands/compilemessages.py
+     1 tests/i18n/tests.py
+     1 django/core/management/commands/makemessages.py
+
+Curtis Maloney is mostly responsible for:
+    19 django/template/context.py
+     9 tests/template_tests/test_context.py
+     7 django/template/defaulttags.py
+     4 django/template/loader_tags.py
+     1 django/template/loader.py
+
+Dan Loewenherz is mostly responsible for:
+     2 django/db/models/fields/related.py
+     1 django/contrib/auth/admin.py
+
+Daniel Hepper is mostly responsible for:
+    21 tests/admin_inlines/models.py
+    13 tests/admin_inlines/tests.py
+    10 tests/admin_inlines/admin.py
+     2 django/contrib/admin/sites.py
+
+Daniel Lindsley is mostly responsible for:
+   111 django/utils/image.py
+    85 tests/check/tests.py
+    28 django/core/checks/compatibility/base.py
+    22 django/core/checks/compatibility/django_1_6_0.py
+    17 tests/utils_tests/test_simplelazyobject.py
+     6 tests/file_storage/tests.py
+     5 django/utils/functional.py
+     4 tests/model_fields/test_imagefield.py
+     4 django/core/management/commands/check.py
+     3 tests/model_forms/models.py
+
+Daniele Procida is mostly responsible for:
+     1 django/contrib/auth/admin.py
+
+Danilo Bargen is mostly responsible for:
+     3 tests/template_tests/filters.py
+     1 django/utils/ipv6.py
+     1 django/template/defaultfilters.py
+
+Dave Hall is mostly responsible for:
+    15 django/utils/html.py
+
+David Cramer is mostly responsible for:
+    18 tests/delete/tests.py
+     3 django/db/models/deletion.py
+
+David Fischer is mostly responsible for:
+     1 django/contrib/staticfiles/management/commands/collectstatic.py
+
+Deni Bertovic is mostly responsible for:
+     8 tests/forms_tests/tests/test_extra.py
+     5 django/forms/fields.py
+
+Deric Crago is mostly responsible for:
+     7 tests/admin_views/tests.py
+     3 django/contrib/admin/sites.py
+
+Diederik van der Boor is mostly responsible for:
+    15 tests/template_tests/tests.py
+    12 django/template/defaulttags.py
+     4 django/contrib/contenttypes/tests.py
+     3 django/contrib/admin/templatetags/admin_list.py
+     2 django/contrib/contenttypes/models.py
+
+Dmitry Medvinsky is mostly responsible for:
+    27 tests/dispatch/tests/test_dispatcher.py
+     7 django/dispatch/dispatcher.py
+     1 tests/dispatch/tests/__init__.py
+
+Dmitry Shevchenko is mostly responsible for:
+     1 django/db/backends/__init__.py
+
+Donald Stufft is mostly responsible for:
+    60 tests/syncdb_signals/tests.py
+    41 django/contrib/auth/hashers.py
+    25 tests/model_validation/models.py
+    16 django/contrib/auth/tests/test_hashers.py
+    10 django/core/management/sql.py
+     7 tests/model_validation/tests.py
+     5 django/core/management/commands/syncdb.py
+     4 tests/syncdb_signals/models.py
+     2 tests/invalid_models/invalid_models/models.py
+     2 django/core/management/validation.py
+
+Eduardo Cereto Carvalho is mostly responsible for:
+    10 tests/admin_inlines/tests.py
+     3 tests/admin_inlines/models.py
+
+Edward Tjörnhammar is mostly responsible for:
+     7 tests/admin_views/tests.py
+     7 tests/admin_views/admin.py
+     2 tests/admin_views/models.py
+     1 django/contrib/admin/helpers.py
+
+Emil Stenström is mostly responsible for:
+    35 tests/utils_tests/test_timesince.py
+    32 tests/defaultfilters/tests.py
+    29 tests/template_tests/filters.py
+    16 django/template/defaultfilters.py
+    13 django/contrib/humanize/tests.py
+     6 django/contrib/humanize/templatetags/humanize.py
+     5 django/utils/html.py
+     4 django/utils/timesince.py
+
+Eric Urban is mostly responsible for:
+     2 django/http/multipartparser.py
+
+Erik Romijn is mostly responsible for:
+    50 django/contrib/auth/tests/test_hashers.py
+    34 tests/model_forms_regress/tests.py
+    26 tests/comment_tests/tests/test_comment_view.py
+    19 django/forms/models.py
+    14 django/contrib/auth/hashers.py
+     6 tests/model_formsets_regress/tests.py
+     5 django/db/models/sql/where.py
+     5 django/db/backends/__init__.py
+     5 django/contrib/sessions/tests.py
+     4 tests/admin_views/tests.py
+
+Filipa Andrade is mostly responsible for:
+     4 django/test/testcases.py
+
+Flavio Curella is mostly responsible for:
+    27 django/contrib/gis/db/backends/postgis/creation.py
+     2 django/contrib/gis/tests/geoapp/tests.py
+
+Florian Apolloner is mostly responsible for:
+   394 tests/lookup/tests.py
+    85 tests/admin_scripts/tests.py
+    50 tests/comment_tests/tests/test_moderation_views.py
+    47 tests/utils_tests/test_numberformat.py
+    43 tests/admin_views/tests.py
+    40 tests/model_forms/tests.py
+    35 setup.py
+    32 tests/urlpatterns_reverse/tests.py
+    32 tests/i18n/tests.py
+    18 tests/view_tests/tests/test_i18n.py
+
+Florian Hahn is mostly responsible for:
+    47 tests/queries/tests.py
+    29 tests/aggregation_regress/tests.py
+    24 django/db/models/sql/compiler.py
+    12 tests/aggregation_regress/models.py
+    10 tests/model_regress/tests.py
+
+Gabe Jackson is mostly responsible for:
+    18 tests/forms_tests/tests/test_forms.py
+     2 tests/forms_tests/tests/test_regressions.py
+
+Gabriel Hurley is mostly responsible for:
+    22 tests/urlpatterns_reverse/tests.py
+    15 tests/empty/tests.py
+     8 django/core/urlresolvers.py
+     4 tests/empty/no_models/tests.py
+     1 tests/urlpatterns_reverse/namespace_urls.py
+     1 django/db/models/loading.py
+
+Gary Wilson Jr is mostly responsible for:
+   319 tests/model_fields/test_imagefield.py
+   120 django/contrib/auth/tests/test_remote_user.py
+   118 django/template/defaultfilters.py
+   113 tests/pagination/tests.py
+    95 tests/utils_tests/test_html.py
+    80 tests/model_fields/models.py
+    61 django/forms/fields.py
+    56 django/contrib/auth/backends.py
+    54 django/template/defaulttags.py
+    49 django/contrib/auth/middleware.py
+
+Gavin Wahl is mostly responsible for:
+   107 tests/generic_relations/tests.py
+    22 django/contrib/contenttypes/generic.py
+    19 tests/generic_relations/models.py
+     3 django/contrib/auth/views.py
+     3 django/contrib/auth/tests/test_views.py
+     3 django/contrib/admin/options.py
+     1 django/utils/http.py
+     1 django/test/html.py
+     1 django/db/models/base.py
+     1 django/contrib/auth/tests/test_custom_user.py
+
+Georg Bauer is mostly responsible for:
+    67 django/views/i18n.py
+    31 django/templatetags/i18n.py
+    18 django/contrib/admin/static/admin/js/admin/DateTimeShortcuts.js
+    14 django/utils/translation/trans_real.py
+    14 django/contrib/admin/static/admin/js/core.js
+    11 django/utils/text.py
+    10 django/views/debug.py
+     8 django/bin/unique-messages.py
+     6 django/utils/functional.py
+     6 django/template/base.py
+
+George Hickman is mostly responsible for:
+     9 tests/generic_views/test_base.py
+
+George Song is mostly responsible for:
+     7 tests/cache/tests.py
+
+Gilberto Gonçalves is mostly responsible for:
+    36 tests/backends/tests.py
+    19 tests/generic_views/test_edit.py
+    10 django/views/generic/edit.py
+
+Grzegorz Nosek is mostly responsible for:
+     1 tests/basic/tests.py
+
+Hannes Struss is mostly responsible for:
+    28 tests/logging_tests/tests.py
+     8 django/utils/log.py
+     7 tests/logging_tests/logconfig.py
+
+Hernan Lozano is mostly responsible for:
+     5 django/contrib/humanize/tests.py
+     2 django/contrib/humanize/templatetags/humanize.py
+
+Hiroki Kiyohara is mostly responsible for:
+    18 django/contrib/formtools/tests/wizard/namedwizardtests/tests.py
+    12 tests/generic_views/test_base.py
+    10 tests/middleware/tests.py
+     8 tests/urlpatterns_reverse/tests.py
+     4 django/contrib/auth/tests/test_views.py
+     2 django/http/response.py
+     1 tests/view_tests/tests/test_i18n.py
+     1 tests/httpwrappers/tests.py
+     1 tests/admin_views/tests.py
+     1 django/test/testcases.py
+
+Honza Kral is mostly responsible for:
+   124 django/contrib/admin/validation.py
+    89 tests/modeladmin/tests.py
+    43 tests/admin_validation/tests.py
+    26 tests/fixtures_model_package/tests.py
+    18 tests/proxy_models/tests.py
+    12 django/contrib/admin/options.py
+     6 tests/forms_tests/tests/test_fields.py
+     3 django/core/management/commands/flush.py
+     2 django/core/management/commands/syncdb.py
+     2 django/contrib/admin/util.py
+
+Honza Král is mostly responsible for:
+    84 django/contrib/admin/util.py
+    83 tests/forms_tests/tests/test_formsets.py
+    47 tests/model_forms_regress/tests.py
+    41 tests/cache/tests.py
+    38 tests/admin_views/tests.py
+    33 tests/sites_framework/tests.py
+    32 tests/sites_framework/models.py
+    21 django/contrib/sites/managers.py
+    21 django/contrib/formtools/preview.py
+    15 tests/generic_relations/tests.py
+
+Horst Gutmann is mostly responsible for:
+    15 django/contrib/sites/models.py
+     9 django/contrib/sites/tests.py
+     7 django/contrib/auth/tests/test_forms.py
+     5 django/contrib/auth/forms.py
+     1 django/contrib/auth/tests/test_views.py
+
+Ian Clelland is mostly responsible for:
+    32 tests/admin_inlines/tests.py
+    23 django/test/testcases.py
+    14 tests/fixtures_regress/tests.py
+    11 tests/mail/tests.py
+    10 tests/fixtures/tests.py
+     6 django/utils/functional.py
+     5 tests/forms_tests/tests/test_forms.py
+     5 tests/field_subclassing/tests.py
+     4 tests/httpwrappers/tests.py
+     4 tests/admin_scripts/tests.py
+
+Ian Kelly is mostly responsible for:
+   239 django/db/backends/oracle/base.py
+    64 tests/admin_views/tests.py
+    27 tests/model_formsets/tests.py
+    25 django/db/backends/__init__.py
+    21 tests/fixtures_regress/tests.py
+    19 tests/backends/tests.py
+    17 django/db/models/sql/where.py
+    14 tests/aggregation_regress/tests.py
+    13 tests/backends/models.py
+    11 django/db/backends/oracle/introspection.py
+
+Idan Gazit is mostly responsible for:
+    11 django/views/debug.py
+
+Igor Támara is mostly responsible for:
+     9 tests/admin_views/tests.py
+     1 django/contrib/admin/options.py
+
+Jaap Roes is mostly responsible for:
+    13 django/contrib/auth/tests/test_hashers.py
+     5 django/contrib/auth/hashers.py
+
+Jacob Burch is mostly responsible for:
+    25 tests/cache/tests.py
+    13 django/core/cache/backends/memcached.py
+     9 django/core/cache/backends/locmem.py
+     9 django/core/cache/backends/db.py
+     8 django/core/cache/backends/filebased.py
+     5 django/core/cache/backends/base.py
+     4 django/core/cache/backends/dummy.py
+     2 django/contrib/auth/tests/test_management.py
+
+Jacob Kaplan-Moss is mostly responsible for:
+   450 django/http/multipartparser.py
+   405 tests/admin_views/tests.py
+   367 django/views/debug.py
+   315 django/contrib/admin/options.py
+   302 django/contrib/comments/moderation.py
+   246 django/utils/translation/trans_real.py
+   209 django/db/models/fields/files.py
+   190 tests/template_tests/tests.py
+   190 django/contrib/comments/templatetags/comments.py
+   177 tests/comment_tests/tests/test_comment_view.py
+
+James Bennett is mostly responsible for:
+   140 django/core/management/base.py
+    13 django/contrib/admindocs/views.py
+    12 setup.py
+     9 tests/model_fields/tests.py
+     6 django/forms/widgets.py
+     4 tests/model_fields/models.py
+     4 tests/admin_views/tests.py
+     3 tests/comment_tests/tests/test_comment_utils_moderators.py
+     3 django/contrib/admin/util.py
+     2 django/contrib/auth/management/__init__.py
+
+Jan Bednařík is mostly responsible for:
+     4 tests/queries/tests.py
+     2 tests/i18n/tests.py
+     1 django/utils/translation/trans_real.py
+
+Jani Tiainen is mostly responsible for:
+     3 django/db/backends/oracle/base.py
+
+Jann Kleen is mostly responsible for:
+    20 tests/model_regress/models.py
+    11 tests/model_regress/tests.py
+
+Jannis Leidel is mostly responsible for:
+  2302 django/contrib/admin/static/admin/js/jquery.js
+   533 tests/staticfiles_tests/tests.py
+   506 django/contrib/formtools/wizard/views.py
+   425 tests/admin_views/tests.py
+   393 tests/i18n/tests.py
+   362 django/conf/locale/__init__.py
+   320 django/contrib/formtools/tests/wizard/namedwizardtests/tests.py
+   308 tests/admin_filters/tests.py
+   308 django/contrib/formtools/tests/wizard/wizardtests/tests.py
+   255 django/contrib/admin/filters.py
+
+Javier Mansilla is mostly responsible for:
+    38 django/contrib/admin/options.py
+    28 tests/admin_inlines/tests.py
+     9 tests/admin_views/tests.py
+     6 tests/admin_inlines/models.py
+     1 tests/admin_views/models.py
+
+Jens Page is mostly responsible for:
+     7 django/contrib/flatpages/tests/test_middleware.py
+     5 django/contrib/flatpages/tests/test_views.py
+     3 django/contrib/flatpages/tests/test_forms.py
+     2 django/contrib/flatpages/tests/test_csrf.py
+     1 django/contrib/flatpages/tests/test_templatetags.py
+
+Jeremy Dunck is mostly responsible for:
+     9 tests/test_client_regress/tests.py
+     1 django/test/testcases.py
+
+Jeroen Dekkers is mostly responsible for:
+    17 tests/forms_tests/tests/test_formsets.py
+     2 django/forms/forms.py
+     1 django/utils/encoding.py
+
+Joe Friedl is mostly responsible for:
+     9 tests/utils_tests/test_module_loading.py
+     5 django/utils/module_loading.py
+
+Joeri Bekker is mostly responsible for:
+    22 tests/settings_tests/tests.py
+    11 django/test/signals.py
+     3 django/contrib/sessions/backends/file.py
+     2 django/test/utils.py
+
+Jorge Bastida is mostly responsible for:
+    42 django/contrib/auth/tests/test_auth_backends.py
+     6 django/core/management/base.py
+     3 tests/admin_scripts/tests.py
+     2 django/contrib/auth/__init__.py
+
+Joseph Kocherhans is mostly responsible for:
+   138 tests/validators/tests.py
+   137 django/db/models/base.py
+   125 django/forms/models.py
+   111 django/forms/fields.py
+   110 django/db/models/fields/__init__.py
+    79 tests/validation/tests.py
+    76 tests/model_fields/tests.py
+    75 tests/model_forms_regress/tests.py
+    75 django/core/validators.py
+    58 tests/validation/models.py
+
+Josh Smeaton is mostly responsible for:
+     8 tests/backends/tests.py
+     3 django/db/backends/oracle/base.py
+
+Juan Catalano is mostly responsible for:
+    15 tests/admin_changelist/tests.py
+     9 docs/_ext/djangodocs.py
+     3 tests/admin_changelist/models.py
+     2 django/contrib/admin/templatetags/log.py
+
+Juan Pedro Fisanotti is mostly responsible for:
+    42 tests/admin_ordering/tests.py
+    19 django/contrib/admin/options.py
+     1 tests/admin_ordering/models.py
+
+Julien Phalip is mostly responsible for:
+   277 tests/admin_widgets/tests.py
+   225 django/template/base.py
+   220 tests/admin_views/tests.py
+   169 django/test/testcases.py
+   156 tests/template_tests/test_custom.py
+   130 tests/i18n/tests.py
+   121 tests/admin_changelist/tests.py
+   108 tests/template_tests/templatetags/custom.py
+   107 tests/servers/tests.py
+   101 tests/admin_views/admin.py
+
+Justin Bronn is mostly responsible for:
+   752 django/contrib/gis/geos/tests/test_geos.py
+   599 django/contrib/gis/gdal/geometries.py
+   505 django/contrib/gis/geos/geometry.py
+   491 django/contrib/gis/db/models/query.py
+   446 django/contrib/gis/tests/geoapp/tests.py
+   431 django/contrib/gis/utils/layermapping.py
+   413 django/contrib/gis/gdal/tests/test_geom.py
+   349 django/contrib/gis/geos/tests/test_mutable_list.py
+   273 django/contrib/gis/geos/mutable_list.py
+   270 django/contrib/gis/gdal/srs.py
+
+Karen Tracey is mostly responsible for:
+   190 tests/expressions_regress/tests.py
+   146 tests/template_tests/tests.py
+   108 tests/model_forms/tests.py
+    79 tests/admin_views/tests.py
+    57 tests/model_forms_regress/tests.py
+    57 tests/aggregation_regress/tests.py
+    54 tests/model_forms/models.py
+    51 tests/admin_views/models.py
+    49 tests/comment_tests/tests/test_moderation_views.py
+    47 django/db/backends/sqlite3/base.py
+
+Karol Sikora is mostly responsible for:
+    46 django/db/models/query.py
+    42 tests/get_or_create/tests.py
+    11 tests/generic_views/test_base.py
+     4 tests/generic_views/views.py
+     2 django/views/generic/detail.py
+
+Kaspars Sprogis is mostly responsible for:
+    16 django/contrib/admin/options.py
+     2 django/contrib/admin/actions.py
+
+Kent Hauser is mostly responsible for:
+     3 django/contrib/formtools/tests/wizard/wizardtests/tests.py
+     1 django/contrib/formtools/wizard/views.py
+
+Kirill Fomichev is mostly responsible for:
+    58 django/contrib/auth/tests/test_views.py
+     8 django/contrib/auth/forms.py
+     3 django/contrib/auth/tests/test_templates.py
+     2 django/contrib/auth/admin.py
+
+Klaas van Schelven is mostly responsible for:
+     4 django/forms/models.py
+     1 tests/model_forms/tests.py
+
+Konrad Hałas is mostly responsible for:
+     6 tests/i18n/tests.py
+     2 django/utils/translation/__init__.py
+
+Krzysztof Jurewicz is mostly responsible for:
+     3 tests/generic_views/test_base.py
+     3 django/views/generic/base.py
+
+Lennart Regebro is mostly responsible for:
+    15 tests/template_tests/tests.py
+     4 django/template/defaulttags.py
+
+Loic Bistuer is mostly responsible for:
+   143 tests/deprecation/tests.py
+   141 tests/admin_views/tests.py
+    96 django/contrib/admin/options.py
+    92 django/db/models/fields/__init__.py
+    78 tests/model_forms/tests.py
+    77 django/forms/models.py
+    73 django/contrib/admin/static/admin/js/admin/DateTimeShortcuts.js
+    65 django/forms/fields.py
+    60 django/db/models/query.py
+    58 django/utils/deprecation.py
+
+Loic Raucy is mostly responsible for:
+     1 tests/forms_tests/tests/test_widgets.py
+
+Ludovic Delaveau is mostly responsible for:
+     9 tests/forms_tests/tests/test_formsets.py
+     5 django/forms/formsets.py
+
+Luke Plant is mostly responsible for:
+   543 tests/prefetch_related/tests.py
+   262 django/contrib/messages/tests/base.py
+   259 django/db/models/query.py
+   236 tests/csrf_tests/tests.py
+   227 django/contrib/sessions/tests.py
+   218 extras/csrf_migration_helper.py
+   198 tests/middleware/tests.py
+   198 django/contrib/auth/tests/test_forms.py
+   184 tests/prefetch_related/models.py
+   158 django/template/smartif.py
+
+Malcolm Tredinnick is mostly responsible for:
+   617 django/db/models/sql/query.py
+   349 django/db/models/sql/compiler.py
+   322 django/db/models/query.py
+   252 django/db/models/options.py
+   233 django/utils/regex_helper.py
+   231 tests/queries/models.py
+   203 django/db/models/base.py
+   187 django/db/models/fields/__init__.py
+   170 django/views/debug.py
+   158 tests/template_tests/tests.py
+
+Marc Aymerich is mostly responsible for:
+     4 tests/admin_views/admin.py
+     1 tests/admin_views/tests.py
+
+Marc Neuwirth is mostly responsible for:
+    11 django/contrib/admin/static/admin/js/inlines.js
+
+Marc Tamlyn is mostly responsible for:
+    23 tests/generic_views/test_base.py
+    17 django/views/generic/base.py
+    13 tests/utils_tests/models.py
+    13 tests/admin_scripts/tests.py
+    11 tests/forms_tests/tests/test_fields.py
+    11 django/views/generic/dates.py
+    10 tests/utils_tests/test_itercompat.py
+    10 tests/generic_views/test_edit.py
+     9 tests/test_runner/tests.py
+     9 tests/model_forms/tests.py
+
+Marcin Biernat is mostly responsible for:
+    15 tests/files/tests.py
+     6 django/core/files/storage.py
+
+Mark Huang is mostly responsible for:
+    21 django/contrib/auth/tests/test_forms.py
+     1 django/contrib/auth/forms.py
+
+Martey Dodoo is mostly responsible for:
+     2 django/template/defaulttags.py
+
+Marti Raudsepp is mostly responsible for:
+     2 django/views/debug.py
+     1 tests/view_tests/tests/test_debug.py
+     1 django/db/transaction.py
+
+Mateusz Haligowski is mostly responsible for:
+    31 django/contrib/auth/tests/test_management.py
+    29 django/contrib/auth/management/__init__.py
+
+Mathias Andre is mostly responsible for:
+     1 django/conf/locale/__init__.py
+
+Mathijs de Bruin is mostly responsible for:
+    32 tests/view_tests/tests/test_debug.py
+    18 django/views/debug.py
+     2 tests/view_tests/views.py
+     2 django/contrib/sessions/tests.py
+     1 tests/view_tests/urls.py
+
+Matt Boersma is mostly responsible for:
+    55 django/db/backends/oracle/base.py
+    22 django/db/backends/oracle/introspection.py
+    11 django/db/backends/oracle/creation.py
+     9 tests/queries/models.py
+     8 tests/introspection/tests.py
+     6 tests/backends/tests.py
+     6 django/db/backends/__init__.py
+     4 django/db/backends/oracle/compiler.py
+     2 tests/admin_widgets/tests.py
+     1 tests/model_forms_regress/tests.py
+
+Matt Deacalion Stevens is mostly responsible for:
+    62 tests/syndication/tests.py
+    22 django/utils/feedgenerator.py
+    12 tests/syndication/feeds.py
+     7 django/contrib/syndication/views.py
+     3 tests/syndication/models.py
+     1 tests/syndication/urls.py
+
+Matt Robenolt is mostly responsible for:
+     9 tests/staticfiles_tests/tests.py
+     8 django/contrib/staticfiles/management/commands/findstatic.py
+     5 django/contrib/sessions/middleware.py
+     1 django/http/multipartparser.py
+
+Matthew Somerville is mostly responsible for:
+    18 tests/generic_views/test_base.py
+    11 tests/generic_views/views.py
+     2 django/views/generic/list.py
+
+Matthew Tretter is mostly responsible for:
+    95 django/views/i18n.py
+     2 django/contrib/admin/static/admin/js/jquery.init.js
+     1 tests/view_tests/tests/test_i18n.py
+
+Matthew Wood is mostly responsible for:
+    50 tests/builtin_server/tests.py
+     8 django/core/servers/basehttp.py
+
+Michael Farrell is mostly responsible for:
+    18 django/contrib/auth/__init__.py
+    12 django/contrib/auth/tests/test_signals.py
+     1 django/contrib/auth/signals.py
+
+Michael Manfre is mostly responsible for:
+    19 tests/bulk_create/tests.py
+     3 django/db/backends/__init__.py
+     1 django/db/models/sql/compiler.py
+
+Michael Newman is mostly responsible for:
+     2 django/db/backends/mysql/base.py
+
+Michael van Tellingen is mostly responsible for:
+    10 tests/template_tests/test_parser.py
+     7 django/template/base.py
+     1 django/template/debug.py
+
+Mike Fogel is mostly responsible for:
+    12 django/db/models/sql/compiler.py
+     5 django/db/models/sql/subqueries.py
+     5 django/db/models/sql/query.py
+     2 django/contrib/gis/db/models/sql/compiler.py
+     1 django/db/models/query.py
+
+Mike Grouchy is mostly responsible for:
+    14 django/core/management/commands/shell.py
+     8 django/core/cache/backends/base.py
+     4 tests/cache/tests.py
+     3 django/core/management/commands/runserver.py
+
+Mike Johnson is mostly responsible for:
+    15 tests/m2m_regress/models.py
+     4 tests/m2m_regress/tests.py
+     3 django/db/models/fields/related.py
+
+Mitar is mostly responsible for:
+     6 tests/utils_tests/test_datastructures.py
+     3 django/utils/datastructures.py
+     1 django/contrib/staticfiles/management/commands/collectstatic.py
+
+Nick Sandford is mostly responsible for:
+    37 tests/get_earliest_or_latest/tests.py
+    21 tests/model_formsets/tests.py
+    17 tests/admin_validation/tests.py
+    15 tests/serializers/tests.py
+    14 django/db/models/query.py
+    13 django/db/backends/sqlite3/base.py
+    12 tests/backends/tests.py
+     8 tests/backends/models.py
+     8 django/contrib/auth/tests/test_forms.py
+     3 django/forms/models.py
+
+Nicola Larosa is mostly responsible for:
+    23 django/conf/locale/it/formats.py
+
+Not Carl is mostly responsible for:
+     6 django/utils/text.py
+
+Nuno Maltez is mostly responsible for:
+    14 tests/aggregation/tests.py
+
+Oliver Beattie is mostly responsible for:
+    22 tests/settings_tests/tests.py
+     4 tests/servers/tests.py
+     2 django/test/utils.py
+
+Olivier Sels is mostly responsible for:
+    20 tests/csrf_tests/tests.py
+     2 django/middleware/csrf.py
+
+Pablo Recio is mostly responsible for:
+    25 tests/get_or_create/tests.py
+     8 tests/get_or_create/models.py
+
+Patryk Zawadzki is mostly responsible for:
+    11 tests/model_forms/models.py
+    10 tests/model_forms/tests.py
+     3 django/forms/models.py
+
+Paul Collins is mostly responsible for:
+    17 django/contrib/messages/tests/urls.py
+    15 django/contrib/messages/views.py
+    14 django/contrib/messages/tests/test_mixins.py
+
+Paul McMillan is mostly responsible for:
+   295 django/contrib/auth/hashers.py
+   113 tests/utils_tests/test_crypto.py
+    87 django/utils/crypto.py
+    85 django/contrib/auth/tests/test_hashers.py
+    26 django/contrib/sessions/tests.py
+    19 tests/httpwrappers/tests.py
+    13 tests/utils_tests/test_http.py
+    11 django/conf/global_settings.py
+     9 tests/csrf_tests/tests.py
+     9 tests/admin_views/tests.py
+
+Preston Holmes is mostly responsible for:
+    59 tests/admin_views/tests.py
+    52 tests/requests/tests.py
+    50 tests/logging_tests/tests.py
+    50 django/contrib/auth/tests/test_handlers.py
+    43 django/contrib/auth/tests/test_views.py
+    39 tests/fixtures/tests.py
+    37 django/contrib/auth/handlers/modwsgi.py
+    25 tests/fixtures_regress/tests.py
+    23 tests/admin_views/admin.py
+    22 django/contrib/auth/tests/test_models.py
+
+Preston Timmons is mostly responsible for:
+    28 tests/test_suite_override/tests.py
+    11 tests/forms_tests/tests/__init__.py
+    10 django/test/simple.py
+     9 django/contrib/admindocs/tests/test_fields.py
+     8 tests/comment_tests/tests/__init__.py
+     8 django/contrib/formtools/tests/tests.py
+     5 tests/view_tests/tests/__init__.py
+     5 django/contrib/auth/tests/test_basic.py
+     5 django/contrib/auth/tests/test_auth_backends.py
+     4 tests/test_utils/tests.py
+
+Rafal Stozek is mostly responsible for:
+     1 django/test/simple.py
+
+Ramiro Morales is mostly responsible for:
+  1185 tests/queries/tests.py
+   281 tests/admin_views/tests.py
+   179 tests/admin_views/admin.py
+   163 tests/i18n/commands/extraction.py
+   163 django/core/management/commands/makemessages.py
+   104 tests/distinct_on_fields/tests.py
+   102 tests/i18n/tests.py
+    94 tests/model_forms/tests.py
+    80 tests/admin_changelist/tests.py
+    78 tests/i18n/commands/compilation.py
+
+René Fleschenberg is mostly responsible for:
+     1 django/core/management/commands/test.py
+
+Rigel Di Scala is mostly responsible for:
+     1 django/shortcuts/__init__.py
+
+Russell Keith-Magee is mostly responsible for:
+  1427 tests/multiple_database/tests.py
+  1026 tests/forms_tests/tests/test_forms.py
+   972 tests/admin_scripts/tests.py
+   928 tests/modeladmin/tests.py
+   879 tests/model_formsets/tests.py
+   800 tests/model_forms/tests.py
+   726 tests/cache/tests.py
+   690 tests/middleware_exceptions/tests.py
+   655 tests/forms_tests/tests/test_input_formats.py
+   631 tests/forms_tests/tests/test_media.py
+
+Ryan Kaskel is mostly responsible for:
+    14 tests/forms_tests/tests/test_formsets.py
+     2 django/forms/formsets.py
+     1 django/contrib/auth/admin.py
+
+Sean Breant is mostly responsible for:
+    11 tests/template_tests/test_response.py
+     1 django/template/response.py
+
+Sebastián Magrí is mostly responsible for:
+    35 tests/admin_filters/tests.py
+     2 django/contrib/admin/filters.py
+
+Selwin Ong is mostly responsible for:
+    30 tests/get_earliest_or_latest/tests.py
+    16 django/db/models/query.py
+
+Senko Rasic is mostly responsible for:
+    12 tests/requests/tests.py
+    10 tests/forms_tests/tests/test_formsets.py
+    10 tests/fixtures/tests.py
+     6 django/forms/formsets.py
+     3 tests/fixtures_model_package/tests.py
+     2 tests/fixtures_regress/tests.py
+     2 django/core/management/commands/loaddata.py
+
+Serge G. Spaolonzi is mostly responsible for:
+    54 django/contrib/auth/tests/test_templates.py
+    13 django/contrib/auth/views.py
+
+Shai Berger is mostly responsible for:
+    37 tests/backends/tests.py
+    33 django/db/backends/oracle/base.py
+    16 tests/view_tests/tests/test_debug.py
+    15 django/db/backends/oracle/introspection.py
+    13 tests/raw_query/tests.py
+     4 django/views/debug.py
+     4 django/db/models/query.py
+     3 tests/get_or_create/tests.py
+     2 django/db/backends/__init__.py
+     1 django/db/backends/sqlite3/base.py
+
+Simon Charette is mostly responsible for:
+    82 django/contrib/contenttypes/tests.py
+    50 tests/test_utils/tests.py
+    37 django/contrib/admin/options.py
+    31 django/db/models/options.py
+    30 tests/syndication/tests.py
+    30 tests/inspectdb/tests.py
+    30 django/test/utils.py
+    27 django/utils/functional.py
+    22 tests/inspectdb/models.py
+    21 tests/model_inheritance/tests.py
+
+Simon Kerr is mostly responsible for:
+     2 django/forms/forms.py
+
+Simon Meers is mostly responsible for:
+     4 tests/view_tests/tests/test_i18n.py
+     2 django/conf/urls/i18n.py
+
+Simon Willison is mostly responsible for:
+     6 django/contrib/auth/models.py
+     4 django/db/backends/dummy/base.py
+
+Stephan Jaekel is mostly responsible for:
+    29 django/contrib/formtools/wizard/views.py
+    17 django/contrib/formtools/tests/wizard/test_forms.py
+    10 django/contrib/formtools/tests/wizard/storage.py
+     1 django/contrib/formtools/wizard/storage/base.py
+
+Stephen Burrows is mostly responsible for:
+    47 tests/forms_tests/tests/tests.py
+     6 tests/forms_tests/models.py
+     5 django/forms/models.py
+     3 tests/model_forms/tests.py
+
+SusanTan is mostly responsible for:
+     2 django/utils/timesince.py
+
+Tai Lee is mostly responsible for:
+    43 tests/defer_regress/tests.py
+    17 tests/defer_regress/models.py
+    15 tests/i18n/commands/extraction.py
+    10 django/db/models/sql/query.py
+     3 django/core/management/commands/makemessages.py
+     2 django/db/models/sql/compiler.py
+
+Thomas Bartelmess is mostly responsible for:
+     2 django/utils/autoreload.py
+
+Thomas Sorrel is mostly responsible for:
+    41 tests/admin_views/tests.py
+     1 django/contrib/admin/sites.py
+
+Tim Graham is mostly responsible for:
+   253 tests/test_client_regress/tests.py
+    66 tests/admin_views/tests.py
+    64 django/test/testcases.py
+    43 tests/basic/tests.py
+    42 tests/test_runner/tests.py
+    40 tests/test_client/views.py
+    27 tests/admin_changelist/tests.py
+    21 tests/admin_scripts/tests.py
+    20 tests/model_forms/tests.py
+    17 tests/admin_views/admin.py
+
+Timo Graham is mostly responsible for:
+     3 tests/user_commands/management/commands/leave_locale_alone_true.py
+     3 tests/user_commands/management/commands/leave_locale_alone_false.py
+     1 django/views/generic/base.py
+
+Tobias McNulty is mostly responsible for:
+     8 tests/model_regress/tests.py
+     5 django/db/models/sql/compiler.py
+
+Tom Christie is mostly responsible for:
+     3 tests/generic_views/test_list.py
+     3 django/views/generic/list.py
+     2 tests/generic_views/urls.py
+
+Tom Insam is mostly responsible for:
+     3 tests/defaultfilters/tests.py
+     3 django/utils/html.py
+
+Tom Terrace is mostly responsible for:
+     2 django/views/generic/edit.py
+
+Tomasz Jaskowski is mostly responsible for:
+    13 tests/test_runner/test_discover_runner.py
+
+Tomasz Rybak is mostly responsible for:
+    21 django/db/backends/creation.py
+    10 django/db/backends/mysql/creation.py
+     6 django/core/management/sql.py
+     5 tests/commands_sql/tests.py
+     4 django/core/management/commands/sqldropindexes.py
+     1 tests/bash_completion/tests.py
+
+Tome Cvitan is mostly responsible for:
+    12 django/forms/fields.py
+     7 tests/forms_tests/tests/test_fields.py
+
+Tomek Paczkowski is mostly responsible for:
+    26 tests/admin_changelist/tests.py
+    23 tests/cache/tests.py
+    22 tests/utils_tests/test_functional.py
+    19 django/contrib/admin/views/main.py
+    12 tests/m2m_regress/tests.py
+     9 tests/model_fields/tests.py
+     9 django/core/cache/utils.py
+     8 django/contrib/admin/validation.py
+     5 tests/admin_changelist/admin.py
+     4 tests/modeladmin/tests.py
+
+Tomáš Ehrlich is mostly responsible for:
+     2 django/core/signing.py
+
+Travis Swicegood is mostly responsible for:
+    84 django/contrib/admin/static/admin/js/inlines.js
+    49 tests/admin_inlines/tests.py
+    12 tests/admin_views/tests.py
+    12 tests/admin_views/admin.py
+    11 django/contrib/admin/static/admin/js/actions.js
+     7 django/contrib/admin/static/admin/js/inlines.min.js
+     4 tests/admin_views/models.py
+     2 django/contrib/admin/options.py
+     1 tests/admin_views/customadmin.py
+     1 django/contrib/admin/templatetags/admin_list.py
+
+Tyler Garner is mostly responsible for:
+     1 django/contrib/gis/db/models/query.py
+
+Ulrich Petri is mostly responsible for:
+    26 tests/admin_widgets/tests.py
+    14 django/contrib/admin/widgets.py
+
+Vebjorn Ljosa is mostly responsible for:
+     3 tests/defaultfilters/tests.py
+     1 django/utils/html.py
+
+Vladimir A Filonov is mostly responsible for:
+    45 django/templatetags/future.py
+    26 django/template/defaulttags.py
+    11 tests/template_tests/tests.py
+
+Vladimír Macek is mostly responsible for:
+    14 django/conf/locale/cs/formats.py
+
+Vlastimil Zíma is mostly responsible for:
+    22 tests/i18n/tests.py
+     3 django/middleware/locale.py
+     2 tests/i18n/urls.py
+
+Wiktor Kolodziej is mostly responsible for:
+    24 tests/admin_views/tests.py
+    13 django/contrib/admin/views/main.py
+    12 tests/admin_util/tests.py
+     8 django/contrib/admin/util.py
+     7 tests/admin_inlines/models.py
+     7 django/contrib/admin/helpers.py
+     6 tests/admin_inlines/admin.py
+     3 tests/admin_inlines/tests.py
+
+Wilfred Hughes is mostly responsible for:
+    10 tests/urlpatterns_reverse/tests.py
+     4 django/core/urlresolvers.py
+
+Wilson Miner is mostly responsible for:
+     2 django/contrib/comments/admin.py
+
+Zbigniew Siciarz is mostly responsible for:
+    12 django/contrib/syndication/views.py
+    11 tests/syndication/feeds.py
+     8 tests/syndication/tests.py
+     4 tests/runtests.py
+     3 tests/view_tests/tests/test_i18n.py
+     2 django/contrib/admin/tests.py
+     1 tests/syndication/urls.py
+
+danger is mostly responsible for:
+     2 django/contrib/gis/gdal/libgdal.py
+
+ersran9 is mostly responsible for:
+     7 django/core/cache/backends/locmem.py
+     1 django/db/models/fields/related.py
+
+konarkmodi is mostly responsible for:
+    27 tests/custom_columns/tests.py
+    10 django/core/management/commands/flush.py
+     7 django/contrib/gis/db/backends/oracle/introspection.py
+     6 django/contrib/gis/db/backends/spatialite/base.py
+     5 django/templatetags/i18n.py
+     5 django/contrib/gis/db/backends/spatialite/operations.py
+     3 django/http/multipartparser.py
+     3 django/forms/util.py
+     2 django/test/testcases.py
+     2 django/core/servers/basehttp.py
+
+kspi is mostly responsible for:
+     1 django/conf/locale/lt/formats.py
+
+martin.bohacek is mostly responsible for:
+     6 django/contrib/admin/widgets.py
+     1 django/contrib/admin/options.py
+
+matiasb is mostly responsible for:
+    11 django/contrib/auth/tests/test_basic.py
+     9 django/contrib/humanize/tests.py
+     5 django/templatetags/i18n.py
+     3 tests/template_tests/tests.py
+     1 django/contrib/flatpages/tests/test_forms.py
+     1 django/contrib/auth/models.py
+
+maurizio is mostly responsible for:
+     4 django/contrib/comments/models.py
+
+mpaolini is mostly responsible for:
+     1 django/db/models/signals.py
+
+orblivion is mostly responsible for:
+     1 django/db/models/query.py
+
+zyegfryed is mostly responsible for:
+     4 django/views/i18n.py
+
+Łukasz Langa is mostly responsible for:
+    69 tests/cache/tests.py
+    62 tests/i18n/tests.py
+    50 django/utils/translation/trans_real.py
+    42 tests/admin_docs/tests.py
+    19 tests/http_utils/tests.py
+    16 tests/i18n/__init__.py
+    16 django/middleware/locale.py
+    13 tests/admin_docs/views.py
+    11 tests/i18n/patterns/tests.py
+     9 django/utils/cache.py
 
 The extensions below were found in the repository history (extensions used
 during statistical analysis are marked):
-ignoreme unkn kml cfg prj sample conf in txt wkt xml unknown [py] 1 json html TXT po css vrt [js] thtml [sql] rst bat csv svg djtpl sh graffle eot 
+ignoreme unkn kml cfg prj sample conf in txt wkt xml unknown [py] 1 json html TXT po graffle vrt [js] thtml [sql] rst bat csv svg djtpl sh css eot 

@@ -1,10 +1,11 @@
 <gitinspector>
-	<version>0.3.0</version>
+	<version>0.3.1</version>
 	<changes>
 		<message>The following historical commit information, by author, was found in the repository</message>
 		<authors>
 			<author>
 				<name>3</name>
+				<gravatar>http://www.gravatar.com/avatar/ab21ed6b8ce492ebe34f12b8225d347b?default=identicon</gravatar>
 				<commits>2</commits>
 				<insertions>24</insertions>
 				<deletions>8</deletions>
@@ -12,6 +13,7 @@
 			</author>
 			<author>
 				<name>5</name>
+				<gravatar>http://www.gravatar.com/avatar/f25ba18ec23c255377187f6f48f544fb?default=identicon</gravatar>
 				<commits>1</commits>
 				<insertions>3</insertions>
 				<deletions>1</deletions>
@@ -19,6 +21,7 @@
 			</author>
 			<author>
 				<name>8</name>
+				<gravatar>http://www.gravatar.com/avatar/e2134f206679e841af115f8bc552d433?default=identicon</gravatar>
 				<commits>1</commits>
 				<insertions>4</insertions>
 				<deletions>4</deletions>
@@ -26,6 +29,7 @@
 			</author>
 			<author>
 				<name>Alberto Ruiz</name>
+				<gravatar>http://www.gravatar.com/avatar/7d58ee314802dc8d4e8ba782959e3d9b?default=identicon</gravatar>
 				<commits>96</commits>
 				<insertions>226</insertions>
 				<deletions>207</deletions>
@@ -33,6 +37,7 @@
 			</author>
 			<author>
 				<name>Alessandro Pignotti</name>
+				<gravatar>http://www.gravatar.com/avatar/fc93982912a5ab9b8d55e766562a9c56?default=identicon</gravatar>
 				<commits>9</commits>
 				<insertions>52</insertions>
 				<deletions>35</deletions>
@@ -40,6 +45,7 @@
 			</author>
 			<author>
 				<name>Alex Larsson</name>
+				<gravatar>http://www.gravatar.com/avatar/e2134f206679e841af115f8bc552d433?default=identicon</gravatar>
 				<commits>11</commits>
 				<insertions>186</insertions>
 				<deletions>74</deletions>
@@ -47,6 +53,7 @@
 			</author>
 			<author>
 				<name>Alexander Larsson</name>
+				<gravatar>http://www.gravatar.com/avatar/ab21ed6b8ce492ebe34f12b8225d347b?default=identicon</gravatar>
 				<commits>25</commits>
 				<insertions>11778</insertions>
 				<deletions>8381</deletions>
@@ -54,6 +61,7 @@
 			</author>
 			<author>
 				<name>Anders Carlsson</name>
+				<gravatar>http://www.gravatar.com/avatar/f7b59154cb3bf5b9f6413006b302f621?default=identicon</gravatar>
 				<commits>5</commits>
 				<insertions>1634</insertions>
 				<deletions>9</deletions>
@@ -61,6 +69,7 @@
 			</author>
 			<author>
 				<name>Behdad Esfahbod</name>
+				<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 				<commits>1184</commits>
 				<insertions>72496</insertions>
 				<deletions>100054</deletions>
@@ -68,6 +77,7 @@
 			</author>
 			<author>
 				<name>Benjamin Otte</name>
+				<gravatar>http://www.gravatar.com/avatar/fe4dfb830077d84eed44cb8438d6c9aa?default=identicon</gravatar>
 				<commits>3</commits>
 				<insertions>610</insertions>
 				<deletions>601</deletions>
@@ -75,6 +85,7 @@
 			</author>
 			<author>
 				<name>Carl Worth</name>
+				<gravatar>http://www.gravatar.com/avatar/cebe2f63c4807e7d6bd0e5e4aac42444?default=identicon</gravatar>
 				<commits>1</commits>
 				<insertions>3</insertions>
 				<deletions>1</deletions>
@@ -82,6 +93,7 @@
 			</author>
 			<author>
 				<name>Changwoo Ryu</name>
+				<gravatar>http://www.gravatar.com/avatar/08f6f8caa871cd5b8db64e36fdb8e15d?default=identicon</gravatar>
 				<commits>15</commits>
 				<insertions>677</insertions>
 				<deletions>281</deletions>
@@ -89,6 +101,7 @@
 			</author>
 			<author>
 				<name>Chema Celorio</name>
+				<gravatar>http://www.gravatar.com/avatar/939f1a5c33f50e07238bed9ff1aedb0b?default=identicon</gravatar>
 				<commits>1</commits>
 				<insertions>1</insertions>
 				<deletions>1</deletions>
@@ -96,6 +109,7 @@
 			</author>
 			<author>
 				<name>Chookij Vanatham</name>
+				<gravatar>http://www.gravatar.com/avatar/fc80eb9318ac7a233965a58cf4392370?default=identicon</gravatar>
 				<commits>11</commits>
 				<insertions>3450</insertions>
 				<deletions>720</deletions>
@@ -103,6 +117,7 @@
 			</author>
 			<author>
 				<name>Chris Wilson</name>
+				<gravatar>http://www.gravatar.com/avatar/b370d944f8518e3d9778130fcfd11f5d?default=identicon</gravatar>
 				<commits>2</commits>
 				<insertions>132</insertions>
 				<deletions>75</deletions>
@@ -110,6 +125,7 @@
 			</author>
 			<author>
 				<name>Christian Persch</name>
+				<gravatar>http://www.gravatar.com/avatar/1472f768f2bf9b7971ea5da752bc9911?default=identicon</gravatar>
 				<commits>2</commits>
 				<insertions>40</insertions>
 				<deletions>153</deletions>
@@ -117,6 +133,7 @@
 			</author>
 			<author>
 				<name>Christopher Blizzard</name>
+				<gravatar>http://www.gravatar.com/avatar/539edf0f42f99a1ec99d4765f6c87efb?default=identicon</gravatar>
 				<commits>3</commits>
 				<insertions>419</insertions>
 				<deletions>25</deletions>
@@ -124,6 +141,7 @@
 			</author>
 			<author>
 				<name>Chun-wei Fan</name>
+				<gravatar>http://www.gravatar.com/avatar/35cac032ac250caec720176642a6ef4c?default=identicon</gravatar>
 				<commits>5</commits>
 				<insertions>331</insertions>
 				<deletions>6</deletions>
@@ -131,6 +149,7 @@
 			</author>
 			<author>
 				<name>Colin Walters</name>
+				<gravatar>http://www.gravatar.com/avatar/c5074fe7d59a9ddc076db8b67dc050d0?default=identicon</gravatar>
 				<commits>5</commits>
 				<insertions>62</insertions>
 				<deletions>16</deletions>
@@ -138,6 +157,7 @@
 			</author>
 			<author>
 				<name>Darin Adler</name>
+				<gravatar>http://www.gravatar.com/avatar/30b16d2cc1370112908b2de96c66e436?default=identicon</gravatar>
 				<commits>4</commits>
 				<insertions>57</insertions>
 				<deletions>63</deletions>
@@ -145,6 +165,7 @@
 			</author>
 			<author>
 				<name>David E. Hollingsworth</name>
+				<gravatar>http://www.gravatar.com/avatar/94471dc233cd87d713a5518cabf76391?default=identicon</gravatar>
 				<commits>1</commits>
 				<insertions>6</insertions>
 				<deletions>7</deletions>
@@ -152,6 +173,7 @@
 			</author>
 			<author>
 				<name>Dominic Lachowicz</name>
+				<gravatar>http://www.gravatar.com/avatar/fb1d3651befa690c75454743cb82c158?default=identicon</gravatar>
 				<commits>1</commits>
 				<insertions>1</insertions>
 				<deletions>1</deletions>
@@ -159,6 +181,7 @@
 			</author>
 			<author>
 				<name>Dov Grobgeld</name>
+				<gravatar>http://www.gravatar.com/avatar/d525e2acc4e641ca9d78863f283c065d?default=identicon</gravatar>
 				<commits>11</commits>
 				<insertions>830</insertions>
 				<deletions>22</deletions>
@@ -166,6 +189,7 @@
 			</author>
 			<author>
 				<name>Elliot Lee</name>
+				<gravatar>http://www.gravatar.com/avatar/150057dc110ef3691a6a40eafd98d844?default=identicon</gravatar>
 				<commits>11</commits>
 				<insertions>200</insertions>
 				<deletions>70</deletions>
@@ -173,6 +197,7 @@
 			</author>
 			<author>
 				<name>Eric Mader</name>
+				<gravatar>http://www.gravatar.com/avatar/22c053b496bcf171a123f7aaee307ff3?default=identicon</gravatar>
 				<commits>4</commits>
 				<insertions>2077</insertions>
 				<deletions>54</deletions>
@@ -180,6 +205,7 @@
 			</author>
 			<author>
 				<name>Evan Nemerson</name>
+				<gravatar>http://www.gravatar.com/avatar/d46bf32204da4a8edefbeeaee969c794?default=identicon</gravatar>
 				<commits>1</commits>
 				<insertions>141</insertions>
 				<deletions>121</deletions>
@@ -187,6 +213,7 @@
 			</author>
 			<author>
 				<name>Fabian Groffen</name>
+				<gravatar>http://www.gravatar.com/avatar/1df68b8a4354a76e6006c1f429fd7bce?default=identicon</gravatar>
 				<commits>1</commits>
 				<insertions>1</insertions>
 				<deletions>0</deletions>
@@ -194,6 +221,7 @@
 			</author>
 			<author>
 				<name>Federico Mena Quintero</name>
+				<gravatar>http://www.gravatar.com/avatar/4406dcdf389358c7d263ffbc6f7c3430?default=identicon</gravatar>
 				<commits>3</commits>
 				<insertions>8867</insertions>
 				<deletions>316</deletions>
@@ -201,6 +229,7 @@
 			</author>
 			<author>
 				<name>Hans Breuer</name>
+				<gravatar>http://www.gravatar.com/avatar/2b0640296d0722b9de5286b018ddff35?default=identicon</gravatar>
 				<commits>22</commits>
 				<insertions>1289</insertions>
 				<deletions>373</deletions>
@@ -208,6 +237,7 @@
 			</author>
 			<author>
 				<name>Havoc Pennington</name>
+				<gravatar>http://www.gravatar.com/avatar/96c991a7f8322f6fa6767d2ef81084f9?default=identicon</gravatar>
 				<commits>47</commits>
 				<insertions>8060</insertions>
 				<deletions>2116</deletions>
@@ -215,6 +245,7 @@
 			</author>
 			<author>
 				<name>Hidetoshi Tajima</name>
+				<gravatar>http://www.gravatar.com/avatar/1433dadbbf576e7792c62a13c62c34cb?default=identicon</gravatar>
 				<commits>2</commits>
 				<insertions>39</insertions>
 				<deletions>6</deletions>
@@ -222,6 +253,7 @@
 			</author>
 			<author>
 				<name>James Henstridge</name>
+				<gravatar>http://www.gravatar.com/avatar/0dc12f7d8dc7b9b4dd95e5544d765d51?default=identicon</gravatar>
 				<commits>2</commits>
 				<insertions>123</insertions>
 				<deletions>0</deletions>
@@ -229,6 +261,7 @@
 			</author>
 			<author>
 				<name>Jasper St. Pierre</name>
+				<gravatar>http://www.gravatar.com/avatar/1ad090ce5daf76c3549f0970637704be?default=identicon</gravatar>
 				<commits>3</commits>
 				<insertions>181</insertions>
 				<deletions>76</deletions>
@@ -236,6 +269,7 @@
 			</author>
 			<author>
 				<name>Javier Jardon</name>
+				<gravatar>http://www.gravatar.com/avatar/d7cccb4d879ffcbab0533b459dfc370b?default=identicon</gravatar>
 				<commits>1</commits>
 				<insertions>2</insertions>
 				<deletions>2</deletions>
@@ -243,6 +277,7 @@
 			</author>
 			<author>
 				<name>Javier Jardón</name>
+				<gravatar>http://www.gravatar.com/avatar/d7cccb4d879ffcbab0533b459dfc370b?default=identicon</gravatar>
 				<commits>16</commits>
 				<insertions>134</insertions>
 				<deletions>434</deletions>
@@ -250,6 +285,7 @@
 			</author>
 			<author>
 				<name>Jean Brefort</name>
+				<gravatar>http://www.gravatar.com/avatar/2abea549ad6beb71a6a132faac467705?default=identicon</gravatar>
 				<commits>1</commits>
 				<insertions>1</insertions>
 				<deletions>1</deletions>
@@ -257,6 +293,7 @@
 			</author>
 			<author>
 				<name>Jody Goldberg</name>
+				<gravatar>http://www.gravatar.com/avatar/be7732c908370c55ea43cd2cbb41472e?default=identicon</gravatar>
 				<commits>1</commits>
 				<insertions>22</insertions>
 				<deletions>3</deletions>
@@ -264,6 +301,7 @@
 			</author>
 			<author>
 				<name>Johan Dahlin</name>
+				<gravatar>http://www.gravatar.com/avatar/7017238d98be3fdae6f14482057913e8?default=identicon</gravatar>
 				<commits>2</commits>
 				<insertions>108</insertions>
 				<deletions>105</deletions>
@@ -271,6 +309,7 @@
 			</author>
 			<author>
 				<name>John (J5) Palmieri</name>
+				<gravatar>http://www.gravatar.com/avatar/49a77e64c6a51d6ee2bd4f4e78e21b77?default=identicon</gravatar>
 				<commits>1</commits>
 				<insertions>31</insertions>
 				<deletions>27</deletions>
@@ -278,6 +317,7 @@
 			</author>
 			<author>
 				<name>John Ralls</name>
+				<gravatar>http://www.gravatar.com/avatar/a681e2e22ac1f89e2313732180d65ca4?default=identicon</gravatar>
 				<commits>12</commits>
 				<insertions>141</insertions>
 				<deletions>141</deletions>
@@ -285,6 +325,7 @@
 			</author>
 			<author>
 				<name>Jonathan Blandford</name>
+				<gravatar>http://www.gravatar.com/avatar/fb2d3bb178a4086dde7cec5aaff3cb4c?default=identicon</gravatar>
 				<commits>1</commits>
 				<insertions>107</insertions>
 				<deletions>8</deletions>
@@ -292,6 +333,7 @@
 			</author>
 			<author>
 				<name>José Aliste</name>
+				<gravatar>http://www.gravatar.com/avatar/7e109db9821ec81bb914099f9ba61202?default=identicon</gravatar>
 				<commits>1</commits>
 				<insertions>2</insertions>
 				<deletions>17</deletions>
@@ -299,6 +341,7 @@
 			</author>
 			<author>
 				<name>Kalev Lember</name>
+				<gravatar>http://www.gravatar.com/avatar/6f03a460705b96d846da794de8ff3cc1?default=identicon</gravatar>
 				<commits>1</commits>
 				<insertions>1</insertions>
 				<deletions>1</deletions>
@@ -306,6 +349,7 @@
 			</author>
 			<author>
 				<name>Keith Packard</name>
+				<gravatar>http://www.gravatar.com/avatar/c411516d261d9dbacd0ac4d8fc8cded6?default=identicon</gravatar>
 				<commits>2</commits>
 				<insertions>31</insertions>
 				<deletions>37</deletions>
@@ -313,6 +357,7 @@
 			</author>
 			<author>
 				<name>Khaled Hosny</name>
+				<gravatar>http://www.gravatar.com/avatar/7325514c8a7b377b86d86ad29d35e8ef?default=identicon</gravatar>
 				<commits>2</commits>
 				<insertions>52</insertions>
 				<deletions>9</deletions>
@@ -320,6 +365,7 @@
 			</author>
 			<author>
 				<name>Kjartan Maraas</name>
+				<gravatar>http://www.gravatar.com/avatar/79151bd3d2f80453750e05d05f93ad9c?default=identicon</gravatar>
 				<commits>1</commits>
 				<insertions>1</insertions>
 				<deletions>1</deletions>
@@ -327,13 +373,15 @@
 			</author>
 			<author>
 				<name>Kristian Rietveld</name>
-				<commits>30</commits>
-				<insertions>4039</insertions>
-				<deletions>677</deletions>
-				<percentage-of-changes>1.15</percentage-of-changes>
+				<gravatar>http://www.gravatar.com/avatar/ed9aa078430a378a59c54be94552aa5a?default=identicon</gravatar>
+				<commits>31</commits>
+				<insertions>4068</insertions>
+				<deletions>678</deletions>
+				<percentage-of-changes>1.16</percentage-of-changes>
 			</author>
 			<author>
 				<name>Laszlo Pandy</name>
+				<gravatar>http://www.gravatar.com/avatar/2adc14fbe385b0fe9a83217ce830d4e7?default=identicon</gravatar>
 				<commits>2</commits>
 				<insertions>6</insertions>
 				<deletions>6</deletions>
@@ -341,6 +389,7 @@
 			</author>
 			<author>
 				<name>Manish Singh</name>
+				<gravatar>http://www.gravatar.com/avatar/ac6b01e58d947cc0403859126d0a9490?default=identicon</gravatar>
 				<commits>19</commits>
 				<insertions>278</insertions>
 				<deletions>158</deletions>
@@ -348,6 +397,7 @@
 			</author>
 			<author>
 				<name>Martin Baulig</name>
+				<gravatar>http://www.gravatar.com/avatar/f40180147773d38fdd31b7b2f967e796?default=identicon</gravatar>
 				<commits>2</commits>
 				<insertions>4</insertions>
 				<deletions>1</deletions>
@@ -355,6 +405,7 @@
 			</author>
 			<author>
 				<name>Matej Knopp</name>
+				<gravatar>http://www.gravatar.com/avatar/e84d29d21a1781e5a9d5951bfae89350?default=identicon</gravatar>
 				<commits>1</commits>
 				<insertions>4</insertions>
 				<deletions>6</deletions>
@@ -362,6 +413,7 @@
 			</author>
 			<author>
 				<name>Mathias Hasselmann</name>
+				<gravatar>http://www.gravatar.com/avatar/3280c362f658dad721f50847078d940f?default=identicon</gravatar>
 				<commits>3</commits>
 				<insertions>29</insertions>
 				<deletions>5</deletions>
@@ -369,6 +421,7 @@
 			</author>
 			<author>
 				<name>Matt Wilson</name>
+				<gravatar>http://www.gravatar.com/avatar/44c79d7cf0526b79bfa2e1f4b05242fa?default=identicon</gravatar>
 				<commits>2</commits>
 				<insertions>10</insertions>
 				<deletions>8</deletions>
@@ -376,6 +429,7 @@
 			</author>
 			<author>
 				<name>Matthias Clasen</name>
+				<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
 				<commits>60</commits>
 				<insertions>1495</insertions>
 				<deletions>746</deletions>
@@ -383,6 +437,7 @@
 			</author>
 			<author>
 				<name>Matthias Warkus</name>
+				<gravatar>http://www.gravatar.com/avatar/690f14c02d2d12f5a886f6bf6f2037f2?default=identicon</gravatar>
 				<commits>1</commits>
 				<insertions>1</insertions>
 				<deletions>1</deletions>
@@ -390,6 +445,7 @@
 			</author>
 			<author>
 				<name>Michael Vogt</name>
+				<gravatar>http://www.gravatar.com/avatar/2dfd5b813c199173ada63bc8656c5a4c?default=identicon</gravatar>
 				<commits>1</commits>
 				<insertions>2</insertions>
 				<deletions>2</deletions>
@@ -397,6 +453,7 @@
 			</author>
 			<author>
 				<name>Morten Welinder</name>
+				<gravatar>http://www.gravatar.com/avatar/ad436b99da6aefad568ac3a6d703504a?default=identicon</gravatar>
 				<commits>4</commits>
 				<insertions>13</insertions>
 				<deletions>7</deletions>
@@ -404,6 +461,7 @@
 			</author>
 			<author>
 				<name>Murray Cumming</name>
+				<gravatar>http://www.gravatar.com/avatar/eb90c999e943427f375acc5e9d94dd5a?default=identicon</gravatar>
 				<commits>2</commits>
 				<insertions>3</insertions>
 				<deletions>3</deletions>
@@ -411,6 +469,7 @@
 			</author>
 			<author>
 				<name>Noah Levitt</name>
+				<gravatar>http://www.gravatar.com/avatar/0b528545856e04b68dfbf3c87bee00f7?default=identicon</gravatar>
 				<commits>13</commits>
 				<insertions>964</insertions>
 				<deletions>428</deletions>
@@ -418,6 +477,7 @@
 			</author>
 			<author>
 				<name>Owen Taylor</name>
+				<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 				<commits>563</commits>
 				<insertions>94453</insertions>
 				<deletions>50521</deletions>
@@ -425,6 +485,7 @@
 			</author>
 			<author>
 				<name>Owen W. Taylor</name>
+				<gravatar>http://www.gravatar.com/avatar/a45426932356d75ac19f68c0c958f800?default=identicon</gravatar>
 				<commits>1</commits>
 				<insertions>17</insertions>
 				<deletions>9</deletions>
@@ -432,6 +493,7 @@
 			</author>
 			<author>
 				<name>Pablo Saratxaga</name>
+				<gravatar>http://www.gravatar.com/avatar/ea8e2687f257b8d49ae9a37cf0c65374?default=identicon</gravatar>
 				<commits>2</commits>
 				<insertions>21</insertions>
 				<deletions>5</deletions>
@@ -439,6 +501,7 @@
 			</author>
 			<author>
 				<name>Padraig O'Briain</name>
+				<gravatar>http://www.gravatar.com/avatar/6b8657792a376d6571d90848a655c660?default=identicon</gravatar>
 				<commits>3</commits>
 				<insertions>15</insertions>
 				<deletions>6</deletions>
@@ -446,6 +509,7 @@
 			</author>
 			<author>
 				<name>Paolo Borelli</name>
+				<gravatar>http://www.gravatar.com/avatar/0c73a8035aa087c576ee6a7a30619d19?default=identicon</gravatar>
 				<commits>1</commits>
 				<insertions>3</insertions>
 				<deletions>3</deletions>
@@ -453,6 +517,7 @@
 			</author>
 			<author>
 				<name>Pavel Holejsovsky</name>
+				<gravatar>http://www.gravatar.com/avatar/233e370abe8c86851b1967468a21b5ea?default=identicon</gravatar>
 				<commits>4</commits>
 				<insertions>28</insertions>
 				<deletions>25</deletions>
@@ -460,6 +525,7 @@
 			</author>
 			<author>
 				<name>Richard Hult</name>
+				<gravatar>http://www.gravatar.com/avatar/6cc8ed38fa7ddc8befae5145bcb5733a?default=identicon</gravatar>
 				<commits>15</commits>
 				<insertions>671</insertions>
 				<deletions>412</deletions>
@@ -467,6 +533,7 @@
 			</author>
 			<author>
 				<name>Robert Ancell</name>
+				<gravatar>http://www.gravatar.com/avatar/594a9c04e05925ae3cc32e84eecf458f?default=identicon</gravatar>
 				<commits>2</commits>
 				<insertions>3</insertions>
 				<deletions>1</deletions>
@@ -474,6 +541,7 @@
 			</author>
 			<author>
 				<name>Robert Brady</name>
+				<gravatar>http://www.gravatar.com/avatar/53750ce84557d6643b78fbcdc4f15de8?default=identicon</gravatar>
 				<commits>6</commits>
 				<insertions>4823</insertions>
 				<deletions>880</deletions>
@@ -481,6 +549,7 @@
 			</author>
 			<author>
 				<name>Roozbeh Pournader</name>
+				<gravatar>http://www.gravatar.com/avatar/00e0395e09d6b25a4a6821ddd046947d?default=identicon</gravatar>
 				<commits>3</commits>
 				<insertions>206</insertions>
 				<deletions>113</deletions>
@@ -488,6 +557,7 @@
 			</author>
 			<author>
 				<name>Ryan Lortie</name>
+				<gravatar>http://www.gravatar.com/avatar/012b0bbc73c4ffa44b4c9ccb84f670a9?default=identicon</gravatar>
 				<commits>1</commits>
 				<insertions>39</insertions>
 				<deletions>39</deletions>
@@ -495,6 +565,7 @@
 			</author>
 			<author>
 				<name>Sebastian Dröge</name>
+				<gravatar>http://www.gravatar.com/avatar/74d695df397cc208833cd2455be0a866?default=identicon</gravatar>
 				<commits>1</commits>
 				<insertions>5</insertions>
 				<deletions>1</deletions>
@@ -502,6 +573,7 @@
 			</author>
 			<author>
 				<name>Sebastian Wilhelmi</name>
+				<gravatar>http://www.gravatar.com/avatar/9c04eaecbd657c9f70f303d5aa097d64?default=identicon</gravatar>
 				<commits>1</commits>
 				<insertions>33</insertions>
 				<deletions>33</deletions>
@@ -509,6 +581,7 @@
 			</author>
 			<author>
 				<name>Soeren Sandmann</name>
+				<gravatar>http://www.gravatar.com/avatar/19c808d7c40368ed0ffd729fedabd57a?default=identicon</gravatar>
 				<commits>4</commits>
 				<insertions>115</insertions>
 				<deletions>98</deletions>
@@ -516,6 +589,7 @@
 			</author>
 			<author>
 				<name>Sven Herzberg</name>
+				<gravatar>http://www.gravatar.com/avatar/ee3b670ae4272ec8c2bd966bf7ea551d?default=identicon</gravatar>
 				<commits>1</commits>
 				<insertions>17</insertions>
 				<deletions>23</deletions>
@@ -523,6 +597,7 @@
 			</author>
 			<author>
 				<name>Sven Neumann</name>
+				<gravatar>http://www.gravatar.com/avatar/e98abe1a5927689fe8c9a281d5eb23ec?default=identicon</gravatar>
 				<commits>24</commits>
 				<insertions>587</insertions>
 				<deletions>432</deletions>
@@ -530,6 +605,7 @@
 			</author>
 			<author>
 				<name>Theppitak Karoonboonyanan</name>
+				<gravatar>http://www.gravatar.com/avatar/ba56ff48adfe624274d9bb6d27a7c81d?default=identicon</gravatar>
 				<commits>12</commits>
 				<insertions>857</insertions>
 				<deletions>477</deletions>
@@ -537,6 +613,7 @@
 			</author>
 			<author>
 				<name>Tim Janik</name>
+				<gravatar>http://www.gravatar.com/avatar/b1355dd574f9511789c22edfae1987b6?default=identicon</gravatar>
 				<commits>5</commits>
 				<insertions>39</insertions>
 				<deletions>45</deletions>
@@ -544,6 +621,7 @@
 			</author>
 			<author>
 				<name>Tor Lillqvist</name>
+				<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 				<commits>112</commits>
 				<insertions>12803</insertions>
 				<deletions>4138</deletions>
@@ -551,6 +629,7 @@
 			</author>
 			<author>
 				<name>Wouter Bolsterlee</name>
+				<gravatar>http://www.gravatar.com/avatar/cc8f18398c8d288636731cb421bc10b4?default=identicon</gravatar>
 				<commits>1</commits>
 				<insertions>10</insertions>
 				<deletions>10</deletions>
@@ -563,321 +642,385 @@
 		<authors>
 			<author>
 				<name>3</name>
+				<gravatar>http://www.gravatar.com/avatar/ab21ed6b8ce492ebe34f12b8225d347b?default=identicon</gravatar>
 				<rows>6</rows>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Alberto Ruiz</name>
+				<gravatar>http://www.gravatar.com/avatar/7d58ee314802dc8d4e8ba782959e3d9b?default=identicon</gravatar>
 				<rows>176</rows>
 				<percentage-in-comments>100.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Alessandro Pignotti</name>
+				<gravatar>http://www.gravatar.com/avatar/fc93982912a5ab9b8d55e766562a9c56?default=identicon</gravatar>
 				<rows>47</rows>
 				<percentage-in-comments>4.26</percentage-in-comments>
 			</author>
 			<author>
 				<name>Alex Larsson</name>
+				<gravatar>http://www.gravatar.com/avatar/e2134f206679e841af115f8bc552d433?default=identicon</gravatar>
 				<rows>72</rows>
 				<percentage-in-comments>18.06</percentage-in-comments>
 			</author>
 			<author>
 				<name>Alexander Larsson</name>
+				<gravatar>http://www.gravatar.com/avatar/ab21ed6b8ce492ebe34f12b8225d347b?default=identicon</gravatar>
 				<rows>1674</rows>
 				<percentage-in-comments>10.16</percentage-in-comments>
 			</author>
 			<author>
 				<name>Anders Carlsson</name>
+				<gravatar>http://www.gravatar.com/avatar/f7b59154cb3bf5b9f6413006b302f621?default=identicon</gravatar>
 				<rows>90</rows>
 				<percentage-in-comments>8.89</percentage-in-comments>
 			</author>
 			<author>
 				<name>Behdad Esfahbod</name>
+				<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 				<rows>19174</rows>
 				<percentage-in-comments>21.24</percentage-in-comments>
 			</author>
 			<author>
 				<name>Benjamin Otte</name>
+				<gravatar>http://www.gravatar.com/avatar/fe4dfb830077d84eed44cb8438d6c9aa?default=identicon</gravatar>
 				<rows>603</rows>
 				<percentage-in-comments>0.17</percentage-in-comments>
 			</author>
 			<author>
 				<name>Carl Worth</name>
+				<gravatar>http://www.gravatar.com/avatar/cebe2f63c4807e7d6bd0e5e4aac42444?default=identicon</gravatar>
 				<rows>3</rows>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Chris Wilson</name>
+				<gravatar>http://www.gravatar.com/avatar/b370d944f8518e3d9778130fcfd11f5d?default=identicon</gravatar>
 				<rows>72</rows>
 				<percentage-in-comments>12.50</percentage-in-comments>
 			</author>
 			<author>
 				<name>Christian Persch</name>
+				<gravatar>http://www.gravatar.com/avatar/1472f768f2bf9b7971ea5da752bc9911?default=identicon</gravatar>
 				<rows>40</rows>
 				<percentage-in-comments>2.50</percentage-in-comments>
 			</author>
 			<author>
 				<name>Christopher Blizzard</name>
+				<gravatar>http://www.gravatar.com/avatar/539edf0f42f99a1ec99d4765f6c87efb?default=identicon</gravatar>
 				<rows>286</rows>
 				<percentage-in-comments>32.52</percentage-in-comments>
 			</author>
 			<author>
 				<name>Chun-wei Fan</name>
+				<gravatar>http://www.gravatar.com/avatar/35cac032ac250caec720176642a6ef4c?default=identicon</gravatar>
 				<rows>318</rows>
 				<percentage-in-comments>7.23</percentage-in-comments>
 			</author>
 			<author>
 				<name>Colin Walters</name>
+				<gravatar>http://www.gravatar.com/avatar/c5074fe7d59a9ddc076db8b67dc050d0?default=identicon</gravatar>
 				<rows>38</rows>
 				<percentage-in-comments>31.58</percentage-in-comments>
 			</author>
 			<author>
 				<name>Darin Adler</name>
+				<gravatar>http://www.gravatar.com/avatar/30b16d2cc1370112908b2de96c66e436?default=identicon</gravatar>
 				<rows>21</rows>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Dominic Lachowicz</name>
+				<gravatar>http://www.gravatar.com/avatar/fb1d3651befa690c75454743cb82c158?default=identicon</gravatar>
 				<rows>1</rows>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Dov Grobgeld</name>
+				<gravatar>http://www.gravatar.com/avatar/d525e2acc4e641ca9d78863f283c065d?default=identicon</gravatar>
 				<rows>10</rows>
 				<percentage-in-comments>100.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Elliot Lee</name>
+				<gravatar>http://www.gravatar.com/avatar/150057dc110ef3691a6a40eafd98d844?default=identicon</gravatar>
 				<rows>56</rows>
 				<percentage-in-comments>8.93</percentage-in-comments>
 			</author>
 			<author>
 				<name>Eric Mader</name>
+				<gravatar>http://www.gravatar.com/avatar/22c053b496bcf171a123f7aaee307ff3?default=identicon</gravatar>
 				<rows>13</rows>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Evan Nemerson</name>
+				<gravatar>http://www.gravatar.com/avatar/d46bf32204da4a8edefbeeaee969c794?default=identicon</gravatar>
 				<rows>141</rows>
 				<percentage-in-comments>97.87</percentage-in-comments>
 			</author>
 			<author>
 				<name>Fabian Groffen</name>
+				<gravatar>http://www.gravatar.com/avatar/1df68b8a4354a76e6006c1f429fd7bce?default=identicon</gravatar>
 				<rows>1</rows>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Federico Mena Quintero</name>
+				<gravatar>http://www.gravatar.com/avatar/4406dcdf389358c7d263ffbc6f7c3430?default=identicon</gravatar>
 				<rows>16</rows>
 				<percentage-in-comments>6.25</percentage-in-comments>
 			</author>
 			<author>
 				<name>Hans Breuer</name>
+				<gravatar>http://www.gravatar.com/avatar/2b0640296d0722b9de5286b018ddff35?default=identicon</gravatar>
 				<rows>624</rows>
 				<percentage-in-comments>11.38</percentage-in-comments>
 			</author>
 			<author>
 				<name>Havoc Pennington</name>
+				<gravatar>http://www.gravatar.com/avatar/96c991a7f8322f6fa6767d2ef81084f9?default=identicon</gravatar>
 				<rows>4853</rows>
 				<percentage-in-comments>18.75</percentage-in-comments>
 			</author>
 			<author>
 				<name>James Henstridge</name>
+				<gravatar>http://www.gravatar.com/avatar/0dc12f7d8dc7b9b4dd95e5544d765d51?default=identicon</gravatar>
 				<rows>41</rows>
 				<percentage-in-comments>17.07</percentage-in-comments>
 			</author>
 			<author>
 				<name>Jasper St. Pierre</name>
+				<gravatar>http://www.gravatar.com/avatar/1ad090ce5daf76c3549f0970637704be?default=identicon</gravatar>
 				<rows>114</rows>
 				<percentage-in-comments>30.70</percentage-in-comments>
 			</author>
 			<author>
 				<name>Javier Jardon</name>
+				<gravatar>http://www.gravatar.com/avatar/d7cccb4d879ffcbab0533b459dfc370b?default=identicon</gravatar>
 				<rows>2</rows>
 				<percentage-in-comments>100.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Javier Jardón</name>
+				<gravatar>http://www.gravatar.com/avatar/d7cccb4d879ffcbab0533b459dfc370b?default=identicon</gravatar>
 				<rows>92</rows>
 				<percentage-in-comments>5.43</percentage-in-comments>
 			</author>
 			<author>
 				<name>Jean Brefort</name>
+				<gravatar>http://www.gravatar.com/avatar/2abea549ad6beb71a6a132faac467705?default=identicon</gravatar>
 				<rows>1</rows>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Jody Goldberg</name>
+				<gravatar>http://www.gravatar.com/avatar/be7732c908370c55ea43cd2cbb41472e?default=identicon</gravatar>
 				<rows>13</rows>
 				<percentage-in-comments>15.38</percentage-in-comments>
 			</author>
 			<author>
 				<name>Johan Dahlin</name>
+				<gravatar>http://www.gravatar.com/avatar/7017238d98be3fdae6f14482057913e8?default=identicon</gravatar>
 				<rows>80</rows>
 				<percentage-in-comments>8.75</percentage-in-comments>
 			</author>
 			<author>
 				<name>John (J5) Palmieri</name>
+				<gravatar>http://www.gravatar.com/avatar/49a77e64c6a51d6ee2bd4f4e78e21b77?default=identicon</gravatar>
 				<rows>10</rows>
 				<percentage-in-comments>100.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>John Ralls</name>
+				<gravatar>http://www.gravatar.com/avatar/a681e2e22ac1f89e2313732180d65ca4?default=identicon</gravatar>
 				<rows>120</rows>
 				<percentage-in-comments>3.33</percentage-in-comments>
 			</author>
 			<author>
 				<name>Jonathan Blandford</name>
+				<gravatar>http://www.gravatar.com/avatar/fb2d3bb178a4086dde7cec5aaff3cb4c?default=identicon</gravatar>
 				<rows>100</rows>
 				<percentage-in-comments>17.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>José Aliste</name>
+				<gravatar>http://www.gravatar.com/avatar/7e109db9821ec81bb914099f9ba61202?default=identicon</gravatar>
 				<rows>2</rows>
 				<percentage-in-comments>100.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Kalev Lember</name>
+				<gravatar>http://www.gravatar.com/avatar/6f03a460705b96d846da794de8ff3cc1?default=identicon</gravatar>
 				<rows>1</rows>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Keith Packard</name>
+				<gravatar>http://www.gravatar.com/avatar/c411516d261d9dbacd0ac4d8fc8cded6?default=identicon</gravatar>
 				<rows>11</rows>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Kristian Rietveld</name>
-				<rows>2648</rows>
-				<percentage-in-comments>7.52</percentage-in-comments>
+				<gravatar>http://www.gravatar.com/avatar/ed9aa078430a378a59c54be94552aa5a?default=identicon</gravatar>
+				<rows>2677</rows>
+				<percentage-in-comments>7.66</percentage-in-comments>
 			</author>
 			<author>
 				<name>Laszlo Pandy</name>
+				<gravatar>http://www.gravatar.com/avatar/2adc14fbe385b0fe9a83217ce830d4e7?default=identicon</gravatar>
 				<rows>6</rows>
 				<percentage-in-comments>100.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Manish Singh</name>
+				<gravatar>http://www.gravatar.com/avatar/ac6b01e58d947cc0403859126d0a9490?default=identicon</gravatar>
 				<rows>179</rows>
 				<percentage-in-comments>2.79</percentage-in-comments>
 			</author>
 			<author>
 				<name>Matej Knopp</name>
+				<gravatar>http://www.gravatar.com/avatar/e84d29d21a1781e5a9d5951bfae89350?default=identicon</gravatar>
 				<rows>3</rows>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Mathias Hasselmann</name>
+				<gravatar>http://www.gravatar.com/avatar/3280c362f658dad721f50847078d940f?default=identicon</gravatar>
 				<rows>20</rows>
 				<percentage-in-comments>20.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Matthias Clasen</name>
+				<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
 				<rows>841</rows>
 				<percentage-in-comments>51.37</percentage-in-comments>
 			</author>
 			<author>
 				<name>Michael Vogt</name>
+				<gravatar>http://www.gravatar.com/avatar/2dfd5b813c199173ada63bc8656c5a4c?default=identicon</gravatar>
 				<rows>2</rows>
 				<percentage-in-comments>100.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Morten Welinder</name>
+				<gravatar>http://www.gravatar.com/avatar/ad436b99da6aefad568ac3a6d703504a?default=identicon</gravatar>
 				<rows>10</rows>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Murray Cumming</name>
+				<gravatar>http://www.gravatar.com/avatar/eb90c999e943427f375acc5e9d94dd5a?default=identicon</gravatar>
 				<rows>2</rows>
 				<percentage-in-comments>50.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Noah Levitt</name>
+				<gravatar>http://www.gravatar.com/avatar/0b528545856e04b68dfbf3c87bee00f7?default=identicon</gravatar>
 				<rows>667</rows>
 				<percentage-in-comments>23.39</percentage-in-comments>
 			</author>
 			<author>
 				<name>Owen Taylor</name>
-				<rows>26644</rows>
+				<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
+				<rows>26643</rows>
 				<percentage-in-comments>26.87</percentage-in-comments>
 			</author>
 			<author>
 				<name>Owen W. Taylor</name>
+				<gravatar>http://www.gravatar.com/avatar/a45426932356d75ac19f68c0c958f800?default=identicon</gravatar>
 				<rows>12</rows>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Padraig O'Briain</name>
+				<gravatar>http://www.gravatar.com/avatar/6b8657792a376d6571d90848a655c660?default=identicon</gravatar>
 				<rows>11</rows>
 				<percentage-in-comments>36.36</percentage-in-comments>
 			</author>
 			<author>
 				<name>Paolo Borelli</name>
+				<gravatar>http://www.gravatar.com/avatar/0c73a8035aa087c576ee6a7a30619d19?default=identicon</gravatar>
 				<rows>3</rows>
 				<percentage-in-comments>100.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Pavel Holejsovsky</name>
+				<gravatar>http://www.gravatar.com/avatar/233e370abe8c86851b1967468a21b5ea?default=identicon</gravatar>
 				<rows>28</rows>
 				<percentage-in-comments>100.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Richard Hult</name>
+				<gravatar>http://www.gravatar.com/avatar/6cc8ed38fa7ddc8befae5145bcb5733a?default=identicon</gravatar>
 				<rows>60</rows>
 				<percentage-in-comments>15.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Robert Brady</name>
+				<gravatar>http://www.gravatar.com/avatar/53750ce84557d6643b78fbcdc4f15de8?default=identicon</gravatar>
 				<rows>1</rows>
 				<percentage-in-comments>100.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Roozbeh Pournader</name>
+				<gravatar>http://www.gravatar.com/avatar/00e0395e09d6b25a4a6821ddd046947d?default=identicon</gravatar>
 				<rows>53</rows>
 				<percentage-in-comments>64.15</percentage-in-comments>
 			</author>
 			<author>
 				<name>Ryan Lortie</name>
+				<gravatar>http://www.gravatar.com/avatar/012b0bbc73c4ffa44b4c9ccb84f670a9?default=identicon</gravatar>
 				<rows>36</rows>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Sebastian Dröge</name>
+				<gravatar>http://www.gravatar.com/avatar/74d695df397cc208833cd2455be0a866?default=identicon</gravatar>
 				<rows>1</rows>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Sebastian Wilhelmi</name>
+				<gravatar>http://www.gravatar.com/avatar/9c04eaecbd657c9f70f303d5aa097d64?default=identicon</gravatar>
 				<rows>34</rows>
 				<percentage-in-comments>5.88</percentage-in-comments>
 			</author>
 			<author>
 				<name>Soeren Sandmann</name>
+				<gravatar>http://www.gravatar.com/avatar/19c808d7c40368ed0ffd729fedabd57a?default=identicon</gravatar>
 				<rows>65</rows>
 				<percentage-in-comments>21.54</percentage-in-comments>
 			</author>
 			<author>
 				<name>Sven Herzberg</name>
+				<gravatar>http://www.gravatar.com/avatar/ee3b670ae4272ec8c2bd966bf7ea551d?default=identicon</gravatar>
 				<rows>14</rows>
 				<percentage-in-comments>100.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Sven Neumann</name>
+				<gravatar>http://www.gravatar.com/avatar/e98abe1a5927689fe8c9a281d5eb23ec?default=identicon</gravatar>
 				<rows>209</rows>
 				<percentage-in-comments>25.36</percentage-in-comments>
 			</author>
 			<author>
 				<name>Tim Janik</name>
+				<gravatar>http://www.gravatar.com/avatar/b1355dd574f9511789c22edfae1987b6?default=identicon</gravatar>
 				<rows>3</rows>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Tor Lillqvist</name>
+				<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 				<rows>4136</rows>
 				<percentage-in-comments>10.93</percentage-in-comments>
 			</author>
 			<author>
 				<name>Wouter Bolsterlee</name>
+				<gravatar>http://www.gravatar.com/avatar/cc8f18398c8d288636731cb421bc10b4?default=identicon</gravatar>
 				<rows>4</rows>
 				<percentage-in-comments>100.00</percentage-in-comments>
 			</author>
@@ -891,6 +1034,7 @@
 				<authors>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>---+++++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -901,6 +1045,7 @@
 				<authors>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>----+++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -911,6 +1056,7 @@
 				<authors>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>-----++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -921,10 +1067,12 @@
 				<authors>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>--+++++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Robert Brady</name>
+						<gravatar>http://www.gravatar.com/avatar/53750ce84557d6643b78fbcdc4f15de8?default=identicon</gravatar>
 						<work>-+</work>
 					</author>
 				</authors>
@@ -935,10 +1083,12 @@
 				<authors>
 					<author>
 						<name>Matt Wilson</name>
+						<gravatar>http://www.gravatar.com/avatar/44c79d7cf0526b79bfa2e1f4b05242fa?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>---------+++++++++++++++</work>
 					</author>
 				</authors>
@@ -949,22 +1099,27 @@
 				<authors>
 					<author>
 						<name>Christopher Blizzard</name>
+						<gravatar>http://www.gravatar.com/avatar/539edf0f42f99a1ec99d4765f6c87efb?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Elliot Lee</name>
+						<gravatar>http://www.gravatar.com/avatar/150057dc110ef3691a6a40eafd98d844?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Havoc Pennington</name>
+						<gravatar>http://www.gravatar.com/avatar/96c991a7f8322f6fa6767d2ef81084f9?default=identicon</gravatar>
 						<work>-++</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>-----------+++++++++++++</work>
 					</author>
 					<author>
 						<name>Pablo Saratxaga</name>
+						<gravatar>http://www.gravatar.com/avatar/ea8e2687f257b8d49ae9a37cf0c65374?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -975,18 +1130,22 @@
 				<authors>
 					<author>
 						<name>Havoc Pennington</name>
+						<gravatar>http://www.gravatar.com/avatar/96c991a7f8322f6fa6767d2ef81084f9?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Martin Baulig</name>
+						<gravatar>http://www.gravatar.com/avatar/f40180147773d38fdd31b7b2f967e796?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>++++++</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>----++++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -997,14 +1156,17 @@
 				<authors>
 					<author>
 						<name>Elliot Lee</name>
+						<gravatar>http://www.gravatar.com/avatar/150057dc110ef3691a6a40eafd98d844?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>-++++++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -1015,18 +1177,22 @@
 				<authors>
 					<author>
 						<name>Havoc Pennington</name>
+						<gravatar>http://www.gravatar.com/avatar/96c991a7f8322f6fa6767d2ef81084f9?default=identicon</gravatar>
 						<work>+++++++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Jonathan Blandford</name>
+						<gravatar>http://www.gravatar.com/avatar/fb2d3bb178a4086dde7cec5aaff3cb4c?default=identicon</gravatar>
 						<work>++++</work>
 					</author>
 					<author>
 						<name>Martin Baulig</name>
+						<gravatar>http://www.gravatar.com/avatar/f40180147773d38fdd31b7b2f967e796?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>++</work>
 					</author>
 				</authors>
@@ -1037,14 +1203,17 @@
 				<authors>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>-++++++++++</work>
 					</author>
 					<author>
 						<name>Tim Janik</name>
+						<gravatar>http://www.gravatar.com/avatar/b1355dd574f9511789c22edfae1987b6?default=identicon</gravatar>
 						<work>-+</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>--+++++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -1055,34 +1224,42 @@
 				<authors>
 					<author>
 						<name>Chookij Vanatham</name>
+						<gravatar>http://www.gravatar.com/avatar/fc80eb9318ac7a233965a58cf4392370?default=identicon</gravatar>
 						<work>+++++</work>
 					</author>
 					<author>
 						<name>Elliot Lee</name>
+						<gravatar>http://www.gravatar.com/avatar/150057dc110ef3691a6a40eafd98d844?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Havoc Pennington</name>
+						<gravatar>http://www.gravatar.com/avatar/96c991a7f8322f6fa6767d2ef81084f9?default=identicon</gravatar>
 						<work>-++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>---+++++++</work>
 					</author>
 					<author>
 						<name>Pablo Saratxaga</name>
+						<gravatar>http://www.gravatar.com/avatar/ea8e2687f257b8d49ae9a37cf0c65374?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Robert Brady</name>
+						<gravatar>http://www.gravatar.com/avatar/53750ce84557d6643b78fbcdc4f15de8?default=identicon</gravatar>
 						<work>---+++++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Sebastian Wilhelmi</name>
+						<gravatar>http://www.gravatar.com/avatar/9c04eaecbd657c9f70f303d5aa097d64?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>+</work>
 					</author>
 				</authors>
@@ -1093,22 +1270,27 @@
 				<authors>
 					<author>
 						<name>Alexander Larsson</name>
+						<gravatar>http://www.gravatar.com/avatar/ab21ed6b8ce492ebe34f12b8225d347b?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Elliot Lee</name>
+						<gravatar>http://www.gravatar.com/avatar/150057dc110ef3691a6a40eafd98d844?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Havoc Pennington</name>
+						<gravatar>http://www.gravatar.com/avatar/96c991a7f8322f6fa6767d2ef81084f9?default=identicon</gravatar>
 						<work>-++</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>+++++++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -1119,26 +1301,32 @@
 				<authors>
 					<author>
 						<name>3</name>
+						<gravatar>http://www.gravatar.com/avatar/ab21ed6b8ce492ebe34f12b8225d347b?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>8</name>
+						<gravatar>http://www.gravatar.com/avatar/e2134f206679e841af115f8bc552d433?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Alexander Larsson</name>
+						<gravatar>http://www.gravatar.com/avatar/ab21ed6b8ce492ebe34f12b8225d347b?default=identicon</gravatar>
 						<work>------------------------</work>
 					</author>
 					<author>
 						<name>Havoc Pennington</name>
+						<gravatar>http://www.gravatar.com/avatar/96c991a7f8322f6fa6767d2ef81084f9?default=identicon</gravatar>
 						<work>+</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -1149,22 +1337,27 @@
 				<authors>
 					<author>
 						<name>Alexander Larsson</name>
+						<gravatar>http://www.gravatar.com/avatar/ab21ed6b8ce492ebe34f12b8225d347b?default=identicon</gravatar>
 						<work>++</work>
 					</author>
 					<author>
 						<name>Hans Breuer</name>
+						<gravatar>http://www.gravatar.com/avatar/2b0640296d0722b9de5286b018ddff35?default=identicon</gravatar>
 						<work>+++</work>
 					</author>
 					<author>
 						<name>Havoc Pennington</name>
+						<gravatar>http://www.gravatar.com/avatar/96c991a7f8322f6fa6767d2ef81084f9?default=identicon</gravatar>
 						<work>-----++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Tim Janik</name>
+						<gravatar>http://www.gravatar.com/avatar/b1355dd574f9511789c22edfae1987b6?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>-------+++</work>
 					</author>
 				</authors>
@@ -1175,18 +1368,22 @@
 				<authors>
 					<author>
 						<name>Havoc Pennington</name>
+						<gravatar>http://www.gravatar.com/avatar/96c991a7f8322f6fa6767d2ef81084f9?default=identicon</gravatar>
 						<work>-+</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>-----+++++</work>
 					</author>
 					<author>
 						<name>Sven Neumann</name>
+						<gravatar>http://www.gravatar.com/avatar/e98abe1a5927689fe8c9a281d5eb23ec?default=identicon</gravatar>
 						<work>--++++++++++</work>
 					</author>
 					<author>
 						<name>Tim Janik</name>
+						<gravatar>http://www.gravatar.com/avatar/b1355dd574f9511789c22edfae1987b6?default=identicon</gravatar>
 						<work>----------------++++++++</work>
 					</author>
 				</authors>
@@ -1197,26 +1394,32 @@
 				<authors>
 					<author>
 						<name>Alexander Larsson</name>
+						<gravatar>http://www.gravatar.com/avatar/ab21ed6b8ce492ebe34f12b8225d347b?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Anders Carlsson</name>
+						<gravatar>http://www.gravatar.com/avatar/f7b59154cb3bf5b9f6413006b302f621?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Chookij Vanatham</name>
+						<gravatar>http://www.gravatar.com/avatar/fc80eb9318ac7a233965a58cf4392370?default=identicon</gravatar>
 						<work>+++++</work>
 					</author>
 					<author>
 						<name>Hans Breuer</name>
+						<gravatar>http://www.gravatar.com/avatar/2b0640296d0722b9de5286b018ddff35?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Havoc Pennington</name>
+						<gravatar>http://www.gravatar.com/avatar/96c991a7f8322f6fa6767d2ef81084f9?default=identicon</gravatar>
 						<work>+++</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>-----++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -1227,18 +1430,22 @@
 				<authors>
 					<author>
 						<name>Alex Larsson</name>
+						<gravatar>http://www.gravatar.com/avatar/e2134f206679e841af115f8bc552d433?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Chookij Vanatham</name>
+						<gravatar>http://www.gravatar.com/avatar/fc80eb9318ac7a233965a58cf4392370?default=identicon</gravatar>
 						<work>+</work>
 					</author>
 					<author>
 						<name>Hans Breuer</name>
+						<gravatar>http://www.gravatar.com/avatar/2b0640296d0722b9de5286b018ddff35?default=identicon</gravatar>
 						<work>+</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>--------+++++++++++++++</work>
 					</author>
 				</authors>
@@ -1249,10 +1456,12 @@
 				<authors>
 					<author>
 						<name>Hans Breuer</name>
+						<gravatar>http://www.gravatar.com/avatar/2b0640296d0722b9de5286b018ddff35?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>-----------++++++++++++</work>
 					</author>
 				</authors>
@@ -1263,26 +1472,32 @@
 				<authors>
 					<author>
 						<name>Chookij Vanatham</name>
+						<gravatar>http://www.gravatar.com/avatar/fc80eb9318ac7a233965a58cf4392370?default=identicon</gravatar>
 						<work>---++++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Darin Adler</name>
+						<gravatar>http://www.gravatar.com/avatar/30b16d2cc1370112908b2de96c66e436?default=identicon</gravatar>
 						<work>----+++</work>
 					</author>
 					<author>
 						<name>Hans Breuer</name>
+						<gravatar>http://www.gravatar.com/avatar/2b0640296d0722b9de5286b018ddff35?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>James Henstridge</name>
+						<gravatar>http://www.gravatar.com/avatar/0dc12f7d8dc7b9b4dd95e5544d765d51?default=identicon</gravatar>
 						<work>+++++++++++</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>--++</work>
 					</author>
 					<author>
 						<name>Tim Janik</name>
+						<gravatar>http://www.gravatar.com/avatar/b1355dd574f9511789c22edfae1987b6?default=identicon</gravatar>
 						<work>-+</work>
 					</author>
 				</authors>
@@ -1293,30 +1508,37 @@
 				<authors>
 					<author>
 						<name>Alexander Larsson</name>
+						<gravatar>http://www.gravatar.com/avatar/ab21ed6b8ce492ebe34f12b8225d347b?default=identicon</gravatar>
 						<work>------------------+++++</work>
 					</author>
 					<author>
 						<name>Chookij Vanatham</name>
+						<gravatar>http://www.gravatar.com/avatar/fc80eb9318ac7a233965a58cf4392370?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Hans Breuer</name>
+						<gravatar>http://www.gravatar.com/avatar/2b0640296d0722b9de5286b018ddff35?default=identicon</gravatar>
 						<work>++++</work>
 					</author>
 					<author>
 						<name>Matthias Clasen</name>
+						<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>----------++++++++++</work>
 					</author>
 					<author>
 						<name>Sven Neumann</name>
+						<gravatar>http://www.gravatar.com/avatar/e98abe1a5927689fe8c9a281d5eb23ec?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Tim Janik</name>
+						<gravatar>http://www.gravatar.com/avatar/b1355dd574f9511789c22edfae1987b6?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -1327,38 +1549,47 @@
 				<authors>
 					<author>
 						<name>Alex Larsson</name>
+						<gravatar>http://www.gravatar.com/avatar/e2134f206679e841af115f8bc552d433?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Chookij Vanatham</name>
+						<gravatar>http://www.gravatar.com/avatar/fc80eb9318ac7a233965a58cf4392370?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Hans Breuer</name>
+						<gravatar>http://www.gravatar.com/avatar/2b0640296d0722b9de5286b018ddff35?default=identicon</gravatar>
 						<work>-+</work>
 					</author>
 					<author>
 						<name>Havoc Pennington</name>
+						<gravatar>http://www.gravatar.com/avatar/96c991a7f8322f6fa6767d2ef81084f9?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>James Henstridge</name>
+						<gravatar>http://www.gravatar.com/avatar/0dc12f7d8dc7b9b4dd95e5544d765d51?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Manish Singh</name>
+						<gravatar>http://www.gravatar.com/avatar/ac6b01e58d947cc0403859126d0a9490?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Matthias Clasen</name>
+						<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>---------+++++++++++++++</work>
 					</author>
 					<author>
 						<name>Sven Neumann</name>
+						<gravatar>http://www.gravatar.com/avatar/e98abe1a5927689fe8c9a281d5eb23ec?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -1369,30 +1600,37 @@
 				<authors>
 					<author>
 						<name>Havoc Pennington</name>
+						<gravatar>http://www.gravatar.com/avatar/96c991a7f8322f6fa6767d2ef81084f9?default=identicon</gravatar>
 						<work>--+++++++++</work>
 					</author>
 					<author>
 						<name>Manish Singh</name>
+						<gravatar>http://www.gravatar.com/avatar/ac6b01e58d947cc0403859126d0a9490?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Matt Wilson</name>
+						<gravatar>http://www.gravatar.com/avatar/44c79d7cf0526b79bfa2e1f4b05242fa?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Matthias Clasen</name>
+						<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
 						<work>------++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Sven Neumann</name>
+						<gravatar>http://www.gravatar.com/avatar/e98abe1a5927689fe8c9a281d5eb23ec?default=identicon</gravatar>
 						<work>-++</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>-++</work>
 					</author>
 				</authors>
@@ -1403,38 +1641,47 @@
 				<authors>
 					<author>
 						<name>Alex Larsson</name>
+						<gravatar>http://www.gravatar.com/avatar/e2134f206679e841af115f8bc552d433?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Alexander Larsson</name>
+						<gravatar>http://www.gravatar.com/avatar/ab21ed6b8ce492ebe34f12b8225d347b?default=identicon</gravatar>
 						<work>----+++++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Hans Breuer</name>
+						<gravatar>http://www.gravatar.com/avatar/2b0640296d0722b9de5286b018ddff35?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Kristian Rietveld</name>
+						<gravatar>http://www.gravatar.com/avatar/ed9aa078430a378a59c54be94552aa5a?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Manish Singh</name>
+						<gravatar>http://www.gravatar.com/avatar/ac6b01e58d947cc0403859126d0a9490?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Matthias Clasen</name>
+						<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>+</work>
 					</author>
 					<author>
 						<name>Padraig O'Briain</name>
+						<gravatar>http://www.gravatar.com/avatar/6b8657792a376d6571d90848a655c660?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -1445,34 +1692,42 @@
 				<authors>
 					<author>
 						<name>Alex Larsson</name>
+						<gravatar>http://www.gravatar.com/avatar/e2134f206679e841af115f8bc552d433?default=identicon</gravatar>
 						<work>------+++++</work>
 					</author>
 					<author>
 						<name>Alexander Larsson</name>
+						<gravatar>http://www.gravatar.com/avatar/ab21ed6b8ce492ebe34f12b8225d347b?default=identicon</gravatar>
 						<work>-+</work>
 					</author>
 					<author>
 						<name>Darin Adler</name>
+						<gravatar>http://www.gravatar.com/avatar/30b16d2cc1370112908b2de96c66e436?default=identicon</gravatar>
 						<work>-+</work>
 					</author>
 					<author>
 						<name>Hidetoshi Tajima</name>
+						<gravatar>http://www.gravatar.com/avatar/1433dadbbf576e7792c62a13c62c34cb?default=identicon</gravatar>
 						<work>+++++++++</work>
 					</author>
 					<author>
 						<name>Manish Singh</name>
+						<gravatar>http://www.gravatar.com/avatar/ac6b01e58d947cc0403859126d0a9490?default=identicon</gravatar>
 						<work>-+</work>
 					</author>
 					<author>
 						<name>Matthias Clasen</name>
+						<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
 						<work>-+</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>------------+++++++++++</work>
 					</author>
 					<author>
 						<name>Sven Neumann</name>
+						<gravatar>http://www.gravatar.com/avatar/e98abe1a5927689fe8c9a281d5eb23ec?default=identicon</gravatar>
 						<work>+</work>
 					</author>
 				</authors>
@@ -1483,34 +1738,42 @@
 				<authors>
 					<author>
 						<name>Alex Larsson</name>
+						<gravatar>http://www.gravatar.com/avatar/e2134f206679e841af115f8bc552d433?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Alexander Larsson</name>
+						<gravatar>http://www.gravatar.com/avatar/ab21ed6b8ce492ebe34f12b8225d347b?default=identicon</gravatar>
 						<work>++</work>
 					</author>
 					<author>
 						<name>Chookij Vanatham</name>
+						<gravatar>http://www.gravatar.com/avatar/fc80eb9318ac7a233965a58cf4392370?default=identicon</gravatar>
 						<work>------+++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Dov Grobgeld</name>
+						<gravatar>http://www.gravatar.com/avatar/d525e2acc4e641ca9d78863f283c065d?default=identicon</gravatar>
 						<work>+++++++</work>
 					</author>
 					<author>
 						<name>Havoc Pennington</name>
+						<gravatar>http://www.gravatar.com/avatar/96c991a7f8322f6fa6767d2ef81084f9?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>----------</work>
 					</author>
 					<author>
 						<name>Sven Neumann</name>
+						<gravatar>http://www.gravatar.com/avatar/e98abe1a5927689fe8c9a281d5eb23ec?default=identicon</gravatar>
 						<work>+</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -1521,26 +1784,32 @@
 				<authors>
 					<author>
 						<name>Alex Larsson</name>
+						<gravatar>http://www.gravatar.com/avatar/e2134f206679e841af115f8bc552d433?default=identicon</gravatar>
 						<work>++</work>
 					</author>
 					<author>
 						<name>Anders Carlsson</name>
+						<gravatar>http://www.gravatar.com/avatar/f7b59154cb3bf5b9f6413006b302f621?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Darin Adler</name>
+						<gravatar>http://www.gravatar.com/avatar/30b16d2cc1370112908b2de96c66e436?default=identicon</gravatar>
 						<work>-+</work>
 					</author>
 					<author>
 						<name>Dov Grobgeld</name>
+						<gravatar>http://www.gravatar.com/avatar/d525e2acc4e641ca9d78863f283c065d?default=identicon</gravatar>
 						<work>+</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>------+++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>+</work>
 					</author>
 				</authors>
@@ -1551,26 +1820,32 @@
 				<authors>
 					<author>
 						<name>Alex Larsson</name>
+						<gravatar>http://www.gravatar.com/avatar/e2134f206679e841af115f8bc552d433?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Dov Grobgeld</name>
+						<gravatar>http://www.gravatar.com/avatar/d525e2acc4e641ca9d78863f283c065d?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Matthias Clasen</name>
+						<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>--------+++++++++++++++</work>
 					</author>
 					<author>
 						<name>Sven Neumann</name>
+						<gravatar>http://www.gravatar.com/avatar/e98abe1a5927689fe8c9a281d5eb23ec?default=identicon</gravatar>
 						<work>++</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -1581,6 +1856,7 @@
 				<authors>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>-+++++++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -1591,18 +1867,22 @@
 				<authors>
 					<author>
 						<name>Eric Mader</name>
+						<gravatar>http://www.gravatar.com/avatar/22c053b496bcf171a123f7aaee307ff3?default=identicon</gravatar>
 						<work>++++++++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Matthias Clasen</name>
+						<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>+++</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -1613,14 +1893,17 @@
 				<authors>
 					<author>
 						<name>Matthias Clasen</name>
+						<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>-----------------------+</work>
 					</author>
 					<author>
 						<name>Sven Neumann</name>
+						<gravatar>http://www.gravatar.com/avatar/e98abe1a5927689fe8c9a281d5eb23ec?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -1631,14 +1914,17 @@
 				<authors>
 					<author>
 						<name>Matthias Warkus</name>
+						<gravatar>http://www.gravatar.com/avatar/690f14c02d2d12f5a886f6bf6f2037f2?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>------+++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Sven Neumann</name>
+						<gravatar>http://www.gravatar.com/avatar/e98abe1a5927689fe8c9a281d5eb23ec?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -1649,18 +1935,22 @@
 				<authors>
 					<author>
 						<name>Changwoo Ryu</name>
+						<gravatar>http://www.gravatar.com/avatar/08f6f8caa871cd5b8db64e36fdb8e15d?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Dov Grobgeld</name>
+						<gravatar>http://www.gravatar.com/avatar/d525e2acc4e641ca9d78863f283c065d?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Eric Mader</name>
+						<gravatar>http://www.gravatar.com/avatar/22c053b496bcf171a123f7aaee307ff3?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>-------------++++++++++</work>
 					</author>
 				</authors>
@@ -1671,18 +1961,22 @@
 				<authors>
 					<author>
 						<name>Eric Mader</name>
+						<gravatar>http://www.gravatar.com/avatar/22c053b496bcf171a123f7aaee307ff3?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Matthias Clasen</name>
+						<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
 						<work>++</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>--------+++++++++++++++</work>
 					</author>
 				</authors>
@@ -1693,18 +1987,22 @@
 				<authors>
 					<author>
 						<name>Alexander Larsson</name>
+						<gravatar>http://www.gravatar.com/avatar/ab21ed6b8ce492ebe34f12b8225d347b?default=identicon</gravatar>
 						<work>+</work>
 					</author>
 					<author>
 						<name>Changwoo Ryu</name>
+						<gravatar>http://www.gravatar.com/avatar/08f6f8caa871cd5b8db64e36fdb8e15d?default=identicon</gravatar>
 						<work>+</work>
 					</author>
 					<author>
 						<name>Manish Singh</name>
+						<gravatar>http://www.gravatar.com/avatar/ac6b01e58d947cc0403859126d0a9490?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>-++++++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -1715,26 +2013,32 @@
 				<authors>
 					<author>
 						<name>Changwoo Ryu</name>
+						<gravatar>http://www.gravatar.com/avatar/08f6f8caa871cd5b8db64e36fdb8e15d?default=identicon</gravatar>
 						<work>------+++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Hidetoshi Tajima</name>
+						<gravatar>http://www.gravatar.com/avatar/1433dadbbf576e7792c62a13c62c34cb?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Matthias Clasen</name>
+						<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
 						<work>+++</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Soeren Sandmann</name>
+						<gravatar>http://www.gravatar.com/avatar/19c808d7c40368ed0ffd729fedabd57a?default=identicon</gravatar>
 						<work>-+</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -1745,10 +2049,12 @@
 				<authors>
 					<author>
 						<name>Matthias Clasen</name>
+						<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>-----++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -1759,14 +2065,17 @@
 				<authors>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>--++++++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Padraig O'Briain</name>
+						<gravatar>http://www.gravatar.com/avatar/6b8657792a376d6571d90848a655c660?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -1777,10 +2086,12 @@
 				<authors>
 					<author>
 						<name>Chema Celorio</name>
+						<gravatar>http://www.gravatar.com/avatar/939f1a5c33f50e07238bed9ff1aedb0b?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>-------------++++++++++</work>
 					</author>
 				</authors>
@@ -1791,10 +2102,12 @@
 				<authors>
 					<author>
 						<name>Dov Grobgeld</name>
+						<gravatar>http://www.gravatar.com/avatar/d525e2acc4e641ca9d78863f283c065d?default=identicon</gravatar>
 						<work>---++++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Sven Neumann</name>
+						<gravatar>http://www.gravatar.com/avatar/e98abe1a5927689fe8c9a281d5eb23ec?default=identicon</gravatar>
 						<work>---+++</work>
 					</author>
 				</authors>
@@ -1805,10 +2118,12 @@
 				<authors>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>-------------------++++</work>
 					</author>
 					<author>
 						<name>Sven Neumann</name>
+						<gravatar>http://www.gravatar.com/avatar/e98abe1a5927689fe8c9a281d5eb23ec?default=identicon</gravatar>
 						<work>-</work>
 					</author>
 				</authors>
@@ -1819,14 +2134,17 @@
 				<authors>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>---++++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Sven Neumann</name>
+						<gravatar>http://www.gravatar.com/avatar/e98abe1a5927689fe8c9a281d5eb23ec?default=identicon</gravatar>
 						<work>-+++</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -1837,18 +2155,22 @@
 				<authors>
 					<author>
 						<name>Keith Packard</name>
+						<gravatar>http://www.gravatar.com/avatar/c411516d261d9dbacd0ac4d8fc8cded6?default=identicon</gravatar>
 						<work>+</work>
 					</author>
 					<author>
 						<name>Matthias Clasen</name>
+						<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
 						<work>---------+++++++++</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>-----------+++++++++++++</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -1859,14 +2181,17 @@
 				<authors>
 					<author>
 						<name>Hans Breuer</name>
+						<gravatar>http://www.gravatar.com/avatar/2b0640296d0722b9de5286b018ddff35?default=identicon</gravatar>
 						<work>+</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>----+++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Sven Neumann</name>
+						<gravatar>http://www.gravatar.com/avatar/e98abe1a5927689fe8c9a281d5eb23ec?default=identicon</gravatar>
 						<work>+</work>
 					</author>
 				</authors>
@@ -1877,18 +2202,22 @@
 				<authors>
 					<author>
 						<name>Noah Levitt</name>
+						<gravatar>http://www.gravatar.com/avatar/0b528545856e04b68dfbf3c87bee00f7?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>-----------------+++++++</work>
 					</author>
 					<author>
 						<name>Soeren Sandmann</name>
+						<gravatar>http://www.gravatar.com/avatar/19c808d7c40368ed0ffd729fedabd57a?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -1899,10 +2228,12 @@
 				<authors>
 					<author>
 						<name>Matthias Clasen</name>
+						<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>-------++++++++++++++++</work>
 					</author>
 				</authors>
@@ -1913,6 +2244,7 @@
 				<authors>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>------------+++++++++++</work>
 					</author>
 				</authors>
@@ -1923,26 +2255,32 @@
 				<authors>
 					<author>
 						<name>Manish Singh</name>
+						<gravatar>http://www.gravatar.com/avatar/ac6b01e58d947cc0403859126d0a9490?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Morten Welinder</name>
+						<gravatar>http://www.gravatar.com/avatar/ad436b99da6aefad568ac3a6d703504a?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Noah Levitt</name>
+						<gravatar>http://www.gravatar.com/avatar/0b528545856e04b68dfbf3c87bee00f7?default=identicon</gravatar>
 						<work>----------+++++++++++++</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>-</work>
 					</author>
 					<author>
 						<name>Padraig O'Briain</name>
+						<gravatar>http://www.gravatar.com/avatar/6b8657792a376d6571d90848a655c660?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Sven Neumann</name>
+						<gravatar>http://www.gravatar.com/avatar/e98abe1a5927689fe8c9a281d5eb23ec?default=identicon</gravatar>
 						<work>-</work>
 					</author>
 				</authors>
@@ -1953,26 +2291,32 @@
 				<authors>
 					<author>
 						<name>Hans Breuer</name>
+						<gravatar>http://www.gravatar.com/avatar/2b0640296d0722b9de5286b018ddff35?default=identicon</gravatar>
 						<work>+</work>
 					</author>
 					<author>
 						<name>Matthias Clasen</name>
+						<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Noah Levitt</name>
+						<gravatar>http://www.gravatar.com/avatar/0b528545856e04b68dfbf3c87bee00f7?default=identicon</gravatar>
 						<work>-+++++++++</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>+</work>
 					</author>
 					<author>
 						<name>Sven Neumann</name>
+						<gravatar>http://www.gravatar.com/avatar/e98abe1a5927689fe8c9a281d5eb23ec?default=identicon</gravatar>
 						<work>+++</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>-------------+++++++++++</work>
 					</author>
 				</authors>
@@ -1983,10 +2327,12 @@
 				<authors>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>----------+++++++++++++</work>
 					</author>
 					<author>
 						<name>Roozbeh Pournader</name>
+						<gravatar>http://www.gravatar.com/avatar/00e0395e09d6b25a4a6821ddd046947d?default=identicon</gravatar>
 						<work>-+</work>
 					</author>
 				</authors>
@@ -1997,18 +2343,22 @@
 				<authors>
 					<author>
 						<name>Hans Breuer</name>
+						<gravatar>http://www.gravatar.com/avatar/2b0640296d0722b9de5286b018ddff35?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Manish Singh</name>
+						<gravatar>http://www.gravatar.com/avatar/ac6b01e58d947cc0403859126d0a9490?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Noah Levitt</name>
+						<gravatar>http://www.gravatar.com/avatar/0b528545856e04b68dfbf3c87bee00f7?default=identicon</gravatar>
 						<work>+++</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>-----------+++++++++++++</work>
 					</author>
 				</authors>
@@ -2019,22 +2369,27 @@
 				<authors>
 					<author>
 						<name>Dov Grobgeld</name>
+						<gravatar>http://www.gravatar.com/avatar/d525e2acc4e641ca9d78863f283c065d?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Manish Singh</name>
+						<gravatar>http://www.gravatar.com/avatar/ac6b01e58d947cc0403859126d0a9490?default=identicon</gravatar>
 						<work>----++++++++++</work>
 					</author>
 					<author>
 						<name>Murray Cumming</name>
+						<gravatar>http://www.gravatar.com/avatar/eb90c999e943427f375acc5e9d94dd5a?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>------+++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -2045,18 +2400,22 @@
 				<authors>
 					<author>
 						<name>Anders Carlsson</name>
+						<gravatar>http://www.gravatar.com/avatar/f7b59154cb3bf5b9f6413006b302f621?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Changwoo Ryu</name>
+						<gravatar>http://www.gravatar.com/avatar/08f6f8caa871cd5b8db64e36fdb8e15d?default=identicon</gravatar>
 						<work>---+++++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Theppitak Karoonboonyanan</name>
+						<gravatar>http://www.gravatar.com/avatar/ba56ff48adfe624274d9bb6d27a7c81d?default=identicon</gravatar>
 						<work>--++</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>+</work>
 					</author>
 				</authors>
@@ -2067,14 +2426,17 @@
 				<authors>
 					<author>
 						<name>Jody Goldberg</name>
+						<gravatar>http://www.gravatar.com/avatar/be7732c908370c55ea43cd2cbb41472e?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>--+++++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Theppitak Karoonboonyanan</name>
+						<gravatar>http://www.gravatar.com/avatar/ba56ff48adfe624274d9bb6d27a7c81d?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -2085,14 +2447,17 @@
 				<authors>
 					<author>
 						<name>Christopher Blizzard</name>
+						<gravatar>http://www.gravatar.com/avatar/539edf0f42f99a1ec99d4765f6c87efb?default=identicon</gravatar>
 						<work>++++++++</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>-------+++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Theppitak Karoonboonyanan</name>
+						<gravatar>http://www.gravatar.com/avatar/ba56ff48adfe624274d9bb6d27a7c81d?default=identicon</gravatar>
 						<work>++++</work>
 					</author>
 				</authors>
@@ -2103,22 +2468,27 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Changwoo Ryu</name>
+						<gravatar>http://www.gravatar.com/avatar/08f6f8caa871cd5b8db64e36fdb8e15d?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Manish Singh</name>
+						<gravatar>http://www.gravatar.com/avatar/ac6b01e58d947cc0403859126d0a9490?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Morten Welinder</name>
+						<gravatar>http://www.gravatar.com/avatar/ad436b99da6aefad568ac3a6d703504a?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>----------++++++++++++++</work>
 					</author>
 				</authors>
@@ -2129,18 +2499,22 @@
 				<authors>
 					<author>
 						<name>Dov Grobgeld</name>
+						<gravatar>http://www.gravatar.com/avatar/d525e2acc4e641ca9d78863f283c065d?default=identicon</gravatar>
 						<work>+++++++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Hans Breuer</name>
+						<gravatar>http://www.gravatar.com/avatar/2b0640296d0722b9de5286b018ddff35?default=identicon</gravatar>
 						<work>-++</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>-++++++++++</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>+</work>
 					</author>
 				</authors>
@@ -2151,10 +2525,12 @@
 				<authors>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>------+++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -2165,10 +2541,12 @@
 				<authors>
 					<author>
 						<name>Manish Singh</name>
+						<gravatar>http://www.gravatar.com/avatar/ac6b01e58d947cc0403859126d0a9490?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Theppitak Karoonboonyanan</name>
+						<gravatar>http://www.gravatar.com/avatar/ba56ff48adfe624274d9bb6d27a7c81d?default=identicon</gravatar>
 						<work>------------+++++++++++</work>
 					</author>
 				</authors>
@@ -2179,18 +2557,22 @@
 				<authors>
 					<author>
 						<name>Hans Breuer</name>
+						<gravatar>http://www.gravatar.com/avatar/2b0640296d0722b9de5286b018ddff35?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Matthias Clasen</name>
+						<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>---++++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Theppitak Karoonboonyanan</name>
+						<gravatar>http://www.gravatar.com/avatar/ba56ff48adfe624274d9bb6d27a7c81d?default=identicon</gravatar>
 						<work>-----++++++++++</work>
 					</author>
 				</authors>
@@ -2201,10 +2583,12 @@
 				<authors>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>-++++++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>++</work>
 					</author>
 				</authors>
@@ -2215,10 +2599,12 @@
 				<authors>
 					<author>
 						<name>Matthias Clasen</name>
+						<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>-+++++++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -2229,10 +2615,12 @@
 				<authors>
 					<author>
 						<name>Manish Singh</name>
+						<gravatar>http://www.gravatar.com/avatar/ac6b01e58d947cc0403859126d0a9490?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>-------+++++++++++++++++</work>
 					</author>
 				</authors>
@@ -2243,22 +2631,27 @@
 				<authors>
 					<author>
 						<name>Hans Breuer</name>
+						<gravatar>http://www.gravatar.com/avatar/2b0640296d0722b9de5286b018ddff35?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Manish Singh</name>
+						<gravatar>http://www.gravatar.com/avatar/ac6b01e58d947cc0403859126d0a9490?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>--------++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Theppitak Karoonboonyanan</name>
+						<gravatar>http://www.gravatar.com/avatar/ba56ff48adfe624274d9bb6d27a7c81d?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -2269,26 +2662,32 @@
 				<authors>
 					<author>
 						<name>Carl Worth</name>
+						<gravatar>http://www.gravatar.com/avatar/cebe2f63c4807e7d6bd0e5e4aac42444?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Changwoo Ryu</name>
+						<gravatar>http://www.gravatar.com/avatar/08f6f8caa871cd5b8db64e36fdb8e15d?default=identicon</gravatar>
 						<work>-++</work>
 					</author>
 					<author>
 						<name>Hans Breuer</name>
+						<gravatar>http://www.gravatar.com/avatar/2b0640296d0722b9de5286b018ddff35?default=identicon</gravatar>
 						<work>--+++++</work>
 					</author>
 					<author>
 						<name>Manish Singh</name>
+						<gravatar>http://www.gravatar.com/avatar/ac6b01e58d947cc0403859126d0a9490?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>----------+++++++++++++</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>-----++++++++++++++++</work>
 					</author>
 				</authors>
@@ -2299,14 +2698,17 @@
 				<authors>
 					<author>
 						<name>5</name>
+						<gravatar>http://www.gravatar.com/avatar/f25ba18ec23c255377187f6f48f544fb?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Manish Singh</name>
+						<gravatar>http://www.gravatar.com/avatar/ac6b01e58d947cc0403859126d0a9490?default=identicon</gravatar>
 						<work>+</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>----------+++++++++++++</work>
 					</author>
 				</authors>
@@ -2317,10 +2719,12 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>---+++++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -2331,22 +2735,27 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Hans Breuer</name>
+						<gravatar>http://www.gravatar.com/avatar/2b0640296d0722b9de5286b018ddff35?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Manish Singh</name>
+						<gravatar>http://www.gravatar.com/avatar/ac6b01e58d947cc0403859126d0a9490?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>------++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -2357,18 +2766,22 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>----++++</work>
 					</author>
 					<author>
 						<name>Keith Packard</name>
+						<gravatar>http://www.gravatar.com/avatar/c411516d261d9dbacd0ac4d8fc8cded6?default=identicon</gravatar>
 						<work>---++</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>-----+++++++++++++</work>
 					</author>
 					<author>
 						<name>Roozbeh Pournader</name>
+						<gravatar>http://www.gravatar.com/avatar/00e0395e09d6b25a4a6821ddd046947d?default=identicon</gravatar>
 						<work>---------++++++++++++++</work>
 					</author>
 				</authors>
@@ -2379,18 +2792,22 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>---------</work>
 					</author>
 					<author>
 						<name>Jean Brefort</name>
+						<gravatar>http://www.gravatar.com/avatar/2abea549ad6beb71a6a132faac467705?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Matthias Clasen</name>
+						<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>------+++++++++++++++++</work>
 					</author>
 				</authors>
@@ -2401,10 +2818,12 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>--------++++++++</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>--++++++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -2415,18 +2834,22 @@
 				<authors>
 					<author>
 						<name>Anders Carlsson</name>
+						<gravatar>http://www.gravatar.com/avatar/f7b59154cb3bf5b9f6413006b302f621?default=identicon</gravatar>
 						<work>++</work>
 					</author>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>----------------++++++++</work>
 					</author>
 					<author>
 						<name>Federico Mena Quintero</name>
+						<gravatar>http://www.gravatar.com/avatar/4406dcdf389358c7d263ffbc6f7c3430?default=identicon</gravatar>
 						<work>++++++++++++++</work>
 					</author>
 					<author>
 						<name>Matthias Clasen</name>
+						<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -2437,6 +2860,7 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>-----------++++++++++++</work>
 					</author>
 				</authors>
@@ -2447,6 +2871,7 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>----------+++++++++++++</work>
 					</author>
 				</authors>
@@ -2457,14 +2882,17 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>-----------+++++++++++++</work>
 					</author>
 					<author>
 						<name>Hans Breuer</name>
+						<gravatar>http://www.gravatar.com/avatar/2b0640296d0722b9de5286b018ddff35?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -2475,10 +2903,12 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>------------++++++++++++</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -2489,10 +2919,12 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>------------+++++++++++</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -2503,10 +2935,12 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>--------+++++++++++++++</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>-</work>
 					</author>
 				</authors>
@@ -2517,10 +2951,12 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>----------+++++++++++++</work>
 					</author>
 					<author>
 						<name>Hans Breuer</name>
+						<gravatar>http://www.gravatar.com/avatar/2b0640296d0722b9de5286b018ddff35?default=identicon</gravatar>
 						<work>++++</work>
 					</author>
 				</authors>
@@ -2531,10 +2967,12 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>-----------+++++++++++++</work>
 					</author>
 					<author>
 						<name>Richard Hult</name>
+						<gravatar>http://www.gravatar.com/avatar/6cc8ed38fa7ddc8befae5145bcb5733a?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -2545,10 +2983,12 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>------+++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Hans Breuer</name>
+						<gravatar>http://www.gravatar.com/avatar/2b0640296d0722b9de5286b018ddff35?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -2559,6 +2999,7 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>------+++++++++++++++++</work>
 					</author>
 				</authors>
@@ -2569,6 +3010,7 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>---++++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -2579,10 +3021,12 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>-------++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Roozbeh Pournader</name>
+						<gravatar>http://www.gravatar.com/avatar/00e0395e09d6b25a4a6821ddd046947d?default=identicon</gravatar>
 						<work>++</work>
 					</author>
 				</authors>
@@ -2593,10 +3037,12 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>----++++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Changwoo Ryu</name>
+						<gravatar>http://www.gravatar.com/avatar/08f6f8caa871cd5b8db64e36fdb8e15d?default=identicon</gravatar>
 						<work>-++</work>
 					</author>
 				</authors>
@@ -2607,10 +3053,12 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>--------++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Changwoo Ryu</name>
+						<gravatar>http://www.gravatar.com/avatar/08f6f8caa871cd5b8db64e36fdb8e15d?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -2621,14 +3069,17 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Owen Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>------+++++++++++++++++</work>
 					</author>
 				</authors>
@@ -2639,14 +3090,17 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Richard Hult</name>
+						<gravatar>http://www.gravatar.com/avatar/6cc8ed38fa7ddc8befae5145bcb5733a?default=identicon</gravatar>
 						<work>-++</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>----------------+++++++</work>
 					</author>
 				</authors>
@@ -2657,14 +3111,17 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>------++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Richard Hult</name>
+						<gravatar>http://www.gravatar.com/avatar/6cc8ed38fa7ddc8befae5145bcb5733a?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -2675,14 +3132,17 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>----------+++++++++++++</work>
 					</author>
 					<author>
 						<name>Mathias Hasselmann</name>
+						<gravatar>http://www.gravatar.com/avatar/3280c362f658dad721f50847078d940f?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Richard Hult</name>
+						<gravatar>http://www.gravatar.com/avatar/6cc8ed38fa7ddc8befae5145bcb5733a?default=identicon</gravatar>
 						<work>+</work>
 					</author>
 				</authors>
@@ -2693,14 +3153,17 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>----------+++++++++++++</work>
 					</author>
 					<author>
 						<name>Richard Hult</name>
+						<gravatar>http://www.gravatar.com/avatar/6cc8ed38fa7ddc8befae5145bcb5733a?default=identicon</gravatar>
 						<work>---++</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>---</work>
 					</author>
 				</authors>
@@ -2711,6 +3174,7 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>-------------------++++</work>
 					</author>
 				</authors>
@@ -2721,6 +3185,7 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>---------------------+++</work>
 					</author>
 				</authors>
@@ -2731,10 +3196,12 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>-----------++++++++++++</work>
 					</author>
 					<author>
 						<name>Mathias Hasselmann</name>
+						<gravatar>http://www.gravatar.com/avatar/3280c362f658dad721f50847078d940f?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -2745,10 +3212,12 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>-----------++++++++++++</work>
 					</author>
 					<author>
 						<name>Dov Grobgeld</name>
+						<gravatar>http://www.gravatar.com/avatar/d525e2acc4e641ca9d78863f283c065d?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -2759,10 +3228,12 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>--------------+++++++++</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>--+++</work>
 					</author>
 				</authors>
@@ -2773,6 +3244,7 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>--------+++++++++++++++</work>
 					</author>
 				</authors>
@@ -2783,10 +3255,12 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>-------++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Wouter Bolsterlee</name>
+						<gravatar>http://www.gravatar.com/avatar/cc8f18398c8d288636731cb421bc10b4?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -2797,22 +3271,27 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>--+++++++++</work>
 					</author>
 					<author>
 						<name>Dominic Lachowicz</name>
+						<gravatar>http://www.gravatar.com/avatar/fb1d3651befa690c75454743cb82c158?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Kristian Rietveld</name>
+						<gravatar>http://www.gravatar.com/avatar/ed9aa078430a378a59c54be94552aa5a?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Sven Neumann</name>
+						<gravatar>http://www.gravatar.com/avatar/e98abe1a5927689fe8c9a281d5eb23ec?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>---++++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -2823,10 +3302,12 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>---++++++++++++</work>
 					</author>
 					<author>
 						<name>Richard Hult</name>
+						<gravatar>http://www.gravatar.com/avatar/6cc8ed38fa7ddc8befae5145bcb5733a?default=identicon</gravatar>
 						<work>---++++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -2837,6 +3318,7 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>-----++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -2847,10 +3329,12 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>+</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>---------++++++++++++++</work>
 					</author>
 				</authors>
@@ -2861,10 +3345,12 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>---+++++++++</work>
 					</author>
 					<author>
 						<name>Johan Dahlin</name>
+						<gravatar>http://www.gravatar.com/avatar/7017238d98be3fdae6f14482057913e8?default=identicon</gravatar>
 						<work>------------++++++++++++</work>
 					</author>
 				</authors>
@@ -2875,6 +3361,7 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>------------++++++++++++</work>
 					</author>
 				</authors>
@@ -2885,22 +3372,27 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>------++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Murray Cumming</name>
+						<gravatar>http://www.gravatar.com/avatar/eb90c999e943427f375acc5e9d94dd5a?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Richard Hult</name>
+						<gravatar>http://www.gravatar.com/avatar/6cc8ed38fa7ddc8befae5145bcb5733a?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Sven Herzberg</name>
+						<gravatar>http://www.gravatar.com/avatar/ee3b670ae4272ec8c2bd966bf7ea551d?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -2911,10 +3403,12 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>------+++++++++++++++</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>-------++++++++++++++++</work>
 					</author>
 				</authors>
@@ -2925,18 +3419,22 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>------+++++++++++++</work>
 					</author>
 					<author>
 						<name>Christian Persch</name>
+						<gravatar>http://www.gravatar.com/avatar/1472f768f2bf9b7971ea5da752bc9911?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Kjartan Maraas</name>
+						<gravatar>http://www.gravatar.com/avatar/79151bd3d2f80453750e05d05f93ad9c?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Richard Hult</name>
+						<gravatar>http://www.gravatar.com/avatar/6cc8ed38fa7ddc8befae5145bcb5733a?default=identicon</gravatar>
 						<work>----+++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -2947,10 +3445,12 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>-------++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Chris Wilson</name>
+						<gravatar>http://www.gravatar.com/avatar/b370d944f8518e3d9778130fcfd11f5d?default=identicon</gravatar>
 						<work>----------++++++++++++++</work>
 					</author>
 				</authors>
@@ -2961,6 +3461,7 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>---------++++++++++++++</work>
 					</author>
 				</authors>
@@ -2971,14 +3472,17 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>------------+++++++++++</work>
 					</author>
 					<author>
 						<name>Johan Dahlin</name>
+						<gravatar>http://www.gravatar.com/avatar/7017238d98be3fdae6f14482057913e8?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -2989,6 +3493,7 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>------------------+++++</work>
 					</author>
 				</authors>
@@ -2999,18 +3504,22 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>------------++++++++++++</work>
 					</author>
 					<author>
 						<name>Chris Wilson</name>
+						<gravatar>http://www.gravatar.com/avatar/b370d944f8518e3d9778130fcfd11f5d?default=identicon</gravatar>
 						<work>+</work>
 					</author>
 					<author>
 						<name>Sebastian Dröge</name>
+						<gravatar>http://www.gravatar.com/avatar/74d695df397cc208833cd2455be0a866?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>-</work>
 					</author>
 				</authors>
@@ -3021,6 +3530,7 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>--------++++++++++++++++</work>
 					</author>
 				</authors>
@@ -3031,6 +3541,7 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>----------------+++++++</work>
 					</author>
 				</authors>
@@ -3041,6 +3552,7 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>----------+++++++++++++</work>
 					</author>
 				</authors>
@@ -3051,10 +3563,12 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>--------+++++++++++++++</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -3065,10 +3579,12 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>-------++++++++++++++++</work>
 					</author>
 					<author>
 						<name>David E. Hollingsworth</name>
+						<gravatar>http://www.gravatar.com/avatar/94471dc233cd87d713a5518cabf76391?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -3079,10 +3595,12 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>--------------++++++++++</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>--++</work>
 					</author>
 				</authors>
@@ -3093,6 +3611,7 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>------++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -3103,6 +3622,7 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>---------------------+++</work>
 					</author>
 				</authors>
@@ -3113,10 +3633,12 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>--------+++++++++++++++</work>
 					</author>
 					<author>
 						<name>Kristian Rietveld</name>
+						<gravatar>http://www.gravatar.com/avatar/ed9aa078430a378a59c54be94552aa5a?default=identicon</gravatar>
 						<work>---++++++++++</work>
 					</author>
 				</authors>
@@ -3127,6 +3649,7 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>--------++++++++++++++++</work>
 					</author>
 				</authors>
@@ -3137,10 +3660,12 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>-+</work>
 					</author>
 					<author>
 						<name>Kristian Rietveld</name>
+						<gravatar>http://www.gravatar.com/avatar/ed9aa078430a378a59c54be94552aa5a?default=identicon</gravatar>
 						<work>---------++++++++++++++</work>
 					</author>
 				</authors>
@@ -3151,14 +3676,17 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>---+++++++++++++</work>
 					</author>
 					<author>
 						<name>Kristian Rietveld</name>
+						<gravatar>http://www.gravatar.com/avatar/ed9aa078430a378a59c54be94552aa5a?default=identicon</gravatar>
 						<work>---++++</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>--------+++++++++++++++</work>
 					</author>
 				</authors>
@@ -3169,6 +3697,7 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>-----++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -3179,6 +3708,7 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>------------+++++++++++</work>
 					</author>
 				</authors>
@@ -3189,6 +3719,7 @@
 				<authors>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>---------++++++++++++++</work>
 					</author>
 				</authors>
@@ -3199,6 +3730,7 @@
 				<authors>
 					<author>
 						<name>Owen W. Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/a45426932356d75ac19f68c0c958f800?default=identicon</gravatar>
 						<work>--------+++++++++++++++</work>
 					</author>
 				</authors>
@@ -3209,10 +3741,12 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>-++++++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Robert Ancell</name>
+						<gravatar>http://www.gravatar.com/avatar/594a9c04e05925ae3cc32e84eecf458f?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -3223,14 +3757,17 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>--</work>
 					</author>
 					<author>
 						<name>Colin Walters</name>
+						<gravatar>http://www.gravatar.com/avatar/c5074fe7d59a9ddc076db8b67dc050d0?default=identicon</gravatar>
 						<work>-+</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
+						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>----------------------+</work>
 					</author>
 				</authors>
@@ -3241,6 +3778,7 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>-----------------------</work>
 					</author>
 				</authors>
@@ -3251,6 +3789,7 @@
 				<authors>
 					<author>
 						<name>Christian Persch</name>
+						<gravatar>http://www.gravatar.com/avatar/1472f768f2bf9b7971ea5da752bc9911?default=identicon</gravatar>
 						<work>-------------------++++</work>
 					</author>
 				</authors>
@@ -3261,10 +3800,12 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>++++++++</work>
 					</author>
 					<author>
 						<name>Paolo Borelli</name>
+						<gravatar>http://www.gravatar.com/avatar/0c73a8035aa087c576ee6a7a30619d19?default=identicon</gravatar>
 						<work>------------++++++++++++</work>
 					</author>
 				</authors>
@@ -3275,14 +3816,17 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>+++++</work>
 					</author>
 					<author>
 						<name>John (J5) Palmieri</name>
+						<gravatar>http://www.gravatar.com/avatar/49a77e64c6a51d6ee2bd4f4e78e21b77?default=identicon</gravatar>
 						<work>-----------+++++++++++++</work>
 					</author>
 					<author>
 						<name>Laszlo Pandy</name>
+						<gravatar>http://www.gravatar.com/avatar/2adc14fbe385b0fe9a83217ce830d4e7?default=identicon</gravatar>
 						<work>--++</work>
 					</author>
 				</authors>
@@ -3293,6 +3837,7 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>---------++++++++++++++</work>
 					</author>
 				</authors>
@@ -3303,22 +3848,27 @@
 				<authors>
 					<author>
 						<name>Alberto Ruiz</name>
+						<gravatar>http://www.gravatar.com/avatar/7d58ee314802dc8d4e8ba782959e3d9b?default=identicon</gravatar>
 						<work>--++</work>
 					</author>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Javier Jardón</name>
+						<gravatar>http://www.gravatar.com/avatar/d7cccb4d879ffcbab0533b459dfc370b?default=identicon</gravatar>
 						<work>----+</work>
 					</author>
 					<author>
 						<name>John Ralls</name>
+						<gravatar>http://www.gravatar.com/avatar/a681e2e22ac1f89e2313732180d65ca4?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Kristian Rietveld</name>
+						<gravatar>http://www.gravatar.com/avatar/ed9aa078430a378a59c54be94552aa5a?default=identicon</gravatar>
 						<work>+++++++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -3329,18 +3879,22 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>-----------++++++++++++</work>
 					</author>
 					<author>
 						<name>John Ralls</name>
+						<gravatar>http://www.gravatar.com/avatar/a681e2e22ac1f89e2313732180d65ca4?default=identicon</gravatar>
 						<work>-----++++</work>
 					</author>
 					<author>
 						<name>Matej Knopp</name>
+						<gravatar>http://www.gravatar.com/avatar/e84d29d21a1781e5a9d5951bfae89350?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Matthias Clasen</name>
+						<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
 						<work>++++++</work>
 					</author>
 				</authors>
@@ -3351,30 +3905,37 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>--------++++</work>
 					</author>
 					<author>
 						<name>Benjamin Otte</name>
+						<gravatar>http://www.gravatar.com/avatar/fe4dfb830077d84eed44cb8438d6c9aa?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Colin Walters</name>
+						<gravatar>http://www.gravatar.com/avatar/c5074fe7d59a9ddc076db8b67dc050d0?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Javier Jardon</name>
+						<gravatar>http://www.gravatar.com/avatar/d7cccb4d879ffcbab0533b459dfc370b?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Javier Jardón</name>
+						<gravatar>http://www.gravatar.com/avatar/d7cccb4d879ffcbab0533b459dfc370b?default=identicon</gravatar>
 						<work>-+</work>
 					</author>
 					<author>
 						<name>Matthias Clasen</name>
+						<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Ryan Lortie</name>
+						<gravatar>http://www.gravatar.com/avatar/012b0bbc73c4ffa44b4c9ccb84f670a9?default=identicon</gravatar>
 						<work>------------++++++++++++</work>
 					</author>
 				</authors>
@@ -3385,14 +3946,17 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>--------------+++++++++</work>
 					</author>
 					<author>
 						<name>Kalev Lember</name>
+						<gravatar>http://www.gravatar.com/avatar/6f03a460705b96d846da794de8ff3cc1?default=identicon</gravatar>
 						<work>-+</work>
 					</author>
 					<author>
 						<name>Kristian Rietveld</name>
+						<gravatar>http://www.gravatar.com/avatar/ed9aa078430a378a59c54be94552aa5a?default=identicon</gravatar>
 						<work>--++++++++++</work>
 					</author>
 				</authors>
@@ -3403,10 +3967,12 @@
 				<authors>
 					<author>
 						<name>Khaled Hosny</name>
+						<gravatar>http://www.gravatar.com/avatar/7325514c8a7b377b86d86ad29d35e8ef?default=identicon</gravatar>
 						<work>++++++</work>
 					</author>
 					<author>
 						<name>Michael Vogt</name>
+						<gravatar>http://www.gravatar.com/avatar/2dfd5b813c199173ada63bc8656c5a4c?default=identicon</gravatar>
 						<work>------------++++++++++++</work>
 					</author>
 				</authors>
@@ -3417,10 +3983,12 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>------------------++++++</work>
 					</author>
 					<author>
 						<name>Chun-wei Fan</name>
+						<gravatar>http://www.gravatar.com/avatar/35cac032ac250caec720176642a6ef4c?default=identicon</gravatar>
 						<work>---+++++++++++++</work>
 					</author>
 				</authors>
@@ -3431,6 +3999,7 @@
 				<authors>
 					<author>
 						<name>Matthias Clasen</name>
+						<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
 						<work>++++++++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -3441,10 +4010,12 @@
 				<authors>
 					<author>
 						<name>Kristian Rietveld</name>
+						<gravatar>http://www.gravatar.com/avatar/ed9aa078430a378a59c54be94552aa5a?default=identicon</gravatar>
 						<work>---++++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Matthias Clasen</name>
+						<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -3455,6 +4026,7 @@
 				<authors>
 					<author>
 						<name>Kristian Rietveld</name>
+						<gravatar>http://www.gravatar.com/avatar/ed9aa078430a378a59c54be94552aa5a?default=identicon</gravatar>
 						<work>------+++++++++++++++++</work>
 					</author>
 				</authors>
@@ -3465,6 +4037,7 @@
 				<authors>
 					<author>
 						<name>Kristian Rietveld</name>
+						<gravatar>http://www.gravatar.com/avatar/ed9aa078430a378a59c54be94552aa5a?default=identicon</gravatar>
 						<work>----++++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -3475,10 +4048,12 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>----+++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Kristian Rietveld</name>
+						<gravatar>http://www.gravatar.com/avatar/ed9aa078430a378a59c54be94552aa5a?default=identicon</gravatar>
 						<work>+++++++++++++++++</work>
 					</author>
 				</authors>
@@ -3489,10 +4064,12 @@
 				<authors>
 					<author>
 						<name>Colin Walters</name>
+						<gravatar>http://www.gravatar.com/avatar/c5074fe7d59a9ddc076db8b67dc050d0?default=identicon</gravatar>
 						<work>--++++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Khaled Hosny</name>
+						<gravatar>http://www.gravatar.com/avatar/7325514c8a7b377b86d86ad29d35e8ef?default=identicon</gravatar>
 						<work>---++++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -3503,10 +4080,12 @@
 				<authors>
 					<author>
 						<name>Kristian Rietveld</name>
+						<gravatar>http://www.gravatar.com/avatar/ed9aa078430a378a59c54be94552aa5a?default=identicon</gravatar>
 						<work>--------++++++++++++</work>
 					</author>
 					<author>
 						<name>Matthias Clasen</name>
+						<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
 						<work>-----------++++++++++++</work>
 					</author>
 				</authors>
@@ -3517,18 +4096,22 @@
 				<authors>
 					<author>
 						<name>Fabian Groffen</name>
+						<gravatar>http://www.gravatar.com/avatar/1df68b8a4354a76e6006c1f429fd7bce?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Kristian Rietveld</name>
+						<gravatar>http://www.gravatar.com/avatar/ed9aa078430a378a59c54be94552aa5a?default=identicon</gravatar>
 						<work>---++++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Pavel Holejsovsky</name>
+						<gravatar>http://www.gravatar.com/avatar/233e370abe8c86851b1967468a21b5ea?default=identicon</gravatar>
 						<work>-----++++++</work>
 					</author>
 					<author>
 						<name>Robert Ancell</name>
+						<gravatar>http://www.gravatar.com/avatar/594a9c04e05925ae3cc32e84eecf458f?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -3539,6 +4122,7 @@
 				<authors>
 					<author>
 						<name>John Ralls</name>
+						<gravatar>http://www.gravatar.com/avatar/a681e2e22ac1f89e2313732180d65ca4?default=identicon</gravatar>
 						<work>------------++++++++++++</work>
 					</author>
 				</authors>
@@ -3549,30 +4133,37 @@
 				<authors>
 					<author>
 						<name>Alessandro Pignotti</name>
+						<gravatar>http://www.gravatar.com/avatar/fc93982912a5ab9b8d55e766562a9c56?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>----------------------++</work>
 					</author>
 					<author>
 						<name>Colin Walters</name>
+						<gravatar>http://www.gravatar.com/avatar/c5074fe7d59a9ddc076db8b67dc050d0?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Evan Nemerson</name>
+						<gravatar>http://www.gravatar.com/avatar/d46bf32204da4a8edefbeeaee969c794?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>John Ralls</name>
+						<gravatar>http://www.gravatar.com/avatar/a681e2e22ac1f89e2313732180d65ca4?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Kristian Rietveld</name>
+						<gravatar>http://www.gravatar.com/avatar/ed9aa078430a378a59c54be94552aa5a?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Matthias Clasen</name>
+						<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -3583,18 +4174,22 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>-----+++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Chun-wei Fan</name>
+						<gravatar>http://www.gravatar.com/avatar/35cac032ac250caec720176642a6ef4c?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>John Ralls</name>
+						<gravatar>http://www.gravatar.com/avatar/a681e2e22ac1f89e2313732180d65ca4?default=identicon</gravatar>
 						<work>-+</work>
 					</author>
 					<author>
 						<name>Matthias Clasen</name>
+						<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
 						<work>--------+++++++++++++</work>
 					</author>
 				</authors>
@@ -3605,6 +4200,7 @@
 				<authors>
 					<author>
 						<name>Chun-wei Fan</name>
+						<gravatar>http://www.gravatar.com/avatar/35cac032ac250caec720176642a6ef4c?default=identicon</gravatar>
 						<work>++++++++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -3615,18 +4211,22 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Benjamin Otte</name>
+						<gravatar>http://www.gravatar.com/avatar/fe4dfb830077d84eed44cb8438d6c9aa?default=identicon</gravatar>
 						<work>------------++++++++++++</work>
 					</author>
 					<author>
 						<name>John Ralls</name>
+						<gravatar>http://www.gravatar.com/avatar/a681e2e22ac1f89e2313732180d65ca4?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Matthias Clasen</name>
+						<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -3637,26 +4237,32 @@
 				<authors>
 					<author>
 						<name>Alexander Larsson</name>
+						<gravatar>http://www.gravatar.com/avatar/ab21ed6b8ce492ebe34f12b8225d347b?default=identicon</gravatar>
 						<work>-++++++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>----+++++++++++++++</work>
 					</author>
 					<author>
 						<name>Colin Walters</name>
+						<gravatar>http://www.gravatar.com/avatar/c5074fe7d59a9ddc076db8b67dc050d0?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Jasper St. Pierre</name>
+						<gravatar>http://www.gravatar.com/avatar/1ad090ce5daf76c3549f0970637704be?default=identicon</gravatar>
 						<work>-----++++++++++++</work>
 					</author>
 					<author>
 						<name>John Ralls</name>
+						<gravatar>http://www.gravatar.com/avatar/a681e2e22ac1f89e2313732180d65ca4?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>Theppitak Karoonboonyanan</name>
+						<gravatar>http://www.gravatar.com/avatar/ba56ff48adfe624274d9bb6d27a7c81d?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 				</authors>
@@ -3667,10 +4273,12 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>-----------+++++++++++++</work>
 					</author>
 					<author>
 						<name>Matthias Clasen</name>
+						<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
 						<work>+</work>
 					</author>
 				</authors>
@@ -3681,10 +4289,12 @@
 				<authors>
 					<author>
 						<name>Alexander Larsson</name>
+						<gravatar>http://www.gravatar.com/avatar/ab21ed6b8ce492ebe34f12b8225d347b?default=identicon</gravatar>
 						<work>++++++++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>-------+++++++</work>
 					</author>
 				</authors>
@@ -3695,10 +4305,12 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>---------------++++++</work>
 					</author>
 					<author>
 						<name>Chun-wei Fan</name>
+						<gravatar>http://www.gravatar.com/avatar/35cac032ac250caec720176642a6ef4c?default=identicon</gravatar>
 						<work>++++++++++++++++++++++++</work>
 					</author>
 				</authors>
@@ -3709,6 +4321,7 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>--------+++++++++++++++</work>
 					</author>
 				</authors>
@@ -3719,14 +4332,17 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>.</work>
 					</author>
 					<author>
 						<name>José Aliste</name>
+						<gravatar>http://www.gravatar.com/avatar/7e109db9821ec81bb914099f9ba61202?default=identicon</gravatar>
 						<work>--</work>
 					</author>
 					<author>
 						<name>Matthias Clasen</name>
+						<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
 						<work>--------+++++++++++++++</work>
 					</author>
 				</authors>
@@ -3737,17 +4353,1495 @@
 				<authors>
 					<author>
 						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
 						<work>------++++++</work>
 					</author>
 					<author>
 						<name>Matthias Clasen</name>
+						<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
 						<work>++++++++++++++++++++++++</work>
 					</author>
 				</authors>
 				<modified_rows>33</modified_rows>
 			</period>
+			<period>
+				<name>2013-07</name>
+				<authors>
+					<author>
+						<name>Kristian Rietveld</name>
+						<gravatar>http://www.gravatar.com/avatar/ed9aa078430a378a59c54be94552aa5a?default=identicon</gravatar>
+						<work>+++++++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>30</modified_rows>
+			</period>
 		</periods>
 	</timeline>
+	<responsibilities>
+		<message>The following repsonsibilties, by author, were found in the current revision of the repository (comments are exluded from the line count, if possible)</message>
+		<authors>
+			<author>
+				<name>3</name>
+				<gravatar>http://www.gravatar.com/avatar/ab21ed6b8ce492ebe34f12b8225d347b?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pangowin32-fontmap.c</name>
+						<rows>3</rows>
+					</file>
+					<file>
+						<name>pango/pango-item.c</name>
+						<rows>2</rows>
+					</file>
+					<file>
+						<name>pango/pango-layout.c</name>
+						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Alessandro Pignotti</name>
+				<gravatar>http://www.gravatar.com/avatar/fc93982912a5ab9b8d55e766562a9c56?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pangoxft-fontmap.c</name>
+						<rows>17</rows>
+					</file>
+					<file>
+						<name>pango/pango-utils.c</name>
+						<rows>11</rows>
+					</file>
+					<file>
+						<name>pango/pangowin32-fontmap.c</name>
+						<rows>9</rows>
+					</file>
+					<file>
+						<name>pango/pangoft2-fontmap.c</name>
+						<rows>2</rows>
+					</file>
+					<file>
+						<name>pango/pangocairo-fcfont.c</name>
+						<rows>2</rows>
+					</file>
+					<file>
+						<name>pango/pango-engine.c</name>
+						<rows>2</rows>
+					</file>
+					<file>
+						<name>pango/pango-context.c</name>
+						<rows>2</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Alex Larsson</name>
+				<gravatar>http://www.gravatar.com/avatar/e2134f206679e841af115f8bc552d433?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pangoft2.c</name>
+						<rows>21</rows>
+					</file>
+					<file>
+						<name>pango/pango-fontmap.c</name>
+						<rows>11</rows>
+					</file>
+					<file>
+						<name>pango/pango-context.c</name>
+						<rows>9</rows>
+					</file>
+					<file>
+						<name>pango/pangofc-fontmap.c</name>
+						<rows>6</rows>
+					</file>
+					<file>
+						<name>pango/pango-fontmap.h</name>
+						<rows>5</rows>
+					</file>
+					<file>
+						<name>pango/pango-context.h</name>
+						<rows>4</rows>
+					</file>
+					<file>
+						<name>pango/pangowin32-fontmap.c</name>
+						<rows>1</rows>
+					</file>
+					<file>
+						<name>pango/pangoft2-render.c</name>
+						<rows>1</rows>
+					</file>
+					<file>
+						<name>pango/pangoft2-fontmap.c</name>
+						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Alexander Larsson</name>
+				<gravatar>http://www.gravatar.com/avatar/ab21ed6b8ce492ebe34f12b8225d347b?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pangowin32.c</name>
+						<rows>300</rows>
+					</file>
+					<file>
+						<name>pango/pango-fontset.c</name>
+						<rows>242</rows>
+					</file>
+					<file>
+						<name>pango/pangowin32-fontmap.c</name>
+						<rows>163</rows>
+					</file>
+					<file>
+						<name>pango/pango-layout.c</name>
+						<rows>108</rows>
+					</file>
+					<file>
+						<name>pango/pangoft2.c</name>
+						<rows>105</rows>
+					</file>
+					<file>
+						<name>pango/pango-fontmap.c</name>
+						<rows>95</rows>
+					</file>
+					<file>
+						<name>pango/pango-context.c</name>
+						<rows>78</rows>
+					</file>
+					<file>
+						<name>pango/pango-fontset.h</name>
+						<rows>57</rows>
+					</file>
+					<file>
+						<name>pango/pangofc-fontmap.c</name>
+						<rows>40</rows>
+					</file>
+					<file>
+						<name>pango/pangoxft-fontmap.c</name>
+						<rows>36</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Anders Carlsson</name>
+				<gravatar>http://www.gravatar.com/avatar/f7b59154cb3bf5b9f6413006b302f621?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pangocoretext-fontmap.c</name>
+						<rows>53</rows>
+					</file>
+					<file>
+						<name>modules/basic/basic-coretext.c</name>
+						<rows>9</rows>
+					</file>
+					<file>
+						<name>pango/pangocoretext.c</name>
+						<rows>7</rows>
+					</file>
+					<file>
+						<name>pango/pangocoretext-private.h</name>
+						<rows>3</rows>
+					</file>
+					<file>
+						<name>pango/pangocairo-coretextfontmap.c</name>
+						<rows>3</rows>
+					</file>
+					<file>
+						<name>pango/pangocairo-coretext.h</name>
+						<rows>3</rows>
+					</file>
+					<file>
+						<name>pango/pangocoretext.h</name>
+						<rows>2</rows>
+					</file>
+					<file>
+						<name>pango/pangocairo-fontmap.c</name>
+						<rows>1</rows>
+					</file>
+					<file>
+						<name>pango/pangocairo-coretextfont.c</name>
+						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Behdad Esfahbod</name>
+				<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pango-layout.c</name>
+						<rows>1170</rows>
+					</file>
+					<file>
+						<name>pango/pangofc-fontmap.c</name>
+						<rows>1075</rows>
+					</file>
+					<file>
+						<name>pango-view/viewer-render.c</name>
+						<rows>772</rows>
+					</file>
+					<file>
+						<name>pango/pangocairo-font.c</name>
+						<rows>695</rows>
+					</file>
+					<file>
+						<name>pango/pangocairo-render.c</name>
+						<rows>622</rows>
+					</file>
+					<file>
+						<name>examples/cairotwisted.c</name>
+						<rows>498</rows>
+					</file>
+					<file>
+						<name>pango/pango-language-sample-table.h</name>
+						<rows>497</rows>
+					</file>
+					<file>
+						<name>pango/break.c</name>
+						<rows>459</rows>
+					</file>
+					<file>
+						<name>pango/pango-language.c</name>
+						<rows>448</rows>
+					</file>
+					<file>
+						<name>pango/fonts.c</name>
+						<rows>434</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Benjamin Otte</name>
+				<gravatar>http://www.gravatar.com/avatar/fe4dfb830077d84eed44cb8438d6c9aa?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pango-color-table.h</name>
+						<rows>602</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Carl Worth</name>
+				<gravatar>http://www.gravatar.com/avatar/cebe2f63c4807e7d6bd0e5e4aac42444?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>examples/cairotwisted.c</name>
+						<rows>1</rows>
+					</file>
+					<file>
+						<name>examples/cairosimple.c</name>
+						<rows>1</rows>
+					</file>
+					<file>
+						<name>examples/cairoshape.c</name>
+						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Chris Wilson</name>
+				<gravatar>http://www.gravatar.com/avatar/b370d944f8518e3d9778130fcfd11f5d?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>modules/thai/thai-lang.c</name>
+						<rows>26</rows>
+					</file>
+					<file>
+						<name>pango/pango-script.c</name>
+						<rows>12</rows>
+					</file>
+					<file>
+						<name>pango/pango-script-private.h</name>
+						<rows>11</rows>
+					</file>
+					<file>
+						<name>pango/pango-context.c</name>
+						<rows>7</rows>
+					</file>
+					<file>
+						<name>pango/break.c</name>
+						<rows>7</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Christian Persch</name>
+				<gravatar>http://www.gravatar.com/avatar/1472f768f2bf9b7971ea5da752bc9911?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pango-layout.c</name>
+						<rows>6</rows>
+					</file>
+					<file>
+						<name>pango/pango-glyph-item.c</name>
+						<rows>6</rows>
+					</file>
+					<file>
+						<name>pango/fonts.c</name>
+						<rows>6</rows>
+					</file>
+					<file>
+						<name>pango/pango-tabs.c</name>
+						<rows>3</rows>
+					</file>
+					<file>
+						<name>pango/pango-matrix.c</name>
+						<rows>3</rows>
+					</file>
+					<file>
+						<name>pango/pango-language.c</name>
+						<rows>3</rows>
+					</file>
+					<file>
+						<name>pango/pango-item.c</name>
+						<rows>3</rows>
+					</file>
+					<file>
+						<name>pango/pango-color.c</name>
+						<rows>3</rows>
+					</file>
+					<file>
+						<name>pango/pango-attributes.c</name>
+						<rows>3</rows>
+					</file>
+					<file>
+						<name>pango/glyphstring.c</name>
+						<rows>3</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Christopher Blizzard</name>
+				<gravatar>http://www.gravatar.com/avatar/539edf0f42f99a1ec99d4765f6c87efb?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pangofc-font.c</name>
+						<rows>54</rows>
+					</file>
+					<file>
+						<name>pango/pangofc-fontmap.c</name>
+						<rows>47</rows>
+					</file>
+					<file>
+						<name>pango/pangofc-decoder.h</name>
+						<rows>43</rows>
+					</file>
+					<file>
+						<name>pango/pangofc-decoder.c</name>
+						<rows>28</rows>
+					</file>
+					<file>
+						<name>pango/pangofc-fontmap.h</name>
+						<rows>9</rows>
+					</file>
+					<file>
+						<name>pango/pangofc-private.h</name>
+						<rows>6</rows>
+					</file>
+					<file>
+						<name>tools/gen-script-for-lang.c</name>
+						<rows>3</rows>
+					</file>
+					<file>
+						<name>pango/pango-renderer.h</name>
+						<rows>3</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Chun-wei Fan</name>
+				<gravatar>http://www.gravatar.com/avatar/35cac032ac250caec720176642a6ef4c?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>build/win32/gen-file-list-pango.py</name>
+						<rows>148</rows>
+					</file>
+					<file>
+						<name>pango/pangowin32-fontmap.c</name>
+						<rows>142</rows>
+					</file>
+					<file>
+						<name>pango/break.c</name>
+						<rows>4</rows>
+					</file>
+					<file>
+						<name>pango/pango-ot-info.c</name>
+						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Colin Walters</name>
+				<gravatar>http://www.gravatar.com/avatar/c5074fe7d59a9ddc076db8b67dc050d0?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pango-utils.c</name>
+						<rows>18</rows>
+					</file>
+					<file>
+						<name>pango/querymodules.c</name>
+						<rows>6</rows>
+					</file>
+					<file>
+						<name>pango/pangoft2.c</name>
+						<rows>1</rows>
+					</file>
+					<file>
+						<name>pango/pango-fontmap.h</name>
+						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Darin Adler</name>
+				<gravatar>http://www.gravatar.com/avatar/30b16d2cc1370112908b2de96c66e436?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pango-markup.c</name>
+						<rows>8</rows>
+					</file>
+					<file>
+						<name>pango/pango-utils.c</name>
+						<rows>6</rows>
+					</file>
+					<file>
+						<name>pango/fonts.c</name>
+						<rows>3</rows>
+					</file>
+					<file>
+						<name>pango/pangoft2.h</name>
+						<rows>2</rows>
+					</file>
+					<file>
+						<name>pango/querymodules.c</name>
+						<rows>1</rows>
+					</file>
+					<file>
+						<name>pango/pangofc-font.c</name>
+						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Dominic Lachowicz</name>
+				<gravatar>http://www.gravatar.com/avatar/fb1d3651befa690c75454743cb82c158?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pangofc-fontmap.c</name>
+						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Elliot Lee</name>
+				<gravatar>http://www.gravatar.com/avatar/150057dc110ef3691a6a40eafd98d844?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/modules.c</name>
+						<rows>19</rows>
+					</file>
+					<file>
+						<name>pango/pango-layout.c</name>
+						<rows>18</rows>
+					</file>
+					<file>
+						<name>pango/pango-coverage.c</name>
+						<rows>3</rows>
+					</file>
+					<file>
+						<name>pango/pango-attributes.c</name>
+						<rows>3</rows>
+					</file>
+					<file>
+						<name>pango/pango-modules.h</name>
+						<rows>2</rows>
+					</file>
+					<file>
+						<name>pango/pango-layout.h</name>
+						<rows>1</rows>
+					</file>
+					<file>
+						<name>pango/pango-font.h</name>
+						<rows>1</rows>
+					</file>
+					<file>
+						<name>pango/pango-coverage.h</name>
+						<rows>1</rows>
+					</file>
+					<file>
+						<name>pango/pango-context.h</name>
+						<rows>1</rows>
+					</file>
+					<file>
+						<name>pango/modules.h</name>
+						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Eric Mader</name>
+				<gravatar>http://www.gravatar.com/avatar/22c053b496bcf171a123f7aaee307ff3?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>modules/indic/indic-lang.c</name>
+						<rows>11</rows>
+					</file>
+					<file>
+						<name>pango/pango-ot-ruleset.c</name>
+						<rows>2</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Evan Nemerson</name>
+				<gravatar>http://www.gravatar.com/avatar/d46bf32204da4a8edefbeeaee969c794?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pango-attributes.h</name>
+						<rows>2</rows>
+					</file>
+					<file>
+						<name>pango/pango-fontset.h</name>
+						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Fabian Groffen</name>
+				<gravatar>http://www.gravatar.com/avatar/1df68b8a4354a76e6006c1f429fd7bce?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pango-utils.h</name>
+						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Federico Mena Quintero</name>
+				<gravatar>http://www.gravatar.com/avatar/4406dcdf389358c7d263ffbc6f7c3430?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pangofc-font.c</name>
+						<rows>9</rows>
+					</file>
+					<file>
+						<name>pango/pango-script.c</name>
+						<rows>3</rows>
+					</file>
+					<file>
+						<name>pango/pangofc-private.h</name>
+						<rows>1</rows>
+					</file>
+					<file>
+						<name>pango/pangocairo-font.c</name>
+						<rows>1</rows>
+					</file>
+					<file>
+						<name>pango/pangocairo-fcfont.c</name>
+						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Hans Breuer</name>
+				<gravatar>http://www.gravatar.com/avatar/2b0640296d0722b9de5286b018ddff35?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>examples/pangowin32tobmp.c</name>
+						<rows>316</rows>
+					</file>
+					<file>
+						<name>pango/pangowin32-fontmap.c</name>
+						<rows>135</rows>
+					</file>
+					<file>
+						<name>pango/pangowin32.c</name>
+						<rows>56</rows>
+					</file>
+					<file>
+						<name>pango/querymodules.c</name>
+						<rows>8</rows>
+					</file>
+					<file>
+						<name>pango/pangowin32.h</name>
+						<rows>8</rows>
+					</file>
+					<file>
+						<name>pango/pangowin32-private.h</name>
+						<rows>7</rows>
+					</file>
+					<file>
+						<name>modules/basic/basic-win32.c</name>
+						<rows>5</rows>
+					</file>
+					<file>
+						<name>pango/pango-coverage.c</name>
+						<rows>4</rows>
+					</file>
+					<file>
+						<name>pango/pango-gravity.c</name>
+						<rows>3</rows>
+					</file>
+					<file>
+						<name>pango/shape.c</name>
+						<rows>2</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Havoc Pennington</name>
+				<gravatar>http://www.gravatar.com/avatar/96c991a7f8322f6fa6767d2ef81084f9?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pango-layout.c</name>
+						<rows>983</rows>
+					</file>
+					<file>
+						<name>pango/pango-markup.c</name>
+						<rows>978</rows>
+					</file>
+					<file>
+						<name>pango/break.c</name>
+						<rows>892</rows>
+					</file>
+					<file>
+						<name>tests/testboundaries.c</name>
+						<rows>286</rows>
+					</file>
+					<file>
+						<name>pango/pango-tabs.c</name>
+						<rows>218</rows>
+					</file>
+					<file>
+						<name>tests/dump-boundaries.c</name>
+						<rows>95</rows>
+					</file>
+					<file>
+						<name>pango/pango-attributes.c</name>
+						<rows>93</rows>
+					</file>
+					<file>
+						<name>pango/pango-context.c</name>
+						<rows>81</rows>
+					</file>
+					<file>
+						<name>pango/pango-layout.h</name>
+						<rows>74</rows>
+					</file>
+					<file>
+						<name>pango/pango-tabs.h</name>
+						<rows>41</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>James Henstridge</name>
+				<gravatar>http://www.gravatar.com/avatar/0dc12f7d8dc7b9b4dd95e5544d765d51?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/glyphstring.c</name>
+						<rows>15</rows>
+					</file>
+					<file>
+						<name>pango/pango-language.c</name>
+						<rows>6</rows>
+					</file>
+					<file>
+						<name>pango/pango-font.h</name>
+						<rows>4</rows>
+					</file>
+					<file>
+						<name>pango/pango-glyph.h</name>
+						<rows>3</rows>
+					</file>
+					<file>
+						<name>pango/pango-tabs.h</name>
+						<rows>2</rows>
+					</file>
+					<file>
+						<name>pango/pango-types.h</name>
+						<rows>1</rows>
+					</file>
+					<file>
+						<name>pango/pango-tabs.c</name>
+						<rows>1</rows>
+					</file>
+					<file>
+						<name>pango/pango-language.h</name>
+						<rows>1</rows>
+					</file>
+					<file>
+						<name>pango/fonts.c</name>
+						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Jasper St. Pierre</name>
+				<gravatar>http://www.gravatar.com/avatar/1ad090ce5daf76c3549f0970637704be?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pango-markup.c</name>
+						<rows>77</rows>
+					</file>
+					<file>
+						<name>pango/pango-attributes.h</name>
+						<rows>2</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Javier Jardón</name>
+				<gravatar>http://www.gravatar.com/avatar/d7cccb4d879ffcbab0533b459dfc370b?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pango-engine.c</name>
+						<rows>35</rows>
+					</file>
+					<file>
+						<name>pango/pangofc-fontmap.c</name>
+						<rows>13</rows>
+					</file>
+					<file>
+						<name>pango/pango-fontset.c</name>
+						<rows>10</rows>
+					</file>
+					<file>
+						<name>pango/modules.c</name>
+						<rows>8</rows>
+					</file>
+					<file>
+						<name>pango/pango-ot-info.c</name>
+						<rows>6</rows>
+					</file>
+					<file>
+						<name>pango/pangocairo-fontmap.c</name>
+						<rows>5</rows>
+					</file>
+					<file>
+						<name>pango/pangocairo-font.c</name>
+						<rows>4</rows>
+					</file>
+					<file>
+						<name>pango/pango-ot-ruleset.c</name>
+						<rows>4</rows>
+					</file>
+					<file>
+						<name>pango/pangocoretext-fontmap.c</name>
+						<rows>1</rows>
+					</file>
+					<file>
+						<name>pango/pango-renderer.c</name>
+						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Jean Brefort</name>
+				<gravatar>http://www.gravatar.com/avatar/2abea549ad6beb71a6a132faac467705?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pango-attributes.c</name>
+						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Jody Goldberg</name>
+				<gravatar>http://www.gravatar.com/avatar/be7732c908370c55ea43cd2cbb41472e?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pango-layout.c</name>
+						<rows>11</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Johan Dahlin</name>
+				<gravatar>http://www.gravatar.com/avatar/7017238d98be3fdae6f14482057913e8?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>tools/gen-script-for-lang.c</name>
+						<rows>1</rows>
+					</file>
+					<file>
+						<name>pango/shape.c</name>
+						<rows>1</rows>
+					</file>
+					<file>
+						<name>pango/reorder-items.c</name>
+						<rows>1</rows>
+					</file>
+					<file>
+						<name>pango/querymodules.c</name>
+						<rows>1</rows>
+					</file>
+					<file>
+						<name>pango/pangoxft-render.c</name>
+						<rows>1</rows>
+					</file>
+					<file>
+						<name>pango/pangoxft-fontmap.c</name>
+						<rows>1</rows>
+					</file>
+					<file>
+						<name>pango/pangoxft-font.c</name>
+						<rows>1</rows>
+					</file>
+					<file>
+						<name>pango/pangowin32.c</name>
+						<rows>1</rows>
+					</file>
+					<file>
+						<name>pango/pangowin32-fontmap.c</name>
+						<rows>1</rows>
+					</file>
+					<file>
+						<name>pango/pangowin32-fontcache.c</name>
+						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>John Ralls</name>
+				<gravatar>http://www.gravatar.com/avatar/a681e2e22ac1f89e2313732180d65ca4?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pangocoretext-fontmap.c</name>
+						<rows>90</rows>
+					</file>
+					<file>
+						<name>pango/pangocoretext.c</name>
+						<rows>8</rows>
+					</file>
+					<file>
+						<name>pango/modules.c</name>
+						<rows>7</rows>
+					</file>
+					<file>
+						<name>pango/pangocairo-fontmap.c</name>
+						<rows>4</rows>
+					</file>
+					<file>
+						<name>pango/pango-font.h</name>
+						<rows>4</rows>
+					</file>
+					<file>
+						<name>pango/pango-language-sample-table.h</name>
+						<rows>2</rows>
+					</file>
+					<file>
+						<name>pango/pangocairo-coretextfontmap.c</name>
+						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Jonathan Blandford</name>
+				<gravatar>http://www.gravatar.com/avatar/fb2d3bb178a4086dde7cec5aaff3cb4c?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pango-attributes.c</name>
+						<rows>83</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Kalev Lember</name>
+				<gravatar>http://www.gravatar.com/avatar/6f03a460705b96d846da794de8ff3cc1?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pango-engine.c</name>
+						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Keith Packard</name>
+				<gravatar>http://www.gravatar.com/avatar/c411516d261d9dbacd0ac4d8fc8cded6?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango-view/viewer-x.c</name>
+						<rows>9</rows>
+					</file>
+					<file>
+						<name>pango/pangoxft-font.c</name>
+						<rows>1</rows>
+					</file>
+					<file>
+						<name>pango/pangofc-font.c</name>
+						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Kristian Rietveld</name>
+				<gravatar>http://www.gravatar.com/avatar/ed9aa078430a378a59c54be94552aa5a?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pangocoretext-fontmap.c</name>
+						<rows>1394</rows>
+					</file>
+					<file>
+						<name>modules/basic/basic-coretext.c</name>
+						<rows>372</rows>
+					</file>
+					<file>
+						<name>pango/pangocoretext.c</name>
+						<rows>200</rows>
+					</file>
+					<file>
+						<name>pango/pangocairo-coretextfont.c</name>
+						<rows>167</rows>
+					</file>
+					<file>
+						<name>pango/pangocairo-coretextfontmap.c</name>
+						<rows>132</rows>
+					</file>
+					<file>
+						<name>pango/pangocoretext-private.h</name>
+						<rows>84</rows>
+					</file>
+					<file>
+						<name>pango/pangocoretext.h</name>
+						<rows>34</rows>
+					</file>
+					<file>
+						<name>pango/pangocairo-coretext.h</name>
+						<rows>25</rows>
+					</file>
+					<file>
+						<name>pango/pango-layout.c</name>
+						<rows>23</rows>
+					</file>
+					<file>
+						<name>pango/pango-language.c</name>
+						<rows>19</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Manish Singh</name>
+				<gravatar>http://www.gravatar.com/avatar/ac6b01e58d947cc0403859126d0a9490?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pangofc-fontmap.c</name>
+						<rows>125</rows>
+					</file>
+					<file>
+						<name>examples/cairotwisted.c</name>
+						<rows>9</rows>
+					</file>
+					<file>
+						<name>examples/cairosimple.c</name>
+						<rows>9</rows>
+					</file>
+					<file>
+						<name>examples/cairoshape.c</name>
+						<rows>8</rows>
+					</file>
+					<file>
+						<name>pango/pangowin32.c</name>
+						<rows>4</rows>
+					</file>
+					<file>
+						<name>pango/pango-layout.c</name>
+						<rows>4</rows>
+					</file>
+					<file>
+						<name>pango/pango-context.c</name>
+						<rows>4</rows>
+					</file>
+					<file>
+						<name>examples/pangowin32tobmp.c</name>
+						<rows>3</rows>
+					</file>
+					<file>
+						<name>pango/pangocairo-fcfont.c</name>
+						<rows>2</rows>
+					</file>
+					<file>
+						<name>pango/pango-ot.h</name>
+						<rows>2</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Matej Knopp</name>
+				<gravatar>http://www.gravatar.com/avatar/e84d29d21a1781e5a9d5951bfae89350?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pangocoretext-fontmap.c</name>
+						<rows>3</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Mathias Hasselmann</name>
+				<gravatar>http://www.gravatar.com/avatar/3280c362f658dad721f50847078d940f?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango-view/viewer-render.c</name>
+						<rows>15</rows>
+					</file>
+					<file>
+						<name>pango/break.c</name>
+						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Matthias Clasen</name>
+				<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>tests/testcolor.c</name>
+						<rows>65</rows>
+					</file>
+					<file>
+						<name>tests/testboundaries_ucd.c</name>
+						<rows>58</rows>
+					</file>
+					<file>
+						<name>pango/querymodules.c</name>
+						<rows>41</rows>
+					</file>
+					<file>
+						<name>pango/pango-color.c</name>
+						<rows>37</rows>
+					</file>
+					<file>
+						<name>pango/modules.c</name>
+						<rows>33</rows>
+					</file>
+					<file>
+						<name>pango/pango-utils.c</name>
+						<rows>32</rows>
+					</file>
+					<file>
+						<name>pango/pangoft2-fontmap.c</name>
+						<rows>19</rows>
+					</file>
+					<file>
+						<name>pango/pango-layout.c</name>
+						<rows>18</rows>
+					</file>
+					<file>
+						<name>tests/testboundaries.c</name>
+						<rows>16</rows>
+					</file>
+					<file>
+						<name>tests/test-ot-tags.c</name>
+						<rows>10</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Morten Welinder</name>
+				<gravatar>http://www.gravatar.com/avatar/ad436b99da6aefad568ac3a6d703504a?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pango-attributes.c</name>
+						<rows>9</rows>
+					</file>
+					<file>
+						<name>pango/pangoxft-font.c</name>
+						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Murray Cumming</name>
+				<gravatar>http://www.gravatar.com/avatar/eb90c999e943427f375acc5e9d94dd5a?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pango-attributes.h</name>
+						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Noah Levitt</name>
+				<gravatar>http://www.gravatar.com/avatar/0b528545856e04b68dfbf3c87bee00f7?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pangofc-fontmap.c</name>
+						<rows>120</rows>
+					</file>
+					<file>
+						<name>pango/mini-fribidi/fribidi_types.h</name>
+						<rows>90</rows>
+					</file>
+					<file>
+						<name>pango/mini-fribidi/fribidi.c</name>
+						<rows>79</rows>
+					</file>
+					<file>
+						<name>pango/mini-fribidi/fribidi_types.c</name>
+						<rows>60</rows>
+					</file>
+					<file>
+						<name>pango/pango-context.c</name>
+						<rows>49</rows>
+					</file>
+					<file>
+						<name>pango/fonts.c</name>
+						<rows>31</rows>
+					</file>
+					<file>
+						<name>pango/pangowin32-fontmap.c</name>
+						<rows>16</rows>
+					</file>
+					<file>
+						<name>pango/pango-layout.c</name>
+						<rows>15</rows>
+					</file>
+					<file>
+						<name>pango/pango-attributes.c</name>
+						<rows>13</rows>
+					</file>
+					<file>
+						<name>pango/break.c</name>
+						<rows>13</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Owen Taylor</name>
+				<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pango-layout.c</name>
+						<rows>2471</rows>
+					</file>
+					<file>
+						<name>pango/pango-attributes.c</name>
+						<rows>1106</rows>
+					</file>
+					<file>
+						<name>pango/pango-context.c</name>
+						<rows>887</rows>
+					</file>
+					<file>
+						<name>pango/pango-renderer.c</name>
+						<rows>849</rows>
+					</file>
+					<file>
+						<name>pango/pangofc-fontmap.c</name>
+						<rows>812</rows>
+					</file>
+					<file>
+						<name>pango/fonts.c</name>
+						<rows>764</rows>
+					</file>
+					<file>
+						<name>pango/pangoxft-render.c</name>
+						<rows>673</rows>
+					</file>
+					<file>
+						<name>pango/pango-color-table.h</name>
+						<rows>669</rows>
+					</file>
+					<file>
+						<name>pango/modules.c</name>
+						<rows>569</rows>
+					</file>
+					<file>
+						<name>pango/ellipsize.c</name>
+						<rows>535</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Owen W. Taylor</name>
+				<gravatar>http://www.gravatar.com/avatar/a45426932356d75ac19f68c0c958f800?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pango-utils.c</name>
+						<rows>12</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Padraig O'Briain</name>
+				<gravatar>http://www.gravatar.com/avatar/6b8657792a376d6571d90848a655c660?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/break.c</name>
+						<rows>6</rows>
+					</file>
+					<file>
+						<name>pango/fonts.c</name>
+						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Richard Hult</name>
+				<gravatar>http://www.gravatar.com/avatar/6cc8ed38fa7ddc8befae5145bcb5733a?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pangocoretext-fontmap.c</name>
+						<rows>28</rows>
+					</file>
+					<file>
+						<name>pango/pangocoretext.h</name>
+						<rows>12</rows>
+					</file>
+					<file>
+						<name>pango/pangocairo-coretextfont.c</name>
+						<rows>10</rows>
+					</file>
+					<file>
+						<name>modules/basic/basic-coretext.c</name>
+						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Roozbeh Pournader</name>
+				<gravatar>http://www.gravatar.com/avatar/00e0395e09d6b25a4a6821ddd046947d?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>modules/arabic/arabic-lang.c</name>
+						<rows>17</rows>
+					</file>
+					<file>
+						<name>pango/pango-script.h</name>
+						<rows>1</rows>
+					</file>
+					<file>
+						<name>pango/pango-language.c</name>
+						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Ryan Lortie</name>
+				<gravatar>http://www.gravatar.com/avatar/012b0bbc73c4ffa44b4c9ccb84f670a9?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pango-utils.h</name>
+						<rows>4</rows>
+					</file>
+					<file>
+						<name>pango/pango-language.h</name>
+						<rows>3</rows>
+					</file>
+					<file>
+						<name>pango/pango-language.c</name>
+						<rows>3</rows>
+					</file>
+					<file>
+						<name>pango/pango-font.h</name>
+						<rows>3</rows>
+					</file>
+					<file>
+						<name>pango/fonts.c</name>
+						<rows>3</rows>
+					</file>
+					<file>
+						<name>pango/pangocairo-context.c</name>
+						<rows>2</rows>
+					</file>
+					<file>
+						<name>pango/pango-utils.c</name>
+						<rows>2</rows>
+					</file>
+					<file>
+						<name>pango/pango-script.h</name>
+						<rows>2</rows>
+					</file>
+					<file>
+						<name>pango/pango-script.c</name>
+						<rows>2</rows>
+					</file>
+					<file>
+						<name>pango/pango-layout.c</name>
+						<rows>2</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Sebastian Dröge</name>
+				<gravatar>http://www.gravatar.com/avatar/74d695df397cc208833cd2455be0a866?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango-view/pango-view.c</name>
+						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Sebastian Wilhelmi</name>
+				<gravatar>http://www.gravatar.com/avatar/9c04eaecbd657c9f70f303d5aa097d64?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pango-attributes.c</name>
+						<rows>28</rows>
+					</file>
+					<file>
+						<name>pango/pango-attributes.h</name>
+						<rows>2</rows>
+					</file>
+					<file>
+						<name>pango/pango-font.h</name>
+						<rows>1</rows>
+					</file>
+					<file>
+						<name>pango/fonts.c</name>
+						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Soeren Sandmann</name>
+				<gravatar>http://www.gravatar.com/avatar/19c808d7c40368ed0ffd729fedabd57a?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pangoft2.c</name>
+						<rows>17</rows>
+					</file>
+					<file>
+						<name>pango/pangofc-font.c</name>
+						<rows>10</rows>
+					</file>
+					<file>
+						<name>pango/pango-layout.h</name>
+						<rows>7</rows>
+					</file>
+					<file>
+						<name>pango/pangofc-font.h</name>
+						<rows>4</rows>
+					</file>
+					<file>
+						<name>tools/gen-script-for-lang.c</name>
+						<rows>2</rows>
+					</file>
+					<file>
+						<name>pango/querymodules.c</name>
+						<rows>2</rows>
+					</file>
+					<file>
+						<name>pango/pangoxft-font.c</name>
+						<rows>2</rows>
+					</file>
+					<file>
+						<name>pango/pango-glyph.h</name>
+						<rows>2</rows>
+					</file>
+					<file>
+						<name>pango/pango-coverage.h</name>
+						<rows>2</rows>
+					</file>
+					<file>
+						<name>pango/pangocoretext.h</name>
+						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Sven Neumann</name>
+				<gravatar>http://www.gravatar.com/avatar/e98abe1a5927689fe8c9a281d5eb23ec?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pangoft2-render.c</name>
+						<rows>58</rows>
+					</file>
+					<file>
+						<name>pango/pangoft2.c</name>
+						<rows>20</rows>
+					</file>
+					<file>
+						<name>pango/pangofc-font.c</name>
+						<rows>20</rows>
+					</file>
+					<file>
+						<name>pango/pangowin32.c</name>
+						<rows>15</rows>
+					</file>
+					<file>
+						<name>pango/pango-renderer.c</name>
+						<rows>14</rows>
+					</file>
+					<file>
+						<name>pango/pangocairo-font.c</name>
+						<rows>10</rows>
+					</file>
+					<file>
+						<name>pango/pangoft2-fontmap.c</name>
+						<rows>8</rows>
+					</file>
+					<file>
+						<name>pango/pangofc-private.h</name>
+						<rows>5</rows>
+					</file>
+					<file>
+						<name>pango/pangoft2-private.h</name>
+						<rows>2</rows>
+					</file>
+					<file>
+						<name>pango/fonts.c</name>
+						<rows>2</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Tim Janik</name>
+				<gravatar>http://www.gravatar.com/avatar/b1355dd574f9511789c22edfae1987b6?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pangowin32.c</name>
+						<rows>3</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Tor Lillqvist</name>
+				<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pangowin32-fontmap.c</name>
+						<rows>1018</rows>
+					</file>
+					<file>
+						<name>pango/pangowin32.c</name>
+						<rows>922</rows>
+					</file>
+					<file>
+						<name>modules/basic/basic-win32.c</name>
+						<rows>604</rows>
+					</file>
+					<file>
+						<name>pango/pangowin32-fontcache.c</name>
+						<rows>251</rows>
+					</file>
+					<file>
+						<name>pango/pangowin32-private.h</name>
+						<rows>168</rows>
+					</file>
+					<file>
+						<name>pango/pangoft2.c</name>
+						<rows>127</rows>
+					</file>
+					<file>
+						<name>pango/pangocairo-win32font.c</name>
+						<rows>96</rows>
+					</file>
+					<file>
+						<name>pango/pango-utils.c</name>
+						<rows>64</rows>
+					</file>
+					<file>
+						<name>pango/pangowin32.h</name>
+						<rows>63</rows>
+					</file>
+					<file>
+						<name>pango/pangoft2-fontmap.c</name>
+						<rows>44</rows>
+					</file>
+				</files>
+			</author>
+		</authors>
+	</responsibilities>
 	<extensions>
 		<message>The extensions below were found in the repository history</message>
 		<used>
@@ -3793,6 +5887,7 @@
 			<extension>C</extension>
 			<extension>docs</extension>
 			<extension>doap</extension>
+			<extension>bat</extension>
 			<extension>vspropsin</extension>
 			<extension>hh</extension>
 			<extension>bdf</extension>
@@ -3800,7 +5895,6 @@
 			<extension>vcxproj</extension>
 			<extension>FTL</extension>
 			<extension>types</extension>
-			<extension>bat</extension>
 			<extension>TXT</extension>
 			<extension>utf</extension>
 			<extension>vcproj</extension>

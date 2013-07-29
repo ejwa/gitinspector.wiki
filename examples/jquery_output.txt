@@ -40,7 +40,7 @@ Daniel Gálvez                    2            67             37            0.04
 Daniel Herman                    2             2              2            0.00
 Daniel Pihlstrom                 1            18              7            0.01
 Danil Somsikov                   1            17              1            0.01
-Dave Methvin                   348          5091           5453            3.74
+Dave Methvin                   348          5091           5453            3.73
 Dave Reed                        5           154             78            0.08
 David Benjamin                   1             6              3            0.00
 David Bonner                     1           105            107            0.08
@@ -85,7 +85,7 @@ Jephte Clain                     3             8              4            0.00
 Jess Thrysoee                    2             3              3            0.00
 Joe Presbrey                     1             1              1            0.00
 John Firebaugh                   1             5              2            0.00
-John Resig                    1374         57112          45246           36.27
+John Resig                    1374         57112          45246           36.25
 Jonathan Sampson                 1             1              1            0.00
 Jordan Boesch                   10           165            146            0.11
 Josh Varner                      1             7              0            0.00
@@ -110,7 +110,7 @@ Matthias Jäggli                  1            10              1            0.00
 Michael Geary                    1             6              4            0.00
 Michael Monteleone               1            41              5            0.02
 Michael Murray                   1            18              3            0.01
-Michał Gołębiowski              19           768            708            0.52
+Michał Gołębiowski              20           771            715            0.53
 Mike Alsup                      10            63             30            0.03
 Mike Pennisi                     1             1              1            0.00
 Mike Petrovich                   1             6              1            0.00
@@ -132,7 +132,7 @@ Rafaël Blais Masson              1             4              5            0.00
 Renato Oliveira dos              1            69              1            0.02
 Rich Dougherty                   1             8              3            0.00
 Richard D. Worth                 3            53              7            0.02
-Richard Gibson                 120          4975           4129            3.23
+Richard Gibson                 120          4975           4129            3.22
 Rick Waldron                   244          5102          10928            5.68
 Robert Katić                    22           198             89            0.10
 Rod Vagg                         1            31             16            0.02
@@ -155,7 +155,7 @@ Stefan Petre                     7           226            204            0.15
 Sylvester Keil                   1            31              3            0.01
 TJ Holowaychuk                   1             4              4            0.00
 Terry Jones                      1             1              1            0.00
-Timmy Willison                 247          4414           3505            2.81
+Timmy Willison                 252          4470           3545            2.84
 Timo Tijhof                     15           435            299            0.26
 Toby Brain                       1            32              3            0.01
 Tom H Fuertes                    1            10              1            0.00
@@ -217,7 +217,6 @@ David Fox                     6                0.00
 David Serduke               149               23.49
 Devin Cooper                 11                0.00
 Dmitry Gusev                 26               19.23
-Eddie Monge                   1                0.00
 Elijah Manor                 24                0.00
 Erick Ruiz de Chávez        236                0.00
 Filipe Fortes                 2                0.00
@@ -225,10 +224,9 @@ Gianni Alessandro Ch         21               38.10
 Gilles van den Hoven          1                0.00
 Greg Lavallee                 2                0.00
 Iraê Carvalho                 3                0.00
-Isaac Z. Schlueter            7               57.14
 J. Ryan Stinnett              1                0.00
 Jacob Wright                  1                0.00
-James Burke                  48               22.92
+James Burke                  46               23.91
 James Huston                 31                0.00
 James Padolsey               21                0.00
 Jared Grippe                  6                0.00
@@ -242,9 +240,9 @@ Jephte Clain                  3                0.00
 Jess Thrysoee                 1                0.00
 Joe Presbrey                  1              100.00
 John Firebaugh                3               33.33
-John Resig                 8617               10.05
+John Resig                 8616               10.05
 Jordan Boesch                12                0.00
-Julian Aubourg             3579                8.05
+Julian Aubourg             3578                8.05
 Justin Meyer                 45               13.33
 Jörn Zaefferer              264                3.79
 Karl Swedberg                78                0.00
@@ -259,11 +257,11 @@ Mathias Bynens                5               20.00
 Matt Farmer                  12               33.33
 Matthias Jäggli               9                0.00
 Michael Monteleone            8               12.50
-Michał Gołębiowski          440               10.91
+Michał Gołębiowski          439               10.93
 Mike Alsup                    3                0.00
 Mike Pennisi                  1              100.00
 Mike Petrovich                4                0.00
-Mike Sherov                1954                4.45
+Mike Sherov                1949                4.31
 Neeraj Singh                  7                0.00
 Nguyen Phuc Lam              37                2.70
 Nikita Govorov               16                0.00
@@ -276,8 +274,8 @@ Paul Ramos                  298                2.01
 Rafaël Blais Masson           3                0.00
 Renato Oliveira dos          65               10.77
 Richard D. Worth             13                0.00
-Richard Gibson             3158                7.98
-Rick Waldron               1803               12.76
+Richard Gibson             3154                7.99
+Rick Waldron               1794               12.71
 Robert Katić                 71               12.68
 Rod Vagg                      3                0.00
 Sai Lung Wong                55                0.00
@@ -290,7 +288,7 @@ Stefan Petre                  1                0.00
 Sylvester Keil               19                0.00
 TJ Holowaychuk                1                0.00
 Terry Jones                   1                0.00
-Timmy Willison             1740                8.68
+Timmy Willison             1783                9.03
 Timo Tijhof                 279               17.56
 Toby Brain                   29                0.00
 Tom H Fuertes                10                0.00
@@ -669,15 +667,668 @@ ros3cin                                                        .
 Modified Rows:             3011       2172        914       3531        619 
 
 Author                  2013-06    2013-07 
-Dave Methvin                      ----++++ 
+Dave Methvin                             . 
 Jason Bedard               -+++            
-Jason Merino                            ++ 
+Jason Merino                             . 
 Jörn Zaefferer        ---++++++            
-Nguyen Phuc Lam                         -+ 
-Oleg Gaidarenko                       -+++ 
+Michał Gołębiowski                       . 
+Nguyen Phuc Lam                          . 
+Oleg Gaidarenko                          . 
 Rick Waldron               ++++            
 Terry Jones                   .            
-Modified Rows:               78         38 
+Timmy Willison                    ---+++++ 
+Modified Rows:               78        144 
+
+The following repsonsibilties, by author, were found in the current revision of
+the repository (comments are exluded from the line count, if possible):
+
+Adam Coulombe is mostly responsible for:
+    47 test/unit/callbacks.js
+     1 src/callbacks.js
+
+Adam J. Sontag is mostly responsible for:
+     2 test/unit/traversing.js
+     1 src/traversing.js
+
+Alexander Farkas is mostly responsible for:
+     5 test/unit/event.js
+     3 test/unit/attributes.js
+
+Alexis Abril is mostly responsible for:
+     8 test/unit/data.js
+     1 src/data.js
+
+Allen J Schmidt Jr is mostly responsible for:
+    36 test/unit/event.js
+
+Andrew Plummer is mostly responsible for:
+    14 test/unit/event.js
+     2 src/event.js
+
+Anton Kovalyov is mostly responsible for:
+     1 test/unit/serialize.js
+     1 src/serialize.js
+
+Anton Matzneller is mostly responsible for:
+    31 test/unit/effects.js
+    19 test/unit/event.js
+    17 test/unit/attributes.js
+     7 test/unit/ajax.js
+     4 test/unit/core.js
+     2 src/serialize.js
+     1 test/unit/manipulation.js
+     1 src/core.js
+
+Anton Ryzhov is mostly responsible for:
+     7 test/unit/core.js
+
+Ariel Flesler is mostly responsible for:
+   123 test/unit/event.js
+    61 src/event.js
+    54 test/unit/core.js
+    52 test/unit/effects.js
+    31 speed/jquery-basis.js
+    18 test/unit/data.js
+    17 src/effects.js
+    15 src/data.js
+    14 src/core.js
+    10 test/unit/css.js
+
+Arne de Bree is mostly responsible for:
+    10 test/unit/manipulation.js
+
+Batiste Bieler is mostly responsible for:
+     9 test/unit/attributes.js
+     1 src/attributes.js
+
+Ben Alman is mostly responsible for:
+    42 test/unit/event.js
+    30 test/unit/traversing.js
+     6 src/traversing.js
+     5 src/serialize.js
+     4 src/ajax.js
+     2 test/unit/serialize.js
+     2 src/core.js
+
+Benjamin Truyman is mostly responsible for:
+    14 test/unit/ajax.js
+     1 src/ajax.js
+     1 Gruntfile.js
+
+Bennett Sorbo is mostly responsible for:
+    12 test/unit/css.js
+     1 src/css.js
+
+Brandon Aaron is mostly responsible for:
+   728 speed/jquery-basis.js
+   140 test/unit/manipulation.js
+   126 test/unit/attributes.js
+   115 test/unit/offset.js
+    68 test/unit/event.js
+    61 test/unit/dimensions.js
+    53 test/unit/traversing.js
+    53 src/manipulation.js
+    46 src/offset.js
+    42 src/event.js
+
+Brandon Sterne is mostly responsible for:
+     1 src/support.js
+
+Brian Brennan is mostly responsible for:
+     9 test/unit/event.js
+
+Carl Danley is mostly responsible for:
+    13 src/data.js
+     2 test/unit/data.js
+
+Carl Fürstenberg is mostly responsible for:
+     1 test/unit/css.js
+
+Chad Killingsworth is mostly responsible for:
+   176 test/unit/offset.js
+    39 test/unit/core.js
+    34 test/unit/event.js
+    30 test/unit/css.js
+    19 test/unit/effects.js
+    19 test/unit/dimensions.js
+    18 test/unit/attributes.js
+    15 test/unit/data.js
+    14 test/unit/manipulation.js
+     7 test/unit/serialize.js
+
+Charles McNulty is mostly responsible for:
+    14 test/unit/manipulation.js
+     1 src/manipulation.js
+
+Chris Talkington is mostly responsible for:
+    18 build/release.js
+
+Colin Snover is mostly responsible for:
+   100 test/unit/effects.js
+    67 test/unit/data.js
+    39 test/unit/manipulation.js
+    20 test/unit/event.js
+    20 test/unit/css.js
+    19 test/data/testrunner.js
+    13 test/unit/attributes.js
+    11 test/unit/wrap.js
+    11 test/unit/dimensions.js
+     8 test/unit/core.js
+
+Corey Frang is mostly responsible for:
+   605 test/unit/effects.js
+   402 src/effects.js
+    85 test/unit/queue.js
+    52 test/unit/data.js
+    45 src/queue.js
+    34 src/css.js
+    19 Gruntfile.js
+     6 src/traversing.js
+     6 src/data.js
+     4 test/unit/traversing.js
+
+Dan Heberden is mostly responsible for:
+    17 test/unit/css.js
+     5 src/css.js
+     5 src/core.js
+     3 test/unit/core.js
+     1 src/ajax.js
+
+Daniel Chatfield is mostly responsible for:
+    12 test/unit/manipulation.js
+
+Daniel Gálvez is mostly responsible for:
+     7 test/unit/manipulation.js
+     6 test/unit/offset.js
+     3 src/offset.js
+
+Daniel Herman is mostly responsible for:
+     1 src/event-alias.js
+     1 src/core.js
+
+Daniel Pihlstrom is mostly responsible for:
+     3 test/unit/effects.js
+
+Danil Somsikov is mostly responsible for:
+     2 test/unit/data.js
+
+Dave Methvin is mostly responsible for:
+   656 test/unit/event.js
+   328 src/event.js
+   236 build/release.js
+    95 test/unit/core.js
+    81 test/unit/manipulation.js
+    52 Gruntfile.js
+    48 test/unit/traversing.js
+    41 test/unit/attributes.js
+    37 test/unit/effects.js
+    36 test/data/testrunner.js
+
+Dave Reed is mostly responsible for:
+     7 test/unit/data.js
+     2 src/event.js
+     1 test/unit/event.js
+
+David Fox is mostly responsible for:
+     6 test/unit/offset.js
+
+David Serduke is mostly responsible for:
+    44 test/unit/effects.js
+    17 test/unit/core.js
+    15 speed/jquery-basis.js
+    13 test/unit/ajax.js
+     6 test/unit/css.js
+     6 speed/benchmarker.js
+     3 test/unit/event.js
+     3 src/core.js
+     2 test/unit/manipulation.js
+     2 src/effects.js
+
+Devin Cooper is mostly responsible for:
+     9 test/unit/manipulation.js
+     2 src/manipulation.js
+
+Dmitry Gusev is mostly responsible for:
+     7 test/unit/traversing.js
+     4 test/unit/dimensions.js
+     3 test/unit/core.js
+     3 test/unit/ajax.js
+     2 test/unit/manipulation.js
+     2 test/unit/attributes.js
+
+Elijah Manor is mostly responsible for:
+    16 test/unit/manipulation.js
+     8 test/unit/css.js
+
+Erick Ruiz de Chávez is mostly responsible for:
+   108 test/unit/ajax.js
+    83 test/unit/attributes.js
+    38 test/unit/deferred.js
+     7 test/unit/callbacks.js
+
+Filipe Fortes is mostly responsible for:
+     2 test/unit/core.js
+
+Gianni Alessandro Chiappetta is mostly responsible for:
+     5 test/unit/core.js
+     5 src/core.js
+     3 src/event.js
+
+Gilles van den Hoven is mostly responsible for:
+     1 speed/jquery-basis.js
+
+Greg Lavallee is mostly responsible for:
+     2 test/unit/event.js
+
+Iraê Carvalho is mostly responsible for:
+     3 test/unit/event.js
+
+J. Ryan Stinnett is mostly responsible for:
+     1 src/effects.js
+
+Jacob Wright is mostly responsible for:
+     1 test/unit/data.js
+
+James Burke is mostly responsible for:
+    21 test/data/readywaitloader.js
+     6 test/data/testinit.js
+     5 test/unit/exports.js
+     1 test/data/readywaitasset.js
+     1 src/outro.js
+     1 src/intro.js
+
+James Huston is mostly responsible for:
+     9 test/unit/css.js
+     8 test/unit/ajax.js
+     4 test/unit/event.js
+     4 test/unit/core.js
+     2 test/unit/traversing.js
+     2 test/unit/manipulation.js
+     2 test/unit/effects.js
+
+James Padolsey is mostly responsible for:
+    21 test/unit/effects.js
+
+Jared Grippe is mostly responsible for:
+     6 src/core.js
+
+Jason Bedard is mostly responsible for:
+    12 src/attributes.js
+     4 src/css.js
+     1 src/data.js
+
+Jason Merino is mostly responsible for:
+     4 test/unit/css.js
+     1 src/css.js
+
+Jason Moon is mostly responsible for:
+    51 test/unit/event.js
+
+Jay Merrifield is mostly responsible for:
+    17 test/unit/offset.js
+    10 src/offset.js
+
+Jean Boussier is mostly responsible for:
+    32 test/unit/ajax.js
+     3 src/ajax.js
+
+Jeffery To is mostly responsible for:
+    17 test/unit/effects.js
+     6 src/effects.js
+
+Jephte Clain is mostly responsible for:
+     3 src/core.js
+
+Jess Thrysoee is mostly responsible for:
+     1 src/ajax.js
+
+John Firebaugh is mostly responsible for:
+     2 test/unit/event.js
+
+John Resig is mostly responsible for:
+  4746 speed/jquery-basis.js
+   378 test/unit/event.js
+   267 src/core.js
+   239 test/unit/core.js
+   230 test/unit/manipulation.js
+   211 test/unit/effects.js
+   192 test/unit/attributes.js
+   151 speed/benchmarker.js
+   117 src/attributes.js
+   112 test/unit/data.js
+
+Jordan Boesch is mostly responsible for:
+     6 test/unit/core.js
+     5 src/core.js
+     1 test/unit/manipulation.js
+
+Julian Aubourg is mostly responsible for:
+  1514 test/unit/ajax.js
+   413 src/ajax.js
+   359 test/unit/deferred.js
+   265 test/unit/callbacks.js
+   139 src/callbacks.js
+   107 src/deferred.js
+    85 src/ajax/xhr.js
+    76 test/unit/serialize.js
+    52 src/ajax/script.js
+    39 test/unit/core.js
+
+Justin Meyer is mostly responsible for:
+    35 test/unit/event.js
+     3 src/event.js
+     1 src/support.js
+
+Jörn Zaefferer is mostly responsible for:
+    41 test/unit/core.js
+    40 speed/jquery-basis.js
+    36 test/unit/manipulation.js
+    34 Gruntfile.js
+    27 test/unit/ajax.js
+    18 test/unit/event.js
+    17 src/ajax.js
+    10 test/unit/effects.js
+     9 src/core.js
+     6 test/data/testrunner.js
+
+Karl Swedberg is mostly responsible for:
+    30 test/unit/effects.js
+    19 src/effects.js
+    10 test/unit/css.js
+     9 src/attributes.js
+     3 src/queue.js
+     2 test/unit/offset.js
+     2 src/event.js
+     1 test/unit/attributes.js
+     1 src/serialize.js
+     1 src/css.js
+
+Kyle Robinson Young is mostly responsible for:
+     1 Gruntfile.js
+
+Lee Carpenter is mostly responsible for:
+     3 src/core.js
+     2 test/unit/core.js
+
+Li Xudong is mostly responsible for:
+     1 test/unit/data.js
+     1 src/data.js
+
+Louis-Rémi Babé is mostly responsible for:
+    83 test/unit/manipulation.js
+    59 test/unit/traversing.js
+    44 test/unit/effects.js
+    37 test/unit/attributes.js
+    27 test/unit/css.js
+    18 test/unit/event.js
+    12 test/unit/data.js
+    10 test/unit/queue.js
+     9 test/unit/wrap.js
+     8 test/unit/serialize.js
+
+MORGAN is mostly responsible for:
+     6 test/unit/traversing.js
+     1 src/traversing.js
+
+Marcel Greter is mostly responsible for:
+     6 test/unit/core.js
+     1 src/core.js
+
+Mark Raddatz is mostly responsible for:
+     4 test/unit/manipulation.js
+
+Mathias Bynens is mostly responsible for:
+     2 src/attributes.js
+     2 speed/jquery-basis.js
+
+Matt Farmer is mostly responsible for:
+     6 test/unit/dimensions.js
+     2 src/ajax.js
+
+Matthias Jäggli is mostly responsible for:
+     9 test/unit/attributes.js
+
+Michael Monteleone is mostly responsible for:
+     7 test/unit/manipulation.js
+
+Michał Gołębiowski is mostly responsible for:
+   250 test/unit/event.js
+    41 Gruntfile.js
+    30 test/unit/wrap.js
+     8 test/unit/effects.js
+     7 test/unit/data.js
+     6 src/ajax.js
+     5 test/unit/traversing.js
+     5 test/unit/support.js
+     5 test/unit/manipulation.js
+     5 test/unit/core.js
+
+Mike Alsup is mostly responsible for:
+     1 test/unit/ajax.js
+     1 src/ajax.js
+     1 speed/jquery-basis.js
+
+Mike Petrovich is mostly responsible for:
+     4 test/unit/support.js
+
+Mike Sherov is mostly responsible for:
+   213 test/unit/css.js
+   209 test/unit/dimensions.js
+   177 test/unit/event.js
+   177 test/unit/core.js
+   168 src/css.js
+   147 test/unit/traversing.js
+   141 test/unit/attributes.js
+   139 test/unit/manipulation.js
+   121 test/unit/effects.js
+    73 Gruntfile.js
+
+Neeraj Singh is mostly responsible for:
+     7 test/unit/manipulation.js
+
+Nguyen Phuc Lam is mostly responsible for:
+    16 test/unit/attributes.js
+    11 src/attributes.js
+     2 test/unit/traversing.js
+     2 test/unit/core.js
+     2 src/deprecated.js
+     1 test/unit/queue.js
+     1 test/unit/effects.js
+     1 src/manipulation.js
+
+Nikita Govorov is mostly responsible for:
+    16 test/unit/event.js
+
+Noah Sloan is mostly responsible for:
+     1 test/unit/manipulation.js
+
+Nowres Rafid is mostly responsible for:
+     1 test/unit/offset.js
+
+Oleg Gaidarenko is mostly responsible for:
+   133 test/unit/support.js
+   119 test/unit/css.js
+   105 src/manipulation.js
+    88 test/unit/effects.js
+    86 test/unit/manipulation.js
+    68 test/unit/event.js
+    33 test/unit/attributes.js
+    32 src/traversing.js
+    30 src/offset.js
+    23 src/support.js
+
+Paul Irish is mostly responsible for:
+     2 test/unit/effects.js
+     2 src/effects.js
+
+Paul Ramos is mostly responsible for:
+   230 test/unit/manipulation.js
+    34 test/unit/css.js
+    24 test/unit/wrap.js
+     3 src/manipulation.js
+     1 src/core.js
+
+Rafaël Blais Masson is mostly responsible for:
+     3 test/unit/core.js
+
+Renato Oliveira dos Santos is mostly responsible for:
+    54 test/unit/effects.js
+     4 src/effects.js
+
+Richard D. Worth is mostly responsible for:
+    10 test/unit/css.js
+     3 src/css.js
+
+Richard Gibson is mostly responsible for:
+   464 test/unit/manipulation.js
+   305 test/unit/effects.js
+   184 test/unit/traversing.js
+   164 src/manipulation.js
+   145 src/ajax.js
+   136 src/event.js
+   121 test/unit/event.js
+   117 src/selector-native.js
+   117 src/attributes.js
+   116 test/unit/attributes.js
+
+Rick Waldron is mostly responsible for:
+   255 test/unit/data.js
+   233 test/unit/core.js
+   173 test/unit/event.js
+   160 test/unit/manipulation.js
+   121 Gruntfile.js
+   115 src/data.js
+    96 test/unit/attributes.js
+    91 src/core.js
+    70 test/unit/css.js
+    58 src/manipulation.js
+
+Robert Katić is mostly responsible for:
+    25 test/unit/event.js
+    19 src/core.js
+    18 test/unit/core.js
+
+Rod Vagg is mostly responsible for:
+     2 test/unit/manipulation.js
+     1 src/manipulation.js
+
+Sai Lung Wong is mostly responsible for:
+    27 test/unit/manipulation.js
+    13 test/data/testinit.js
+    11 test/unit/attributes.js
+     3 src/manipulation.js
+     1 src/event.js
+
+Sam Bisbee is mostly responsible for:
+     6 src/ajax.js
+
+Scott González is mostly responsible for:
+     8 src/css.js
+     6 src/traversing.js
+     3 test/unit/core.js
+     3 src/effects.js
+     2 src/event.js
+     1 test/unit/effects.js
+     1 test/unit/css.js
+
+Sebastian Burkhard is mostly responsible for:
+     6 test/unit/core.js
+     5 src/core.js
+
+Sindre Sorhus is mostly responsible for:
+    22 test/unit/manipulation.js
+    13 test/unit/effects.js
+     2 src/support.js
+     2 src/manipulation.js
+     1 test/unit/data.js
+
+Stefan Petre is mostly responsible for:
+     1 speed/jquery-basis.js
+
+Sylvester Keil is mostly responsible for:
+    14 test/unit/offset.js
+     5 src/offset.js
+
+TJ Holowaychuk is mostly responsible for:
+     1 src/event-alias.js
+
+Terry Jones is mostly responsible for:
+     1 src/callbacks.js
+
+Timmy Willison is mostly responsible for:
+   295 test/unit/attributes.js
+   157 test/unit/effects.js
+   148 test/unit/core.js
+   128 test/unit/event.js
+   104 test/unit/traversing.js
+   104 src/attributes.js
+    96 test/unit/selector.js
+    83 test/unit/manipulation.js
+    79 test/unit/css.js
+    67 test/unit/dimensions.js
+
+Timo Tijhof is mostly responsible for:
+    98 test/data/testrunner.js
+    35 test/unit/manipulation.js
+    29 test/unit/effects.js
+    15 test/unit/data.js
+    10 test/unit/attributes.js
+     9 test/unit/dimensions.js
+     6 test/unit/selector.js
+     6 test/unit/core.js
+     6 Gruntfile.js
+     4 test/unit/traversing.js
+
+Toby Brain is mostly responsible for:
+    27 test/unit/wrap.js
+     2 src/wrap.js
+
+Tom H Fuertes is mostly responsible for:
+    10 Gruntfile.js
+
+Uri Gilad is mostly responsible for:
+     9 test/unit/manipulation.js
+     6 test/unit/offset.js
+     2 src/offset.js
+
+Vladimir Zhuravlev is mostly responsible for:
+    11 test/unit/manipulation.js
+
+Vladislav Zarakovsky is mostly responsible for:
+     3 src/support.js
+
+Xavi Ramirez is mostly responsible for:
+     3 src/offset.js
+     1 test/unit/offset.js
+
+Yehuda Katz is mostly responsible for:
+    85 test/unit/css.js
+    59 test/unit/traversing.js
+    45 test/unit/attributes.js
+    36 test/data/testinit.js
+    34 test/unit/manipulation.js
+    27 test/unit/core.js
+    20 test/unit/queue.js
+    17 src/traversing.js
+    12 src/core.js
+    11 test/unit/wrap.js
+
+Yiming He is mostly responsible for:
+    14 test/unit/css.js
+
+avaly is mostly responsible for:
+    26 test/unit/css.js
+
+cmc3cn is mostly responsible for:
+     1 src/css.js
+
+nanto_vi is mostly responsible for:
+    16 test/unit/deferred.js
+     6 src/deferred.js
+
+tsinha is mostly responsible for:
+     5 test/unit/serialize.js
+     1 src/serialize.js
 
 The extensions below were found in the repository history (extensions used
 during statistical analysis are marked):

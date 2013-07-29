@@ -48,7 +48,7 @@ Kalev Lember                     1             1              1            0.00
 Keith Packard                    2            31             37            0.02
 Khaled Hosny                     2            52              9            0.01
 Kjartan Maraas                   1             1              1            0.00
-Kristian Rietveld               30          4039            677            1.15
+Kristian Rietveld               31          4068            678            1.16
 Laszlo Pandy                     2             6              6            0.00
 Manish Singh                    19           278            158            0.11
 Martin Baulig                    2             4              1            0.00
@@ -123,7 +123,7 @@ Jonathan Blandford          100               17.00
 José Aliste                   2              100.00
 Kalev Lember                  1                0.00
 Keith Packard                11                0.00
-Kristian Rietveld          2648                7.52
+Kristian Rietveld          2677                7.66
 Laszlo Pandy                  6              100.00
 Manish Singh                179                2.79
 Matej Knopp                   3                0.00
@@ -133,7 +133,7 @@ Michael Vogt                  2              100.00
 Morten Welinder              10                0.00
 Murray Cumming                2               50.00
 Noah Levitt                 667               23.39
-Owen Taylor               26644               26.87
+Owen Taylor               26643               26.87
 Owen W. Taylor               12                0.00
 Padraig O'Briain             11               36.36
 Paolo Borelli                 3              100.00
@@ -496,6 +496,404 @@ José Aliste                                                    -
 Matthias Clasen                                        ---++++++  +++++++++ 
 Modified Rows:              153        292         14        168         33 
 
+Author                  2013-07 
+Kristian Rietveld      ++++++++ 
+Modified Rows:               30 
+
+The following repsonsibilties, by author, were found in the current revision of
+the repository (comments are exluded from the line count, if possible):
+
+3 is mostly responsible for:
+     3 pango/pangowin32-fontmap.c
+     2 pango/pango-item.c
+     1 pango/pango-layout.c
+
+Alessandro Pignotti is mostly responsible for:
+    17 pango/pangoxft-fontmap.c
+    11 pango/pango-utils.c
+     9 pango/pangowin32-fontmap.c
+     2 pango/pangoft2-fontmap.c
+     2 pango/pangocairo-fcfont.c
+     2 pango/pango-engine.c
+     2 pango/pango-context.c
+
+Alex Larsson is mostly responsible for:
+    21 pango/pangoft2.c
+    11 pango/pango-fontmap.c
+     9 pango/pango-context.c
+     6 pango/pangofc-fontmap.c
+     5 pango/pango-fontmap.h
+     4 pango/pango-context.h
+     1 pango/pangowin32-fontmap.c
+     1 pango/pangoft2-render.c
+     1 pango/pangoft2-fontmap.c
+
+Alexander Larsson is mostly responsible for:
+   300 pango/pangowin32.c
+   242 pango/pango-fontset.c
+   163 pango/pangowin32-fontmap.c
+   108 pango/pango-layout.c
+   105 pango/pangoft2.c
+    95 pango/pango-fontmap.c
+    78 pango/pango-context.c
+    57 pango/pango-fontset.h
+    40 pango/pangofc-fontmap.c
+    36 pango/pangoxft-fontmap.c
+
+Anders Carlsson is mostly responsible for:
+    53 pango/pangocoretext-fontmap.c
+     9 modules/basic/basic-coretext.c
+     7 pango/pangocoretext.c
+     3 pango/pangocoretext-private.h
+     3 pango/pangocairo-coretextfontmap.c
+     3 pango/pangocairo-coretext.h
+     2 pango/pangocoretext.h
+     1 pango/pangocairo-fontmap.c
+     1 pango/pangocairo-coretextfont.c
+
+Behdad Esfahbod is mostly responsible for:
+  1170 pango/pango-layout.c
+  1075 pango/pangofc-fontmap.c
+   772 pango-view/viewer-render.c
+   695 pango/pangocairo-font.c
+   622 pango/pangocairo-render.c
+   498 examples/cairotwisted.c
+   497 pango/pango-language-sample-table.h
+   459 pango/break.c
+   448 pango/pango-language.c
+   434 pango/fonts.c
+
+Benjamin Otte is mostly responsible for:
+   602 pango/pango-color-table.h
+
+Carl Worth is mostly responsible for:
+     1 examples/cairotwisted.c
+     1 examples/cairosimple.c
+     1 examples/cairoshape.c
+
+Chris Wilson is mostly responsible for:
+    26 modules/thai/thai-lang.c
+    12 pango/pango-script.c
+    11 pango/pango-script-private.h
+     7 pango/pango-context.c
+     7 pango/break.c
+
+Christian Persch is mostly responsible for:
+     6 pango/pango-layout.c
+     6 pango/pango-glyph-item.c
+     6 pango/fonts.c
+     3 pango/pango-tabs.c
+     3 pango/pango-matrix.c
+     3 pango/pango-language.c
+     3 pango/pango-item.c
+     3 pango/pango-color.c
+     3 pango/pango-attributes.c
+     3 pango/glyphstring.c
+
+Christopher Blizzard is mostly responsible for:
+    54 pango/pangofc-font.c
+    47 pango/pangofc-fontmap.c
+    43 pango/pangofc-decoder.h
+    28 pango/pangofc-decoder.c
+     9 pango/pangofc-fontmap.h
+     6 pango/pangofc-private.h
+     3 tools/gen-script-for-lang.c
+     3 pango/pango-renderer.h
+
+Chun-wei Fan is mostly responsible for:
+   148 build/win32/gen-file-list-pango.py
+   142 pango/pangowin32-fontmap.c
+     4 pango/break.c
+     1 pango/pango-ot-info.c
+
+Colin Walters is mostly responsible for:
+    18 pango/pango-utils.c
+     6 pango/querymodules.c
+     1 pango/pangoft2.c
+     1 pango/pango-fontmap.h
+
+Darin Adler is mostly responsible for:
+     8 pango/pango-markup.c
+     6 pango/pango-utils.c
+     3 pango/fonts.c
+     2 pango/pangoft2.h
+     1 pango/querymodules.c
+     1 pango/pangofc-font.c
+
+Dominic Lachowicz is mostly responsible for:
+     1 pango/pangofc-fontmap.c
+
+Elliot Lee is mostly responsible for:
+    19 pango/modules.c
+    18 pango/pango-layout.c
+     3 pango/pango-coverage.c
+     3 pango/pango-attributes.c
+     2 pango/pango-modules.h
+     1 pango/pango-layout.h
+     1 pango/pango-font.h
+     1 pango/pango-coverage.h
+     1 pango/pango-context.h
+     1 pango/modules.h
+
+Eric Mader is mostly responsible for:
+    11 modules/indic/indic-lang.c
+     2 pango/pango-ot-ruleset.c
+
+Evan Nemerson is mostly responsible for:
+     2 pango/pango-attributes.h
+     1 pango/pango-fontset.h
+
+Fabian Groffen is mostly responsible for:
+     1 pango/pango-utils.h
+
+Federico Mena Quintero is mostly responsible for:
+     9 pango/pangofc-font.c
+     3 pango/pango-script.c
+     1 pango/pangofc-private.h
+     1 pango/pangocairo-font.c
+     1 pango/pangocairo-fcfont.c
+
+Hans Breuer is mostly responsible for:
+   316 examples/pangowin32tobmp.c
+   135 pango/pangowin32-fontmap.c
+    56 pango/pangowin32.c
+     8 pango/querymodules.c
+     8 pango/pangowin32.h
+     7 pango/pangowin32-private.h
+     5 modules/basic/basic-win32.c
+     4 pango/pango-coverage.c
+     3 pango/pango-gravity.c
+     2 pango/shape.c
+
+Havoc Pennington is mostly responsible for:
+   983 pango/pango-layout.c
+   978 pango/pango-markup.c
+   892 pango/break.c
+   286 tests/testboundaries.c
+   218 pango/pango-tabs.c
+    95 tests/dump-boundaries.c
+    93 pango/pango-attributes.c
+    81 pango/pango-context.c
+    74 pango/pango-layout.h
+    41 pango/pango-tabs.h
+
+James Henstridge is mostly responsible for:
+    15 pango/glyphstring.c
+     6 pango/pango-language.c
+     4 pango/pango-font.h
+     3 pango/pango-glyph.h
+     2 pango/pango-tabs.h
+     1 pango/pango-types.h
+     1 pango/pango-tabs.c
+     1 pango/pango-language.h
+     1 pango/fonts.c
+
+Jasper St. Pierre is mostly responsible for:
+    77 pango/pango-markup.c
+     2 pango/pango-attributes.h
+
+Javier Jardón is mostly responsible for:
+    35 pango/pango-engine.c
+    13 pango/pangofc-fontmap.c
+    10 pango/pango-fontset.c
+     8 pango/modules.c
+     6 pango/pango-ot-info.c
+     5 pango/pangocairo-fontmap.c
+     4 pango/pangocairo-font.c
+     4 pango/pango-ot-ruleset.c
+     1 pango/pangocoretext-fontmap.c
+     1 pango/pango-renderer.c
+
+Jean Brefort is mostly responsible for:
+     1 pango/pango-attributes.c
+
+Jody Goldberg is mostly responsible for:
+    11 pango/pango-layout.c
+
+Johan Dahlin is mostly responsible for:
+     1 tools/gen-script-for-lang.c
+     1 pango/shape.c
+     1 pango/reorder-items.c
+     1 pango/querymodules.c
+     1 pango/pangoxft-render.c
+     1 pango/pangoxft-fontmap.c
+     1 pango/pangoxft-font.c
+     1 pango/pangowin32.c
+     1 pango/pangowin32-fontmap.c
+     1 pango/pangowin32-fontcache.c
+
+John Ralls is mostly responsible for:
+    90 pango/pangocoretext-fontmap.c
+     8 pango/pangocoretext.c
+     7 pango/modules.c
+     4 pango/pangocairo-fontmap.c
+     4 pango/pango-font.h
+     2 pango/pango-language-sample-table.h
+     1 pango/pangocairo-coretextfontmap.c
+
+Jonathan Blandford is mostly responsible for:
+    83 pango/pango-attributes.c
+
+Kalev Lember is mostly responsible for:
+     1 pango/pango-engine.c
+
+Keith Packard is mostly responsible for:
+     9 pango-view/viewer-x.c
+     1 pango/pangoxft-font.c
+     1 pango/pangofc-font.c
+
+Kristian Rietveld is mostly responsible for:
+  1394 pango/pangocoretext-fontmap.c
+   372 modules/basic/basic-coretext.c
+   200 pango/pangocoretext.c
+   167 pango/pangocairo-coretextfont.c
+   132 pango/pangocairo-coretextfontmap.c
+    84 pango/pangocoretext-private.h
+    34 pango/pangocoretext.h
+    25 pango/pangocairo-coretext.h
+    23 pango/pango-layout.c
+    19 pango/pango-language.c
+
+Manish Singh is mostly responsible for:
+   125 pango/pangofc-fontmap.c
+     9 examples/cairotwisted.c
+     9 examples/cairosimple.c
+     8 examples/cairoshape.c
+     4 pango/pangowin32.c
+     4 pango/pango-layout.c
+     4 pango/pango-context.c
+     3 examples/pangowin32tobmp.c
+     2 pango/pangocairo-fcfont.c
+     2 pango/pango-ot.h
+
+Matej Knopp is mostly responsible for:
+     3 pango/pangocoretext-fontmap.c
+
+Mathias Hasselmann is mostly responsible for:
+    15 pango-view/viewer-render.c
+     1 pango/break.c
+
+Matthias Clasen is mostly responsible for:
+    65 tests/testcolor.c
+    58 tests/testboundaries_ucd.c
+    41 pango/querymodules.c
+    37 pango/pango-color.c
+    33 pango/modules.c
+    32 pango/pango-utils.c
+    19 pango/pangoft2-fontmap.c
+    18 pango/pango-layout.c
+    16 tests/testboundaries.c
+    10 tests/test-ot-tags.c
+
+Morten Welinder is mostly responsible for:
+     9 pango/pango-attributes.c
+     1 pango/pangoxft-font.c
+
+Murray Cumming is mostly responsible for:
+     1 pango/pango-attributes.h
+
+Noah Levitt is mostly responsible for:
+   120 pango/pangofc-fontmap.c
+    90 pango/mini-fribidi/fribidi_types.h
+    79 pango/mini-fribidi/fribidi.c
+    60 pango/mini-fribidi/fribidi_types.c
+    49 pango/pango-context.c
+    31 pango/fonts.c
+    16 pango/pangowin32-fontmap.c
+    15 pango/pango-layout.c
+    13 pango/pango-attributes.c
+    13 pango/break.c
+
+Owen Taylor is mostly responsible for:
+  2471 pango/pango-layout.c
+  1106 pango/pango-attributes.c
+   887 pango/pango-context.c
+   849 pango/pango-renderer.c
+   812 pango/pangofc-fontmap.c
+   764 pango/fonts.c
+   673 pango/pangoxft-render.c
+   669 pango/pango-color-table.h
+   569 pango/modules.c
+   535 pango/ellipsize.c
+
+Owen W. Taylor is mostly responsible for:
+    12 pango/pango-utils.c
+
+Padraig O'Briain is mostly responsible for:
+     6 pango/break.c
+     1 pango/fonts.c
+
+Richard Hult is mostly responsible for:
+    28 pango/pangocoretext-fontmap.c
+    12 pango/pangocoretext.h
+    10 pango/pangocairo-coretextfont.c
+     1 modules/basic/basic-coretext.c
+
+Roozbeh Pournader is mostly responsible for:
+    17 modules/arabic/arabic-lang.c
+     1 pango/pango-script.h
+     1 pango/pango-language.c
+
+Ryan Lortie is mostly responsible for:
+     4 pango/pango-utils.h
+     3 pango/pango-language.h
+     3 pango/pango-language.c
+     3 pango/pango-font.h
+     3 pango/fonts.c
+     2 pango/pangocairo-context.c
+     2 pango/pango-utils.c
+     2 pango/pango-script.h
+     2 pango/pango-script.c
+     2 pango/pango-layout.c
+
+Sebastian Dröge is mostly responsible for:
+     1 pango-view/pango-view.c
+
+Sebastian Wilhelmi is mostly responsible for:
+    28 pango/pango-attributes.c
+     2 pango/pango-attributes.h
+     1 pango/pango-font.h
+     1 pango/fonts.c
+
+Soeren Sandmann is mostly responsible for:
+    17 pango/pangoft2.c
+    10 pango/pangofc-font.c
+     7 pango/pango-layout.h
+     4 pango/pangofc-font.h
+     2 tools/gen-script-for-lang.c
+     2 pango/querymodules.c
+     2 pango/pangoxft-font.c
+     2 pango/pango-glyph.h
+     2 pango/pango-coverage.h
+     1 pango/pangocoretext.h
+
+Sven Neumann is mostly responsible for:
+    58 pango/pangoft2-render.c
+    20 pango/pangoft2.c
+    20 pango/pangofc-font.c
+    15 pango/pangowin32.c
+    14 pango/pango-renderer.c
+    10 pango/pangocairo-font.c
+     8 pango/pangoft2-fontmap.c
+     5 pango/pangofc-private.h
+     2 pango/pangoft2-private.h
+     2 pango/fonts.c
+
+Tim Janik is mostly responsible for:
+     3 pango/pangowin32.c
+
+Tor Lillqvist is mostly responsible for:
+  1018 pango/pangowin32-fontmap.c
+   922 pango/pangowin32.c
+   604 modules/basic/basic-win32.c
+   251 pango/pangowin32-fontcache.c
+   168 pango/pangowin32-private.h
+   127 pango/pangoft2.c
+    96 pango/pangocairo-win32font.c
+    64 pango/pango-utils.c
+    63 pango/pangowin32.h
+    44 pango/pangoft2-fontmap.c
+
 The extensions below were found in the repository history (extensions used
 during statistical analysis are marked):
-GPL ac cc modules vsprops am l pre-1-8 mingw pre-1-2 filters in pre-1-0 txt pre-1-4 aliases xml pre-1-14 cI pre-1-16 pre-1-10 filtersin [py] pre-1-18 utf8 1 m4 fig template props README pre-1-6 msc pl defs C docs doap [c] vspropsin hh bdf propsin vcxproj FTL types bat TXT utf vcproj i [h] markup pre-1-20 sgml mk patch win32 sln sh vcxprojin y eps vcprojin def 
+GPL ac cc modules vsprops am l pre-1-8 mingw pre-1-2 filters in pre-1-0 txt pre-1-4 aliases xml pre-1-14 cI pre-1-16 pre-1-10 filtersin [py] pre-1-18 utf8 1 m4 fig template props README pre-1-6 msc pl defs C docs doap bat vspropsin hh bdf propsin vcxproj FTL types [c] TXT utf vcproj i [h] markup pre-1-20 sgml mk patch win32 sln sh vcxprojin y eps vcprojin def 
