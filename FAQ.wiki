@@ -31,3 +31,9 @@ A: There isn't. You can just use the terminal to redirect stdout to a file. This
 *Q:* When running gitinspector; i get a UnicodeEncodeError exception.
 
 A: This usually means that your terminal has an incompatible encoding configured that is unable to print out the characters being sent to it by gitinspector. See issue 9 for more information on this topic. Redirecting the output of gitinspector to a file should also solve the issue.
+
+----
+
+*Q:* When generating a HTML page with the -r flag, the number of minor authors in the responsibilities view does not equal the number of minor authors in the blame view. In fact, there are less minor authors in the responsibilities view. Strange things happen when generating text and HTML output also; some authors responsibilities are never shown at all. How is this possible?
+
+A: Because the responsibilities view filters out any authors that only have lines inside comments. The responsibilities view calculates responsibilities by ELOC (Estimated-Lines-Of-Code). You can, in fact, even get a major author filtered out and not even shown if that author only has lines inside comments.
