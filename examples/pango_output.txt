@@ -5,39 +5,40 @@ Author                     Commits    Insertions      Deletions    % of changes
 3                                2            24              8            0.01
 5                                1             3              1            0.00
 8                                1             4              4            0.00
-Alberto Ruiz                    96           226            207            0.11
+Alberto Ruiz                    96           226            207            0.10
 Alessandro Pignotti              9            52             35            0.02
 Alex Larsson                    11           186             74            0.06
-Alexander Larsson               25         11778           8381            4.91
-Anders Carlsson                  5          1634              9            0.40
-Behdad Esfahbod               1184         72496         100054           42.06
-Benjamin Otte                    3           610            601            0.30
+Alexander Larsson               25         11778           8381            4.73
+Anders Carlsson                  5          1634              9            0.39
+Behdad Esfahbod               1288         78758         109344           44.10
+Benjamin Otte                    4           615            601            0.29
 Carl Worth                       1             3              1            0.00
-Changwoo Ryu                    15           677            281            0.23
+Changwoo Ryu                    15           677            281            0.22
 Chema Celorio                    1             1              1            0.00
-Chookij Vanatham                11          3450            720            1.02
+Chookij Vanatham                11          3450            720            0.98
 Chris Wilson                     2           132             75            0.05
 Christian Persch                 2            40            153            0.05
-Christopher Blizzard             3           419             25            0.11
-Chun-wei Fan                     5           331              6            0.08
+Christopher Blizzard             3           419             25            0.10
+Chun-wei Fan                     7           348             16            0.09
 Colin Walters                    5            62             16            0.02
 Darin Adler                      4            57             63            0.03
 David E. Hollingswor             1             6              7            0.00
 Dominic Lachowicz                1             1              1            0.00
-Dov Grobgeld                    11           830             22            0.21
-Elliot Lee                      11           200             70            0.07
-Eric Mader                       4          2077             54            0.52
+Dov Grobgeld                    11           830             22            0.20
+Elliot Lee                      11           200             70            0.06
+Eric Mader                       4          2077             54            0.50
 Evan Nemerson                    1           141            121            0.06
 Fabian Groffen                   1             1              0            0.00
-Federico Mena Quinte             3          8867            316            2.24
-Hans Breuer                     22          1289            373            0.41
-Havoc Pennington                47          8060           2116            2.48
+Federico Mena Quinte             3          8867            316            2.15
+Hans Breuer                     22          1289            373            0.39
+Havoc Pennington                47          8062           2118            2.39
 Hidetoshi Tajima                 2            39              6            0.01
 James Henstridge                 2           123              0            0.03
 Jasper St. Pierre                3           181             76            0.06
 Javier Jardon                    1             2              2            0.00
-Javier Jardón                   16           134            434            0.14
+Javier Jardón                   16           134            434            0.13
 Jean Brefort                     1             1              1            0.00
+Jehan                            2             5              8            0.00
 Jody Goldberg                    1            22              3            0.01
 Johan Dahlin                     2           108            105            0.05
 John (J5) Palmieri               1            31             27            0.01
@@ -46,98 +47,98 @@ Jonathan Blandford               1           107              8            0.03
 José Aliste                      1             2             17            0.00
 Kalev Lember                     1             1              1            0.00
 Keith Packard                    2            31             37            0.02
-Khaled Hosny                     2            52              9            0.01
+Khaled Hosny                     2            55             12            0.02
 Kjartan Maraas                   1             1              1            0.00
-Kristian Rietveld               31          4068            678            1.16
+Kristian Rietveld               31          4068            678            1.11
 Laszlo Pandy                     2             6              6            0.00
-Manish Singh                    19           278            158            0.11
+Manish Singh                    19           278            158            0.10
 Martin Baulig                    2             4              1            0.00
 Matej Knopp                      1             4              6            0.00
 Mathias Hasselmann               3            29              5            0.01
 Matt Wilson                      2            10              8            0.00
-Matthias Clasen                 60          1495            746            0.55
+Matthias Clasen                 61          1496            747            0.53
 Matthias Warkus                  1             1              1            0.00
 Michael Vogt                     1             2              2            0.00
 Morten Welinder                  4            13              7            0.00
 Murray Cumming                   2             3              3            0.00
-Noah Levitt                     13           964            428            0.34
-Owen Taylor                    563         94453          50521           35.34
-Owen W. Taylor                   1            17              9            0.01
+Noah Levitt                     13           964            428            0.33
+Owen Taylor                    567         95047          50587           34.14
+Owen W. Taylor                   2            22             10            0.01
 Pablo Saratxaga                  2            21              5            0.01
-Padraig O'Briain                 3            15              6            0.01
+Padraig O'Briain                 3            15              6            0.00
 Paolo Borelli                    1             3              3            0.00
 Pavel Holejsovsky                4            28             25            0.01
-Richard Hult                    15           671            412            0.26
+Philip Withnall                  1             8              2            0.00
+Richard Hult                    15           671            412            0.25
 Robert Ancell                    2             3              1            0.00
-Robert Brady                     6          4823            880            1.39
-Roozbeh Pournader                3           206            113            0.08
+Robert Brady                     6          4823            880            1.34
+Roozbeh Pournader                3           206            113            0.07
 Ryan Lortie                      1            39             39            0.02
 Sebastian Dröge                  1             5              1            0.00
 Sebastian Wilhelmi               1            33             33            0.02
 Soeren Sandmann                  4           115             98            0.05
 Sven Herzberg                    1            17             23            0.01
-Sven Neumann                    24           587            432            0.25
-Theppitak Karoonboon            12           857            477            0.33
+Sven Neumann                    24           587            432            0.24
+Theppitak Karoonboon            12           857            477            0.31
 Tim Janik                        5            39             45            0.02
-Tor Lillqvist                  112         12803           4138            4.13
+Tor Lillqvist                  112         12803           4138            3.97
 Wouter Bolsterlee                1            10             10            0.00
 
 Below are the number of rows from each author that have survived and are still
 intact in the current revision:
 
 Author                     Rows       % in comments
-3                             6                0.00
-Alberto Ruiz                176              100.00
-Alessandro Pignotti          47                4.26
-Alex Larsson                 72               18.06
-Alexander Larsson          1674               10.16
+Alberto Ruiz                175              100.00
+Alessandro Pignotti          35                5.71
+Alexander Larsson          1751               10.39
 Anders Carlsson              90                8.89
-Behdad Esfahbod           19174               21.24
-Benjamin Otte               603                0.17
+Behdad Esfahbod           21154               28.51
+Benjamin Otte               608                0.49
 Carl Worth                    3                0.00
 Chris Wilson                 72               12.50
 Christian Persch             40                2.50
 Christopher Blizzard        286               32.52
-Chun-wei Fan                318                7.23
+Chun-wei Fan                326                7.06
 Colin Walters                38               31.58
 Darin Adler                  21                0.00
 Dominic Lachowicz             1                0.00
 Dov Grobgeld                 10              100.00
-Elliot Lee                   56                8.93
+Elliot Lee                   60                8.33
 Eric Mader                   13                0.00
 Evan Nemerson               141               97.87
 Fabian Groffen                1                0.00
 Federico Mena Quinte         16                6.25
 Hans Breuer                 624               11.38
-Havoc Pennington           4853               18.75
+Havoc Pennington           4854               18.77
 James Henstridge             41               17.07
 Jasper St. Pierre           114               30.70
-Javier Jardon                 2              100.00
-Javier Jardón                92                5.43
+Javier Jardón                94                7.45
 Jean Brefort                  1                0.00
+Jehan                         4                0.00
 Jody Goldberg                13               15.38
-Johan Dahlin                 80                8.75
+Johan Dahlin                 79                8.86
 John (J5) Palmieri           10              100.00
 John Ralls                  120                3.33
 Jonathan Blandford          100               17.00
 José Aliste                   2              100.00
 Kalev Lember                  1                0.00
 Keith Packard                11                0.00
-Kristian Rietveld          2677                7.66
+Kristian Rietveld          2678                7.65
 Laszlo Pandy                  6              100.00
 Manish Singh                179                2.79
 Matej Knopp                   3                0.00
 Mathias Hasselmann           20               20.00
-Matthias Clasen             841               51.37
+Matthias Clasen             835               51.26
 Michael Vogt                  2              100.00
-Morten Welinder              10                0.00
+Morten Welinder               9                0.00
 Murray Cumming                2               50.00
 Noah Levitt                 667               23.39
-Owen Taylor               26643               26.87
-Owen W. Taylor               12                0.00
+Owen Taylor               26619               26.84
+Owen W. Taylor               17                0.00
 Padraig O'Briain             11               36.36
 Paolo Borelli                 3              100.00
 Pavel Holejsovsky            28              100.00
+Philip Withnall               8                0.00
 Richard Hult                 60               15.00
 Robert Brady                  1              100.00
 Roozbeh Pournader            53               64.15
@@ -146,18 +147,18 @@ Sebastian Dröge               1                0.00
 Sebastian Wilhelmi           34                5.88
 Soeren Sandmann              65               21.54
 Sven Herzberg                14              100.00
-Sven Neumann                209               25.36
+Sven Neumann                208               25.00
 Tim Janik                     3                0.00
-Tor Lillqvist              4136               10.93
+Tor Lillqvist              4135               10.93
 Wouter Bolsterlee             4              100.00
 
 The following history timeline has been gathered from the repository:
 
 Author                  2000-01    2000-02    2000-03    2000-04    2000-05 
 Matt Wilson                                                               . 
-Owen Taylor           -++++++++   -+++++++  --+++++++   ++++++++   ---+++++ 
+Owen Taylor           -++++++++   -+++++++  --+++++++   ++++++++  ---++++++ 
 Robert Brady                                                   .            
-Modified Rows:            10216       7559       6292       3429       6395 
+Modified Rows:            10216       7559       6292       3429       6912 
 
 Author                  2000-06    2000-07    2000-08    2000-09    2000-10 
 Christopher Blizzard          .                                             
@@ -169,7 +170,7 @@ Owen Taylor            ----++++         ++          .          +       ++++
 Pablo Saratxaga               .                                             
 Tim Janik                                                                 . 
 Tor Lillqvist                     -+++++++   ++++++++             -++++++++ 
-Modified Rows:             2930       7293       3654        771        217 
+Modified Rows:             2951       7313       3654        771        217 
 
 Author                  2000-11    2000-12    2001-01    2001-02    2001-03 
 3                                                   .                       
@@ -201,7 +202,7 @@ Matthias Clasen                                                           .
 Owen Taylor           --+++++++   ---+++++   ----++++          .   ----++++ 
 Sven Neumann                                                              . 
 Tim Janik                                                      .          . 
-Modified Rows:             3831        581       1717        488       4872 
+Modified Rows:             3833        581       1721        488       4872 
 
 Author                  2001-09    2001-10    2001-11    2001-12    2002-01 
 Alex Larsson                  .                     .       --++          . 
@@ -221,7 +222,7 @@ Owen Taylor            ---+++++          .          .  -----++++        ---
 Padraig O'Briain                                    .                       
 Sven Neumann                  .          +                     .          . 
 Tor Lillqvist                            .          .                     . 
-Modified Rows:             5117       1181      14213        208       3829 
+Modified Rows:             5209       1181      14214        208       3829 
 
 Author                  2002-02    2002-03    2002-04    2002-05    2002-06 
 Alex Larsson                  +          .                                  
@@ -248,7 +249,7 @@ Owen Taylor            --++++++  -----++++          .                     .
 Soeren Sandmann                                                           . 
 Sven Neumann                  .                                             
 Tor Lillqvist                                ---+++++  +++++++++          . 
-Modified Rows:             3890       4224       1280       1310        701 
+Modified Rows:             3890       4224       1280       1310        705 
 
 Author                  2002-12    2003-01    2003-02    2003-03    2003-04 
 Chema Celorio                                       .                       
@@ -258,7 +259,7 @@ Owen Taylor           --+++++++   ++++++++  -----++++              -------+
 Padraig O'Briain                         .                                  
 Sven Neumann                                                  -+          . 
 Tor Lillqvist                            .                                  
-Modified Rows:             1031        169        238         17       4511 
+Modified Rows:             1031        169        241         17       4511 
 
 Author                  2003-05    2003-06    2003-07    2003-08    2003-09 
 Hans Breuer                                         .                       
@@ -335,12 +336,12 @@ Modified Rows:             1668       2615        640        467         20
 
 Author                  2005-11    2005-12    2006-01    2006-02    2006-03 
 Anders Carlsson               .                                             
-Behdad Esfahbod       ------+++   ----++++   ---+++++  ----+++++   ----++++ 
+Behdad Esfahbod       ------+++   ----++++   ---+++++   ----++++   ----++++ 
 Federico Mena Quinte      +++++                                             
 Hans Breuer                                                    .            
 Matthias Clasen               .                                             
 Tor Lillqvist                                                  .          . 
-Modified Rows:            26123        254       4159       6353      32857 
+Modified Rows:            26123        254       4159       6881      32857 
 
 Author                  2006-04    2006-05    2006-06    2006-07    2006-08 
 Behdad Esfahbod        ----++++   ---+++++   ---+++++  ----+++++   --++++++ 
@@ -400,32 +401,32 @@ Tor Lillqvist                                                  .
 Modified Rows:               62        109        800       3773         63 
 
 Author                  2009-03    2009-04    2009-05    2009-06    2009-07 
-Behdad Esfahbod        ----++++  ---++++++   ------++   ---+++++  ---++++++ 
+Behdad Esfahbod        ----++++  ---++++++  ------+++   ----++++  ---++++++ 
 Chris Wilson                  .                                             
 Sebastian Dröge               .                                             
 Tor Lillqvist                 .                                           . 
-Modified Rows:             2428        150      32349        337       1172 
+Modified Rows:             2428        150      33647        367       1247 
 
 Author                  2009-08    2009-09    2009-10    2009-11    2009-12 
-Behdad Esfahbod       ---++++++   -----+++   --++++++  --------+  ---++++++ 
+Behdad Esfahbod       ---++++++   ----++++   --++++++   --------  ---++++++ 
 David E. Hollingswor          .                                             
 Kristian Rietveld                                                      -+++ 
-Tor Lillqvist                            +                                  
-Modified Rows:             4674         71         20       3871        163 
+Tor Lillqvist                            .                                  
+Modified Rows:             9262         83         23      10460        163 
 
 Author                  2010-01    2010-02    2010-03    2010-04    2010-05 
-Behdad Esfahbod       ---++++++          .     -+++++  --+++++++   ----++++ 
+Behdad Esfahbod        ---+++++         -+   --++++++  ---++++++   ----++++ 
 Kristian Rietveld                 ---+++++         -+                       
-Tor Lillqvist                               ---++++++                       
-Modified Rows:               12         17        329         46        225 
+Tor Lillqvist                                 --+++++                       
+Modified Rows:               17         19        404        315        225 
 
 Author                  2010-06    2010-07    2010-08    2010-09    2010-10 
-Behdad Esfahbod                              ++++++++          .  --------- 
+Behdad Esfahbod              -+              ++++++++          -  --------- 
 Colin Walters                                                  .            
 Owen W. Taylor                   ---++++++                                  
 Robert Ancell                                       .                       
 Tor Lillqvist          ---+++++                         --------            
-Modified Rows:               86         26         52        105       1602 
+Modified Rows:              110         26         52        108       1602 
 
 Author                  2010-11    2010-12    2011-02    2011-03    2011-04 
 Alberto Ruiz                                                              . 
@@ -448,13 +449,13 @@ Javier Jardon                            .
 Javier Jardón                            .                                  
 John Ralls                  --+                                             
 Kalev Lember                                        .                       
-Khaled Hosny                                                  ++            
+Khaled Hosny                                            ---+++++            
 Kristian Rietveld                               -++++                       
 Matej Knopp                   .                                             
 Matthias Clasen              ++          .                                  
-Michael Vogt                                            ----++++            
+Michael Vogt                                                --++            
 Ryan Lortie                       ----++++                                  
-Modified Rows:              403        145         30          5         53 
+Modified Rows:              403        145         30         11         53 
 
 Author                  2011-10    2011-11    2012-01    2012-02    2012-03 
 Behdad Esfahbod                                                    -+++++++ 
@@ -496,48 +497,35 @@ José Aliste                                                    -
 Matthias Clasen                                        ---++++++  +++++++++ 
 Modified Rows:              153        292         14        168         33 
 
-Author                  2013-07 
-Kristian Rietveld      ++++++++ 
-Modified Rows:               30 
+Author                  2013-07    2013-08    2013-09    2013-12    2014-01 
+Behdad Esfahbod                   ----++++  +++++++++     ++++++            
+Benjamin Otte                                       .                       
+Chun-wei Fan                                                   .   ---+++++ 
+Jehan                                   -+          .                       
+Kristian Rietveld      ++++++++                                             
+Matthias Clasen                                     .                       
+Owen W. Taylor                                      .                       
+Philip Withnall                                         -+++++++            
+Modified Rows:               30         45       2025         19         25 
 
 The following repsonsibilties, by author, were found in the current revision of
 the repository (comments are exluded from the line count, if possible):
 
-3 is mostly responsible for:
-     3 pango/pangowin32-fontmap.c
-     2 pango/pango-item.c
-     1 pango/pango-layout.c
-
 Alessandro Pignotti is mostly responsible for:
     17 pango/pangoxft-fontmap.c
-    11 pango/pango-utils.c
      9 pango/pangowin32-fontmap.c
-     2 pango/pangoft2-fontmap.c
-     2 pango/pangocairo-fcfont.c
-     2 pango/pango-engine.c
-     2 pango/pango-context.c
-
-Alex Larsson is mostly responsible for:
-    21 pango/pangoft2.c
-    11 pango/pango-fontmap.c
-     9 pango/pango-context.c
-     6 pango/pangofc-fontmap.c
-     5 pango/pango-fontmap.h
-     4 pango/pango-context.h
-     1 pango/pangowin32-fontmap.c
-     1 pango/pangoft2-render.c
-     1 pango/pangoft2-fontmap.c
+     7 pango/pango-utils.c
 
 Alexander Larsson is mostly responsible for:
    300 pango/pangowin32.c
    242 pango/pango-fontset.c
-   163 pango/pangowin32-fontmap.c
-   108 pango/pango-layout.c
-   105 pango/pangoft2.c
-    95 pango/pango-fontmap.c
-    78 pango/pango-context.c
+   167 pango/pangowin32-fontmap.c
+   126 pango/pangoft2.c
+   109 pango/pango-layout.c
+   106 pango/pango-fontmap.c
+    87 pango/pango-context.c
     57 pango/pango-fontset.h
-    40 pango/pangofc-fontmap.c
+    46 pango/pangofc-fontmap.c
     36 pango/pangoxft-fontmap.c
 
 Anders Carlsson is mostly responsible for:
@@ -552,7 +540,7 @@ Anders Carlsson is mostly responsible for:
      1 pango/pangocairo-coretextfont.c
 
 Behdad Esfahbod is mostly responsible for:
-  1170 pango/pango-layout.c
+  1182 pango/pango-layout.c
   1075 pango/pangofc-fontmap.c
    772 pango-view/viewer-render.c
    695 pango/pangocairo-font.c
@@ -561,10 +549,11 @@ Behdad Esfahbod is mostly responsible for:
    497 pango/pango-language-sample-table.h
    459 pango/break.c
    448 pango/pango-language.c
-   434 pango/fonts.c
+   435 pango/fonts.c
 
 Benjamin Otte is mostly responsible for:
    602 pango/pango-color-table.h
+     3 pango/pango-layout.c
 
 Carl Worth is mostly responsible for:
      1 examples/cairotwisted.c
@@ -601,10 +590,11 @@ Christopher Blizzard is mostly responsible for:
      3 pango/pango-renderer.h
 
 Chun-wei Fan is mostly responsible for:
-   148 build/win32/gen-file-list-pango.py
+   155 build/gen-file-list-pango.py
    142 pango/pangowin32-fontmap.c
      4 pango/break.c
      1 pango/pango-ot-info.c
+     1 modules/basic/basic-win32.c
 
 Colin Walters is mostly responsible for:
     18 pango/pango-utils.c
@@ -626,9 +616,9 @@ Dominic Lachowicz is mostly responsible for:
 Elliot Lee is mostly responsible for:
     19 pango/modules.c
     18 pango/pango-layout.c
+     6 pango/pango-modules.h
      3 pango/pango-coverage.c
      3 pango/pango-attributes.c
-     2 pango/pango-modules.h
      1 pango/pango-layout.h
      1 pango/pango-font.h
      1 pango/pango-coverage.h
@@ -667,7 +657,7 @@ Hans Breuer is mostly responsible for:
 
 Havoc Pennington is mostly responsible for:
    983 pango/pango-layout.c
-   978 pango/pango-markup.c
+   976 pango/pango-markup.c
    892 pango/break.c
    286 tests/testboundaries.c
    218 pango/pango-tabs.c
@@ -675,7 +665,7 @@ Havoc Pennington is mostly responsible for:
     93 pango/pango-attributes.c
     81 pango/pango-context.c
     74 pango/pango-layout.h
-    41 pango/pango-tabs.h
+    42 pango/pango-break.h
 
 James Henstridge is mostly responsible for:
     15 pango/glyphstring.c
@@ -706,6 +696,9 @@ Javier Jardón is mostly responsible for:
 
 Jean Brefort is mostly responsible for:
      1 pango/pango-attributes.c
+
+Jehan is mostly responsible for:
+     4 pango/pango-markup.c
 
 Jody Goldberg is mostly responsible for:
     11 pango/pango-layout.c
@@ -745,7 +738,7 @@ Keith Packard is mostly responsible for:
 Kristian Rietveld is mostly responsible for:
   1394 pango/pangocoretext-fontmap.c
    372 modules/basic/basic-coretext.c
-   200 pango/pangocoretext.c
+   201 pango/pangocoretext.c
    167 pango/pangocairo-coretextfont.c
    132 pango/pangocairo-coretextfontmap.c
     84 pango/pangocoretext-private.h
@@ -779,14 +772,14 @@ Matthias Clasen is mostly responsible for:
     41 pango/querymodules.c
     37 pango/pango-color.c
     33 pango/modules.c
-    32 pango/pango-utils.c
+    30 pango/pango-utils.c
     19 pango/pangoft2-fontmap.c
     18 pango/pango-layout.c
     16 tests/testboundaries.c
     10 tests/test-ot-tags.c
 
 Morten Welinder is mostly responsible for:
-     9 pango/pango-attributes.c
+     8 pango/pango-attributes.c
      1 pango/pangoxft-font.c
 
 Murray Cumming is mostly responsible for:
@@ -818,10 +811,14 @@ Owen Taylor is mostly responsible for:
 
 Owen W. Taylor is mostly responsible for:
     12 pango/pango-utils.c
+     5 pango/pango-attributes.c
 
 Padraig O'Briain is mostly responsible for:
      6 pango/break.c
      1 pango/fonts.c
+
+Philip Withnall is mostly responsible for:
+     8 pango/pango-utils.c
 
 Richard Hult is mostly responsible for:
     28 pango/pangocoretext-fontmap.c
@@ -885,7 +882,7 @@ Tim Janik is mostly responsible for:
 Tor Lillqvist is mostly responsible for:
   1018 pango/pangowin32-fontmap.c
    922 pango/pangowin32.c
-   604 modules/basic/basic-win32.c
+   603 modules/basic/basic-win32.c
    251 pango/pangowin32-fontcache.c
    168 pango/pangowin32-private.h
    127 pango/pangoft2.c
@@ -896,4 +893,4 @@ Tor Lillqvist is mostly responsible for:
 
 The extensions below were found in the repository history (extensions used
 during statistical analysis are marked):
-GPL ac cc modules vsprops am l pre-1-8 mingw pre-1-2 filters in pre-1-0 txt pre-1-4 aliases xml pre-1-14 cI pre-1-16 pre-1-10 filtersin [py] pre-1-18 utf8 1 m4 fig template props README pre-1-6 msc pl defs C docs doap bat vspropsin hh bdf propsin vcxproj FTL types [c] TXT utf vcproj i [h] markup pre-1-20 sgml mk patch win32 sln sh vcxprojin y eps vcprojin def 
+GPL ac [cc] modules vsprops am l pre-1-8 mingw pre-1-2 filters in pre-1-0 txt pre-1-4 aliases xml pre-1-14 cI pre-1-16 pre-1-10 filtersin [py] pre-1-18 utf8 1 m4 fig template props README pre-1-6 msc pl defs C docs doap [c] vspropsin [hh] bdf propsin vcxproj mak FTL types bat TXT utf vcproj i [h] markup pre-1-20 sgml mk patch win32 sln sh def y eps vcprojin vcxprojin 

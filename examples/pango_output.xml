@@ -1,5 +1,5 @@
 <gitinspector>
-	<version>0.3.1</version>
+	<version>0.3.2</version>
 	<changes>
 		<message>The following historical commit information, by author, was found in the repository</message>
 		<authors>
@@ -33,7 +33,7 @@
 				<commits>96</commits>
 				<insertions>226</insertions>
 				<deletions>207</deletions>
-				<percentage-of-changes>0.11</percentage-of-changes>
+				<percentage-of-changes>0.10</percentage-of-changes>
 			</author>
 			<author>
 				<name>Alessandro Pignotti</name>
@@ -57,7 +57,7 @@
 				<commits>25</commits>
 				<insertions>11778</insertions>
 				<deletions>8381</deletions>
-				<percentage-of-changes>4.91</percentage-of-changes>
+				<percentage-of-changes>4.73</percentage-of-changes>
 			</author>
 			<author>
 				<name>Anders Carlsson</name>
@@ -65,23 +65,23 @@
 				<commits>5</commits>
 				<insertions>1634</insertions>
 				<deletions>9</deletions>
-				<percentage-of-changes>0.40</percentage-of-changes>
+				<percentage-of-changes>0.39</percentage-of-changes>
 			</author>
 			<author>
 				<name>Behdad Esfahbod</name>
 				<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
-				<commits>1184</commits>
-				<insertions>72496</insertions>
-				<deletions>100054</deletions>
-				<percentage-of-changes>42.06</percentage-of-changes>
+				<commits>1288</commits>
+				<insertions>78758</insertions>
+				<deletions>109344</deletions>
+				<percentage-of-changes>44.10</percentage-of-changes>
 			</author>
 			<author>
 				<name>Benjamin Otte</name>
 				<gravatar>http://www.gravatar.com/avatar/fe4dfb830077d84eed44cb8438d6c9aa?default=identicon</gravatar>
-				<commits>3</commits>
-				<insertions>610</insertions>
+				<commits>4</commits>
+				<insertions>615</insertions>
 				<deletions>601</deletions>
-				<percentage-of-changes>0.30</percentage-of-changes>
+				<percentage-of-changes>0.29</percentage-of-changes>
 			</author>
 			<author>
 				<name>Carl Worth</name>
@@ -97,7 +97,7 @@
 				<commits>15</commits>
 				<insertions>677</insertions>
 				<deletions>281</deletions>
-				<percentage-of-changes>0.23</percentage-of-changes>
+				<percentage-of-changes>0.22</percentage-of-changes>
 			</author>
 			<author>
 				<name>Chema Celorio</name>
@@ -113,7 +113,7 @@
 				<commits>11</commits>
 				<insertions>3450</insertions>
 				<deletions>720</deletions>
-				<percentage-of-changes>1.02</percentage-of-changes>
+				<percentage-of-changes>0.98</percentage-of-changes>
 			</author>
 			<author>
 				<name>Chris Wilson</name>
@@ -137,15 +137,15 @@
 				<commits>3</commits>
 				<insertions>419</insertions>
 				<deletions>25</deletions>
-				<percentage-of-changes>0.11</percentage-of-changes>
+				<percentage-of-changes>0.10</percentage-of-changes>
 			</author>
 			<author>
 				<name>Chun-wei Fan</name>
 				<gravatar>http://www.gravatar.com/avatar/35cac032ac250caec720176642a6ef4c?default=identicon</gravatar>
-				<commits>5</commits>
-				<insertions>331</insertions>
-				<deletions>6</deletions>
-				<percentage-of-changes>0.08</percentage-of-changes>
+				<commits>7</commits>
+				<insertions>348</insertions>
+				<deletions>16</deletions>
+				<percentage-of-changes>0.09</percentage-of-changes>
 			</author>
 			<author>
 				<name>Colin Walters</name>
@@ -185,7 +185,7 @@
 				<commits>11</commits>
 				<insertions>830</insertions>
 				<deletions>22</deletions>
-				<percentage-of-changes>0.21</percentage-of-changes>
+				<percentage-of-changes>0.20</percentage-of-changes>
 			</author>
 			<author>
 				<name>Elliot Lee</name>
@@ -193,7 +193,7 @@
 				<commits>11</commits>
 				<insertions>200</insertions>
 				<deletions>70</deletions>
-				<percentage-of-changes>0.07</percentage-of-changes>
+				<percentage-of-changes>0.06</percentage-of-changes>
 			</author>
 			<author>
 				<name>Eric Mader</name>
@@ -201,7 +201,7 @@
 				<commits>4</commits>
 				<insertions>2077</insertions>
 				<deletions>54</deletions>
-				<percentage-of-changes>0.52</percentage-of-changes>
+				<percentage-of-changes>0.50</percentage-of-changes>
 			</author>
 			<author>
 				<name>Evan Nemerson</name>
@@ -225,7 +225,7 @@
 				<commits>3</commits>
 				<insertions>8867</insertions>
 				<deletions>316</deletions>
-				<percentage-of-changes>2.24</percentage-of-changes>
+				<percentage-of-changes>2.15</percentage-of-changes>
 			</author>
 			<author>
 				<name>Hans Breuer</name>
@@ -233,15 +233,15 @@
 				<commits>22</commits>
 				<insertions>1289</insertions>
 				<deletions>373</deletions>
-				<percentage-of-changes>0.41</percentage-of-changes>
+				<percentage-of-changes>0.39</percentage-of-changes>
 			</author>
 			<author>
 				<name>Havoc Pennington</name>
 				<gravatar>http://www.gravatar.com/avatar/96c991a7f8322f6fa6767d2ef81084f9?default=identicon</gravatar>
 				<commits>47</commits>
-				<insertions>8060</insertions>
-				<deletions>2116</deletions>
-				<percentage-of-changes>2.48</percentage-of-changes>
+				<insertions>8062</insertions>
+				<deletions>2118</deletions>
+				<percentage-of-changes>2.39</percentage-of-changes>
 			</author>
 			<author>
 				<name>Hidetoshi Tajima</name>
@@ -281,7 +281,7 @@
 				<commits>16</commits>
 				<insertions>134</insertions>
 				<deletions>434</deletions>
-				<percentage-of-changes>0.14</percentage-of-changes>
+				<percentage-of-changes>0.13</percentage-of-changes>
 			</author>
 			<author>
 				<name>Jean Brefort</name>
@@ -289,6 +289,14 @@
 				<commits>1</commits>
 				<insertions>1</insertions>
 				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Jehan</name>
+				<gravatar>http://www.gravatar.com/avatar/0f3f9463c8601bcb62aa114c5ee58ca9?default=identicon</gravatar>
+				<commits>2</commits>
+				<insertions>5</insertions>
+				<deletions>8</deletions>
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
@@ -359,9 +367,9 @@
 				<name>Khaled Hosny</name>
 				<gravatar>http://www.gravatar.com/avatar/7325514c8a7b377b86d86ad29d35e8ef?default=identicon</gravatar>
 				<commits>2</commits>
-				<insertions>52</insertions>
-				<deletions>9</deletions>
-				<percentage-of-changes>0.01</percentage-of-changes>
+				<insertions>55</insertions>
+				<deletions>12</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
 			</author>
 			<author>
 				<name>Kjartan Maraas</name>
@@ -377,7 +385,7 @@
 				<commits>31</commits>
 				<insertions>4068</insertions>
 				<deletions>678</deletions>
-				<percentage-of-changes>1.16</percentage-of-changes>
+				<percentage-of-changes>1.11</percentage-of-changes>
 			</author>
 			<author>
 				<name>Laszlo Pandy</name>
@@ -393,7 +401,7 @@
 				<commits>19</commits>
 				<insertions>278</insertions>
 				<deletions>158</deletions>
-				<percentage-of-changes>0.11</percentage-of-changes>
+				<percentage-of-changes>0.10</percentage-of-changes>
 			</author>
 			<author>
 				<name>Martin Baulig</name>
@@ -430,10 +438,10 @@
 			<author>
 				<name>Matthias Clasen</name>
 				<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
-				<commits>60</commits>
-				<insertions>1495</insertions>
-				<deletions>746</deletions>
-				<percentage-of-changes>0.55</percentage-of-changes>
+				<commits>61</commits>
+				<insertions>1496</insertions>
+				<deletions>747</deletions>
+				<percentage-of-changes>0.53</percentage-of-changes>
 			</author>
 			<author>
 				<name>Matthias Warkus</name>
@@ -473,22 +481,22 @@
 				<commits>13</commits>
 				<insertions>964</insertions>
 				<deletions>428</deletions>
-				<percentage-of-changes>0.34</percentage-of-changes>
+				<percentage-of-changes>0.33</percentage-of-changes>
 			</author>
 			<author>
 				<name>Owen Taylor</name>
 				<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
-				<commits>563</commits>
-				<insertions>94453</insertions>
-				<deletions>50521</deletions>
-				<percentage-of-changes>35.34</percentage-of-changes>
+				<commits>567</commits>
+				<insertions>95047</insertions>
+				<deletions>50587</deletions>
+				<percentage-of-changes>34.14</percentage-of-changes>
 			</author>
 			<author>
 				<name>Owen W. Taylor</name>
 				<gravatar>http://www.gravatar.com/avatar/a45426932356d75ac19f68c0c958f800?default=identicon</gravatar>
-				<commits>1</commits>
-				<insertions>17</insertions>
-				<deletions>9</deletions>
+				<commits>2</commits>
+				<insertions>22</insertions>
+				<deletions>10</deletions>
 				<percentage-of-changes>0.01</percentage-of-changes>
 			</author>
 			<author>
@@ -505,7 +513,7 @@
 				<commits>3</commits>
 				<insertions>15</insertions>
 				<deletions>6</deletions>
-				<percentage-of-changes>0.01</percentage-of-changes>
+				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
 				<name>Paolo Borelli</name>
@@ -524,12 +532,20 @@
 				<percentage-of-changes>0.01</percentage-of-changes>
 			</author>
 			<author>
+				<name>Philip Withnall</name>
+				<gravatar>http://www.gravatar.com/avatar/b241a1ea14df729e34f2a233eacc6972?default=identicon</gravatar>
+				<commits>1</commits>
+				<insertions>8</insertions>
+				<deletions>2</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
 				<name>Richard Hult</name>
 				<gravatar>http://www.gravatar.com/avatar/6cc8ed38fa7ddc8befae5145bcb5733a?default=identicon</gravatar>
 				<commits>15</commits>
 				<insertions>671</insertions>
 				<deletions>412</deletions>
-				<percentage-of-changes>0.26</percentage-of-changes>
+				<percentage-of-changes>0.25</percentage-of-changes>
 			</author>
 			<author>
 				<name>Robert Ancell</name>
@@ -545,7 +561,7 @@
 				<commits>6</commits>
 				<insertions>4823</insertions>
 				<deletions>880</deletions>
-				<percentage-of-changes>1.39</percentage-of-changes>
+				<percentage-of-changes>1.34</percentage-of-changes>
 			</author>
 			<author>
 				<name>Roozbeh Pournader</name>
@@ -553,7 +569,7 @@
 				<commits>3</commits>
 				<insertions>206</insertions>
 				<deletions>113</deletions>
-				<percentage-of-changes>0.08</percentage-of-changes>
+				<percentage-of-changes>0.07</percentage-of-changes>
 			</author>
 			<author>
 				<name>Ryan Lortie</name>
@@ -601,7 +617,7 @@
 				<commits>24</commits>
 				<insertions>587</insertions>
 				<deletions>432</deletions>
-				<percentage-of-changes>0.25</percentage-of-changes>
+				<percentage-of-changes>0.24</percentage-of-changes>
 			</author>
 			<author>
 				<name>Theppitak Karoonboonyanan</name>
@@ -609,7 +625,7 @@
 				<commits>12</commits>
 				<insertions>857</insertions>
 				<deletions>477</deletions>
-				<percentage-of-changes>0.33</percentage-of-changes>
+				<percentage-of-changes>0.31</percentage-of-changes>
 			</author>
 			<author>
 				<name>Tim Janik</name>
@@ -625,7 +641,7 @@
 				<commits>112</commits>
 				<insertions>12803</insertions>
 				<deletions>4138</deletions>
-				<percentage-of-changes>4.13</percentage-of-changes>
+				<percentage-of-changes>3.97</percentage-of-changes>
 			</author>
 			<author>
 				<name>Wouter Bolsterlee</name>
@@ -641,34 +657,22 @@
 		<message>Below are the number of rows from each author that have survived and are still intact in the current revision</message>
 		<authors>
 			<author>
-				<name>3</name>
-				<gravatar>http://www.gravatar.com/avatar/ab21ed6b8ce492ebe34f12b8225d347b?default=identicon</gravatar>
-				<rows>6</rows>
-				<percentage-in-comments>0.00</percentage-in-comments>
-			</author>
-			<author>
 				<name>Alberto Ruiz</name>
 				<gravatar>http://www.gravatar.com/avatar/7d58ee314802dc8d4e8ba782959e3d9b?default=identicon</gravatar>
-				<rows>176</rows>
+				<rows>175</rows>
 				<percentage-in-comments>100.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Alessandro Pignotti</name>
 				<gravatar>http://www.gravatar.com/avatar/fc93982912a5ab9b8d55e766562a9c56?default=identicon</gravatar>
-				<rows>47</rows>
-				<percentage-in-comments>4.26</percentage-in-comments>
-			</author>
-			<author>
-				<name>Alex Larsson</name>
-				<gravatar>http://www.gravatar.com/avatar/e2134f206679e841af115f8bc552d433?default=identicon</gravatar>
-				<rows>72</rows>
-				<percentage-in-comments>18.06</percentage-in-comments>
+				<rows>35</rows>
+				<percentage-in-comments>5.71</percentage-in-comments>
 			</author>
 			<author>
 				<name>Alexander Larsson</name>
 				<gravatar>http://www.gravatar.com/avatar/ab21ed6b8ce492ebe34f12b8225d347b?default=identicon</gravatar>
-				<rows>1674</rows>
-				<percentage-in-comments>10.16</percentage-in-comments>
+				<rows>1751</rows>
+				<percentage-in-comments>10.39</percentage-in-comments>
 			</author>
 			<author>
 				<name>Anders Carlsson</name>
@@ -679,14 +683,14 @@
 			<author>
 				<name>Behdad Esfahbod</name>
 				<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
-				<rows>19174</rows>
-				<percentage-in-comments>21.24</percentage-in-comments>
+				<rows>21154</rows>
+				<percentage-in-comments>28.51</percentage-in-comments>
 			</author>
 			<author>
 				<name>Benjamin Otte</name>
 				<gravatar>http://www.gravatar.com/avatar/fe4dfb830077d84eed44cb8438d6c9aa?default=identicon</gravatar>
-				<rows>603</rows>
-				<percentage-in-comments>0.17</percentage-in-comments>
+				<rows>608</rows>
+				<percentage-in-comments>0.49</percentage-in-comments>
 			</author>
 			<author>
 				<name>Carl Worth</name>
@@ -715,8 +719,8 @@
 			<author>
 				<name>Chun-wei Fan</name>
 				<gravatar>http://www.gravatar.com/avatar/35cac032ac250caec720176642a6ef4c?default=identicon</gravatar>
-				<rows>318</rows>
-				<percentage-in-comments>7.23</percentage-in-comments>
+				<rows>326</rows>
+				<percentage-in-comments>7.06</percentage-in-comments>
 			</author>
 			<author>
 				<name>Colin Walters</name>
@@ -745,8 +749,8 @@
 			<author>
 				<name>Elliot Lee</name>
 				<gravatar>http://www.gravatar.com/avatar/150057dc110ef3691a6a40eafd98d844?default=identicon</gravatar>
-				<rows>56</rows>
-				<percentage-in-comments>8.93</percentage-in-comments>
+				<rows>60</rows>
+				<percentage-in-comments>8.33</percentage-in-comments>
 			</author>
 			<author>
 				<name>Eric Mader</name>
@@ -781,8 +785,8 @@
 			<author>
 				<name>Havoc Pennington</name>
 				<gravatar>http://www.gravatar.com/avatar/96c991a7f8322f6fa6767d2ef81084f9?default=identicon</gravatar>
-				<rows>4853</rows>
-				<percentage-in-comments>18.75</percentage-in-comments>
+				<rows>4854</rows>
+				<percentage-in-comments>18.77</percentage-in-comments>
 			</author>
 			<author>
 				<name>James Henstridge</name>
@@ -797,21 +801,21 @@
 				<percentage-in-comments>30.70</percentage-in-comments>
 			</author>
 			<author>
-				<name>Javier Jardon</name>
-				<gravatar>http://www.gravatar.com/avatar/d7cccb4d879ffcbab0533b459dfc370b?default=identicon</gravatar>
-				<rows>2</rows>
-				<percentage-in-comments>100.00</percentage-in-comments>
-			</author>
-			<author>
 				<name>Javier Jardón</name>
 				<gravatar>http://www.gravatar.com/avatar/d7cccb4d879ffcbab0533b459dfc370b?default=identicon</gravatar>
-				<rows>92</rows>
-				<percentage-in-comments>5.43</percentage-in-comments>
+				<rows>94</rows>
+				<percentage-in-comments>7.45</percentage-in-comments>
 			</author>
 			<author>
 				<name>Jean Brefort</name>
 				<gravatar>http://www.gravatar.com/avatar/2abea549ad6beb71a6a132faac467705?default=identicon</gravatar>
 				<rows>1</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Jehan</name>
+				<gravatar>http://www.gravatar.com/avatar/0f3f9463c8601bcb62aa114c5ee58ca9?default=identicon</gravatar>
+				<rows>4</rows>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -823,8 +827,8 @@
 			<author>
 				<name>Johan Dahlin</name>
 				<gravatar>http://www.gravatar.com/avatar/7017238d98be3fdae6f14482057913e8?default=identicon</gravatar>
-				<rows>80</rows>
-				<percentage-in-comments>8.75</percentage-in-comments>
+				<rows>79</rows>
+				<percentage-in-comments>8.86</percentage-in-comments>
 			</author>
 			<author>
 				<name>John (J5) Palmieri</name>
@@ -865,8 +869,8 @@
 			<author>
 				<name>Kristian Rietveld</name>
 				<gravatar>http://www.gravatar.com/avatar/ed9aa078430a378a59c54be94552aa5a?default=identicon</gravatar>
-				<rows>2677</rows>
-				<percentage-in-comments>7.66</percentage-in-comments>
+				<rows>2678</rows>
+				<percentage-in-comments>7.65</percentage-in-comments>
 			</author>
 			<author>
 				<name>Laszlo Pandy</name>
@@ -895,8 +899,8 @@
 			<author>
 				<name>Matthias Clasen</name>
 				<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
-				<rows>841</rows>
-				<percentage-in-comments>51.37</percentage-in-comments>
+				<rows>835</rows>
+				<percentage-in-comments>51.26</percentage-in-comments>
 			</author>
 			<author>
 				<name>Michael Vogt</name>
@@ -907,7 +911,7 @@
 			<author>
 				<name>Morten Welinder</name>
 				<gravatar>http://www.gravatar.com/avatar/ad436b99da6aefad568ac3a6d703504a?default=identicon</gravatar>
-				<rows>10</rows>
+				<rows>9</rows>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -925,13 +929,13 @@
 			<author>
 				<name>Owen Taylor</name>
 				<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
-				<rows>26643</rows>
-				<percentage-in-comments>26.87</percentage-in-comments>
+				<rows>26619</rows>
+				<percentage-in-comments>26.84</percentage-in-comments>
 			</author>
 			<author>
 				<name>Owen W. Taylor</name>
 				<gravatar>http://www.gravatar.com/avatar/a45426932356d75ac19f68c0c958f800?default=identicon</gravatar>
-				<rows>12</rows>
+				<rows>17</rows>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -951,6 +955,12 @@
 				<gravatar>http://www.gravatar.com/avatar/233e370abe8c86851b1967468a21b5ea?default=identicon</gravatar>
 				<rows>28</rows>
 				<percentage-in-comments>100.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Philip Withnall</name>
+				<gravatar>http://www.gravatar.com/avatar/b241a1ea14df729e34f2a233eacc6972?default=identicon</gravatar>
+				<rows>8</rows>
+				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Richard Hult</name>
@@ -1003,8 +1013,8 @@
 			<author>
 				<name>Sven Neumann</name>
 				<gravatar>http://www.gravatar.com/avatar/e98abe1a5927689fe8c9a281d5eb23ec?default=identicon</gravatar>
-				<rows>209</rows>
-				<percentage-in-comments>25.36</percentage-in-comments>
+				<rows>208</rows>
+				<percentage-in-comments>25.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Tim Janik</name>
@@ -1015,7 +1025,7 @@
 			<author>
 				<name>Tor Lillqvist</name>
 				<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
-				<rows>4136</rows>
+				<rows>4135</rows>
 				<percentage-in-comments>10.93</percentage-in-comments>
 			</author>
 			<author>
@@ -1089,10 +1099,10 @@
 					<author>
 						<name>Owen Taylor</name>
 						<gravatar>http://www.gravatar.com/avatar/3ea792a0f6095e6ac9c62a72210c08f2?default=identicon</gravatar>
-						<work>---------+++++++++++++++</work>
+						<work>--------++++++++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>6395</modified_rows>
+				<modified_rows>6912</modified_rows>
 			</period>
 			<period>
 				<name>2000-06</name>
@@ -1123,7 +1133,7 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>2930</modified_rows>
+				<modified_rows>2951</modified_rows>
 			</period>
 			<period>
 				<name>2000-07</name>
@@ -1149,7 +1159,7 @@
 						<work>----++++++++++++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>7293</modified_rows>
+				<modified_rows>7313</modified_rows>
 			</period>
 			<period>
 				<name>2000-08</name>
@@ -1423,7 +1433,7 @@
 						<work>-----++++++++++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>3831</modified_rows>
+				<modified_rows>3833</modified_rows>
 			</period>
 			<period>
 				<name>2001-05</name>
@@ -1465,7 +1475,7 @@
 						<work>-----------++++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>1717</modified_rows>
+				<modified_rows>1721</modified_rows>
 			</period>
 			<period>
 				<name>2001-07</name>
@@ -1593,7 +1603,7 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>5117</modified_rows>
+				<modified_rows>5209</modified_rows>
 			</period>
 			<period>
 				<name>2001-10</name>
@@ -1685,7 +1695,7 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>14213</modified_rows>
+				<modified_rows>14214</modified_rows>
 			</period>
 			<period>
 				<name>2001-12</name>
@@ -2014,7 +2024,7 @@
 					<author>
 						<name>Changwoo Ryu</name>
 						<gravatar>http://www.gravatar.com/avatar/08f6f8caa871cd5b8db64e36fdb8e15d?default=identicon</gravatar>
-						<work>------+++++++++++++++++</work>
+						<work>------++++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Hidetoshi Tajima</name>
@@ -2042,7 +2052,7 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>701</modified_rows>
+				<modified_rows>705</modified_rows>
 			</period>
 			<period>
 				<name>2002-12</name>
@@ -2095,7 +2105,7 @@
 						<work>-------------++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>238</modified_rows>
+				<modified_rows>241</modified_rows>
 			</period>
 			<period>
 				<name>2003-03</name>
@@ -2883,7 +2893,7 @@
 					<author>
 						<name>Behdad Esfahbod</name>
 						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
-						<work>-----------+++++++++++++</work>
+						<work>------------++++++++++++</work>
 					</author>
 					<author>
 						<name>Hans Breuer</name>
@@ -2896,7 +2906,7 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>6353</modified_rows>
+				<modified_rows>6881</modified_rows>
 			</period>
 			<period>
 				<name>2006-03</name>
@@ -3545,7 +3555,7 @@
 						<work>----------------+++++++</work>
 					</author>
 				</authors>
-				<modified_rows>32349</modified_rows>
+				<modified_rows>33647</modified_rows>
 			</period>
 			<period>
 				<name>2009-06</name>
@@ -3553,10 +3563,10 @@
 					<author>
 						<name>Behdad Esfahbod</name>
 						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
-						<work>----------+++++++++++++</work>
+						<work>-----------++++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>337</modified_rows>
+				<modified_rows>367</modified_rows>
 			</period>
 			<period>
 				<name>2009-07</name>
@@ -3564,7 +3574,7 @@
 					<author>
 						<name>Behdad Esfahbod</name>
 						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
-						<work>--------+++++++++++++++</work>
+						<work>--------++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
@@ -3572,7 +3582,7 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>1172</modified_rows>
+				<modified_rows>1247</modified_rows>
 			</period>
 			<period>
 				<name>2009-08</name>
@@ -3580,7 +3590,7 @@
 					<author>
 						<name>Behdad Esfahbod</name>
 						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
-						<work>-------++++++++++++++++</work>
+						<work>--------+++++++++++++++</work>
 					</author>
 					<author>
 						<name>David E. Hollingsworth</name>
@@ -3588,7 +3598,7 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>4674</modified_rows>
+				<modified_rows>9262</modified_rows>
 			</period>
 			<period>
 				<name>2009-09</name>
@@ -3596,7 +3606,7 @@
 					<author>
 						<name>Behdad Esfahbod</name>
 						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
-						<work>--------------++++++++++</work>
+						<work>------------+++++++++++</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
@@ -3604,7 +3614,7 @@
 						<work>--++</work>
 					</author>
 				</authors>
-				<modified_rows>71</modified_rows>
+				<modified_rows>83</modified_rows>
 			</period>
 			<period>
 				<name>2009-10</name>
@@ -3612,10 +3622,10 @@
 					<author>
 						<name>Behdad Esfahbod</name>
 						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
-						<work>------++++++++++++++++++</work>
+						<work>------+++++++++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>20</modified_rows>
+				<modified_rows>23</modified_rows>
 			</period>
 			<period>
 				<name>2009-11</name>
@@ -3623,10 +3633,10 @@
 					<author>
 						<name>Behdad Esfahbod</name>
 						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
-						<work>---------------------+++</work>
+						<work>----------------------+</work>
 					</author>
 				</authors>
-				<modified_rows>3871</modified_rows>
+				<modified_rows>10460</modified_rows>
 			</period>
 			<period>
 				<name>2009-12</name>
@@ -3650,10 +3660,10 @@
 					<author>
 						<name>Behdad Esfahbod</name>
 						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
-						<work>--------++++++++++++++++</work>
+						<work>--------+++++++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>12</modified_rows>
+				<modified_rows>17</modified_rows>
 			</period>
 			<period>
 				<name>2010-02</name>
@@ -3661,7 +3671,7 @@
 					<author>
 						<name>Behdad Esfahbod</name>
 						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
-						<work>-+</work>
+						<work>---+++</work>
 					</author>
 					<author>
 						<name>Kristian Rietveld</name>
@@ -3669,7 +3679,7 @@
 						<work>---------++++++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>17</modified_rows>
+				<modified_rows>19</modified_rows>
 			</period>
 			<period>
 				<name>2010-03</name>
@@ -3677,20 +3687,20 @@
 					<author>
 						<name>Behdad Esfahbod</name>
 						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
-						<work>---+++++++++++++</work>
+						<work>------+++++++++++++++++</work>
 					</author>
 					<author>
 						<name>Kristian Rietveld</name>
 						<gravatar>http://www.gravatar.com/avatar/ed9aa078430a378a59c54be94552aa5a?default=identicon</gravatar>
-						<work>---++++</work>
+						<work>---+++</work>
 					</author>
 					<author>
 						<name>Tor Lillqvist</name>
 						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
-						<work>--------+++++++++++++++</work>
+						<work>-------+++++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>329</modified_rows>
+				<modified_rows>404</modified_rows>
 			</period>
 			<period>
 				<name>2010-04</name>
@@ -3698,10 +3708,10 @@
 					<author>
 						<name>Behdad Esfahbod</name>
 						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
-						<work>-----++++++++++++++++++</work>
+						<work>-------++++++++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>46</modified_rows>
+				<modified_rows>315</modified_rows>
 			</period>
 			<period>
 				<name>2010-05</name>
@@ -3718,12 +3728,17 @@
 				<name>2010-06</name>
 				<authors>
 					<author>
+						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
+						<work>---+++</work>
+					</author>
+					<author>
 						<name>Tor Lillqvist</name>
 						<gravatar>http://www.gravatar.com/avatar/0e11f674a651d6914875b9f6db77174f?default=identicon</gravatar>
 						<work>---------++++++++++++++</work>
 					</author>
 				</authors>
-				<modified_rows>86</modified_rows>
+				<modified_rows>110</modified_rows>
 			</period>
 			<period>
 				<name>2010-07</name>
@@ -3771,7 +3786,7 @@
 						<work>----------------------+</work>
 					</author>
 				</authors>
-				<modified_rows>105</modified_rows>
+				<modified_rows>108</modified_rows>
 			</period>
 			<period>
 				<name>2010-10</name>
@@ -3968,15 +3983,15 @@
 					<author>
 						<name>Khaled Hosny</name>
 						<gravatar>http://www.gravatar.com/avatar/7325514c8a7b377b86d86ad29d35e8ef?default=identicon</gravatar>
-						<work>++++++</work>
+						<work>----------+++++++++++++</work>
 					</author>
 					<author>
 						<name>Michael Vogt</name>
 						<gravatar>http://www.gravatar.com/avatar/2dfd5b813c199173ada63bc8656c5a4c?default=identicon</gravatar>
-						<work>------------++++++++++++</work>
+						<work>------++++++</work>
 					</author>
 				</authors>
-				<modified_rows>5</modified_rows>
+				<modified_rows>11</modified_rows>
 			</period>
 			<period>
 				<name>2011-09</name>
@@ -4375,29 +4390,90 @@
 				</authors>
 				<modified_rows>30</modified_rows>
 			</period>
+			<period>
+				<name>2013-08</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
+						<work>-----------++++++++++++</work>
+					</author>
+					<author>
+						<name>Jehan</name>
+						<gravatar>http://www.gravatar.com/avatar/0f3f9463c8601bcb62aa114c5ee58ca9?default=identicon</gravatar>
+						<work>-----++</work>
+					</author>
+				</authors>
+				<modified_rows>45</modified_rows>
+			</period>
+			<period>
+				<name>2013-09</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
+						<work>+++++++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Benjamin Otte</name>
+						<gravatar>http://www.gravatar.com/avatar/fe4dfb830077d84eed44cb8438d6c9aa?default=identicon</gravatar>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Jehan</name>
+						<gravatar>http://www.gravatar.com/avatar/0f3f9463c8601bcb62aa114c5ee58ca9?default=identicon</gravatar>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Matthias Clasen</name>
+						<gravatar>http://www.gravatar.com/avatar/b5b895a2a1e03bbc72f9e0cdf20d7da1?default=identicon</gravatar>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Owen W. Taylor</name>
+						<gravatar>http://www.gravatar.com/avatar/a45426932356d75ac19f68c0c958f800?default=identicon</gravatar>
+						<work>.</work>
+					</author>
+				</authors>
+				<modified_rows>2025</modified_rows>
+			</period>
+			<period>
+				<name>2013-12</name>
+				<authors>
+					<author>
+						<name>Behdad Esfahbod</name>
+						<gravatar>http://www.gravatar.com/avatar/2cdf29cf2579ef11d6e59ad2a51545fc?default=identicon</gravatar>
+						<work>+++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Chun-wei Fan</name>
+						<gravatar>http://www.gravatar.com/avatar/35cac032ac250caec720176642a6ef4c?default=identicon</gravatar>
+						<work>--++</work>
+					</author>
+					<author>
+						<name>Philip Withnall</name>
+						<gravatar>http://www.gravatar.com/avatar/b241a1ea14df729e34f2a233eacc6972?default=identicon</gravatar>
+						<work>----+++++++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>19</modified_rows>
+			</period>
+			<period>
+				<name>2014-01</name>
+				<authors>
+					<author>
+						<name>Chun-wei Fan</name>
+						<gravatar>http://www.gravatar.com/avatar/35cac032ac250caec720176642a6ef4c?default=identicon</gravatar>
+						<work>--------+++++++++++++++</work>
+					</author>
+				</authors>
+				<modified_rows>25</modified_rows>
+			</period>
 		</periods>
 	</timeline>
 	<responsibilities>
 		<message>The following repsonsibilties, by author, were found in the current revision of the repository (comments are exluded from the line count, if possible)</message>
 		<authors>
-			<author>
-				<name>3</name>
-				<gravatar>http://www.gravatar.com/avatar/ab21ed6b8ce492ebe34f12b8225d347b?default=identicon</gravatar>
-				<files>
-					<file>
-						<name>pango/pangowin32-fontmap.c</name>
-						<rows>3</rows>
-					</file>
-					<file>
-						<name>pango/pango-item.c</name>
-						<rows>2</rows>
-					</file>
-					<file>
-						<name>pango/pango-layout.c</name>
-						<rows>1</rows>
-					</file>
-				</files>
-			</author>
 			<author>
 				<name>Alessandro Pignotti</name>
 				<gravatar>http://www.gravatar.com/avatar/fc93982912a5ab9b8d55e766562a9c56?default=identicon</gravatar>
@@ -4407,70 +4483,12 @@
 						<rows>17</rows>
 					</file>
 					<file>
+						<name>pango/pangowin32-fontmap.c</name>
+						<rows>9</rows>
+					</file>
+					<file>
 						<name>pango/pango-utils.c</name>
-						<rows>11</rows>
-					</file>
-					<file>
-						<name>pango/pangowin32-fontmap.c</name>
-						<rows>9</rows>
-					</file>
-					<file>
-						<name>pango/pangoft2-fontmap.c</name>
-						<rows>2</rows>
-					</file>
-					<file>
-						<name>pango/pangocairo-fcfont.c</name>
-						<rows>2</rows>
-					</file>
-					<file>
-						<name>pango/pango-engine.c</name>
-						<rows>2</rows>
-					</file>
-					<file>
-						<name>pango/pango-context.c</name>
-						<rows>2</rows>
-					</file>
-				</files>
-			</author>
-			<author>
-				<name>Alex Larsson</name>
-				<gravatar>http://www.gravatar.com/avatar/e2134f206679e841af115f8bc552d433?default=identicon</gravatar>
-				<files>
-					<file>
-						<name>pango/pangoft2.c</name>
-						<rows>21</rows>
-					</file>
-					<file>
-						<name>pango/pango-fontmap.c</name>
-						<rows>11</rows>
-					</file>
-					<file>
-						<name>pango/pango-context.c</name>
-						<rows>9</rows>
-					</file>
-					<file>
-						<name>pango/pangofc-fontmap.c</name>
-						<rows>6</rows>
-					</file>
-					<file>
-						<name>pango/pango-fontmap.h</name>
-						<rows>5</rows>
-					</file>
-					<file>
-						<name>pango/pango-context.h</name>
-						<rows>4</rows>
-					</file>
-					<file>
-						<name>pango/pangowin32-fontmap.c</name>
-						<rows>1</rows>
-					</file>
-					<file>
-						<name>pango/pangoft2-render.c</name>
-						<rows>1</rows>
-					</file>
-					<file>
-						<name>pango/pangoft2-fontmap.c</name>
-						<rows>1</rows>
+						<rows>7</rows>
 					</file>
 				</files>
 			</author>
@@ -4488,23 +4506,23 @@
 					</file>
 					<file>
 						<name>pango/pangowin32-fontmap.c</name>
-						<rows>163</rows>
-					</file>
-					<file>
-						<name>pango/pango-layout.c</name>
-						<rows>108</rows>
+						<rows>167</rows>
 					</file>
 					<file>
 						<name>pango/pangoft2.c</name>
-						<rows>105</rows>
+						<rows>126</rows>
+					</file>
+					<file>
+						<name>pango/pango-layout.c</name>
+						<rows>109</rows>
 					</file>
 					<file>
 						<name>pango/pango-fontmap.c</name>
-						<rows>95</rows>
+						<rows>106</rows>
 					</file>
 					<file>
 						<name>pango/pango-context.c</name>
-						<rows>78</rows>
+						<rows>87</rows>
 					</file>
 					<file>
 						<name>pango/pango-fontset.h</name>
@@ -4512,7 +4530,7 @@
 					</file>
 					<file>
 						<name>pango/pangofc-fontmap.c</name>
-						<rows>40</rows>
+						<rows>46</rows>
 					</file>
 					<file>
 						<name>pango/pangoxft-fontmap.c</name>
@@ -4568,7 +4586,7 @@
 				<files>
 					<file>
 						<name>pango/pango-layout.c</name>
-						<rows>1170</rows>
+						<rows>1182</rows>
 					</file>
 					<file>
 						<name>pango/pangofc-fontmap.c</name>
@@ -4604,7 +4622,7 @@
 					</file>
 					<file>
 						<name>pango/fonts.c</name>
-						<rows>434</rows>
+						<rows>435</rows>
 					</file>
 				</files>
 			</author>
@@ -4615,6 +4633,10 @@
 					<file>
 						<name>pango/pango-color-table.h</name>
 						<rows>602</rows>
+					</file>
+					<file>
+						<name>pango/pango-layout.c</name>
+						<rows>3</rows>
 					</file>
 				</files>
 			</author>
@@ -4751,8 +4773,8 @@
 				<gravatar>http://www.gravatar.com/avatar/35cac032ac250caec720176642a6ef4c?default=identicon</gravatar>
 				<files>
 					<file>
-						<name>build/win32/gen-file-list-pango.py</name>
-						<rows>148</rows>
+						<name>build/gen-file-list-pango.py</name>
+						<rows>155</rows>
 					</file>
 					<file>
 						<name>pango/pangowin32-fontmap.c</name>
@@ -4764,6 +4786,10 @@
 					</file>
 					<file>
 						<name>pango/pango-ot-info.c</name>
+						<rows>1</rows>
+					</file>
+					<file>
+						<name>modules/basic/basic-win32.c</name>
 						<rows>1</rows>
 					</file>
 				</files>
@@ -4843,16 +4869,16 @@
 						<rows>18</rows>
 					</file>
 					<file>
+						<name>pango/pango-modules.h</name>
+						<rows>6</rows>
+					</file>
+					<file>
 						<name>pango/pango-coverage.c</name>
 						<rows>3</rows>
 					</file>
 					<file>
 						<name>pango/pango-attributes.c</name>
 						<rows>3</rows>
-					</file>
-					<file>
-						<name>pango/pango-modules.h</name>
-						<rows>2</rows>
 					</file>
 					<file>
 						<name>pango/pango-layout.h</name>
@@ -4996,7 +5022,7 @@
 					</file>
 					<file>
 						<name>pango/pango-markup.c</name>
-						<rows>978</rows>
+						<rows>976</rows>
 					</file>
 					<file>
 						<name>pango/break.c</name>
@@ -5027,8 +5053,8 @@
 						<rows>74</rows>
 					</file>
 					<file>
-						<name>pango/pango-tabs.h</name>
-						<rows>41</rows>
+						<name>pango/pango-break.h</name>
+						<rows>42</rows>
 					</file>
 				</files>
 			</author>
@@ -5141,6 +5167,16 @@
 					<file>
 						<name>pango/pango-attributes.c</name>
 						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Jehan</name>
+				<gravatar>http://www.gravatar.com/avatar/0f3f9463c8601bcb62aa114c5ee58ca9?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pango-markup.c</name>
+						<rows>4</rows>
 					</file>
 				</files>
 			</author>
@@ -5286,7 +5322,7 @@
 					</file>
 					<file>
 						<name>pango/pangocoretext.c</name>
-						<rows>200</rows>
+						<rows>201</rows>
 					</file>
 					<file>
 						<name>pango/pangocairo-coretextfont.c</name>
@@ -5414,7 +5450,7 @@
 					</file>
 					<file>
 						<name>pango/pango-utils.c</name>
-						<rows>32</rows>
+						<rows>30</rows>
 					</file>
 					<file>
 						<name>pango/pangoft2-fontmap.c</name>
@@ -5440,7 +5476,7 @@
 				<files>
 					<file>
 						<name>pango/pango-attributes.c</name>
-						<rows>9</rows>
+						<rows>8</rows>
 					</file>
 					<file>
 						<name>pango/pangoxft-font.c</name>
@@ -5558,6 +5594,10 @@
 						<name>pango/pango-utils.c</name>
 						<rows>12</rows>
 					</file>
+					<file>
+						<name>pango/pango-attributes.c</name>
+						<rows>5</rows>
+					</file>
 				</files>
 			</author>
 			<author>
@@ -5571,6 +5611,16 @@
 					<file>
 						<name>pango/fonts.c</name>
 						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Philip Withnall</name>
+				<gravatar>http://www.gravatar.com/avatar/b241a1ea14df729e34f2a233eacc6972?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>pango/pango-utils.c</name>
+						<rows>8</rows>
 					</file>
 				</files>
 			</author>
@@ -5808,7 +5858,7 @@
 					</file>
 					<file>
 						<name>modules/basic/basic-win32.c</name>
-						<rows>604</rows>
+						<rows>603</rows>
 					</file>
 					<file>
 						<name>pango/pangowin32-fontcache.c</name>
@@ -5845,14 +5895,15 @@
 	<extensions>
 		<message>The extensions below were found in the repository history</message>
 		<used>
+			<extension>cc</extension>
 			<extension>py</extension>
 			<extension>c</extension>
+			<extension>hh</extension>
 			<extension>h</extension>
 		</used>
 		<unused>
 			<extension>GPL</extension>
 			<extension>ac</extension>
-			<extension>cc</extension>
 			<extension>modules</extension>
 			<extension>vsprops</extension>
 			<extension>am</extension>
@@ -5887,14 +5938,14 @@
 			<extension>C</extension>
 			<extension>docs</extension>
 			<extension>doap</extension>
-			<extension>bat</extension>
 			<extension>vspropsin</extension>
-			<extension>hh</extension>
 			<extension>bdf</extension>
 			<extension>propsin</extension>
 			<extension>vcxproj</extension>
+			<extension>mak</extension>
 			<extension>FTL</extension>
 			<extension>types</extension>
+			<extension>bat</extension>
 			<extension>TXT</extension>
 			<extension>utf</extension>
 			<extension>vcproj</extension>
@@ -5907,11 +5958,11 @@
 			<extension>win32</extension>
 			<extension>sln</extension>
 			<extension>sh</extension>
-			<extension>vcxprojin</extension>
+			<extension>def</extension>
 			<extension>y</extension>
 			<extension>eps</extension>
 			<extension>vcprojin</extension>
-			<extension>def</extension>
+			<extension>vcxprojin</extension>
 		</unused>
 	</extensions>
 </gitinspector>
