@@ -1,5 +1,3 @@
-Contributing
-============
 This documentation covers how to contribute to gitinspector. If you want to contribute to gitinspector, there are many ways to help; writing documentation, adding translations and contributing code in the form of new features or bug fixes. Any help is appreciated.
 
 ## Contributing documentation

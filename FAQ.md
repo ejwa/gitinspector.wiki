@@ -1,5 +1,3 @@
-FAQ
-===
 This document defines a list of some frequently asked questions from users of gitinspector. If you can't find your question in this list, there might very well be an [issue available](https://github.com/ejwa/gitinspector/issues) in the issue tracker that discusses it.
 
 ----

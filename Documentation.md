@@ -1,6 +1,4 @@
-Documentation
-=============
-Documentation covering gitinspector, it's options and how to use them.
+This document covers the features of gitinspector, it's options and how to use them.
 
 ## Requirements
   * Git executable defined somewhere in your PATH, otherwise gitinspector will not be able to run git.
