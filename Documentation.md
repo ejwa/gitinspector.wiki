@@ -22,7 +22,7 @@ The gitinspector script itself accepts a number of options that modifies it's be
 | -f, --file-types=EXTENSIONS || A comma separated list of file extensions to include when computing statistics. The default file extensions used are: *java,c,cpp,h,hpp,py,glsl,rb,js,sql* |
 | -F, --format=FORMAT | **> 0.2.0** | Defines in which format output should be generated; the default format is *"text"* and the available formats are: *html,htmlembedded,text,xml*. Refer to [Output Formats](#supported-output-formats-new-since-020) section for more information about each format available. |
 | --grading[=BOOL] | **> 0.2.0** | Show statistics and information in a way that is formatted for grading of student project; this is the same as supplying *-HlmrTw*. |
-| -H, --hard[=BOOL] || Track rows and look for duplicates harder. In essence, this passes additional -C (and -M) options to the git executable. |
+| -H, --hard[=BOOL] || Track rows and look for duplicates harder. In essence, this passes additional *-C* (and *-M*) options to the git executable. |
 | -l, --list-file-types[=BOOL] || List all the file extensions available in the current branch of the repository. This can be very useful when you want to check what extensions are available in the repository. These can later be passed to gitinspector using the *-f* or *--file-types* options. |
 | -L, --localize-output[=BOOL] | **> 0.3.0** | By default; the generated statistics are always in English. This flag localizes the generated output to the selected system language if a translation is available. |
 | -m, --metrics[=BOOL] || Include checks for certain metrics during the analysis of commits. |
