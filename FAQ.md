@@ -27,7 +27,7 @@ A: This is normal and probably means that someone else in the development team m
 
 **Q: How do I tell gitinspector to pass it's output to a file instead of the terminal? This would be very useful when outputting HTML. There doesn't seem to be any command-line parameter for this?**
 
-A: There isn't. You can just use the terminal to redirect stdout to a file. This can be done in most terminals by supplying ">". For example; passing the command "gitinspector -F html /path/to/git/repo > statistics.html" would write the gitinspector HTML output to the file "statistics.html" in the current directory.
+A: There isn't. You can just use the terminal to redirect stdout to a file. This can be done in most terminals by supplying ">". For example; passing the command *"gitinspector -F html /path/to/git/repo > statistics.html"* would write the gitinspector HTML output to the file *"statistics.html"* in the current directory.
 
 ----
 
