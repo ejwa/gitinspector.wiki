@@ -31,7 +31,7 @@ A: There isn't. You can just use the terminal to redirect stdout to a file. This
 
 ----
 
-**Q: When running gitinspector; i get a UnicodeEncodeError exception.**
+**Q: When running gitinspector; I get a UnicodeEncodeError exception.**
 
 A: This usually means that your terminal has an incompatible encoding configured that is unable to print out the characters being sent to it by gitinspector. See issue 9 for more information on this topic. Redirecting the output of gitinspector to a file should also solve the issue.
 
