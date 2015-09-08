@@ -1,4 +1,4 @@
-Statistical information for the repository 'pango' was gathered on 2015/09/01.
+Statistical information for the repository 'pango' was gathered on 2015/09/08.
 The following historical commit information, by author, was found in the
 repository:
 
@@ -12,7 +12,7 @@ Alessandro Pignotti              9            52             35            0.02
 Alex Larsson                    11           186             74            0.06
 Alexander Larsson               25         11778           8381            4.65
 Anders Carlsson                  5          1634              9            0.38
-Behdad Esfahbod               1369         79939         111017           44.05
+Behdad Esfahbod               1372         79957         111021           44.05
 Benjamin Otte                    4           615            601            0.28
 Carl Worth                       1             3              1            0.00
 Changwoo Ryu                    15           677            281            0.22
@@ -21,7 +21,7 @@ Chookij Vanatham                11          3450            720            0.96
 Chris Wilson                     2           132             75            0.05
 Christian Persch                 2            40            153            0.04
 Christopher Blizzard             3           419             25            0.10
-Chun-wei Fan                     7           348             16            0.08
+Chun-wei Fan                     8           350             18            0.08
 Cody Russell                     2             4              1            0.00
 Colin Walters                    5            62             16            0.02
 Darin Adler                      4            57             63            0.03
@@ -60,7 +60,7 @@ Martin Baulig                    2             4              1            0.00
 Matej Knopp                      1             4              6            0.00
 Mathias Hasselmann               3            29              5            0.01
 Matt Wilson                      2            10              8            0.00
-Matthias Clasen                 89          3615           1233            1.12
+Matthias Clasen                 91          3617           1235            1.12
 Matthias Warkus                  1             1              1            0.00
 Max                              2             4              1            0.00
 Michael Vogt                     1             2              2            0.00
@@ -93,73 +93,73 @@ Below are the number of rows from each author that have survived and are still
 intact in the current revision:
 
 Author                     Rows      Stability          Age       % in comments
-Akira TAGOH                   3          100.0         18.2                0.00
-Alberto Ruiz                157           69.5         51.9              100.00
-Alessandro Pignotti          32           61.5         51.0                6.25
-Alexander Larsson          1690           14.3        133.1               10.77
-Anders Carlsson              70            4.3        117.0               10.00
-Behdad Esfahbod           21463           26.8         83.2               28.26
-Benjamin Otte               608           98.9         33.3                0.49
-Carl Worth                    3          100.0        124.7                0.00
-Chris Wilson                 66           50.0         78.7               12.12
-Christian Persch             39           97.5         87.0                0.00
-Christopher Blizzard        286           68.3        135.9               32.52
-Chun-wei Fan                327           94.0         31.5                7.03
-Cody Russell                  4          100.0          9.9                0.00
-Colin Walters                19           30.6         45.8               63.16
-Darin Adler                  19           33.3        162.6                0.00
-Dominic Lachowicz             1          100.0         90.4                0.00
-Dov Grobgeld                 10            1.2        163.2              100.00
-Elliot Lee                   43           21.5        179.1                9.30
-Emmanuele Bassi               1           25.0         14.0              100.00
-Eric Mader                    2            0.1        159.6                0.00
-Evan Nemerson               353           92.7         22.1               99.15
-Fabian Groffen                1          100.0         38.2                0.00
-Federico Mena Quinte         16            0.2        117.2                6.25
-Hans Breuer                 600           46.5        162.7               11.83
-Havoc Pennington           4837           60.0        177.0               18.79
-James Henstridge             41           33.3        169.5               17.07
-Jasper St. Pierre           114           63.0         37.1               30.70
-Javier Jardón                86           64.2         51.6                8.14
-Jean Brefort                  1          100.0        119.3                0.00
-Jehan                         4           80.0         23.7                0.00
-Jody Goldberg                13           59.1        134.9               15.38
-Johan Dahlin                 78           72.2         85.4                8.97
-John (J5) Palmieri           10           32.3         54.1              100.00
-John Ralls                  107           75.9         47.3                3.74
-Jonathan Blandford          100           93.5        179.5               17.00
-José Aliste                   2          100.0         27.7              100.00
-Kalev Lember                  1          100.0         49.3                0.00
-Keith Packard                11           35.5        125.2                0.00
-Khaled Hosny                 80           48.5          3.7               58.75
-Kristian Rietveld          2684           65.1         52.9                7.75
-Laszlo Pandy                  6          100.0         54.4              100.00
-Manish Singh                179           64.4        136.9                2.79
-Matej Knopp                   3           75.0         50.7                0.00
-Mathias Hasselmann           20           69.0         99.5               20.00
-Matthias Clasen            2551           70.6         39.3               23.13
-Max                           4          100.0         10.0                0.00
-Morten Welinder               9           69.2        140.3                0.00
-Murray Cumming                2           66.7        110.9               50.00
-Noah Levitt                 660           68.5        139.8               23.48
-Owen Taylor               25407           26.7        136.0               27.63
-Owen W. Taylor               15           68.2         48.6                0.00
-Padraig O'Briain             11           73.3        163.8               36.36
-Paolo Borelli                 3          100.0         56.4              100.00
-Pavel Holejsovsky            28          100.0         38.6              100.00
-Philip Withnall               8          100.0         20.7                0.00
-Richard Hult                 58            8.6         98.8               15.52
-Robert Brady                  1            0.0        177.5              100.00
-Roozbeh Pournader            52           25.2        109.5               63.46
-Ryan Lortie                  36           92.3         50.4                0.00
-Sebastian Dröge               9           69.2         20.9                0.00
-Sebastian Wilhelmi           37          112.1        177.3                5.41
-Soeren Sandmann              61           53.0        147.6               22.95
-Sven Herzberg                14           82.4         84.3              100.00
-Sven Neumann                201           34.2        153.6               24.38
-Tim Janik                     3            7.7        169.7                0.00
-Tor Lillqvist              3923           30.6        144.4               10.73
-Wouter Bolsterlee             4           40.0         90.8              100.00
+Akira TAGOH                   3          100.0         18.7                0.00
+Alberto Ruiz                157           69.5         52.4              100.00
+Alessandro Pignotti          32           61.5         51.5                6.25
+Alexander Larsson          1690           14.3        133.5               10.77
+Anders Carlsson              70            4.3        117.5               10.00
+Behdad Esfahbod           21480           26.9         83.6               28.24
+Benjamin Otte               608           98.9         33.7                0.49
+Carl Worth                    3          100.0        125.2                0.00
+Chris Wilson                 66           50.0         79.1               12.12
+Christian Persch             39           97.5         87.4                0.00
+Christopher Blizzard        286           68.3        136.4               32.52
+Chun-wei Fan                329           94.0         31.8                6.99
+Cody Russell                  4          100.0         10.4                0.00
+Colin Walters                19           30.6         46.3               63.16
+Darin Adler                  19           33.3        163.1                0.00
+Dominic Lachowicz             1          100.0         90.8                0.00
+Dov Grobgeld                 10            1.2        163.7              100.00
+Elliot Lee                   43           21.5        179.6                9.30
+Emmanuele Bassi               1           25.0         14.5              100.00
+Eric Mader                    2            0.1        160.0                0.00
+Evan Nemerson               353           92.7         22.6               99.15
+Fabian Groffen                1          100.0         38.6                0.00
+Federico Mena Quinte         16            0.2        117.6                6.25
+Hans Breuer                 600           46.5        163.2               11.83
+Havoc Pennington           4837           60.0        177.4               18.79
+James Henstridge             41           33.3        170.0               17.07
+Jasper St. Pierre           114           63.0         37.6               30.70
+Javier Jardón                86           64.2         52.1                8.14
+Jean Brefort                  1          100.0        119.8                0.00
+Jehan                         4           80.0         24.1                0.00
+Jody Goldberg                13           59.1        135.3               15.38
+Johan Dahlin                 78           72.2         85.8                8.97
+John (J5) Palmieri           10           32.3         54.6              100.00
+John Ralls                  107           75.9         47.7                3.74
+Jonathan Blandford          100           93.5        180.0               17.00
+José Aliste                   2          100.0         28.1              100.00
+Kalev Lember                  1          100.0         49.8                0.00
+Keith Packard                11           35.5        125.7                0.00
+Khaled Hosny                 79           47.9          4.2               59.49
+Kristian Rietveld          2684           65.1         53.4                7.75
+Laszlo Pandy                  6          100.0         54.8              100.00
+Manish Singh                179           64.4        137.3                2.79
+Matej Knopp                   3           75.0         51.2                0.00
+Mathias Hasselmann           20           69.0        100.0               20.00
+Matthias Clasen            2555           70.6         39.7               23.09
+Max                           4          100.0         10.4                0.00
+Morten Welinder               9           69.2        140.8                0.00
+Murray Cumming                2           66.7        111.4               50.00
+Noah Levitt                 660           68.5        140.3               23.48
+Owen Taylor               25399           26.7        136.4               27.64
+Owen W. Taylor               15           68.2         49.1                0.00
+Padraig O'Briain             11           73.3        164.2               36.36
+Paolo Borelli                 3          100.0         56.8              100.00
+Pavel Holejsovsky            28          100.0         39.1              100.00
+Philip Withnall               8          100.0         21.2                0.00
+Richard Hult                 58            8.6         99.2               15.52
+Robert Brady                  1            0.0        178.0              100.00
+Roozbeh Pournader            52           25.2        110.0               63.46
+Ryan Lortie                  36           92.3         50.9                0.00
+Sebastian Dröge               9           69.2         21.3                0.00
+Sebastian Wilhelmi           37          112.1        177.8                5.41
+Soeren Sandmann              61           53.0        148.1               22.95
+Sven Herzberg                14           82.4         84.8              100.00
+Sven Neumann                201           34.2        154.1               24.38
+Tim Janik                     3            7.7        170.2                0.00
+Tor Lillqvist              3923           30.6        144.9               10.73
+Wouter Bolsterlee             4           40.0         91.3              100.00
 
 The following history timeline has been gathered from the repository:
 
@@ -540,11 +540,12 @@ Kristian Rietveld                                              +
 Matthias Clasen       +++++++++   --++++++                     .          . 
 Modified Rows:                1       1009       2875        414        140 
 
-Author                  2015-07    2015-08 
-Behdad Esfahbod                      -++++ 
-Khaled Hosny                             . 
-Matthias Clasen        --++++++   ++++++++ 
-Modified Rows:                4        644 
+Author                  2015-07    2015-08    2015-09 
+Behdad Esfahbod                      -++++   -+++++++ 
+Chun-wei Fan                                        . 
+Khaled Hosny                             .            
+Matthias Clasen        --++++++   ++++++++          . 
+Modified Rows:                4        644         30 
 
 The following files are suspiciously big (in order of severity):
 pango/pango-layout.c (4898 estimated lines of code)
@@ -570,7 +571,7 @@ pango/pango-utils.c (670 estimated lines of code)
 pango/pangoft2-render.c (614 estimated lines of code)
 tests/testattributes.c (603 estimated lines of code)
 pango/pango-language.c (595 estimated lines of code)
-pango/pango-glyph-item.c (572 estimated lines of code)
+pango/pango-glyph-item.c (580 estimated lines of code)
 pango/ellipsize.c (570 estimated lines of code)
 examples/cairotwisted.c (529 estimated lines of code)
 pango/pangoft2.c (519 estimated lines of code)
@@ -597,7 +598,7 @@ pango/pangocairo-font.c (173 in cyclomatic complexity)
 pango-view/viewer-render.c (164 in cyclomatic complexity)
 pango/pangocairo-render.c (163 in cyclomatic complexity)
 pango/pango-language.c (163 in cyclomatic complexity)
-pango/pango-glyph-item.c (155 in cyclomatic complexity)
+pango/pango-glyph-item.c (159 in cyclomatic complexity)
 pango/ellipsize.c (139 in cyclomatic complexity)
 examples/cairotwisted.c (137 in cyclomatic complexity)
 pango/pangoft2.c (128 in cyclomatic complexity)
@@ -716,6 +717,7 @@ Chun-wei Fan is mostly responsible for:
    155 build/gen-file-list-pango.py
    142 pango/pangowin32-fontmap.c
      4 pango/break.c
+     2 pango/pango-renderer.c
      1 pango/pangowin32-shape.c
      1 pango/pangowin32-private.h
      1 pango/pango-ot-info.c
@@ -860,7 +862,7 @@ Khaled Hosny is mostly responsible for:
     12 pango/pango-utils.h
      8 pango/mini-fribidi/fribidi.c
      7 pango/pango-layout.c
-     3 pango/pangofc-shape.c
+     2 pango/pangofc-shape.c
      2 pango/pango-utils.c
      1 pango-view/viewer-render.c
 
@@ -905,7 +907,7 @@ Matthias Clasen is mostly responsible for:
     71 tests/test-font.c
     65 tests/testcolor.c
     58 tests/testboundaries_ucd.c
-    33 pango/pango-renderer.c
+    35 pango/pango-renderer.c
 
 Max is mostly responsible for:
      4 pango/pangowin32.c
@@ -932,7 +934,7 @@ Noah Levitt is mostly responsible for:
 Owen Taylor is mostly responsible for:
   2471 pango/pango-layout.c
   1118 pango/pango-attributes.c
-   859 pango/pango-renderer.c
+   856 pango/pango-renderer.c
    813 pango/pangofc-fontmap.c
    790 pango/pango-context.c
    763 pango/fonts.c

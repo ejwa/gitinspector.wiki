@@ -1,4 +1,4 @@
-Statistical information for the repository 'django' was gathered on 2015/09/01.
+Statistical information for the repository 'django' was gathered on 2015/09/08.
 The following historical commit information, by author, was found in the
 repository:
 
@@ -7,7 +7,7 @@ Aaron France                     2            75             17            0.01
 Abhaya Agarwal                   2            41              3            0.00
 Abraham Martin                   1             8              0            0.00
 Adam Alton                       1             7              4            0.00
-Adam Avramov                     2            58             88            0.02
+Adam Avramov                     2            58             88            0.01
 Adam Brenecki                    1            36              6            0.00
 Adam Chainz                      8           214             25            0.02
 Adam DePue                       1            20              0            0.00
@@ -15,11 +15,11 @@ Adam Haney                       1             1              1            0.00
 Adam Taylor                      1            28             28            0.01
 Adam Wentz                       1             8              3            0.00
 Adam Zapletal                    2            79             19            0.01
-Adrian Holovaty               1616         67778          35201           10.60
+Adrian Holovaty               1616         67778          35201           10.55
 Adrien Lemaire                   1            32             32            0.01
 Akis Kesoglou                    4           405             61            0.05
 Alain IVARS                      1            87             53            0.01
-Alasdair Nicol                  15          1233            666            0.20
+Alasdair Nicol                  15          1233            666            0.19
 Albert Wang                      1            31              7            0.00
 Alejandro Gómez                  1            33              1            0.00
 Aleksander Budzinski             1             4              2            0.00
@@ -27,7 +27,7 @@ Aleksandra Sendecka              2            45              1            0.00
 Alex Becker                      1            89              5            0.01
 Alex Couper                      1           132              3            0.01
 Alex Cucu                        1            14              1            0.00
-Alex Gaynor                    363         16858          13656            3.14
+Alex Gaynor                    363         16858          13656            3.13
 Alex Hill                       11           709            276            0.10
 Alex Vidal                       1             1              1            0.00
 Alex Wilson                      1             6              0            0.00
@@ -35,6 +35,7 @@ Alexander Schepanovs             1             3              0            0.00
 Alexander Shchapov               2           156            144            0.03
 Alexander Sosnovskiy             1            82             12            0.01
 Alexandr Shurigin                1             6              1            0.00
+Alexandre Pocquet                1            35              6            0.00
 Alexey Boriskin                  5            87             34            0.01
 Alexey Sveshnikov                1             1              1            0.00
 Alexey Voronov                   1             8              0            0.00
@@ -52,8 +53,8 @@ Andrei Antoukh                   3           379             19            0.04
 Andrei Kulakov                   4           175             35            0.02
 Andrei Picus                     1             1              1            0.00
 Andrew Clark                     1            17              2            0.00
-Andrew Godwin                  344         15219           3143            1.89
-Andrew Gorcester                 4           452             83            0.06
+Andrew Godwin                  344         15219           3143            1.88
+Andrew Gorcester                 4           452             83            0.05
 Andrew Jesaitis                  6            28             31            0.01
 Andrew Pinkham                   2            41              5            0.00
 Andrew Torpedov                  1            24              9            0.00
@@ -67,7 +68,7 @@ Andy Chosak                      1            45              5            0.01
 Andy McKay                       1            24              1            0.00
 Anentropic                       1            82              2            0.01
 Anoop Thomas Mathew              1            10              6            0.00
-Anssi Kääriäinen               321         14581           8185            2.34
+Anssi Kääriäinen               321         14581           8185            2.33
 Antoine Catton                   1            14              0            0.00
 Anton Baklanov                   5           136             13            0.02
 Anton Danilchenko                1             4              7            0.00
@@ -88,9 +89,9 @@ Athena                           1            12              4            0.00
 Aviral Dasgupta                  2            20              5            0.00
 Axel Haustant                    1            26              2            0.00
 Axel Hecht                       1             1              1            0.00
-Aymeric Augustin              1006         31748          36321            7.01
+Aymeric Augustin              1012         31812          36373            6.98
 Baptiste Darthenay               2            54              2            0.01
-Baptiste Mispelon              103          2334           1129            0.36
+Baptiste Mispelon              103          2334           1129            0.35
 Bartolomé Sánchez                1            36             10            0.00
 Bas Peschier                    14           399            132            0.05
 Baylee Feore                     1             1              1            0.00
@@ -115,13 +116,13 @@ Brendon Crawford                 1             7              3            0.00
 Brian Galey                      2            11              8            0.00
 Brian Holdefehr                  1            95              1            0.01
 Brian King                       1           116              1            0.01
-Brian Rosner                    99          9841           4106            1.44
+Brian Rosner                    99          9841           4106            1.43
 Browniebroke                     1           134            144            0.03
 Bruno Ribeiro da Sil             1             3              0            0.00
 CHI Cheng                        2            18              6            0.00
-Caio Ariede                      5           107             20            0.01
+Caio Ariede                      6           119             20            0.01
 Caleb Smith                      1            22              0            0.00
-Carl Meyer                     140          7132           3320            1.08
+Carl Meyer                     140          7132           3320            1.07
 Carny Cheng                      1            15              0            0.00
 Caroline Simpson                 1            80              0            0.01
 Carson Gee                       1            18              0            0.00
@@ -142,7 +143,7 @@ Christopher Adams                2           213             18            0.02
 Christopher Babiak               1            48              6            0.01
 Christopher Luc                  2            31              1            0.00
 Christopher Medrela              7           414            112            0.05
-Claude Paroz                   995         40580          32666            7.54
+Claude Paroz                   995         40580          32666            7.50
 Cole Maclean                     1            14              3            0.00
 Colin Wood                       1            14              1            0.00
 Collin Anderson                 27           627            392            0.10
@@ -220,7 +221,7 @@ Fabio Rueda                      1             1              1            0.00
 Fabrizio Ettore Mess             1            25              2            0.00
 Federico Frenguelli              1             2              0            0.00
 Filipa Andrade                   1             4              0            0.00
-Flavio Curella                   9          1847            930            0.29
+Flavio Curella                   9          1847            930            0.28
 Florian Apolloner              151          2908           2751            0.58
 Florian Hahn                     6           237             22            0.03
 Francisco Albarran               1            35              9            0.00
@@ -231,7 +232,7 @@ Gabriel Muñumel                  2            90             67            0.02
 Gagaro                           2            18              2            0.00
 Garry Polley                     1            26              4            0.00
 Gary Wilson Jr                 207          5556           5547            1.14
-Gavin Wahl                       8           289             81            0.04
+Gavin Wahl                       9           306             95            0.04
 Georg Bauer                     70           583            219            0.08
 George Brocklehurst              1             2              1            0.00
 George Hickman                   1            14              3            0.00
@@ -270,9 +271,9 @@ Ion Scerbatiuc                   2            78             22            0.01
 Jaap Roes                        7           229            184            0.04
 Jacob Burch                      3            85             36            0.01
 Jacob Haslehurst                 1             7              0            0.00
-Jacob Kaplan-Moss              636         34299          15596            5.14
+Jacob Kaplan-Moss              636         34299          15596            5.11
 Jacob R. Rothenbuhle             1            49              1            0.01
-Jakub Gocławski                  2            43             15            0.01
+Jakub Gocławski                  3            57             20            0.01
 Jakub Roztocil                   1            47              2            0.01
 James Aylett                     1             0              1            0.00
 James Bennett                   57           581            126            0.07
@@ -282,7 +283,7 @@ Jan Pazdziora                    2            49              3            0.01
 Jani Tiainen                     2            10              5            0.00
 Jann Kleen                       1            36              3            0.00
 Jannis                           1             1              1            0.00
-Jannis Leidel                  598         39072          10007            5.05
+Jannis Leidel                  598         39072          10007            5.03
 Jarek Zgoda                      1             1              1            0.00
 Jason Hobbs                      1            17              8            0.00
 Jason Hoos                       1            85              4            0.01
@@ -328,6 +329,7 @@ Josh Mize                        1             4              0            0.00
 Josh Schneier                    3            26              7            0.00
 Josh Smeaton                    31          5339           1753            0.73
 Joshua "jag" Ginsber             1             6              3            0.00
+Joshua Kehn                      2            36             19            0.01
 José L. Patiño                   1           134             98            0.02
 José Padilla                     1             7              1            0.00
 Jozef Knaperek                   1             9              3            0.00
@@ -337,8 +339,8 @@ Julen Ruiz Aizpuru               1            18              6            0.00
 Julia Matsieva                   1            51              1            0.01
 Julian Bez                       1            63              2            0.01
 Julian Wachholz                  1             9              3            0.00
-Julien Phalip                  135          8167           2374            1.09
-Justin Bronn                   236         25340           5636            3.19
+Julien Phalip                  135          8167           2374            1.08
+Justin Bronn                   236         25340           5636            3.17
 Justin Caratzas                  1            60              3            0.01
 Justin Hamade                    2            48             34            0.01
 Justin Michalicek                2           120              6            0.01
@@ -346,14 +348,14 @@ JustinTArthur                    1             5              4            0.00
 Jürno Ader                       1            61              3            0.01
 Kai Richard Koenig               2            32              1            0.00
 Kamil Braun                      1            88              7            0.01
-Karen Tracey                   187          4889           1017            0.61
+Karen Tracey                   187          4889           1017            0.60
 Karl Hobley                      2           107             13            0.01
 Karol Duleba                     1             5              4            0.00
 Karol Sikora                     2           142             23            0.02
 Kaspars Sprogis                  1            18             13            0.00
 Kathryn Killebrew                1            38             18            0.01
 Kent Hauser                      1             5              1            0.00
-Keryn Knight                     5           193              9            0.02
+Keryn Knight                     6           266             13            0.03
 Kevin Christopher He             6           241            140            0.04
 Kirill Fomichev                  1            72              4            0.01
 Kirill Zaitsev                   1             1              0            0.00
@@ -371,7 +373,7 @@ Lennart Regebro                  1            20              3            0.00
 Levi Gross                       2             2              3            0.00
 Liav Koren                       1            66             27            0.01
 Loek van Gent                    4           335             80            0.04
-Loic Bistuer                   140         10420           5621            1.65
+Loic Bistuer                   140         10420           5621            1.64
 Loic Raucy                       1            11              4            0.00
 Lovas Bence                      1            20              2            0.00
 Luan Pablo                       1            63              1            0.01
@@ -383,16 +385,16 @@ Luis Visintini                   1            19              0            0.00
 Lukas Hetzenecker                1            10              1            0.00
 Lukas Klein                      1            15              2            0.00
 Lukasz Balcerzak                 2           120              5            0.01
-Luke Plant                     321         13956           4461            1.90
+Luke Plant                     321         13956           4461            1.89
 M Nasimul Haque                  1           134              0            0.01
 Malcolm Box                      2            16             10            0.00
-Malcolm Tredinnick            1222         39618          12130            5.33
+Malcolm Tredinnick            1222         39618          12130            5.30
 Malte Beckmann                   2           238            154            0.04
 Marc Aymerich                    1             5              1            0.00
 Marc Egli                        1            37              0            0.00
 Marc Neuwirth                    1            11             11            0.00
 Marc Sibson                      1             1              1            0.00
-Marc Tamlyn                     61          5501           1351            0.71
+Marc Tamlyn                     61          5501           1351            0.70
 Marcin Biernat                   2            55              2            0.01
 Marcin Sokół                     1             1              1            0.00
 Marco Buttu                      1            25              3            0.00
@@ -403,7 +405,7 @@ Mark Huang                       1            22              1            0.00
 Mark Lavin                       2            78              5            0.01
 Markus Amalthea Magn             7           192             36            0.02
 Markus Bertheau                  2            19              4            0.00
-Markus Holtermann               92          6828           2271            0.94
+Markus Holtermann               92          6828           2271            0.93
 Marten Kenbeek                  21           929            182            0.11
 Martey Dodoo                     1             2              4            0.00
 Marti Raudsepp                   2             4              4            0.00
@@ -428,8 +430,8 @@ Matthew Tretter                  2           109             96            0.02
 Matthew Wilkes                   2            39              0            0.00
 Matthew Wood                     1            66             23            0.01
 Max Burstein                     1             1              1            0.00
-Maxime Lorant                    3            53            125            0.02
-Maxime Turcotte                  4           354             84            0.05
+Maxime Lorant                    4            59            131            0.02
+Maxime Turcotte                  4           354             84            0.04
 Mel Collins                      1            26              0            0.00
 Michael Angeletti                4            44              5            0.01
 Michael Blatherwick              3            74             54            0.01
@@ -464,13 +466,13 @@ Ned Batchelder                   1            19              3            0.00
 Ng Zhi An                        1            34              2            0.00
 Nicholas Serra                   1             2              2            0.00
 Nick Bruun                       2            23              7            0.00
-Nick Pope                        1            47              2            0.01
+Nick Pope                        2            49              4            0.01
 Nick Presta                      1           103             16            0.01
 Nick Sandford                   10           412             89            0.05
 Niclas Olofsson                  2           177             13            0.02
 Nicola Larosa                    1            35             12            0.00
 Niels Kouwenhoven                1            10              7            0.00
-Nik Nyby                         2             6              7            0.00
+Nik Nyby                         3            57             15            0.01
 Nikolaus Schlemm                 2             1              8            0.00
 Noam                             1            16              4            0.00
 Not Carl                         2             7              8            0.00
@@ -492,7 +494,7 @@ Patrick Robertson                1             0              3            0.00
 Patryk Zawadzki                  3           291            103            0.04
 Paul Collins                     1            52              1            0.01
 Paul McMillan                   36          1202            283            0.15
-Pavel Shpilev                    1           137              9            0.02
+Pavel Shpilev                    1           137              9            0.01
 Paweł Marczewski                 3            38              4            0.00
 Pedro Maltez                     1             1              1            0.00
 Peter Harley                     2           123             11            0.01
@@ -506,14 +508,14 @@ Piotr Pawlaczek                  1            49              4            0.01
 Piper Merriam                    2            33              0            0.00
 Pradeek                          1            15              1            0.00
 Preston Holmes                  32          1151            195            0.14
-Preston Timmons                 60         12218           7198            2.00
+Preston Timmons                 61         14488           9023            2.41
 Przemek Lewandowski              1            33             18            0.01
 R3v1L                            2             5              6            0.00
 Rafal Stozek                     1             1              1            0.00
 Raffaele Salmaso                 4           192             38            0.02
 Rainer Koirikivi                 3           298             14            0.03
 Rajiv Makhijani                  1            22              1            0.00
-Ramiro Morales                 334         10734           6098            1.73
+Ramiro Morales                 334         10734           6098            1.72
 Raphael Michel                   3            46              6            0.01
 Raphaël Barrois                  1            17              3            0.00
 Raul Cumplido                    1            18              0            0.00
@@ -542,7 +544,8 @@ Rogério Yokomizo                 1             1              1            0.00
 Rolf Jagerman                    1             8              4            0.00
 Rolo                             2            89             15            0.01
 Rudy Mutter                      2            63             13            0.01
-Russell Keith-Magee           1160         87517          50169           14.17
+Russell Keith-Magee           1160         87517          50169           14.10
+Ryan Hiebert                     1            14              1            0.00
 Ryan Kaskel                      5            83              6            0.01
 Rémy Sanchez                     1            74              0            0.01
 SaeX                             1             8              0            0.00
@@ -598,7 +601,7 @@ Thomas Stephenson                1            20             15            0.00
 Thomas Tanner                    4           289             56            0.04
 Tianyi Wang                      1           108              1            0.01
 Tillmann Karras                  1            47              1            0.00
-Tim Graham                     737         29119          39530            7.07
+Tim Graham                     747         29225          39554            7.04
 Tim Heap                         4            77              8            0.01
 Tim Martin                       1             7              1            0.00
 Tim Schaffer                     1            22              1            0.00
@@ -620,7 +623,7 @@ Tommy Beadle                     2            52              3            0.01
 Tomáš Ehrlich                    6           165             25            0.02
 Tony Zhu                         1            46             10            0.01
 Travis Swicegood                 6           261             29            0.03
-Trey Hunner                      3          4446            179            0.48
+Trey Hunner                      3          4446            179            0.47
 Tushar Bhatia                    1            49             79            0.01
 Tyler Ball                       1             2              2            0.00
 Tyler Garner                     1             1              1            0.00
@@ -639,7 +642,7 @@ Vishal Lal                       1             1              2            0.00
 Vlad Starostin                   1            14              2            0.00
 Vladimir A Filonov               1            98             19            0.01
 Vladimír Macek                   1            18             10            0.00
-Vlastimil Zíma                   4           123            106            0.02
+Vlastimil Zíma                   5           194            111            0.03
 Víðir Valberg Guðmun             5           188              3            0.02
 Walter Doekes                    1            57              1            0.01
 Warren Smith                     1            96             55            0.02
@@ -663,7 +666,7 @@ Yitzhak Clark                    1            18              1            0.00
 Yoong Kang Lim                   2            11              6            0.00
 Yosuke Yasuda                    1             5              1            0.00
 Yuri Kriachko                    1            21              6            0.00
-Zan Anderle                      2           132              7            0.01
+Zan Anderle                      4           293             17            0.03
 Zbigniew Siciarz                 4            78              7            0.01
 a1tus                            1            43              5            0.00
 amatellanes                      1            67              0            0.01
@@ -682,7 +685,7 @@ david                            1             4              0            0.00
 dpwrussell                       1            26              2            0.00
 e0ne                             4            60             10            0.01
 elena                            1             1              1            0.00
-elky                             2             6              6            0.00
+elky                             3            10             10            0.00
 ersran9                          4           114             66            0.02
 fako                             1             1              1            0.00
 foresmac                         1           128              7            0.01
@@ -714,7 +717,7 @@ qingfeng                         2            21              2            0.00
 ramast                           1             1              1            0.00
 risicle                          1             1              1            0.00
 rroskam                          1            25              0            0.00
-sarthakmeh                       1            26              1            0.00
+sarthakmeh                       2            69             24            0.01
 sdeprez                          1            36              5            0.00
 slollo                           1             1              1            0.00
 smallcode                        1            12             12            0.00
@@ -743,680 +746,682 @@ Below are the number of rows from each author that have survived and are still
 intact in the current revision:
 
 Author                     Rows      Stability          Age       % in comments
-Aaron France                 63           84.0         18.5                3.17
-Abhaya Agarwal               41          100.0          3.8               17.07
-Abraham Martin                5           62.5         13.2               20.00
-Adam Alton                    7          100.0          9.2                0.00
-Adam Avramov                 43           74.1         18.7                0.00
-Adam Brenecki                17           47.2          2.6               23.53
-Adam Chainz                 200           93.5          3.1               10.00
-Adam DePue                   21          105.0          9.8                4.76
-Adam Taylor                  28          100.0          7.3               96.43
-Adam Wentz                    4           50.0         29.3                0.00
-Adam Zapletal                79          100.0          4.2                5.06
-Adrian Holovaty            9884           14.6         87.3               13.22
-Adrien Lemaire               14           43.8         35.1               21.43
-Akis Kesoglou               265           65.4         17.1                8.68
-Alain IVARS                  84           96.6          5.3                2.38
-Alasdair Nicol              990           80.3         19.5                0.81
-Albert Wang                  21           67.7         23.0               14.29
-Alejandro Gómez              30           90.9         16.9               16.67
-Aleksander Budzinski          4          100.0         18.5                0.00
-Aleksandra Sendecka          30           66.7         30.2                6.67
-Alex Becker                 105          118.0          1.7               11.43
-Alex Couper                 126           95.5         25.4                5.56
-Alex Cucu                     4           28.6         30.1                0.00
-Alex Gaynor                5869           34.8         45.9                6.15
-Alex Hill                   665           93.8          5.8               12.33
-Alex Vidal                    1          100.0          6.4                0.00
-Alex Wilson                   6          100.0          4.6                0.00
-Alexander Shchapov           91           58.3          8.9                8.79
-Alexander Sosnovskiy         82          100.0          5.8                8.54
-Alexandr Shurigin             6          100.0         15.3                0.00
-Alexey Boriskin              51           58.6         30.8                0.00
-Alexey Sveshnikov             1          100.0          1.9                0.00
-Alexey Voronov                7           87.5         20.3               14.29
-Alisson                       1          100.0         29.6                0.00
-Aljosa Mohorovic             23           67.6         63.7                0.00
-Ana Krivokapic              145           85.3         17.3                8.97
-Anders Steinlein            166           83.0         17.9                6.63
-Andi Albrecht                39          100.0         15.5                0.00
-Andrea Crotti                 2          100.0         27.4              100.00
-Andrea Grandi                12           70.6          3.3               41.67
-Andreas Hug                  18           78.3         32.8               11.11
-Andreas Pelme               300           98.0          2.1                6.67
-Andreas Stocker               5          100.0         29.2               40.00
-Andrei Kulakov              157           89.7          5.3               14.01
-Andrew Clark                 16           94.1         26.2               25.00
-Andrew Godwin             10294           67.6         23.9               15.28
-Andrew Gorcester            210           46.5         22.2               20.48
-Andrew Jesaitis              25           89.3         29.3               12.00
-Andrew Pinkham               40           97.6          9.1               17.50
-Andrew Torpedov              21           87.5         12.5                9.52
-Andrews Medina                1          100.0         36.7                0.00
-Andrey Antukh               345         6900.0         38.4                3.19
-Andrey Maslov                27          100.0          8.3                3.70
-Andriy Sokolovskiy          946           86.8          5.8                6.45
-Andrzej Pragacz              13           68.4          9.5               15.38
-André Ericson                74           84.1         10.8                0.00
-Andy Chosak                  28           62.2         10.8                0.00
-Andy McKay                   24          100.0          3.7                0.00
-Anentropic                   66           80.5         23.1                6.06
-Anoop Thomas Mathew           9           90.0          4.6               22.22
-Anssi Kääriäinen           9716           66.6         23.2               12.95
-Antoine Catton               10           71.4         18.5               20.00
-Anton Baklanov               67           49.3         21.1               10.45
-Anton Danilchenko             4          100.0          5.7                0.00
-Anton I. Sipos               55          134.1         33.8               14.55
-Anton Novosyolov              5           83.3         10.4                0.00
-Antonio Garcia-Domin         27          100.0          4.1               11.11
-Antonis Christofides         60           82.2         21.2               28.33
-Antti Hirvonen               19           76.0         17.4                0.00
-Anubhav Joshi              1120           73.5         14.9                8.30
-Aric Coady                    5          100.0          4.1               20.00
-Arne Brodowski               18           64.3         19.2                0.00
-Aron Podrigal                78           96.3          7.2                0.00
-Artem Rizhov                 42           91.3         10.8               21.43
-Artis Avotins                29          100.0          4.2                0.00
-Artur Frysiak                 5           31.2         18.5                0.00
-Athena                        6           50.0         18.1                0.00
-Aviral Dasgupta              11           55.0         40.1               18.18
-Aymeric Augustin          18943           59.7         27.1                9.22
-Baptiste Darthenay           32           59.3         18.9                0.00
-Baptiste Mispelon          1680           72.0         22.2                8.51
-Bartolomé Sánchez            36          100.0         20.8               11.11
-Bas Peschier                362           90.7          9.0               10.50
-Baylee Feore                  1          100.0         11.8                0.00
-Ben Davis                    90           90.0         18.3               12.22
-Ben Reilly                   20           57.1         11.8                0.00
-Ben Spaulding                 5           55.6         30.8                0.00
-Benjamin Kagia               44           80.0         28.4                6.82
-Benjamin Wohlwend             5           41.7          5.9                0.00
-Berker Peksag               864           71.2         10.8                0.58
-Bertrand Bordage             29           85.3          6.5                0.00
-Beshr Kayali                  6           75.0         33.8                0.00
-Bo Lopker                    10           32.3          3.6               30.00
-Bojan Mihelac                41           95.3         29.9               14.63
-Boryslav Larin               24           96.0         21.9                8.33
-Bouke Haarsma               690           61.7         22.0               10.14
-Bozidar Benko                45           62.5         27.4                6.67
-Brad Walker                  25           80.6          9.5                0.00
-Brandon Taylor               12           92.3         10.8               25.00
-Brendan MacDonell             5           83.3         36.8                0.00
-Brendon Crawford              7          100.0         28.9                0.00
-Brian Galey                   6           54.5         35.1               33.33
-Brian Holdefehr              91           95.8         32.4                4.40
-Brian King                  111           95.7          2.9                5.41
-Brian Rosner               3110           31.6         80.5               11.54
-Browniebroke                 41           30.6         10.9               17.07
-CHI Cheng                     9           50.0         24.0               11.11
-Caio Ariede                 110          102.8          0.8               12.73
-Caleb Smith                  21           95.5         35.7                9.52
-Carl Meyer                 4360           61.1         40.6                9.82
-Carny Cheng                  14           93.3         29.5                0.00
-Caroline Simpson             75           93.8         16.6                0.00
-Carson Gee                   18          100.0          2.7               11.11
-Cesar Canassa                 1          100.0          1.6                0.00
-Chris Bailey                 65           95.6         18.6               15.38
-Chris Bainbridge              3          100.0          3.1                0.00
-Chris Beaven               1040           56.9         43.6               11.06
-Chris Khoo                    3           60.0         33.2                0.00
-Chris Lamb                   22          100.0          2.0                0.00
-Chris Lawlor                 28           68.3         36.6                0.00
-Chris Streeter                7           30.4         30.0                0.00
-Chris Wilson                 88           67.2         22.5                9.09
-Christian Metts               1          100.0         26.4                0.00
-Christoph Heer               10           62.5         13.2               20.00
-Christoph Sieghart           12           63.2         29.9               16.67
-Christopher Adams           168           78.9         19.6               14.29
-Christopher Babiak           40           83.3         23.1                5.00
-Christopher Luc              25           80.6          5.1               16.00
-Christopher Medrela         252           60.9         22.6                9.52
-Claude Paroz              23339           57.5         23.9                7.92
-Cole Maclean                 14          100.0          2.9                0.00
-Colin Wood                    8           57.1         14.0               12.50
-Collin Anderson             453           72.2          8.8               39.74
-Corey Farwell                 4          100.0          6.0                0.00
-Craig Blaszczyk              36           49.3         38.8                0.00
-Craig Oldford                18           85.7          4.6                0.00
-Craig de Stigter             25           80.6         15.1                8.00
-Curtis Maloney              834           76.9         21.5                4.44
-Daan Vielen                   7           87.5          9.5                0.00
-Damien Baty                   8          100.0         11.4               12.50
-Damien Nozay                 36           94.7         13.6                5.56
-Dan Johnson                  13           86.7         23.8               15.38
-Dan Loewenherz                3          100.0         30.6                0.00
-Dan Watson                   22           19.1          5.0               18.18
-Daniel Boeve                  8           88.9         23.8               25.00
-Daniel Hahler                15           65.2         15.3               26.67
-Daniel Hepper                45           83.3         38.8                8.89
-Daniel Langer                12          100.0         23.8                8.33
-Daniel Lindsley              33            8.0         27.3               39.39
-Daniel Neuhäuser            35          100.0         17.3                8.57
-Daniel Pyrathon            2346           69.7          9.6                6.99
-Daniel Roseman               51           83.6          1.7                0.00
-Daniel Wiesmann            1364           90.8          3.6               18.77
-Danilo Bargen                43           86.0         11.0               11.63
-Dave Hall                    43           86.0         20.1                9.30
-David Bannon                 33          100.0          2.9               21.21
-David Cramer                 21           53.8         31.6                0.00
-David D. Riddle               9           81.8          4.1               11.11
-David Danier                  2          100.0          4.4                0.00
-David Evans                   9          100.0         18.2                0.00
-David Fischer                24           70.6         19.6                8.33
-David Gibbons                32           48.5          0.4               25.00
-David Hoffman                 3           50.0         10.6                0.00
-David Robles                  1          100.0          7.4                0.00
-David Szotten                54           87.1         12.8                5.56
-David Wolever                27          100.0         14.7                3.70
-Davide Ceretti              281           91.2         11.2                0.36
-Dejan Noveski                49           89.1         14.8                0.00
-Deni Bertovic                13           81.2         27.5                0.00
-Denis Cornehl               193           82.1         10.6                5.18
-Denis Moskalets               6           75.0         20.9               33.33
-Deric Crago                  15           51.7         29.4               33.33
-Diederik van der Boo         47           83.9         29.6               38.30
-Diego Guimarães             107           81.7         10.0                4.67
-Dmitro                        2          100.0         18.4                0.00
-Dmitry Medvinsky             32           84.2         38.8                6.25
-Dmitry Shevchenko             1          100.0         36.5                0.00
-Dominic Rodger                7          100.0         20.7                0.00
-Don Kirkby                    1          100.0          6.3              100.00
-Donald Stufft               151           66.5         28.2               18.54
-Donggi Jung                   2          100.0          1.1                0.00
-Doug Beck                   348           96.4          7.6                8.05
-Duncan Parkes               116           96.7         12.4                8.62
-Eduardo Cereto Carva         14           93.3         35.1               14.29
-Edvinas Jurevicius           56          100.0          4.0                0.00
-Edward Henderson            149           93.7          4.5               13.42
-Edward Tjörnhammar           17           73.9         33.2               11.76
-Egor Semiguzov                1          100.0         14.9                0.00
-Eli Bendersky                 8           88.9         18.6               62.50
-Emil Stenström             111           64.5         28.3                2.70
-Emin Mastizada                1          100.0          7.1                0.00
-Emmanuelle Delescoll         11           52.4         10.8                0.00
-Eric Boersma                 13           50.0         23.8                0.00
-Eric Carrillo                13           59.1          1.7               15.38
-Eric Palakovich Carr          4          200.0         17.4                0.00
-Eric Rouleau                 34           82.9          6.8                0.00
-Eric Urban                    5          100.0         27.5               60.00
-Erik Romijn                 751           75.5         11.5                5.59
-Esau Rodriguez                4           66.7         18.3                0.00
-Fabio Rueda                   1          100.0         15.0                0.00
-Fabrizio Ettore Mess         32          128.0          1.7                0.00
-Federico Frenguelli           2          100.0         13.2              100.00
-Filipa Andrade                1           25.0         27.5                0.00
-Flavio Curella             1616           87.5          1.8                2.23
-Florian Apolloner          1581           54.4         25.4                6.26
-Florian Hahn                152           64.1         30.5               15.79
-Francisco Albarran           35          100.0          2.4                0.00
-Gabe Jackson                 63           63.0         23.2               12.70
-Gabriel Hurley               20           29.0         40.8                5.00
-Gabriel Muñumel              72           80.0         12.8                1.39
-Gagaro                       18          100.0          3.1               16.67
-Garry Polley                 23           88.5         23.8                8.70
-Gary Wilson Jr             2395           43.1         85.6               21.42
-Gavin Wahl                  249           86.2         23.0                8.43
-Georg Bauer                 202           34.6        114.9               12.87
-George Brocklehurst           2          100.0          1.5                0.00
-George Hickman               11           78.6         33.3               18.18
-Gilberto Gonçalves           30           42.3         26.3               10.00
-Giles Richard Greenw          1            5.0         23.2                0.00
-Greg Chapple                304           87.9         15.0               17.11
-Gregor MacGregor             83           86.5         23.8                0.00
-Grzegorz Nosek               26           44.1         18.9                0.00
-Grzegorz Slusarek            34          100.0          7.9               17.65
-Grégoire ROCHER              10           90.9          2.0                0.00
-Guilherme Gondim              1          100.0         37.8              100.00
-Guillaume Pannatier          36          400.0         15.1                8.33
-Hannes Struss                43           86.0         33.4                9.30
-Hans Lawrenz                 14           93.3         17.4                0.00
-Harm Geerts                  10           90.9         25.0                0.00
-Harry                        12          100.0          4.2               16.67
-Helen Sherwood-Taylo         33          100.0         10.8               24.24
-Hernan Lozano                 7          100.0         30.2                0.00
-Hiroki KIYOHARA              77          167.4         20.6               10.39
-Honza Kral                  383           71.5         55.4                5.74
-Horst Gutmann                38           65.5         30.2               18.42
-Huu Nguyen                  212           70.9         15.2               16.98
-I am Clinton                  3          100.0          3.3                0.00
-Iain Dawson                   5           71.4         13.3                0.00
-Ian Clelland                127           90.7         35.1                3.15
-Ian Foote                   242           92.0          4.0                3.31
-Ian Kelly                   514           45.4         66.5               10.70
-Ian Wilson                   37           80.4         23.8               27.03
-Idan Gazit                    9           75.0         50.8                0.00
-Igor Támara                  11           84.6         30.0               27.27
-Ilja Maas                    24           75.0          9.5                8.33
-Ilya Baryshev                14          100.0         21.9               92.86
-Ion Scerbatiuc               78          100.0          1.0                5.13
-Jaap Roes                   182           79.5         22.2                6.59
-Jacob Burch                  50           58.8         27.5               10.00
-Jacob Haslehurst              7          100.0         12.8                0.00
-Jacob Kaplan-Moss          9111           26.6         86.5               15.88
-Jacob R. Rothenbuhle         49          100.0         16.6                4.08
-Jakub Gocławski              30           69.8         20.6                0.00
-Jakub Roztocil               43           91.5         16.3               18.60
-James Bennett               198           34.1         79.0               22.22
-James Jenkins                14           87.5         17.9                0.00
-Jan Bednařík                  9           37.5         34.3               22.22
-Jan Pazdziora                43           87.8          2.2               16.28
-Jani Tiainen                 10          100.0         15.9               30.00
-Jann Kleen                   31           86.1         38.8                9.68
-Jannis                        1          100.0         17.3                0.00
-Jannis Leidel             15033           38.5         55.2               15.43
-Jason Hobbs                  16           94.1         11.9               12.50
-Jason Hoos                   69           81.2          2.9               18.84
-Jason Myers                1356           95.8         21.9                0.00
-Javed Khan                   11           57.9         22.7               27.27
-Javier Mansilla              81           77.9         30.2                7.41
-Jay                          14          100.0          9.3                0.00
-Jay Cox                     109          100.0          4.1                9.17
-Jay Leadbetter               98           89.9         21.5               22.45
-Jay Wineinger                21          100.0          4.7                4.76
-Jean-Louis Fuchs             26           61.9          5.9               19.23
-Jean-Michel Vourgère        161           92.5          2.5                5.59
-Jens Page                    12           63.2         39.7                0.00
-JensDiemer                    4           80.0          2.5                0.00
-Jeremy                       40           58.0         31.7               12.50
-Jeremy Dunck                  7           63.6         35.4                0.00
-Jeremy Satterfield           12          100.0          0.4               16.67
-Jernej Kos                   15           93.8          8.3                0.00
-Jeroen Dekkers               29           82.9         31.3               17.24
-Jim Bailey                   12           30.0         22.0               16.67
-Joe Borg                      2          100.0          4.6                0.00
-Joe Friedl                    1            6.7         29.0                0.00
-Joel Bohman                   9           29.0         21.3               11.11
-Joeri Bekker                 91          115.2         19.8                7.69
-John Giannelos               46           85.2          6.0               21.74
-John Paulett                  2          100.0         17.0                0.00
-John-Scott Atlakson           5          100.0         10.4               40.00
-Jon Dufresne                764           85.7          7.1                7.33
-Jon Lønne                    10           71.4         20.4               40.00
-Jon Walsh                     1          100.0          5.4                0.00
-Jonas Degrave                17          100.0          2.9               17.65
-Jonas Haag                   23          100.0          0.2                8.70
-Jonathan Slenders            26           76.5         24.6                0.00
-Jorge Bastida                66           91.7         27.5               28.79
-Jose L. Patino               12           24.0         30.2                8.33
-Joseph Gordon                 5          100.0          1.2                0.00
-Joseph Kocherhans          1680           48.0         69.1               10.89
-José Moreira                 1          100.0         19.3                0.00
-Josh Mize                     4          100.0         23.7                0.00
-Josh Schneier                23           88.5          8.2                0.00
-Josh Smeaton               4548           85.2         10.6                3.72
-Joshua "jag" Ginsber          6          100.0         21.3                0.00
-José L. Patiño              131           97.8         15.4               16.79
-José Padilla                  7          100.0         11.6                0.00
-Jozef Knaperek                9          100.0         13.7               77.78
-Juan Catalano               137           79.7         25.0                8.03
-Juan Pedro Fisanotti         52           74.3         30.2               15.38
-Julen Ruiz Aizpuru           17           94.4         16.1               11.76
-Julia Matsieva               49           96.1         14.5                0.00
-Julian Bez                   55           87.3         25.3                3.64
-Julien Phalip              3901           47.8         42.0               15.46
-Justin Bronn              13747           54.3         79.5               16.68
-Justin Caratzas              48           80.0         11.3                0.00
-Justin Hamade                38           79.2         14.5                7.89
-Justin Michalicek            88           73.3         25.0               12.50
-JustinTArthur                 4           80.0         19.5                0.00
-Jürno Ader                   56           91.8         13.7                3.57
-Kai Richard Koenig           27           84.4          2.8               14.81
-Kamil Braun                  65           73.9          9.1                6.15
-Karen Tracey               1877           38.4         61.8               12.84
-Karl Hobley                  24           22.4          5.5                4.17
-Karol Duleba                  5          100.0          1.8              100.00
-Karol Sikora                 99           69.7         27.5                9.09
-Kaspars Sprogis              13           72.2         28.8                0.00
-Keryn Knight                182           94.3          6.6                7.14
-Kevin Christopher He        188           78.0         23.2                6.91
-Kirill Fomichev              57           79.2         34.2                1.75
-Kirill Zaitsev                1          100.0         33.1                0.00
-Kit La Touche                 9          100.0         13.1                0.00
-Klaas van Schelven            2            3.6         30.2                0.00
-Klemens Mantzos              28           90.3         19.2               17.86
-Konrad Hałas                  8           32.0         30.2                0.00
-Konrad Świat                151           92.6          6.8                7.95
-Krzysztof Jurewicz           17           56.7         25.7               11.76
-Larry O'Neill                16          106.7         22.6                0.00
-LarryBrid                     1           16.7         13.9                0.00
-László Károlyi            11           78.6          6.1               18.18
-Lee Sanghyuck                 4           80.0         12.4               25.00
-Lennart Regebro              16           80.0         30.2                0.00
-Levi Gross                    2          100.0         20.2                0.00
-Liav Koren                   58           87.9         16.6               34.48
-Loek van Gent               166           49.6          5.6                7.83
-Loic Bistuer               7021           67.4         18.2                7.48
-Loic Raucy                    2           18.2         31.7               50.00
-Lovas Bence                  16           80.0         18.5               12.50
-Luan Pablo                   50           79.4         14.8                0.00
-Luca Ferroni                 28          100.0          4.4               10.71
-Ludovic Delaveau             13           86.7         34.9                7.69
-Ludwik Trammer               16           61.5         21.2               37.50
-Luis Del Giudice             50           94.3          4.2                0.00
-Luis Visintini               19          100.0          1.2               21.05
-Lukas Hetzenecker             9           90.0          2.3                0.00
-Lukas Klein                  15          100.0          6.6               13.33
-Lukasz Balcerzak             84           70.0         18.5                4.76
-Luke Plant                 7216           51.7         57.3               15.38
-M Nasimul Haque             130           97.0         23.2               14.62
-Malcolm Box                  13           81.2         15.9                0.00
-Malcolm Tredinnick         7900           19.9         86.9               16.63
-Malte Beckmann              157           66.0         11.7                0.00
-Marc Aymerich                 5          100.0         32.8                0.00
-Marc Egli                    31           83.8         16.6                0.00
-Marc Neuwirth                 9           81.8         40.0                0.00
-Marc Sibson                   1          100.0         19.7                0.00
-Marc Tamlyn                4501           81.8         13.2                1.73
-Marcin Biernat               26           47.3         30.2               19.23
-Marcin Sokół                  1          100.0         18.2                0.00
-Marco Buttu                  25          100.0         11.3                8.00
-Marco Fucci                  25           62.5          5.2               32.00
-Marek Wywiał                 37           75.5         18.5               18.92
-Marissa Zhou                  1          100.0          2.9                0.00
-Mark Huang                   19           86.4         27.8                0.00
-Mark Lavin                   33           42.3         16.5               15.15
-Markus Amalthea Magn        160           83.3          9.8               24.38
-Markus Bertheau              12           63.2          5.4                0.00
-Markus Holtermann          5658           82.9          8.4                9.93
-Marten Kenbeek              813           87.5          4.5                7.38
-Martey Dodoo                  2          100.0         35.7                0.00
-Marti Raudsepp                3           75.0         28.5                0.00
-Martin Blech                 57           98.3          9.1                3.51
-Martin Brochhaus             32           30.8         15.4               21.88
-Martin Matusiak               3           75.0         16.6               33.33
-Mateusz Haligowski           67           87.0         34.9               16.42
-Mathias André                 1          100.0         25.8                0.00
-Mathijs de Bruin             10           16.7         30.2               10.00
-Matt                          3          100.0          7.1               33.33
-Matt Boersma                136           42.6         80.7               13.97
-Matt Deacalion Steve        108           88.5         25.5                8.33
-Matt Hooks                    1          100.0          4.9                0.00
-Matt Johnson                 41           89.1         15.7               12.20
-Matt Robenolt               155           92.3         14.7               11.61
-Matt Westcott               207           92.8          6.5               14.98
-MattBlack85                  57           78.1         12.7                0.00
-Matthew Schinckel            68           81.0         13.8                4.41
-Matthew Somerville          319           92.5          7.5                8.15
-Matthew Tretter             103           94.5         28.8                3.88
-Matthew Wilkes               37           94.9          6.4               27.03
-Matthew Wood                 61           92.4         29.5               13.11
-Maxime Lorant                47           88.7          0.3               19.15
-Maxime Turcotte             274           77.4         15.3                8.03
-Mel Collins                  23           88.5         27.6               17.39
-Michael Angeletti            44          100.0          6.3               11.36
-Michael Blatherwick          65           87.8          5.8                3.08
-Michael Farrell              36           94.7         37.6               16.67
-Michael Hall                 92           94.8          8.6                0.00
-Michael Kelly                62          100.0         16.6                3.23
-Michael Manfre              365           75.1         20.9               15.07
-Michael Newman                2           11.8         39.2                0.00
-Michael Tänzer               23          100.0          2.8                8.70
-Michael van Tellinge          4           18.2         30.5                0.00
-Michal Čihař                 14          100.0          8.0                7.14
-Michał Górny                 25           73.5         24.3               12.00
-Michał Lech                   1          100.0         23.2                0.00
-Michał Modzelewski         1317           91.2          7.9                2.13
-Mihail Milushev               8          100.0         17.8                0.00
-Mike Fogel                   37           67.3         19.3                5.41
-Mike Grouchy                 19           59.4         37.5               15.79
-Mike Johnson                 25           86.2         33.9               16.00
-Mikhail Denisenko             3          100.0         10.9                0.00
-Milan Broum                   3           75.0          3.9              100.00
-MinRK                        20           87.0         25.2               25.00
-Mitar                        21           67.7         14.5                0.00
-Mitchell Kotler              33          100.0          1.5               12.12
-Moayad Mardini              198           83.5         15.3               15.66
-Moritz Sichert              441           30.0          5.2                2.49
-Mosson, Andrew               23           82.1          8.5                0.00
-Motiejus Jakštys             19           73.1         16.5               15.79
-Mounir Messelmeni            17          100.0          2.6                0.00
-Muthiah Annamalai            34           66.7          7.7               11.76
-Nathan Smith                  1          100.0         17.6                0.00
-Ned Batchelder               19          100.0          2.4                0.00
-Ng Zhi An                    33           97.1          7.4                0.00
-Nicholas Serra                2          100.0         10.4                0.00
-Nick Bruun                    3           13.0         24.5                0.00
-Nick Pope                    47          100.0          3.9               14.89
-Nick Presta                  94           91.3         16.5               11.70
-Nick Sandford               257           62.4         23.3                9.73
-Niclas Olofsson             146           82.5          9.3                5.48
-Nicola Larosa                18           51.4         68.1                0.00
-Niels Kouwenhoven             1           10.0          9.5                0.00
-Nik Nyby                      6          100.0          6.3                0.00
-Nikolaus Schlemm              1          100.0         15.5                0.00
-Noam                         16          100.0          2.2                0.00
-Not Carl                      4           57.1         40.1                0.00
-Nuno Maltez                  16           72.7         37.5               12.50
-Ola Sitarska                 49           83.1          9.0                6.12
-Ole Laursen                  30          100.0         22.0               13.33
-Oliver A Bristow             11          100.0          4.3               18.18
-Oliver Beattie               36          109.1         28.4               16.67
-Oliver George                 2           66.7         19.3                0.00
-Olivier Sels                 21           60.0         27.5                9.52
-Ondrej Sika                   2          100.0         20.4                0.00
-Oscar Ramirez                15           71.4          8.4                0.00
-Pablo Martín                  9           29.0         21.4               22.22
-Pablo Mouzo                  35           49.3         23.8               11.43
-Pablo Recio                  33           91.7         27.4                0.00
-Pakal                         7           29.2          5.4               28.57
-Patrick Michaud              16          100.0         17.3               12.50
-Patryk Zawadzki             238           81.8         10.8                7.56
-Paul Collins                 41           78.8         29.5                4.88
-Paul McMillan               714           59.4         44.1               11.76
-Pavel Shpilev               116           84.7         10.5               15.52
-Paweł Marczewski             38          100.0          3.2               13.16
-Pedro Maltez                  1          100.0          0.4              100.00
-Peter Harley                121           98.4         16.6                4.13
-Peter Inglesby               55          100.0          8.4                1.82
-Peter Schmidt                 1          100.0          3.8                0.00
-Petr Dlouhý                  10           66.7         25.0                0.00
-Petras Zdanavičius           44          112.8         13.0                6.82
-Piet Delport                  1          100.0         37.3              100.00
-Piotr Jakimiak               93           85.3          3.6                0.00
-Piotr Pawlaczek              46           93.9          9.5                4.35
-Piper Merriam                33          100.0          1.1                9.09
-Pradeek                      14           93.3          4.1                0.00
-Preston Holmes              837           72.7         31.0               15.65
-Preston Timmons            8889           72.8          8.5                7.90
-Przemek Lewandowski          33          100.0         30.2                3.03
-R3v1L                         5          100.0         11.0                0.00
-Raffaele Salmaso            146           76.0         12.4                8.90
-Rainer Koirikivi            259           86.9         24.3               15.44
-Rajiv Makhijani              22          100.0         12.8                9.09
-Ramiro Morales             5454           50.8         45.3               11.46
-Raphael Michel               36           78.3          2.9                2.78
-Raphaël Barrois              15           88.2         15.5               46.67
-Ray Ashman                  204          100.0         21.9                0.00
-Razvan Andrei Ionesc          5          100.0          1.6                0.00
-Raúl Cumplido                34          200.0          6.1               11.76
-Redouane Zait                11           84.6          9.2                0.00
-Renato Oliveira               4           66.7         22.3                0.00
-Renaud Parent                81           82.7         14.8                2.47
-Reza Mohammadi                3          100.0          7.4                0.00
-Riccardo Magliocchet        302           83.7          7.4                2.98
-Richard Eames               187           84.2          5.5                9.63
-Richard Mitchell              4          100.0         20.7                0.00
-Rigel Di Scala              318          121.8          9.9               12.89
-Rik                          23          100.0          5.8               21.74
-Riley Strong                  1          100.0         33.3              100.00
-Rivo Laks                     6          100.0          2.9                0.00
-Robert Stapenhurst           23           33.8         18.7                0.00
-Roberto Aguilar             198           86.5         23.8               22.22
-Rocky Meza                    1          100.0         29.1              100.00
-Rodolfo Carvalho            178           83.6         18.0               44.94
-Roger Hu                     35           64.8         18.5                8.57
-Rogério Yokomizo             71         7100.0         27.2               15.49
-Rolf Jagerman                 8          100.0          6.2                0.00
-Rolo                         89          100.0          2.6                7.87
-Rudy Mutter                  37           58.7         16.3               13.51
-Russell Keith-Magee       41301           47.2         57.3                9.92
-Ryan Kaskel                  68           81.9         24.8                4.41
-Rémy Sanchez                 71           95.9         17.2                2.82
-SaeX                          6           75.0         17.3                0.00
-Sagar Mittal                  3          100.0          2.9                0.00
-Sambhav Satija              500         5000.0          7.0                1.80
-Samuel Colvin                14           82.4          7.6                0.00
-Samuel Paccoud               50           65.8          4.6               16.00
-Sander Smits                  9          100.0          7.5               22.22
-Sean Breant                  11           68.8         33.7                0.00
-Sean Wang                     4           40.0          9.6                0.00
-Sebastián Magrí            44           83.0         33.4                9.09
-Selwin Ong                   43           75.4         27.4               11.63
-Senko Rasic                  44           51.8         27.4               20.45
-Serafeim Papastefano         21           84.0          7.7                0.00
-Serge G. Spaolonzi           62           86.1         37.9                3.23
-Sergei Maertens              98           87.5          2.9                8.16
-Sergey Fedoseev             142           84.5         10.4                4.23
-Sergey Kolosov              456           90.1          7.9               10.31
-Sergey Parkhomenko           19          100.0          8.7               15.79
-Seth Hill                    38           88.4         11.0               10.53
-Shabda Raaj                 178           77.7          9.7               24.72
-Shai Berger                 593           74.2         15.7               13.15
-Si Feng                      11           91.7         25.3                0.00
-Simon Charette             2986           75.8         16.6                7.97
-Simon Litchfield              6          100.0          1.7               16.67
-Simon Meers                   4           21.1         36.9                0.00
-Simon Willison                9           23.1         98.0                0.00
-Sitesh Shrivastava            1          100.0         12.9              100.00
-Sjoerd Langkemper            14           82.4         21.8                0.00
-Stanislas Guerra             68           70.1         11.4               17.65
-Stas Rudakou                 17           65.4         15.5               11.76
-Steadman                     36           51.4          2.9               27.78
-Stephen Burrows             107           74.8         25.9               12.15
-Susan Tan                    70         2333.3         23.8                7.14
-Sylvain Fankhauser           50          100.0          2.9               14.00
-Szczepan Cieślik             11          100.0         18.2               36.36
-Szilveszter Farkas           18           66.7         11.1               11.11
-Sztrovacsek                   6           85.7          5.8                0.00
-Sævar Öfjörð Magnúss          1          100.0          5.6                0.00
-Sébastien Fievet              8          100.0         27.5                0.00
-TMFGravyHands                 4          100.0          2.7                0.00
-Tai Lee                     486           85.1         29.5                9.05
-Thomas Chaumeny             986           84.9         11.0               10.24
-Thomas Grainger               3           50.0         18.1               33.33
-Thomas Sorrel                54           67.5         22.6               22.22
-Thomas Stephenson            20          100.0          4.2                0.00
-Thomas Tanner               221           76.5          7.5                3.62
-Tianyi Wang                  58           53.7         10.6               20.69
-Tillmann Karras              36           76.6          9.5               22.22
-Tim Graham                18646           64.0         10.8               10.23
-Tim Heap                     67           87.0         12.2               16.42
-Tim Martin                    7          100.0         15.6               28.57
-Tim Schaffer                 14           63.6         14.7               14.29
-Tobias McNulty               15           88.2         28.8               20.00
-Tom Christie                  7           46.7         34.2                0.00
-Tom Fifield                   7           87.5         23.4                0.00
-Tom Insam                     1           12.5         32.9                0.00
-Tom Terrace                   2          100.0         40.1                0.00
-TomV                          1          100.0          5.3                0.00
-Tomasz Jaskowski              3           21.4         27.4                0.00
-Tomasz Kontusz                4          100.0          2.9                0.00
-Tomasz Wysocki               12           66.7         16.9               16.67
-Tome Cvitan                  21          100.0         27.5                9.52
-Tomek Paczkowski            114           65.9         28.8                6.14
-Tommy Beadle                 45           86.5          4.6               15.56
-Tomáš Ehrlich               157           95.2          7.8               10.19
-Travis Swicegood            184           70.5         35.9                6.52
-Trey Hunner                4362           98.1          4.6               14.83
-Tushar Bhatia                26           53.1         13.2               23.08
-Tyler Garner                  1          100.0         25.3                0.00
-Tyson Clugg                  31          100.0          0.7               12.90
-Ulrich Petri                205           91.1         12.2                0.00
-Unai Zalakain               537           62.4         21.0               10.61
-Vajrasky Kok                188           75.2         21.7                8.51
-Valentina Mukhamedzh         55          100.0          0.6                0.00
-Varun Sharma                 10          100.0          5.9                0.00
-Veres Lajos                  24           85.7          9.9               45.83
-Villiers Strauss             18          100.0          3.3                0.00
-Vlad Starostin               13           92.9         15.5               38.46
-Vladimir A Filonov           44           44.9         30.2                9.09
-Vladimír Macek               14           77.8         33.2                0.00
-Vlastimil Zíma               87           70.7         16.5               17.24
-Víðir Valberg Guðmun         24           12.8         15.1                0.00
-Walter Doekes                46           80.7         12.6                4.35
-Warren Smith                 56           58.3         25.9               19.64
-Wiktor Kolodziej             81           88.0         29.4               13.58
-Wilfred Hughes               18          100.0         26.6               22.22
-Will Earp                   110           98.2          8.3                4.55
-Will Hardy                   21           91.3         29.2               14.29
-William Schwartz             60          100.0          2.4                6.67
-Wim Feijen                    2          100.0          1.4                0.00
-Wojciech Banaś                1          100.0         19.2                0.00
-Xavier Fernandez             31           75.6         14.8                0.00
-Y3K                          34          100.0          0.0               11.76
-Yair Chuchem                 23          100.0          6.8                8.70
-Yang Liu                     84          135.5          7.8                4.76
-Yehonatan Daniv              11          100.0         16.0                0.00
-Yigit Guler                   1          100.0          9.5                0.00
-Yin Jifeng                    9           64.3         16.8                0.00
-Yitzhak Clark                17           94.4          4.6                0.00
-Yoong Kang Lim               11          100.0          3.2                0.00
-Yosuke Yasuda                 5          100.0          1.6                0.00
-Yuri Kriachko                20           95.2         11.8               20.00
-Zan Anderle                 131           99.2          9.9                3.05
-Zbigniew Siciarz             45           57.7         28.8               13.33
-a1tus                       112          260.5         13.3               14.29
-amatellanes                  57           85.1         16.5                7.02
-ana-balica                   36           92.3          2.5               16.67
-andy matthews                 2          100.0          6.0                0.00
-areski                      108           83.7         12.7               11.11
-aroche                        4          100.0          1.0                0.00
-averybigant                  50          100.0          9.8                8.00
-chriscauley                 116           95.9         16.6                0.00
-crccheck                      7           58.3         30.1                0.00
-daphshez                     13          100.0          4.4               38.46
-david                         4          100.0          5.8                0.00
-dpwrussell                   24           92.3         21.1                4.17
-e0ne                         40           66.7         23.6               17.50
-elena                         1          100.0          2.5                0.00
-elky                          6          100.0          1.1                0.00
-ersran9                     101           88.6         24.7                5.94
-evildmp                       1          100.0         34.7                0.00
-foresmac                    110           85.9          6.3                0.00
-glts                         20          100.0         21.6               65.00
-homm                         20           83.3         23.9                5.00
-ijl                          65           90.3         20.1                4.62
-jerry dumblauskas             1          100.0          8.9                0.00
-joaoxsouls                   10           55.6         22.6                0.00
-jorgecarleitao              174          100.0         16.1                8.05
-jpic                         42          100.0          2.8               11.90
-julien 'pouete' Godi         59           66.3         19.7               23.73
-konarkmodi                   69           81.2         29.4                0.00
-kspi                          1          100.0         37.9                0.00
-lukasz.wojcik                47          100.0          2.9                4.26
-martin.bohacek                7          100.0         38.9                0.00
-matiasb                      20           64.5         29.8                0.00
-maurycyp                     13           92.9         19.9                0.00
-mbacho                        1          100.0         15.5              100.00
-medmunds                     29          100.0          6.1                6.90
-mick                         11          100.0          2.9                9.09
-mlavin                      146           47.7          5.1               12.33
-pegler                       20           57.1         20.8                5.00
-peterfarrell                  4          100.0          4.6               50.00
-pscottdevos                  23          100.0          0.8               17.39
-qingfeng                     16           76.2         13.1               12.50
-risicle                       1          100.0          1.1                0.00
-rroskam                      21           84.0          2.5                0.00
-sarthakmeh                   14           53.8          0.2               14.29
-sdeprez                      30           83.3          9.1               10.00
-slollo                        1          100.0         10.1                0.00
-smallcode                     5           41.7         17.5               20.00
-steve                        19           79.2          5.2               26.32
-sujayskumar                   5          100.0          2.2                0.00
-tschilling                   43           27.2         23.7               13.95
-twidi                        68          109.7         10.0                0.00
-valtron                     100          113.6         12.5                2.00
-vvojvoda                     22           66.7         18.4                4.55
-wdmgsm                       14          100.0          4.8                0.00
-wrwrwr                      381           92.0          9.3               11.02
-xuxiang                       4           80.0         21.3                0.00
-zsoldosp                    357           76.6         15.5                3.92
-Étienne Loks                  1           50.0         22.8                0.00
-Łukasz Langa                256           59.5         28.6                5.08
-Садовский Николай             1          100.0         25.8                0.00
-я котик пур-пур               1          100.0          6.7                0.00
-薛丞宏                       21          100.0          2.3                9.52
+Aaron France                 63           84.0         18.7                3.17
+Abhaya Agarwal               41          100.0          4.1               17.07
+Abraham Martin                5           62.5         13.4               20.00
+Adam Alton                    7          100.0          9.4                0.00
+Adam Avramov                 43           74.1         18.9                0.00
+Adam Brenecki                17           47.2          2.9               23.53
+Adam Chainz                 200           93.5          3.3               10.00
+Adam DePue                   21          105.0         10.1                4.76
+Adam Taylor                  27           96.4          7.6               96.30
+Adam Wentz                    4           50.0         29.5                0.00
+Adam Zapletal                79          100.0          4.4                5.06
+Adrian Holovaty            9779           14.4         87.3               13.36
+Adrien Lemaire               14           43.8         35.4               21.43
+Akis Kesoglou               265           65.4         17.4                8.68
+Alain IVARS                  84           96.6          5.6                2.38
+Alasdair Nicol              988           80.1         19.8                0.81
+Albert Wang                  21           67.7         23.3               14.29
+Alejandro Gómez              30           90.9         17.1               16.67
+Aleksander Budzinski          4          100.0         18.7                0.00
+Aleksandra Sendecka          30           66.7         30.4                6.67
+Alex Becker                 105          118.0          2.0               11.43
+Alex Couper                 126           95.5         25.6                5.56
+Alex Cucu                     4           28.6         30.3                0.00
+Alex Gaynor                5869           34.8         46.2                6.13
+Alex Hill                   665           93.8          6.0               12.33
+Alex Vidal                    1          100.0          6.6                0.00
+Alex Wilson                   6          100.0          4.8                0.00
+Alexander Shchapov           91           58.3          9.2                8.79
+Alexander Sosnovskiy         82          100.0          6.0                8.54
+Alexandr Shurigin             6          100.0         15.6                0.00
+Alexandre Pocquet            35          100.0          0.3               20.00
+Alexey Boriskin              51           58.6         31.0                0.00
+Alexey Sveshnikov             1          100.0          2.2                0.00
+Alexey Voronov                7           87.5         20.5               14.29
+Alisson                       1          100.0         29.9                0.00
+Aljosa Mohorovic             23           67.6         64.0                0.00
+Ana Krivokapic              145           85.3         17.5                8.97
+Anders Steinlein            166           83.0         18.1                6.63
+Andi Albrecht                39          100.0         15.7                0.00
+Andrea Crotti                 2          100.0         27.6              100.00
+Andrea Grandi                12           70.6          3.5               41.67
+Andreas Hug                  18           78.3         33.0               11.11
+Andreas Pelme               300           98.0          2.3                6.67
+Andreas Stocker               5          100.0         29.4               40.00
+Andrei Kulakov              157           89.7          5.6               14.01
+Andrew Clark                 16           94.1         26.4               25.00
+Andrew Godwin             10299           67.7         24.1               15.27
+Andrew Gorcester            210           46.5         22.4               20.48
+Andrew Jesaitis              25           89.3         29.5               12.00
+Andrew Pinkham               40           97.6          9.3               17.50
+Andrew Torpedov              21           87.5         12.7                9.52
+Andrews Medina                1          100.0         36.9                0.00
+Andrey Antukh               345         6900.0         38.7                3.19
+Andrey Maslov                27          100.0          8.5                3.70
+Andriy Sokolovskiy          946           86.8          6.1                6.45
+Andrzej Pragacz              13           68.4          9.7               15.38
+André Ericson                74           84.1         11.1                0.00
+Andy Chosak                  28           62.2         11.0                0.00
+Andy McKay                   24          100.0          4.0                0.00
+Anentropic                   66           80.5         23.4                6.06
+Anoop Thomas Mathew           9           90.0          4.8               22.22
+Anssi Kääriäinen           9709           66.6         23.5               12.94
+Antoine Catton               10           71.4         18.7               20.00
+Anton Baklanov               67           49.3         21.3               10.45
+Anton Danilchenko             4          100.0          5.9                0.00
+Anton I. Sipos               55          134.1         34.1               14.55
+Anton Novosyolov              5           83.3         10.6                0.00
+Antonio Garcia-Domin         27          100.0          4.3               11.11
+Antonis Christofides         60           82.2         21.4               28.33
+Antti Hirvonen               19           76.0         17.6                0.00
+Anubhav Joshi              1119           73.4         15.2                8.22
+Aric Coady                    5          100.0          4.3               20.00
+Arne Brodowski               18           64.3         19.4                0.00
+Aron Podrigal                78           96.3          7.4                0.00
+Artem Rizhov                 42           91.3         11.0               21.43
+Artis Avotins                29          100.0          4.4                0.00
+Artur Frysiak                 5           31.2         18.7                0.00
+Athena                        6           50.0         18.3                0.00
+Aviral Dasgupta              11           55.0         40.3               18.18
+Aymeric Augustin          18996           59.7         27.2                9.22
+Baptiste Darthenay           32           59.3         19.1                0.00
+Baptiste Mispelon          1657           71.0         22.3                8.45
+Bartolomé Sánchez            36          100.0         21.0               11.11
+Bas Peschier                362           90.7          9.2               10.50
+Baylee Feore                  1          100.0         12.0                0.00
+Ben Davis                    90           90.0         18.5               12.22
+Ben Reilly                   20           57.1         12.0                0.00
+Ben Spaulding                 5           55.6         31.1                0.00
+Benjamin Kagia               44           80.0         28.6                6.82
+Benjamin Wohlwend             5           41.7          6.1                0.00
+Berker Peksag               864           71.2         11.0                0.58
+Bertrand Bordage             29           85.3          6.7                0.00
+Beshr Kayali                  6           75.0         34.0                0.00
+Bo Lopker                    10           32.3          3.8               30.00
+Bojan Mihelac                41           95.3         30.1               14.63
+Boryslav Larin               24           96.0         22.2                8.33
+Bouke Haarsma               687           61.4         22.2               10.19
+Bozidar Benko                45           62.5         27.6                6.67
+Brad Walker                  25           80.6          9.7                0.00
+Brandon Taylor               12           92.3         11.0               25.00
+Brendan MacDonell             5           83.3         37.1                0.00
+Brendon Crawford              7          100.0         29.1                0.00
+Brian Galey                   6           54.5         35.3               33.33
+Brian Holdefehr              91           95.8         32.6                4.40
+Brian King                  111           95.7          3.1                5.41
+Brian Rosner               3107           31.6         80.8               11.49
+Browniebroke                 41           30.6         11.1               17.07
+CHI Cheng                     9           50.0         24.3               11.11
+Caio Ariede                 122          102.5          1.0               14.75
+Caleb Smith                  21           95.5         36.0                9.52
+Carl Meyer                 4286           60.1         40.7                9.89
+Carny Cheng                  14           93.3         29.7                0.00
+Caroline Simpson             75           93.8         16.8                0.00
+Carson Gee                   18          100.0          2.9               11.11
+Cesar Canassa                 1          100.0          1.8                0.00
+Chris Bailey                 65           95.6         18.9               15.38
+Chris Bainbridge              3          100.0          3.3                0.00
+Chris Beaven               1034           56.6         43.8               10.93
+Chris Khoo                    3           60.0         33.4                0.00
+Chris Lamb                   22          100.0          2.2                0.00
+Chris Lawlor                 28           68.3         36.8                0.00
+Chris Streeter                7           30.4         30.2                0.00
+Chris Wilson                 88           67.2         22.7                9.09
+Christian Metts               1          100.0         26.6                0.00
+Christoph Heer               10           62.5         13.4               20.00
+Christoph Sieghart           12           63.2         30.1               16.67
+Christopher Adams           168           78.9         19.9               14.29
+Christopher Babiak           15           31.2         23.4                0.00
+Christopher Luc              25           80.6          5.3               16.00
+Christopher Medrela         252           60.9         22.8                9.52
+Claude Paroz              23186           57.1         24.1                7.96
+Cole Maclean                 14          100.0          3.1                0.00
+Colin Wood                    8           57.1         14.2               12.50
+Collin Anderson             453           72.2          9.0               39.74
+Corey Farwell                 4          100.0          6.3                0.00
+Craig Blaszczyk              36           49.3         39.0                0.00
+Craig Oldford                18           85.7          4.8                0.00
+Craig de Stigter             25           80.6         15.3                8.00
+Curtis Maloney              834           76.9         21.7                4.44
+Daan Vielen                   7           87.5          9.7                0.00
+Damien Baty                   8          100.0         11.7               12.50
+Damien Nozay                 36           94.7         13.8                5.56
+Dan Johnson                  13           86.7         24.0               15.38
+Dan Loewenherz                3          100.0         30.8                0.00
+Dan Watson                   22           19.1          5.2               18.18
+Daniel Boeve                  8           88.9         24.0               25.00
+Daniel Hahler                15           65.2         15.5               26.67
+Daniel Hepper                45           83.3         39.0                8.89
+Daniel Langer                12          100.0         24.0                8.33
+Daniel Lindsley              33            8.0         27.5               39.39
+Daniel Neuhäuser            35          100.0         17.5                8.57
+Daniel Pyrathon            2346           69.7          9.9                6.99
+Daniel Roseman               51           83.6          1.9                0.00
+Daniel Wiesmann            1364           90.8          3.9               18.77
+Danilo Bargen                43           86.0         11.2               11.63
+Dave Hall                    43           86.0         20.4                9.30
+David Bannon                 33          100.0          3.1               21.21
+David Cramer                 21           53.8         31.8                0.00
+David D. Riddle               9           81.8          4.3               11.11
+David Danier                  2          100.0          4.6                0.00
+David Evans                   9          100.0         18.4                0.00
+David Fischer                24           70.6         19.8                8.33
+David Gibbons                32           48.5          0.7               25.00
+David Hoffman                 3           50.0         10.8                0.00
+David Robles                  1          100.0          7.7                0.00
+David Szotten                54           87.1         13.0                5.56
+David Wolever                27          100.0         14.9                3.70
+Davide Ceretti              281           91.2         11.4                0.36
+Dejan Noveski                49           89.1         15.0                0.00
+Deni Bertovic                13           81.2         27.7                0.00
+Denis Cornehl               193           82.1         10.8                5.18
+Denis Moskalets               6           75.0         21.1               33.33
+Deric Crago                  15           51.7         29.7               33.33
+Diederik van der Boo         47           83.9         29.8               38.30
+Diego Guimarães             107           81.7         10.2                4.67
+Dmitro                        2          100.0         18.6                0.00
+Dmitry Medvinsky             32           84.2         39.0                6.25
+Dmitry Shevchenko             1          100.0         36.7                0.00
+Dominic Rodger                7          100.0         20.9                0.00
+Don Kirkby                    1          100.0          6.5              100.00
+Donald Stufft               151           66.5         28.4               18.54
+Donggi Jung                   2          100.0          1.3                0.00
+Doug Beck                   346           95.8          7.9                8.09
+Duncan Parkes               116           96.7         12.6                8.62
+Eduardo Cereto Carva         14           93.3         35.3               14.29
+Edvinas Jurevicius           56          100.0          4.2                0.00
+Edward Henderson            149           93.7          4.7               13.42
+Edward Tjörnhammar           17           73.9         33.4               11.76
+Egor Semiguzov                1          100.0         15.2                0.00
+Eli Bendersky                 8           88.9         18.8               62.50
+Emil Stenström             111           64.5         28.5                2.70
+Emin Mastizada                1          100.0          7.4                0.00
+Emmanuelle Delescoll         11           52.4         11.1                0.00
+Eric Boersma                 13           50.0         24.0                0.00
+Eric Carrillo                10           45.5          2.0               20.00
+Eric Palakovich Carr          4          200.0         17.7                0.00
+Eric Rouleau                 34           82.9          7.0                0.00
+Eric Urban                    5          100.0         27.7               60.00
+Erik Romijn                 751           75.5         11.8                5.59
+Esau Rodriguez                4           66.7         18.5                0.00
+Fabio Rueda                   1          100.0         15.2                0.00
+Fabrizio Ettore Mess         32          128.0          1.9                0.00
+Federico Frenguelli           2          100.0         13.4              100.00
+Filipa Andrade                1           25.0         27.7                0.00
+Flavio Curella             1616           87.5          2.0                2.23
+Florian Apolloner          1582           54.4         25.6                6.32
+Florian Hahn                152           64.1         30.7               15.79
+Francisco Albarran           35          100.0          2.6                0.00
+Gabe Jackson                 63           63.0         23.4               12.70
+Gabriel Hurley               20           29.0         41.0                5.00
+Gabriel Muñumel              68           75.6         13.0                1.47
+Gagaro                       18          100.0          3.3               16.67
+Garry Polley                 23           88.5         24.0                8.70
+Gary Wilson Jr             2394           43.1         85.9               21.39
+Gavin Wahl                  264           86.3         21.9                7.95
+Georg Bauer                 198           34.0        115.1               13.13
+George Brocklehurst           2          100.0          1.8                0.00
+George Hickman               11           78.6         33.5               18.18
+Gilberto Gonçalves           30           42.3         26.5               10.00
+Giles Richard Greenw          1            5.0         23.5                0.00
+Greg Chapple                298           86.1         15.2               17.45
+Gregor MacGregor             83           86.5         24.0                0.00
+Grzegorz Nosek               26           44.1         19.2                0.00
+Grzegorz Slusarek            34          100.0          8.1               17.65
+Grégoire ROCHER              10           90.9          2.2                0.00
+Guilherme Gondim              1          100.0         38.1              100.00
+Guillaume Pannatier          32          355.6         15.3                9.38
+Hannes Struss                43           86.0         33.6                9.30
+Hans Lawrenz                 14           93.3         17.6                0.00
+Harm Geerts                  10           90.9         25.2                0.00
+Harry                        12          100.0          4.5               16.67
+Helen Sherwood-Taylo         33          100.0         11.1               24.24
+Hernan Lozano                 7          100.0         30.4                0.00
+Hiroki KIYOHARA              77          167.4         20.9               10.39
+Honza Kral                  383           71.5         55.6                5.74
+Horst Gutmann                38           65.5         30.4               18.42
+Huu Nguyen                  212           70.9         15.4               16.98
+I am Clinton                  3          100.0          3.5                0.00
+Iain Dawson                   5           71.4         13.6                0.00
+Ian Clelland                127           90.7         35.3                3.15
+Ian Foote                   242           92.0          4.3                3.31
+Ian Kelly                   514           45.4         66.8               10.70
+Ian Wilson                   37           80.4         24.0               27.03
+Idan Gazit                    9           75.0         51.0                0.00
+Igor Támara                  11           84.6         30.2               27.27
+Ilja Maas                    24           75.0          9.7                8.33
+Ilya Baryshev                14          100.0         22.2               92.86
+Ion Scerbatiuc               78          100.0          1.2                5.13
+Jaap Roes                   182           79.5         22.5                6.59
+Jacob Burch                  50           58.8         27.7               10.00
+Jacob Haslehurst              7          100.0         13.0                0.00
+Jacob Kaplan-Moss          9096           26.5         86.7               15.91
+Jacob R. Rothenbuhle         49          100.0         16.8                4.08
+Jakub Gocławski              44           77.2         14.3                0.00
+Jakub Roztocil               43           91.5         16.5               18.60
+James Bennett               198           34.1         79.2               22.22
+James Jenkins                14           87.5         18.1                0.00
+Jan Bednařík                  9           37.5         34.6               22.22
+Jan Pazdziora                43           87.8          2.4               16.28
+Jani Tiainen                 10          100.0         16.2               30.00
+Jann Kleen                   31           86.1         39.0                9.68
+Jannis                        1          100.0         17.5                0.00
+Jannis Leidel             15023           38.4         55.4               15.43
+Jason Hobbs                  16           94.1         12.2               12.50
+Jason Hoos                   69           81.2          3.1               18.84
+Jason Myers                1356           95.8         22.1                0.00
+Javed Khan                   11           57.9         23.0               27.27
+Javier Mansilla              81           77.9         30.4                7.41
+Jay                          14          100.0          9.5                0.00
+Jay Cox                     109          100.0          4.4                9.17
+Jay Leadbetter               98           89.9         21.7               22.45
+Jay Wineinger                21          100.0          5.0                4.76
+Jean-Louis Fuchs             26           61.9          6.1               19.23
+Jean-Michel Vourgère        161           92.5          2.7                5.59
+Jens Page                    12           63.2         39.9                0.00
+JensDiemer                    4           80.0          2.7                0.00
+Jeremy                       40           58.0         31.9               12.50
+Jeremy Dunck                  7           63.6         35.6                0.00
+Jeremy Satterfield           12          100.0          0.6               16.67
+Jernej Kos                   15           93.8          8.5                0.00
+Jeroen Dekkers               29           82.9         31.5               17.24
+Jim Bailey                   12           30.0         22.2               16.67
+Joe Borg                      2          100.0          4.8                0.00
+Joe Friedl                    1            6.7         29.3                0.00
+Joel Bohman                   9           29.0         21.5               11.11
+Joeri Bekker                 91          115.2         20.0                7.69
+John Giannelos               46           85.2          6.2               21.74
+John Paulett                  2          100.0         17.3                0.00
+John-Scott Atlakson           5          100.0         10.6               40.00
+Jon Dufresne                764           85.7          7.3                7.33
+Jon Lønne                    10           71.4         20.6               40.00
+Jon Walsh                     1          100.0          5.7                0.00
+Jonas Degrave                17          100.0          3.1               17.65
+Jonas Haag                   23          100.0          0.4                8.70
+Jonathan Slenders            26           76.5         24.8                0.00
+Jorge Bastida                66           91.7         27.7               28.79
+Jose L. Patino               12           24.0         30.4                8.33
+Joseph Gordon                 5          100.0          1.4                0.00
+Joseph Kocherhans          1680           48.0         69.3               10.89
+José Moreira                 1          100.0         19.6                0.00
+Josh Mize                     4          100.0         23.9                0.00
+Josh Schneier                23           88.5          8.4                0.00
+Josh Smeaton               4537           85.0         10.8                3.72
+Joshua "jag" Ginsber          6          100.0         21.5                0.00
+Joshua Kehn                  29           80.6          0.2               13.79
+José L. Patiño              131           97.8         15.6               16.79
+José Padilla                  7          100.0         11.8                0.00
+Jozef Knaperek                9          100.0         13.9               77.78
+Juan Catalano               137           79.7         25.2                8.03
+Juan Pedro Fisanotti         52           74.3         30.4               15.38
+Julen Ruiz Aizpuru           17           94.4         16.3               11.76
+Julia Matsieva               49           96.1         14.7                0.00
+Julian Bez                   55           87.3         25.5                3.64
+Julien Phalip              3865           47.3         42.2               15.45
+Justin Bronn              13741           54.2         79.7               16.69
+Justin Caratzas              48           80.0         11.5                0.00
+Justin Hamade                38           79.2         14.7                7.89
+Justin Michalicek            88           73.3         25.3               12.50
+JustinTArthur                 4           80.0         19.7                0.00
+Jürno Ader                   56           91.8         13.9                3.57
+Kai Richard Koenig           27           84.4          3.0               14.81
+Kamil Braun                  65           73.9          9.3                6.15
+Karen Tracey               1877           38.4         62.0               12.84
+Karl Hobley                  24           22.4          5.8                4.17
+Karol Duleba                  5          100.0          2.1              100.00
+Karol Sikora                 99           69.7         27.7                9.09
+Kaspars Sprogis              13           72.2         29.0                0.00
+Keryn Knight                254           95.5          6.1               10.24
+Kevin Christopher He        188           78.0         23.4                6.91
+Kirill Fomichev              57           79.2         34.5                1.75
+Kirill Zaitsev                1          100.0         33.3                0.00
+Kit La Touche                 9          100.0         13.3                0.00
+Klaas van Schelven            2            3.6         30.4                0.00
+Klemens Mantzos              28           90.3         19.5               17.86
+Konrad Hałas                  8           32.0         30.4                0.00
+Konrad Świat                151           92.6          7.1                7.95
+Krzysztof Jurewicz           17           56.7         25.9               11.76
+Larry O'Neill                16          106.7         22.8                0.00
+LarryBrid                     1           16.7         14.2                0.00
+László Károlyi            11           78.6          6.4               18.18
+Lee Sanghyuck                 4           80.0         12.6               25.00
+Lennart Regebro              16           80.0         30.4                0.00
+Levi Gross                    2          100.0         20.4                0.00
+Liav Koren                   58           87.9         16.8               34.48
+Loek van Gent               166           49.6          5.9                7.83
+Loic Bistuer               6943           66.6         18.5                7.32
+Lovas Bence                  16           80.0         18.7               12.50
+Luan Pablo                   50           79.4         15.1                0.00
+Luca Ferroni                 28          100.0          4.6               10.71
+Ludovic Delaveau             13           86.7         35.1                7.69
+Ludwik Trammer               16           61.5         21.5               37.50
+Luis Del Giudice             50           94.3          4.4                0.00
+Luis Visintini               19          100.0          1.4               21.05
+Lukas Hetzenecker             9           90.0          2.5                0.00
+Lukas Klein                  15          100.0          6.8               13.33
+Lukasz Balcerzak             84           70.0         18.7                4.76
+Luke Plant                 7184           51.5         57.5               15.34
+M Nasimul Haque             130           97.0         23.4               14.62
+Malcolm Box                  13           81.2         16.1                0.00
+Malcolm Tredinnick         7884           19.9         87.1               16.67
+Malte Beckmann              157           66.0         12.0                0.00
+Marc Aymerich                 5          100.0         33.0                0.00
+Marc Egli                    31           83.8         16.8                0.00
+Marc Neuwirth                 9           81.8         40.3                0.00
+Marc Sibson                   1          100.0         19.9                0.00
+Marc Tamlyn                4500           81.8         13.5                1.73
+Marcin Biernat               26           47.3         30.4               19.23
+Marcin Sokół                  1          100.0         18.5                0.00
+Marco Buttu                  25          100.0         11.6                8.00
+Marco Fucci                  25           62.5          5.4               32.00
+Marek Wywiał                 37           75.5         18.7               18.92
+Marissa Zhou                  1          100.0          3.1                0.00
+Mark Huang                   19           86.4         28.1                0.00
+Mark Lavin                   33           42.3         16.8               15.15
+Markus Amalthea Magn        160           83.3         10.1               24.38
+Markus Bertheau              12           63.2          5.6                0.00
+Markus Holtermann          5657           82.9          8.6                9.93
+Marten Kenbeek              813           87.5          4.7                7.38
+Martey Dodoo                  2          100.0         35.9                0.00
+Marti Raudsepp                3           75.0         28.7                0.00
+Martin Blech                 57           98.3          9.4                3.51
+Martin Brochhaus             32           30.8         15.6               21.88
+Martin Matusiak               3           75.0         16.8               33.33
+Mateusz Haligowski           67           87.0         35.1               16.42
+Mathias André                 1          100.0         26.0                0.00
+Mathijs de Bruin             10           16.7         30.4               10.00
+Matt                          3          100.0          7.3               33.33
+Matt Boersma                136           42.6         80.9               13.97
+Matt Deacalion Steve        108           88.5         25.7                8.33
+Matt Hooks                    1          100.0          5.2                0.00
+Matt Johnson                 41           89.1         15.9               12.20
+Matt Robenolt               155           92.3         15.0               11.61
+Matt Westcott               207           92.8          6.7               14.98
+MattBlack85                  57           78.1         13.0                0.00
+Matthew Schinckel            68           81.0         14.0                4.41
+Matthew Somerville          319           92.5          7.7                8.15
+Matthew Tretter             101           92.7         29.0                3.96
+Matthew Wilkes               37           94.9          6.7               27.03
+Matthew Wood                 61           92.4         29.7               13.11
+Maxime Lorant                53           89.8          0.5               18.87
+Maxime Turcotte             274           77.4         15.5                8.03
+Mel Collins                  23           88.5         27.8               17.39
+Michael Angeletti            44          100.0          6.5               11.36
+Michael Blatherwick          64           86.5          6.0                3.12
+Michael Farrell              36           94.7         37.9               16.67
+Michael Hall                 92           94.8          8.8                0.00
+Michael Kelly                62          100.0         16.8                3.23
+Michael Manfre              365           75.1         21.2               15.07
+Michael Newman                2           11.8         39.4                0.00
+Michael Tänzer               23          100.0          3.0                8.70
+Michael van Tellinge          4           18.2         30.7                0.00
+Michal Čihař                 14          100.0          8.3                7.14
+Michał Górny                 25           73.5         24.5               12.00
+Michał Lech                   1          100.0         23.5                0.00
+Michał Modzelewski         1317           91.2          8.2                2.13
+Mihail Milushev               8          100.0         18.0                0.00
+Mike Fogel                   37           67.3         19.5                5.41
+Mike Grouchy                 19           59.4         37.7               15.79
+Mike Johnson                 25           86.2         34.1               16.00
+Mikhail Denisenko             3          100.0         11.1                0.00
+Milan Broum                   3           75.0          4.2              100.00
+MinRK                        20           87.0         25.4               25.00
+Mitar                        21           67.7         14.7                0.00
+Mitchell Kotler              33          100.0          1.8               12.12
+Moayad Mardini              198           83.5         15.6               15.66
+Moritz Sichert              441           30.0          5.4                2.49
+Mosson, Andrew               23           82.1          8.8                0.00
+Motiejus Jakštys             19           73.1         16.7               15.79
+Mounir Messelmeni            12           70.6          2.8                0.00
+Muthiah Annamalai            34           66.7          7.9               11.76
+Nathan Smith                  1          100.0         17.8                0.00
+Ned Batchelder               19          100.0          2.6                0.00
+Ng Zhi An                    33           97.1          7.6                0.00
+Nicholas Serra                2          100.0         10.6                0.00
+Nick Bruun                    3           13.0         24.7                0.00
+Nick Pope                    49          100.0          4.0               14.29
+Nick Presta                  94           91.3         16.8               11.70
+Nick Sandford               257           62.4         23.5                9.73
+Niclas Olofsson             146           82.5          9.5                5.48
+Nicola Larosa                18           51.4         68.4                0.00
+Niels Kouwenhoven             1           10.0          9.7                0.00
+Nik Nyby                     57          100.0          1.0               33.33
+Nikolaus Schlemm              1          100.0         15.7                0.00
+Noam                         16          100.0          2.4                0.00
+Not Carl                      4           57.1         40.3                0.00
+Nuno Maltez                  16           72.7         37.7               12.50
+Ola Sitarska                 49           83.1          9.2                6.12
+Ole Laursen                  30          100.0         22.2               13.33
+Oliver A Bristow             11          100.0          4.6               18.18
+Oliver Beattie               36          109.1         28.6               16.67
+Oliver George                 2           66.7         19.5                0.00
+Olivier Sels                 20           57.1         27.7               10.00
+Ondrej Sika                   2          100.0         20.6                0.00
+Oscar Ramirez                15           71.4          8.7                0.00
+Pablo Martín                  9           29.0         21.6               22.22
+Pablo Mouzo                  35           49.3         24.0               11.43
+Pablo Recio                  33           91.7         27.6                0.00
+Pakal                         7           29.2          5.6               28.57
+Patrick Michaud              16          100.0         17.6               12.50
+Patryk Zawadzki             238           81.8         11.1                7.56
+Paul Collins                 41           78.8         29.7                4.88
+Paul McMillan               712           59.2         44.3               11.80
+Pavel Shpilev               116           84.7         10.8               15.52
+Paweł Marczewski             38          100.0          3.5               13.16
+Pedro Maltez                  1          100.0          0.7              100.00
+Peter Harley                121           98.4         16.8                4.13
+Peter Inglesby               55          100.0          8.7                1.82
+Peter Schmidt                 1          100.0          4.0                0.00
+Petr Dlouhý                  10           66.7         25.2                0.00
+Petras Zdanavičius           44          112.8         13.2                6.82
+Piet Delport                  1          100.0         37.5              100.00
+Piotr Jakimiak               93           85.3          3.9                0.00
+Piotr Pawlaczek              46           93.9          9.7                4.35
+Piper Merriam                33          100.0          1.3                9.09
+Pradeek                      14           93.3          4.4                0.00
+Preston Holmes              836           72.6         31.3               15.67
+Preston Timmons           10295           71.1          7.5                8.69
+Przemek Lewandowski          33          100.0         30.4                3.03
+R3v1L                         5          100.0         11.3                0.00
+Raffaele Salmaso            146           76.0         12.6                8.90
+Rainer Koirikivi            259           86.9         24.6               15.44
+Rajiv Makhijani              22          100.0         13.0                9.09
+Ramiro Morales             5446           50.7         45.5               11.48
+Raphael Michel               36           78.3          3.1                2.78
+Raphaël Barrois              15           88.2         15.7               46.67
+Ray Ashman                  204          100.0         22.1                0.00
+Razvan Andrei Ionesc          5          100.0          1.9                0.00
+Raúl Cumplido                34          200.0          6.3               11.76
+Redouane Zait                11           84.6          9.5                0.00
+Renato Oliveira               4           66.7         22.5                0.00
+Renaud Parent                81           82.7         15.1                2.47
+Reza Mohammadi                3          100.0          7.7                0.00
+Riccardo Magliocchet        302           83.7          7.7                2.98
+Richard Eames               187           84.2          5.8                9.63
+Richard Mitchell              4          100.0         20.9                0.00
+Rigel Di Scala              318          121.8         10.1               12.89
+Rik                          23          100.0          6.0               21.74
+Riley Strong                  1          100.0         33.6              100.00
+Rivo Laks                     6          100.0          3.1                0.00
+Robert Stapenhurst           23           33.8         18.9                0.00
+Roberto Aguilar             198           86.5         24.0               22.22
+Rocky Meza                    1          100.0         29.4              100.00
+Rodolfo Carvalho            178           83.6         18.2               44.94
+Roger Hu                     37           68.5         18.7               13.51
+Rogério Yokomizo             71         7100.0         27.4               15.49
+Rolf Jagerman                 8          100.0          6.4                0.00
+Rolo                         89          100.0          2.8                7.87
+Rudy Mutter                  37           58.7         16.6               13.51
+Russell Keith-Magee       40892           46.7         57.5                9.81
+Ryan Hiebert                 14          100.0          4.3               21.43
+Ryan Kaskel                  68           81.9         25.0                4.41
+Rémy Sanchez                 71           95.9         17.5                2.82
+SaeX                          6           75.0         17.5                0.00
+Sagar Mittal                  3          100.0          3.1                0.00
+Sambhav Satija              500         5000.0          7.3                1.80
+Samuel Colvin                14           82.4          7.8                0.00
+Samuel Paccoud               50           65.8          4.8               16.00
+Sander Smits                  9          100.0          7.7               22.22
+Sean Breant                  11           68.8         33.9                0.00
+Sean Wang                     4           40.0          9.8                0.00
+Sebastián Magrí            44           83.0         33.6                9.09
+Selwin Ong                   43           75.4         27.6               11.63
+Senko Rasic                  44           51.8         27.7               20.45
+Serafeim Papastefano         21           84.0          7.9                0.00
+Serge G. Spaolonzi           62           86.1         38.2                3.23
+Sergei Maertens              98           87.5          3.1                8.16
+Sergey Fedoseev             142           84.5         10.6                4.23
+Sergey Kolosov              456           90.1          8.1               10.31
+Sergey Parkhomenko           19          100.0          8.9               15.79
+Seth Hill                    38           88.4         11.3               10.53
+Shabda Raaj                 178           77.7          9.9               24.72
+Shai Berger                 589           73.7         16.0               13.24
+Si Feng                      11           91.7         25.5                0.00
+Simon Charette             2983           75.7         16.8                7.98
+Simon Litchfield              6          100.0          1.9               16.67
+Simon Meers                   4           21.1         37.2                0.00
+Simon Willison                9           23.1         98.2                0.00
+Sitesh Shrivastava            1          100.0         13.1              100.00
+Sjoerd Langkemper            14           82.4         22.0                0.00
+Stanislas Guerra             68           70.1         11.7               17.65
+Stas Rudakou                 17           65.4         15.7               11.76
+Steadman                     36           51.4          3.1               27.78
+Stephen Burrows             107           74.8         26.2               12.15
+Susan Tan                    70         2333.3         24.0                7.14
+Sylvain Fankhauser           50          100.0          3.1               14.00
+Szczepan Cieślik             11          100.0         18.5               36.36
+Szilveszter Farkas           18           66.7         11.3               11.11
+Sztrovacsek                   6           85.7          6.0                0.00
+Sævar Öfjörð Magnúss          1          100.0          5.9                0.00
+Sébastien Fievet              8          100.0         27.7                0.00
+TMFGravyHands                 4          100.0          2.9                0.00
+Tai Lee                     484           84.8         29.7                9.09
+Thomas Chaumeny             986           84.9         11.3               10.24
+Thomas Grainger               3           50.0         18.3               33.33
+Thomas Sorrel                54           67.5         22.9               22.22
+Thomas Stephenson            20          100.0          4.4                0.00
+Thomas Tanner               221           76.5          7.7                3.62
+Tianyi Wang                  58           53.7         10.8               20.69
+Tillmann Karras              36           76.6          9.7               22.22
+Tim Graham                18717           64.0         11.0               10.24
+Tim Heap                     59           76.6         10.8               15.25
+Tim Martin                    7          100.0         15.9               28.57
+Tim Schaffer                 14           63.6         14.9               14.29
+Tobias McNulty               15           88.2         29.0               20.00
+Tom Christie                  7           46.7         34.4                0.00
+Tom Fifield                   7           87.5         23.6                0.00
+Tom Insam                     1           12.5         33.1                0.00
+Tom Terrace                   2          100.0         40.3                0.00
+TomV                          1          100.0          5.6                0.00
+Tomasz Jaskowski              3           21.4         27.6                0.00
+Tomasz Kontusz                4          100.0          3.2                0.00
+Tomasz Wysocki               12           66.7         17.2               16.67
+Tome Cvitan                  21          100.0         27.7                9.52
+Tomek Paczkowski            114           65.9         29.1                6.14
+Tommy Beadle                 45           86.5          4.8               15.56
+Tomáš Ehrlich               157           95.2          8.0               10.19
+Travis Swicegood            184           70.5         36.1                6.52
+Trey Hunner                4365           98.2          4.8               14.82
+Tushar Bhatia                26           53.1         13.4               23.08
+Tyler Garner                  1          100.0         25.5                0.00
+Tyson Clugg                  31          100.0          0.9               12.90
+Ulrich Petri                205           91.1         12.4                0.00
+Unai Zalakain               537           62.4         21.2               10.61
+Vajrasky Kok                188           75.2         22.0                8.51
+Valentina Mukhamedzh         55          100.0          0.9                0.00
+Varun Sharma                 10          100.0          6.1                0.00
+Veres Lajos                  24           85.7         10.1               45.83
+Villiers Strauss             18          100.0          3.6                0.00
+Vlad Starostin               13           92.9         15.7               38.46
+Vladimir A Filonov           44           44.9         30.4                9.09
+Vladimír Macek               14           77.8         33.4                0.00
+Vlastimil Zíma              158           81.4          9.3               13.92
+Víðir Valberg Guðmun         24           12.8         15.3                0.00
+Walter Doekes                46           80.7         12.8                4.35
+Warren Smith                 56           58.3         26.2               19.64
+Wiktor Kolodziej             81           88.0         29.7               13.58
+Wilfred Hughes               18          100.0         26.8               22.22
+Will Earp                   110           98.2          8.5                4.55
+Will Hardy                   21           91.3         29.4               14.29
+William Schwartz             60          100.0          2.7                6.67
+Wim Feijen                    2          100.0          1.6                0.00
+Wojciech Banaś                1          100.0         19.4                0.00
+Xavier Fernandez             31           75.6         15.1                0.00
+Y3K                          34          100.0          0.2               11.76
+Yair Chuchem                 23          100.0          7.0                8.70
+Yang Liu                     84          135.5          8.0                4.76
+Yehonatan Daniv              11          100.0         16.2                0.00
+Yigit Guler                   1          100.0          9.7                0.00
+Yin Jifeng                    9           64.3         17.1                0.00
+Yitzhak Clark                17           94.4          4.8                0.00
+Yoong Kang Lim               11          100.0          3.5                0.00
+Yosuke Yasuda                 5          100.0          1.9                0.00
+Yuri Kriachko                20           95.2         12.0               20.00
+Zan Anderle                 289           98.6         10.1                8.65
+Zbigniew Siciarz             45           57.7         29.0               13.33
+a1tus                       112          260.5         13.5               14.29
+amatellanes                  57           85.1         16.7                7.02
+ana-balica                   36           92.3          2.8               16.67
+andy matthews                 2          100.0          6.2                0.00
+areski                      108           83.7         12.9               11.11
+aroche                        4          100.0          1.2                0.00
+averybigant                  50          100.0         10.1                8.00
+chriscauley                 116           95.9         16.8                0.00
+crccheck                      7           58.3         30.3                0.00
+daphshez                     13          100.0          4.6               38.46
+david                         4          100.0          6.0                0.00
+dpwrussell                   24           92.3         21.4                4.17
+e0ne                         40           66.7         23.9               17.50
+elena                         1          100.0          2.8                0.00
+elky                          6           60.0          0.9                0.00
+ersran9                     101           88.6         25.0                5.94
+evildmp                       1          100.0         34.9                0.00
+foresmac                    110           85.9          6.6                0.00
+glts                         20          100.0         21.8               65.00
+homm                         20           83.3         24.1                5.00
+ijl                          65           90.3         20.4                4.62
+jerry dumblauskas             1          100.0          9.2                0.00
+joaoxsouls                   10           55.6         22.8                0.00
+jorgecarleitao              174          100.0         16.3                8.05
+jpic                         42          100.0          3.1               11.90
+julien 'pouete' Godi         59           66.3         20.0               23.73
+konarkmodi                   69           81.2         29.7                0.00
+kspi                          1          100.0         38.1                0.00
+lukasz.wojcik                47          100.0          3.1                4.26
+martin.bohacek                7          100.0         39.1                0.00
+matiasb                      20           64.5         30.0                0.00
+maurycyp                     13           92.9         20.2                0.00
+mbacho                        1          100.0         15.7              100.00
+medmunds                     29          100.0          6.4                6.90
+mick                         11          100.0          3.1                9.09
+mlavin                      145           47.4          5.2               12.41
+pegler                       20           57.1         21.1                5.00
+peterfarrell                  4          100.0          4.8               50.00
+pscottdevos                  23          100.0          1.0               17.39
+qingfeng                     16           76.2         13.4               12.50
+risicle                       1          100.0          1.3                0.00
+rroskam                      21           84.0          2.7                0.00
+sarthakmeh                   52           75.4          0.4                9.62
+sdeprez                      30           83.3          9.3               10.00
+slollo                        1          100.0         10.3                0.00
+smallcode                     5           41.7         17.7               20.00
+steve                        19           79.2          5.4               26.32
+sujayskumar                   5          100.0          2.5                0.00
+tschilling                   43           27.2         23.9               13.95
+twidi                        68          109.7         10.3                0.00
+valtron                     100          113.6         12.7                2.00
+vvojvoda                     22           66.7         18.6                4.55
+wdmgsm                       14          100.0          5.0                0.00
+wrwrwr                      381           92.0          9.5               11.02
+xuxiang                       4           80.0         21.6                0.00
+zsoldosp                    357           76.6         15.7                3.92
+Étienne Loks                  1           50.0         23.0                0.00
+Łukasz Langa                256           59.5         28.9                5.08
+Садовский Николай             1          100.0         26.1                0.00
+я котик пур-пур               1          100.0          6.9                0.00
+薛丞宏                       21          100.0          2.5                9.52
 
 The following history timeline has been gathered from the repository:
 
@@ -2656,111 +2661,119 @@ zauddelig                                                                 .
 薛丞宏                                                                    . 
 Modified Rows:            17831      10762       7142       6821      13652 
 
-Author                  2015-07    2015-08 
-Adam Chainz                              . 
-Akis Kesoglou                 .            
-Alasdair Nicol                           . 
-Alex Becker                              . 
-Alex Hill                                + 
-Alexey Sveshnikov             .            
-Andrei Kulakov                .            
-Andriy Sokolovskiy            .            
-Anssi Kääriäinen              .            
-Aymeric Augustin                         . 
-Ben Spaulding                 .            
-Caio Ariede                              . 
-Carl Meyer                    .            
-Cesar Canassa                 .            
-Chris Bainbridge              .            
-Chris Lamb                    .            
-Claude Paroz                  .          . 
-Curtis                        .            
-Curtis Maloney                .          . 
-Daniel Roseman                .            
-David Gibbons                            . 
-David Wolever                 .            
-Denis Cornehl                            . 
-Donggi Jung                              . 
-Doug Beck                                . 
-Edward Henderson              .            
-Eric Carrillo                 .            
-Fabrizio Ettore Mess                     . 
-Flavio Curella        ---++++++            
-George Brocklehurst           .            
-Grégoire ROCHER               .            
-Ion Scerbatiuc                           . 
-Jan Pazdziora                 .            
-Jani Tiainen                             . 
-Jay Cox                       .            
-Jeremy Satterfield                       . 
-Jon Dufresne                  .            
-Jonas Haag                               . 
-Joseph Gordon                 .            
-Kai Richard Koenig            .            
-Karol Duleba                  .            
-Keryn Knight                  .          . 
-Konrad Świat                  .            
-Luis Visintini                .            
-Luke Plant                    .            
-Markus Holtermann                        . 
-Marten Kenbeek                .            
-Matt Johnson                  .            
-Matt Robenolt                            . 
-Matthew Somerville            .            
-Maxime Lorant                            . 
-Michael Manfre                .            
-Mitchell Kotler               .            
-Moritz Sichert         ----++++            
-Pedro Maltez                             . 
-Piper Merriam                 .            
-Razvan Andrei Ionesc          .            
-Richard Mitchell                         . 
-Rigel Di Scala                .          . 
-Sambhav Satija                           . 
-Sergey Kolosov                           + 
-Shai Berger                   .            
-Simon Charette                .          . 
-Simon Litchfield              .            
-Sylvain Fankhauser            .            
-Szilveszter Farkas            .            
-Thomas Stephenson             .            
-Tim Graham                  -++ --------+++++ 
-Tommy Beadle                             . 
-Tyson Clugg                              . 
-Valentina Mukhamedzh                     . 
-Vlastimil Zíma                .            
-William Schwartz              .            
-Wim Feijen                    .            
-Y3K                                      . 
-Yosuke Yasuda                 .            
-aroche                                   . 
-darkryder                     .            
-elky                          .          . 
-jpic                          .            
-lukasz.wojcik                 .            
-mlavin                                   . 
-pscottdevos                              . 
-risicle                       .            
-rroskam                       .            
-sarthakmeh                               . 
-Modified Rows:             8025       8146 
+Author                  2015-07    2015-08    2015-09 
+Adam Chainz                              .            
+Akis Kesoglou                 .                       
+Alasdair Nicol                           .            
+Alex Becker                              .            
+Alex Hill                                .            
+Alexandre Pocquet                                   + 
+Alexey Sveshnikov             .                       
+Andrei Kulakov                .                       
+Andriy Sokolovskiy            .                       
+Anssi Kääriäinen              .                       
+Aymeric Augustin                         .      --+++ 
+Ben Spaulding                 .                       
+Caio Ariede                              .          . 
+Carl Meyer                    .                       
+Cesar Canassa                 .                       
+Chris Bainbridge              .                       
+Chris Lamb                    .                       
+Claude Paroz                  .          .            
+Curtis                        .                       
+Curtis Maloney                .          .            
+Daniel Roseman                .                       
+David Gibbons                            .            
+David Wolever                 .                       
+Denis Cornehl                            .            
+Donggi Jung                              .            
+Doug Beck                                .            
+Edward Henderson              .                       
+Eric Carrillo                 .                       
+Fabrizio Ettore Mess                     .            
+Flavio Curella        ---++++++                       
+Gavin Wahl                                          . 
+George Brocklehurst           .                       
+Grégoire ROCHER               .                       
+Ion Scerbatiuc                           .            
+Jakub Gocławski                                     . 
+Jan Pazdziora                 .                       
+Jani Tiainen                             .            
+Jay Cox                       .                       
+Jeremy Satterfield                       .            
+Jon Dufresne                  .                       
+Jonas Haag                               .            
+Joseph Gordon                 .                       
+Joshua Kehn                                        -+ 
+Kai Richard Koenig            .                       
+Karol Duleba                  .                       
+Keryn Knight                  .          .        +++ 
+Konrad Świat                  .                       
+Luis Visintini                .                       
+Luke Plant                    .                       
+Markus Holtermann                        .            
+Marten Kenbeek                .                       
+Matt Johnson                  .                       
+Matt Robenolt                            .            
+Matthew Somerville            .                       
+Maxime Lorant                            .          . 
+Michael Manfre                .                       
+Mitchell Kotler               .                       
+Moritz Sichert         ----++++                       
+Nick Pope                                           . 
+Nik Nyby                                           ++ 
+Pedro Maltez                             .            
+Piper Merriam                 .                       
+Preston Timmons                    ---++++            
+Razvan Andrei Ionesc          .                       
+Richard Mitchell                         .            
+Rigel Di Scala                .          .            
+Ryan Hiebert                                        . 
+Sambhav Satija                           .            
+Sergey Kolosov                           .            
+Shai Berger                   .                       
+Simon Charette                .          .            
+Simon Litchfield              .                       
+Sylvain Fankhauser            .                       
+Szilveszter Farkas            .                       
+Thomas Stephenson             .                       
+Tim Graham                  -++   -----+++     -+++++ 
+Tommy Beadle                             .            
+Tyson Clugg                              .            
+Valentina Mukhamedzh                     .            
+Vlastimil Zíma                .                   +++ 
+William Schwartz              .                       
+Wim Feijen                    .                       
+Y3K                                      .            
+Yosuke Yasuda                 .                       
+Zan Anderle                                  ++++++++ 
+aroche                                   .            
+darkryder                     .                       
+elky                          .          .          . 
+jpic                          .                       
+lukasz.wojcik                 .                       
+mlavin                                   .            
+pscottdevos                              .            
+risicle                       .                       
+rroskam                       .                       
+sarthakmeh                               .        -++ 
+Modified Rows:             8025      12241        892 
 
 The following files are suspiciously big (in order of severity):
 django/contrib/admin/static/admin/js/vendor/jquery/jquery.js (7719 estimated lines of code)
-tests/admin_views/tests.py (5632 estimated lines of code)
-tests/queries/tests.py (3409 estimated lines of code)
+tests/admin_views/tests.py (5651 estimated lines of code)
+tests/queries/tests.py (3429 estimated lines of code)
 js_tests/qunit/qunit.js (3241 estimated lines of code)
-django/db/models/fields/related.py (2483 estimated lines of code)
+django/db/models/fields/related.py (2481 estimated lines of code)
+tests/model_forms/tests.py (2424 estimated lines of code)
 tests/forms_tests/tests/test_forms.py (2406 estimated lines of code)
-tests/model_forms/tests.py (2396 estimated lines of code)
 django/db/models/fields/__init__.py (2364 estimated lines of code)
 tests/cache/tests.py (1928 estimated lines of code)
-tests/admin_scripts/tests.py (1919 estimated lines of code)
-tests/forms_tests/tests/test_widgets.py (1810 estimated lines of code)
+tests/admin_scripts/tests.py (1921 estimated lines of code)
 tests/multiple_database/tests.py (1794 estimated lines of code)
 tests/migrations/test_autodetector.py (1766 estimated lines of code)
 django/contrib/admin/options.py (1670 estimated lines of code)
-django/db/models/sql/query.py (1667 estimated lines of code)
+django/db/models/sql/query.py (1668 estimated lines of code)
 tests/migrations/test_operations.py (1632 estimated lines of code)
 tests/modeladmin/tests.py (1581 estimated lines of code)
 tests/forms_tests/tests/test_fields.py (1484 estimated lines of code)
@@ -2772,25 +2785,25 @@ tests/model_formsets/tests.py (1389 estimated lines of code)
 tests/invalid_models_tests/test_relative_fields.py (1358 estimated lines of code)
 tests/i18n/tests.py (1335 estimated lines of code)
 tests/schema/tests.py (1331 estimated lines of code)
+django/test/testcases.py (1211 estimated lines of code)
 tests/expressions_case/tests.py (1210 estimated lines of code)
-django/test/testcases.py (1202 estimated lines of code)
 tests/aggregation_regress/tests.py (1164 estimated lines of code)
 tests/timezones/tests.py (1145 estimated lines of code)
 django/views/debug.py (1136 estimated lines of code)
 tests/aggregation/tests.py (1123 estimated lines of code)
 tests/admin_widgets/tests.py (1120 estimated lines of code)
+django/forms/models.py (1117 estimated lines of code)
 django/forms/fields.py (1113 estimated lines of code)
 tests/forms_tests/tests/test_formsets.py (1108 estimated lines of code)
-django/forms/models.py (1108 estimated lines of code)
 tests/prefetch_related/tests.py (1092 estimated lines of code)
 tests/mail/tests.py (1070 estimated lines of code)
 tests/migrations/test_state.py (1042 estimated lines of code)
 django/db/migrations/autodetector.py (1010 estimated lines of code)
-django/db/models/sql/compiler.py (989 estimated lines of code)
+django/db/models/sql/compiler.py (992 estimated lines of code)
 tests/backends/tests.py (971 estimated lines of code)
 django/forms/widgets.py (970 estimated lines of code)
 django/template/base.py (963 estimated lines of code)
-tests/admin_views/admin.py (960 estimated lines of code)
+tests/admin_views/admin.py (961 estimated lines of code)
 tests/test_utils/tests.py (950 estimated lines of code)
 tests/gis_tests/geos_tests/test_geos.py (944 estimated lines of code)
 tests/auth_tests/test_views.py (940 estimated lines of code)
@@ -2798,14 +2811,14 @@ tests/urlpatterns_reverse/tests.py (930 estimated lines of code)
 tests/model_fields/tests.py (909 estimated lines of code)
 django/db/models/expressions.py (898 estimated lines of code)
 django/contrib/admin/checks.py (896 estimated lines of code)
+tests/admin_views/models.py (892 estimated lines of code)
 tests/migrations/test_commands.py (886 estimated lines of code)
-tests/admin_views/models.py (883 estimated lines of code)
-tests/admin_filters/tests.py (877 estimated lines of code)
+tests/admin_filters/tests.py (884 estimated lines of code)
 tests/middleware_exceptions/tests.py (851 estimated lines of code)
 django/template/defaultfilters.py (848 estimated lines of code)
+tests/view_tests/tests/test_debug.py (829 estimated lines of code)
 tests/fixtures_regress/tests.py (819 estimated lines of code)
 tests/forms_tests/tests/test_media.py (815 estimated lines of code)
-tests/view_tests/tests/test_debug.py (813 estimated lines of code)
 tests/expressions/tests.py (808 estimated lines of code)
 tests/model_meta/results.py (806 estimated lines of code)
 django/utils/six.py (777 estimated lines of code)
@@ -2815,19 +2828,19 @@ tests/admin_inlines/tests.py (759 estimated lines of code)
 django/db/backends/base/schema.py (759 estimated lines of code)
 tests/invalid_models_tests/test_models.py (745 estimated lines of code)
 tests/gis_tests/geoapp/tests.py (744 estimated lines of code)
-tests/queries/models.py (712 estimated lines of code)
+tests/requests/tests.py (714 estimated lines of code)
+tests/queries/models.py (713 estimated lines of code)
 tests/basic/tests.py (704 estimated lines of code)
 tests/middleware/tests.py (703 estimated lines of code)
-tests/requests/tests.py (702 estimated lines of code)
-tests/lookup/tests.py (696 estimated lines of code)
+tests/i18n/test_extraction.py (702 estimated lines of code)
+tests/lookup/tests.py (699 estimated lines of code)
 tests/file_storage/tests.py (695 estimated lines of code)
 django/db/models/options.py (694 estimated lines of code)
 tests/sessions_tests/tests.py (692 estimated lines of code)
 tests/forms_tests/tests/test_input_formats.py (682 estimated lines of code)
-tests/i18n/test_extraction.py (681 estimated lines of code)
 tests/auth_tests/test_management.py (677 estimated lines of code)
 tests/admin_checks/tests.py (669 estimated lines of code)
-django/utils/translation/trans_real.py (664 estimated lines of code)
+django/utils/translation/trans_real.py (665 estimated lines of code)
 django/contrib/gis/db/models/query.py (654 estimated lines of code)
 tests/test_client/tests.py (643 estimated lines of code)
 tests/httpwrappers/tests.py (638 estimated lines of code)
@@ -2870,17 +2883,17 @@ django/contrib/admin/static/admin/js/vendor/jquery/jquery.js (2572 in cyclomatic
 js_tests/qunit/qunit.js (1112 in cyclomatic complexity)
 django/db/models/fields/__init__.py (809 in cyclomatic complexity)
 django/db/models/fields/related.py (740 in cyclomatic complexity)
-django/db/models/sql/query.py (618 in cyclomatic complexity)
+django/db/models/sql/query.py (620 in cyclomatic complexity)
 django/db/models/base.py (567 in cyclomatic complexity)
 django/contrib/admin/options.py (537 in cyclomatic complexity)
 django/db/models/query.py (534 in cyclomatic complexity)
-django/forms/models.py (461 in cyclomatic complexity)
+django/forms/models.py (465 in cyclomatic complexity)
 django/contrib/admin/checks.py (449 in cyclomatic complexity)
-django/db/models/sql/compiler.py (425 in cyclomatic complexity)
+django/db/models/sql/compiler.py (427 in cyclomatic complexity)
 django/forms/fields.py (419 in cyclomatic complexity)
 django/db/migrations/autodetector.py (399 in cyclomatic complexity)
 django/template/defaulttags.py (365 in cyclomatic complexity)
-django/test/testcases.py (329 in cyclomatic complexity)
+django/test/testcases.py (331 in cyclomatic complexity)
 django/forms/widgets.py (313 in cyclomatic complexity)
 django/template/base.py (294 in cyclomatic complexity)
 django/utils/translation/trans_real.py (282 in cyclomatic complexity)
@@ -2903,8 +2916,8 @@ django/db/migrations/state.py (176 in cyclomatic complexity)
 django/db/backends/oracle/operations.py (175 in cyclomatic complexity)
 django/db/backends/oracle/base.py (165 in cyclomatic complexity)
 django/utils/six.py (159 in cyclomatic complexity)
+django/http/request.py (158 in cyclomatic complexity)
 django/contrib/admin/views/main.py (155 in cyclomatic complexity)
-django/http/request.py (154 in cyclomatic complexity)
 django/utils/regex_helper.py (153 in cyclomatic complexity)
 django/templatetags/i18n.py (152 in cyclomatic complexity)
 django/test/utils.py (150 in cyclomatic complexity)
@@ -2947,17 +2960,17 @@ django/contrib/gis/db/backends/postgis/operations.py (110 in cyclomatic complexi
 django/contrib/admin/sites.py (110 in cyclomatic complexity)
 django/template/engine.py (109 in cyclomatic complexity)
 django/contrib/gis/db/models/fields.py (109 in cyclomatic complexity)
+django/contrib/admindocs/views.py (109 in cyclomatic complexity)
 django/core/management/templates.py (108 in cyclomatic complexity)
 django/contrib/gis/geoip/base.py (108 in cyclomatic complexity)
 django/contrib/staticfiles/finders.py (107 in cyclomatic complexity)
 django/contrib/staticfiles/management/commands/collectstatic.py (106 in cyclomatic complexity)
 django/core/management/base.py (105 in cyclomatic complexity)
-django/contrib/admindocs/views.py (105 in cyclomatic complexity)
 tests/gis_tests/distapp/tests.py (103 in cyclomatic complexity)
 django/dispatch/dispatcher.py (102 in cyclomatic complexity)
 django/views/i18n.py (101 in cyclomatic complexity)
-django/test/runner.py (101 in cyclomatic complexity)
 django/core/serializers/xml_serializer.py (101 in cyclomatic complexity)
+django/test/runner.py (100 in cyclomatic complexity)
 tests/forms_tests/tests/test_forms.py (98 in cyclomatic complexity)
 tests/admin_views/tests.py (98 in cyclomatic complexity)
 django/core/management/commands/inspectdb.py (98 in cyclomatic complexity)
@@ -2999,7 +3012,7 @@ django/contrib/gis/db/backends/spatialite/operations.py (83 in cyclomatic comple
 tests/test_client/views.py (82 in cyclomatic complexity)
 tests/inspectdb/tests.py (82 in cyclomatic complexity)
 tests/admin_views/admin.py (79 in cyclomatic complexity)
-django/contrib/admin/filters.py (77 in cyclomatic complexity)
+django/contrib/admin/filters.py (78 in cyclomatic complexity)
 django/views/generic/edit.py (76 in cyclomatic complexity)
 django/db/transaction.py (76 in cyclomatic complexity)
 django/core/serializers/__init__.py (76 in cyclomatic complexity)
@@ -3031,6 +3044,7 @@ django/utils/module_loading.py (62 in cyclomatic complexity)
 django/db/models/manager.py (62 in cyclomatic complexity)
 tests/view_tests/tests/test_debug.py (61 in cyclomatic complexity)
 tests/migrations/test_autodetector.py (61 in cyclomatic complexity)
+tests/i18n/test_extraction.py (61 in cyclomatic complexity)
 django/db/backends/mysql/base.py (61 in cyclomatic complexity)
 django/contrib/gis/geos/linestring.py (61 in cyclomatic complexity)
 tests/serializers_regress/tests.py (60 in cyclomatic complexity)
@@ -3050,12 +3064,11 @@ django/core/management/commands/squashmigrations.py (56 in cyclomatic complexity
 django/contrib/messages/storage/cookie.py (56 in cyclomatic complexity)
 django/contrib/gis/templates/gis/admin/openlayers.js (56 in cyclomatic complexity)
 django/core/management/commands/showmigrations.py (54 in cyclomatic complexity)
+tests/admin_views/models.py (53 in cyclomatic complexity)
 django/forms/utils.py (53 in cyclomatic complexity)
 django/core/exceptions.py (53 in cyclomatic complexity)
 django/contrib/auth/__init__.py (53 in cyclomatic complexity)
-tests/i18n/test_extraction.py (52 in cyclomatic complexity)
 tests/file_uploads/views.py (52 in cyclomatic complexity)
-tests/admin_views/models.py (52 in cyclomatic complexity)
 django/contrib/gis/geos/point.py (52 in cyclomatic complexity)
 django/views/generic/list.py (51 in cyclomatic complexity)
 django/middleware/csrf.py (51 in cyclomatic complexity)
@@ -3136,7 +3149,7 @@ Adam Zapletal is mostly responsible for:
 
 Adrian Holovaty is mostly responsible for:
    471 django/template/defaulttags.py
-   456 tests/forms_tests/tests/test_widgets.py
+   258 tests/forms_tests/widget_tests/test_selectdatewidget.py
    245 django/forms/widgets.py
    236 django/template/base.py
    236 django/db/models/fields/__init__.py
@@ -3144,7 +3157,7 @@ Adrian Holovaty is mostly responsible for:
    190 django/forms/fields.py
    187 django/utils/dateformat.py
    156 django/db/models/fields/related.py
-   152 django/contrib/admindocs/views.py
+   150 django/contrib/admindocs/views.py
 
 Adrien Lemaire is mostly responsible for:
      4 tests/forms_tests/tests/test_fields.py
@@ -3256,6 +3269,10 @@ Alexander Sosnovskiy is mostly responsible for:
 Alexandr Shurigin is mostly responsible for:
      5 tests/utils_tests/test_archive.py
      1 django/utils/archive.py
+
+Alexandre Pocquet is mostly responsible for:
+    26 tests/i18n/test_extraction.py
+     2 django/utils/translation/trans_real.py
 
 Alexey Boriskin is mostly responsible for:
      8 django/utils/timesince.py
@@ -3431,7 +3448,7 @@ Anoop Thomas Mathew is mostly responsible for:
 Anssi Kääriäinen is mostly responsible for:
   1253 tests/queries/tests.py
    708 django/db/models/sql/query.py
-   516 django/db/models/fields/related.py
+   514 django/db/models/fields/related.py
    344 django/db/models/sql/compiler.py
    315 tests/foreign_object/tests.py
    266 django/db/models/lookups.py
@@ -3462,7 +3479,7 @@ Anton Novosyolov is mostly responsible for:
      5 tests/conditional_processing/tests.py
 
 Antonio Garcia-Dominguez is mostly responsible for:
-    17 tests/forms_tests/tests/test_widgets.py
+    17 tests/forms_tests/widget_tests/test_clearablefileinput.py
      7 django/forms/widgets.py
 
 Antonis Christofides is mostly responsible for:
@@ -3640,8 +3657,8 @@ Bouke Haarsma is mostly responsible for:
     54 tests/i18n/tests.py
     53 tests/view_tests/tests/test_csrf.py
     50 django/utils/translation/trans_real.py
-    39 tests/i18n/test_extraction.py
     39 django/views/csrf.py
+    36 tests/i18n/test_extraction.py
     28 tests/utils_tests/test_autoreload.py
     28 tests/urlpatterns_reverse/tests.py
     22 tests/admin_docs/tests.py
@@ -3715,10 +3732,10 @@ Caio Ariede is mostly responsible for:
      9 tests/migrations/test_commands.py
      7 django/test/testcases.py
      7 django/db/utils.py
+     6 tests/apps/tests.py
      4 tests/migrations/test_migrations_order/0001.py
      4 tests/backends/tests.py
      3 django/db/migrations/autodetector.py
-     2 django/db/backends/postgresql/schema.py
 
 Caleb Smith is mostly responsible for:
     12 tests/model_permalink/models.py
@@ -3728,12 +3745,12 @@ Carl Meyer is mostly responsible for:
    281 tests/test_utils/tests.py
    221 tests/delete/tests.py
    182 django/test/html.py
-   159 django/db/models/deletion.py
+   156 django/db/models/deletion.py
    152 tests/forms_tests/tests/test_forms.py
    151 tests/migrations/test_executor.py
    139 tests/admin_inlines/tests.py
    106 tests/delete_regress/tests.py
-    90 tests/forms_tests/tests/test_widgets.py
+    90 django/test/runner.py
     88 tests/apps/tests.py
 
 Carny Cheng is mostly responsible for:
@@ -3825,8 +3842,8 @@ Christopher Adams is mostly responsible for:
      2 django/contrib/admin/options.py
 
 Christopher Babiak is mostly responsible for:
-    27 tests/forms_tests/tests/test_widgets.py
     11 django/forms/widgets.py
+     4 tests/forms_tests/widget_tests/test_radioselect.py
 
 Christopher Luc is mostly responsible for:
     10 tests/migrations/test_writer.py
@@ -3848,7 +3865,7 @@ Christopher Medrela is mostly responsible for:
 Claude Paroz is mostly responsible for:
   2348 django/contrib/admin/static/admin/js/vendor/jquery/jquery.js
    871 tests/admin_views/tests.py
-   503 tests/model_forms/tests.py
+   501 tests/model_forms/tests.py
    456 tests/forms_tests/tests/test_fields.py
    393 django/contrib/gis/db/models/functions.py
    329 django/contrib/gis/static/gis/js/OLMapWidget.js
@@ -4130,8 +4147,8 @@ Doug Beck is mostly responsible for:
      9 tests/template_tests/syntax_tests/test_basic.py
      7 tests/i18n/sampleproject/manage.py
      5 django/template/base.py
-     4 tests/i18n/test_extraction.py
      4 django/templatetags/i18n.py
+     2 tests/i18n/test_extraction.py
 
 Duncan Parkes is mostly responsible for:
     31 tests/test_utils/tests.py
@@ -4201,7 +4218,7 @@ Eric Boersma is mostly responsible for:
      1 django/contrib/gis/db/models/sql/conversion.py
 
 Eric Carrillo is mostly responsible for:
-    10 tests/forms_tests/tests/test_widgets.py
+     7 tests/forms_tests/widget_tests/test_select.py
      1 django/forms/widgets.py
 
 Eric Palakovich Carr is mostly responsible for:
@@ -4303,10 +4320,10 @@ Gabriel Hurley is mostly responsible for:
 Gabriel Muñumel is mostly responsible for:
     44 tests/forms_tests/tests/test_fields.py
     12 django/forms/fields.py
-     5 tests/forms_tests/tests/test_widgets.py
      3 django/forms/models.py
      2 tests/admin_scripts/tests.py
      1 tests/gis_tests/geoadmin/tests.py
+     1 tests/forms_tests/field_tests/test_datefield.py
      1 tests/auth_tests/test_forms.py
      1 django/forms/forms.py
      1 django/contrib/gis/forms/fields.py
@@ -4339,11 +4356,11 @@ Gavin Wahl is mostly responsible for:
     14 tests/generic_relations/models.py
     13 tests/utils_tests/test_functional.py
     13 django/template/loaders/cached.py
+    12 django/db/models/query.py
     10 django/utils/functional.py
      8 tests/generic_relations_regress/tests.py
      7 tests/migrations/test_writer.py
      6 django/contrib/contenttypes/fields.py
-     3 tests/auth_tests/test_views.py
 
 Georg Bauer is mostly responsible for:
     62 django/views/i18n.py
@@ -4351,11 +4368,11 @@ Georg Bauer is mostly responsible for:
     16 django/contrib/admin/static/admin/js/admin/DateTimeShortcuts.js
     14 django/contrib/admin/static/admin/js/core.js
     13 django/utils/translation/trans_real.py
-     6 js_tests/admin/jsi18n-mocks.test.js
      6 django/utils/functional.py
      6 django/template/base.py
      6 django/conf/global_settings.py
      5 django/views/debug.py
+     3 django/utils/text.py
 
 George Brocklehurst is mostly responsible for:
      2 django/forms/widgets.py
@@ -4371,8 +4388,8 @@ Giles Richard Greenway is mostly responsible for:
      1 django/utils/html.py
 
 Greg Chapple is mostly responsible for:
-    74 tests/admin_docs/tests.py
-    46 tests/admin_docs/models.py
+    72 tests/admin_docs/tests.py
+    42 tests/admin_docs/models.py
     23 tests/aggregation/tests.py
     18 tests/modeladmin/tests.py
     18 django/db/backends/base/creation.py
@@ -4416,7 +4433,7 @@ Grégoire ROCHER is mostly responsible for:
 
 Guillaume Pannatier is mostly responsible for:
     21 django/forms/widgets.py
-    12 tests/forms_tests/tests/test_widgets.py
+     8 tests/forms_tests/widget_tests/test_selectdatewidget.py
 
 Hannes Struss is mostly responsible for:
     27 tests/logging_tests/tests.py
@@ -4598,6 +4615,7 @@ Jacob R. Rothenbuhler is mostly responsible for:
 
 Jakub Gocławski is mostly responsible for:
     27 tests/gis_tests/test_geoforms.py
+    14 django/test/testcases.py
      3 django/contrib/gis/forms/widgets.py
 
 Jakub Roztocil is mostly responsible for:
@@ -4658,7 +4676,7 @@ Jannis Leidel is mostly responsible for:
    354 django/conf/locale/__init__.py
    346 tests/i18n/tests.py
    342 tests/admin_views/tests.py
-   325 tests/admin_filters/tests.py
+   328 tests/admin_filters/tests.py
    299 django/contrib/staticfiles/storage.py
    236 django/contrib/admin/filters.py
    231 tests/i18n/patterns/tests.py
@@ -4866,7 +4884,7 @@ Josh Schneier is mostly responsible for:
      1 django/db/migrations/exceptions.py
 
 Josh Smeaton is mostly responsible for:
-   820 tests/admin_views/tests.py
+   809 tests/admin_views/tests.py
    518 django/db/models/expressions.py
    399 tests/annotations/tests.py
    395 tests/aggregation/tests.py
@@ -4882,6 +4900,11 @@ Joshua "jag" Ginsberg is mostly responsible for:
      1 django/test/client.py
      1 django/core/signals.py
      1 django/core/handlers/wsgi.py
+
+Joshua Kehn is mostly responsible for:
+    18 tests/csrf_tests/tests.py
+     6 django/middleware/csrf.py
+     1 django/conf/global_settings.py
 
 José L. Patiño is mostly responsible for:
    109 tests/generic_relations/tests.py
@@ -4932,7 +4955,7 @@ Julian Bez is mostly responsible for:
 Julien Phalip is mostly responsible for:
    338 tests/admin_widgets/tests.py
    233 tests/admin_views/tests.py
-   126 django/test/testcases.py
+   125 django/test/testcases.py
    117 tests/admin_changelist/tests.py
    114 tests/i18n/tests.py
    101 tests/admin_filters/tests.py
@@ -5018,16 +5041,16 @@ Kaspars Sprogis is mostly responsible for:
      2 django/contrib/admin/actions.py
 
 Keryn Knight is mostly responsible for:
+    30 tests/model_forms/tests.py
     25 tests/settings_tests/tests.py
     24 tests/admin_views/tests.py
     23 django/http/response.py
-    20 tests/gis_tests/test_geoip.py
+    20 tests/model_forms/models.py
+    19 tests/gis_tests/test_geoip.py
     18 django/conf/__init__.py
     14 tests/gis_tests/test_geoip2.py
     12 django/contrib/gis/geoip/base.py
     10 tests/httpwrappers/tests.py
-    10 django/contrib/gis/geoip2/base.py
-     8 django/contrib/admin/sites.py
 
 Kevin Christopher Henry is mostly responsible for:
     77 django/core/files/locks.py
@@ -5125,16 +5148,13 @@ Loic Bistuer is mostly responsible for:
    499 django/db/models/fields/related.py
    399 tests/prefetch_related/tests.py
    372 tests/custom_managers/tests.py
-   303 django/db/models/query.py
+   289 django/db/models/query.py
    254 tests/admin_views/tests.py
    186 tests/forms_tests/tests/test_forms.py
-   176 tests/forms_tests/tests/test_widgets.py
    167 tests/migrations/test_operations.py
    153 tests/model_forms/tests.py
    150 django/contrib/contenttypes/fields.py
-
-Loic Raucy is mostly responsible for:
-     1 tests/forms_tests/tests/test_widgets.py
+   141 tests/deprecation/tests.py
 
 Lovas Bence is mostly responsible for:
      8 tests/defer_regress/tests.py
@@ -5194,7 +5214,7 @@ Lukasz Balcerzak is mostly responsible for:
 Luke Plant is mostly responsible for:
    521 tests/prefetch_related/tests.py
    242 tests/messages_tests/base.py
-   240 tests/csrf_tests/tests.py
+   232 tests/csrf_tests/tests.py
    225 tests/sessions_tests/tests.py
    187 tests/auth_tests/test_forms.py
    164 tests/prefetch_related/models.py
@@ -5219,7 +5239,7 @@ Malcolm Tredinnick is mostly responsible for:
    167 django/db/models/fields/__init__.py
    157 django/db/models/sql/compiler.py
    138 django/template/defaulttags.py
-   133 django/views/debug.py
+   131 django/views/debug.py
    123 django/core/mail/message.py
 
 Malte Beckmann is mostly responsible for:
@@ -5443,7 +5463,7 @@ Matthew Somerville is mostly responsible for:
 
 Matthew Tretter is mostly responsible for:
     80 django/views/i18n.py
-    17 js_tests/admin/jsi18n-mocks.test.js
+    15 js_tests/admin/jsi18n-mocks.test.js
      2 django/contrib/admin/static/admin/js/jquery.init.js
 
 Matthew Wilkes is mostly responsible for:
@@ -5457,6 +5477,7 @@ Maxime Lorant is mostly responsible for:
     17 tests/forms_tests/tests/test_forms.py
     10 django/middleware/common.py
      9 tests/middleware/tests.py
+     5 django/contrib/gis/maps/google/overlays.py
      1 django/db/backends/oracle/base.py
      1 django/core/checks/registry.py
 
@@ -5488,7 +5509,7 @@ Michael Angeletti is mostly responsible for:
 
 Michael Blatherwick is mostly responsible for:
     52 tests/m2m_through_regress/tests.py
-     9 tests/queries/tests.py
+     8 tests/queries/tests.py
      2 django/views/generic/dates.py
 
 Michael Farrell is mostly responsible for:
@@ -5639,10 +5660,9 @@ Motiejus Jakštys is mostly responsible for:
      2 django/db/backends/base/schema.py
 
 Mounir Messelmeni is mostly responsible for:
-     8 tests/admin_scripts/tests.py
      5 django/conf/app_template/apps.py
+     4 tests/admin_scripts/tests.py
      3 django/core/management/templates.py
-     1 django/conf/app_template/__init__.py
 
 Muthiah Annamalai is mostly responsible for:
     29 tests/admin_checks/tests.py
@@ -5670,6 +5690,7 @@ Nick Bruun is mostly responsible for:
 Nick Pope is mostly responsible for:
     30 tests/sites_tests/tests.py
     10 django/contrib/sites/models.py
+     2 django/db/models/query.py
 
 Nick Presta is mostly responsible for:
     65 tests/forms_tests/tests/test_forms.py
@@ -5707,8 +5728,16 @@ Niels Kouwenhoven is mostly responsible for:
      1 django/db/migrations/graph.py
 
 Nik Nyby is mostly responsible for:
+    15 js_tests/admin/jsi18n-mocks.test.js
      5 tests/flatpages_tests/test_templatetags.py
-     1 django/templatetags/static.py
+     3 js_tests/admin/SelectBox.test.js
+     2 js_tests/admin/timeparse.test.js
+     2 js_tests/admin/inlines.test.js
+     2 js_tests/admin/core.test.js
+     2 js_tests/admin/actions.test.js
+     2 js_tests/admin/SelectFilter2.test.js
+     2 js_tests/admin/RelatedObjectLookups.test.js
+     2 js_tests/admin/DateTimeShortcuts.test.js
 
 Nikolaus Schlemm is mostly responsible for:
      1 tests/test_runner/test_discover_runner.py
@@ -5747,7 +5776,7 @@ Oliver George is mostly responsible for:
      1 django/contrib/gis/db/models/fields.py
 
 Olivier Sels is mostly responsible for:
-    19 tests/csrf_tests/tests.py
+    18 tests/csrf_tests/tests.py
 
 Ondrej Sika is mostly responsible for:
      2 django/conf/__init__.py
@@ -5803,9 +5832,9 @@ Paul McMillan is mostly responsible for:
     20 tests/sessions_tests/tests.py
     18 tests/httpwrappers/tests.py
     13 tests/utils_tests/test_http.py
-     8 tests/csrf_tests/tests.py
      8 django/conf/global_settings.py
      6 tests/utils_tests/test_feedgenerator.py
+     6 tests/csrf_tests/tests.py
 
 Pavel Shpilev is mostly responsible for:
     46 tests/file_storage/tests.py
@@ -5934,11 +5963,11 @@ Rajiv Makhijani is mostly responsible for:
      2 django/db/models/sql/compiler.py
 
 Ramiro Morales is mostly responsible for:
-  1112 tests/queries/tests.py
+  1110 tests/queries/tests.py
    244 tests/admin_views/tests.py
    181 tests/admin_views/admin.py
    157 tests/i18n/test_extraction.py
-   118 django/test/testcases.py
+   115 django/test/testcases.py
     99 tests/mail/tests.py
     98 tests/i18n/tests.py
     96 tests/admin_changelist/tests.py
@@ -6097,12 +6126,16 @@ Russell Keith-Magee is mostly responsible for:
   1124 tests/modeladmin/tests.py
   1088 tests/forms_tests/tests/test_forms.py
   1000 tests/invalid_models_tests/test_relative_fields.py
-   881 tests/admin_scripts/tests.py
+   880 tests/admin_scripts/tests.py
    874 tests/model_formsets/tests.py
    825 django/contrib/admin/checks.py
    702 tests/middleware_exceptions/tests.py
    689 tests/model_forms/tests.py
    654 tests/forms_tests/tests/test_input_formats.py
+
+Ryan Hiebert is mostly responsible for:
+     8 tests/admin_scripts/tests.py
+     3 django/__main__.py
 
 Ryan Kaskel is mostly responsible for:
     20 tests/redirects_tests/tests.py
@@ -6334,7 +6367,7 @@ Tai Lee is mostly responsible for:
    181 tests/model_fields/tests.py
     53 tests/forms_tests/tests/test_forms.py
     41 tests/defer_regress/tests.py
-    32 tests/admin_docs/tests.py
+    30 tests/admin_docs/tests.py
     24 tests/serializers_regress/tests.py
     16 django/core/serializers/base.py
     13 django/forms/fields.py
@@ -6398,7 +6431,7 @@ Tim Graham is mostly responsible for:
    411 tests/check_framework/test_security.py
    287 tests/test_client_regress/tests.py
    275 django/utils/six.py
-   223 tests/admin_views/tests.py
+   227 tests/admin_views/tests.py
    187 django/core/checks/security/base.py
    165 tests/middleware/test_security.py
    141 tests/auth_tests/test_views.py
@@ -6409,7 +6442,6 @@ Tim Heap is mostly responsible for:
     15 tests/forms_tests/tests/test_utils.py
      9 django/core/management/commands/makemigrations.py
      8 tests/migrations/test_commands.py
-     6 tests/forms_tests/tests/test_widgets.py
      6 django/forms/utils.py
      5 django/forms/widgets.py
      4 tests/template_backends/test_jinja2.py
@@ -6505,12 +6537,12 @@ Trey Hunner is mostly responsible for:
   3241 js_tests/qunit/qunit.js
     61 js_tests/qunit/grunt-reporter.js
     59 js_tests/admin/core.test.js
-    47 js_tests/admin/jsi18n-mocks.test.js
+    51 js_tests/admin/jsi18n-mocks.test.js
     28 js_tests/admin/timeparse.test.js
     28 js_tests/admin/inlines.test.js
     22 js_tests/admin/RelatedObjectLookups.test.js
     22 django/contrib/admin/static/admin/js/core.js
-    20 js_tests/admin/SelectBox.test.js
+    19 js_tests/admin/SelectBox.test.js
     19 Gruntfile.js
 
 Tushar Bhatia is mostly responsible for:
@@ -6597,16 +6629,16 @@ Vladimír Macek is mostly responsible for:
     14 django/conf/locale/cs/formats.py
 
 Vlastimil Zíma is mostly responsible for:
+    19 tests/logging_tests/tests.py
+    16 tests/view_tests/tests/test_debug.py
+    16 django/http/request.py
     15 tests/indexes/models.py
+    13 tests/requests/tests.py
     13 tests/forms_tests/tests/test_widgets.py
     13 django/forms/widgets.py
+     8 django/views/debug.py
      7 tests/i18n/tests.py
      7 django/utils/log.py
-     5 django/views/debug.py
-     3 tests/indexes/tests.py
-     3 tests/auth_tests/test_views.py
-     2 tests/logging_tests/tests.py
-     2 tests/i18n/urls.py
 
 Víðir Valberg Guðmundsson is mostly responsible for:
     19 tests/order_with_respect_to/tests.py
@@ -6705,9 +6737,11 @@ Yuri Kriachko is mostly responsible for:
      7 tests/i18n/tests.py
 
 Zan Anderle is mostly responsible for:
-   104 tests/admin_docs/tests.py
-    10 tests/admin_docs/models.py
-    10 django/contrib/admindocs/views.py
+   132 tests/admin_docs/tests.py
+    41 django/utils/inspect.py
+    35 tests/utils_tests/test_inspect.py
+    32 django/contrib/admindocs/views.py
+    21 tests/admin_docs/models.py
      3 django/contrib/admindocs/utils.py
 
 Zbigniew Siciarz is mostly responsible for:
@@ -6904,7 +6938,7 @@ mlavin is mostly responsible for:
     15 django/test/signals.py
      5 tests/runtests.py
      3 tests/staticfiles_tests/cases.py
-     2 tests/admin_scripts/tests.py
+     1 tests/admin_scripts/tests.py
      1 django/db/models/query_utils.py
      1 django/core/management/commands/migrate.py
 
@@ -6935,8 +6969,12 @@ rroskam is mostly responsible for:
      7 django/core/checks/security/base.py
 
 sarthakmeh is mostly responsible for:
+    26 tests/admin_views/tests.py
      7 tests/invalid_models_tests/test_models.py
      5 django/db/models/base.py
+     4 tests/admin_views/models.py
+     4 tests/admin_views/admin.py
+     1 django/db/models/deletion.py
 
 sdeprez is mostly responsible for:
     18 tests/auth_tests/test_auth_backends.py
