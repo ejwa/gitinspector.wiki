@@ -11,6 +11,7 @@ Currently, gitinspector supports the following languages:
   * German
   * Italian
   * Polish
+  * Spanish
   * Swedish
 
 If you have good language skills in any unsupported language, you can help with translation of gitinspector to that language. The best way is to simply open a new issue of type "Translation" and tell us about the translation you want to add. If accepted, you will be become an official contributor to the project. Whenever the translation needs updating; someone will re-open the issue and you will be informed if any updates are needed.
