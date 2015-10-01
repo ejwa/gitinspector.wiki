@@ -17,7 +17,7 @@ The gitinspector script itself accepts a number of options that modifies it's be
 | Option | Availability | Description |
 |---|:-:|---|
 | -c,--checkout-missing[=BOOL] | **< 0.4.0** | By default, gitinspector will just print out missing files in a list and skip the inclusion of certain statistics from those files. With this option, gitinspector will try to checkout any missing files before computing statistics. |
-| -f, --file-types=EXTENSIONS || A comma separated list of file extensions to include when computing statistics. The default file extensions used are: *java,c,cpp,h,hpp,py,glsl,rb,js,sql* |
+| -f, --file-types=EXTENSIONS || A comma separated list of file extensions to include when computing statistics. The default file extensions used are: *java,c,cpp,h,hpp,py,glsl,rb,js,sql*.<br><br>*(New since 0.4.2):*<br>Specifying a single '\*' asterisk character includes files with no extension. Specifying two consecutive '\*\*' asterisk characters includes all files regardless of extension. |
 | -F, --format=FORMAT | **> 0.2.0** | Defines in which format output should be generated; the default format is *"text"* and the available formats are: *html,htmlembedded,text,xml*. Refer to [Output Formats](#supported-output-formats-new-since-020) section for more information about each format available. |
 | --grading[=BOOL] | **> 0.2.0** | Show statistics and information in a way that is formatted for grading of student project; this is the same as supplying *-HlmrTw*. |
 | -H, --hard[=BOOL] || Track rows and look for duplicates harder. In essence, this passes additional *-C* (and *-M*) options to the git executable. |
@@ -56,6 +56,7 @@ Gitinspector offers several different ways of filtering out unwanted information
   * <code>gitinspector -x author:John</code>&nbsp;&nbsp;Filter out and exclude statistics from all authors containing the string *"John"*.
   * <code>gitinspector -x email:@gmail.com</code>&nbsp;&nbsp;Filter out and exclude statistics from all authors with a gmail account.
   * <code>gitinspector -x revision:8755fb33</code>&nbsp;&nbsp;Filter out and exclude statistics from all revisions containing the hash *"8755fb33"*.
+  * <code>gitinspector -x message:BUGFIX</code>&nbsp;&nbsp;Filter out and exclude statistics from all revisions containing "BUGFIX" in the commit message. 
 
 The gitinspector command also lets you add multiple filtering rules by simply specifying the *-x* option several times or by separating each filtering rule with a comma;
   * <code>gitinspector -x author:John -x email:@gmail.com</code>
