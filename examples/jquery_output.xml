@@ -1,7 +1,7 @@
 <gitinspector>
-	<version>0.4.1</version>
+	<version>0.4.2</version>
 	<repository>jquery</repository>
-	<report-date>2015/09/08</report-date>
+	<report-date>2015/10/25</report-date>
 	<changes>
 		<message>The following historical commit information, by author, was found in the repository</message>
 		<authors>
@@ -120,9 +120,9 @@
 			<author>
 				<name>Anthony Ryan</name>
 				<gravatar>https://www.gravatar.com/avatar/b90868126f3586f4dd07c57729435e5b?default=identicon</gravatar>
-				<commits>1</commits>
-				<insertions>1</insertions>
-				<deletions>1</deletions>
+				<commits>2</commits>
+				<insertions>7</insertions>
+				<deletions>14</deletions>
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
@@ -139,7 +139,7 @@
 				<commits>31</commits>
 				<insertions>253</insertions>
 				<deletions>14091</deletions>
-				<percentage-of-changes>3.42</percentage-of-changes>
+				<percentage-of-changes>3.41</percentage-of-changes>
 			</author>
 			<author>
 				<name>Anton Ryzhov</name>
@@ -155,7 +155,7 @@
 				<commits>192</commits>
 				<insertions>14569</insertions>
 				<deletions>3101</deletions>
-				<percentage-of-changes>4.22</percentage-of-changes>
+				<percentage-of-changes>4.20</percentage-of-changes>
 			</author>
 			<author>
 				<name>Arne de Bree</name>
@@ -184,10 +184,10 @@
 			<author>
 				<name>Aurelio De Rosa</name>
 				<gravatar>https://www.gravatar.com/avatar/8b01a8b4d7a0a9079a4e97b1ddedbe56?default=identicon</gravatar>
-				<commits>1</commits>
-				<insertions>1</insertions>
-				<deletions>1</deletions>
-				<percentage-of-changes>0.00</percentage-of-changes>
+				<commits>2</commits>
+				<insertions>74</insertions>
+				<deletions>7</deletions>
+				<percentage-of-changes>0.02</percentage-of-changes>
 			</author>
 			<author>
 				<name>Bastian Buchholz</name>
@@ -267,7 +267,7 @@
 				<commits>239</commits>
 				<insertions>5912</insertions>
 				<deletions>4368</deletions>
-				<percentage-of-changes>2.45</percentage-of-changes>
+				<percentage-of-changes>2.44</percentage-of-changes>
 			</author>
 			<author>
 				<name>Brandon Sterne</name>
@@ -366,6 +366,14 @@
 				<percentage-of-changes>0.01</percentage-of-changes>
 			</author>
 			<author>
+				<name>Christian Grete</name>
+				<gravatar>https://www.gravatar.com/avatar/34fd779908af45ab3636eeaf66548c56?default=identicon</gravatar>
+				<commits>1</commits>
+				<insertions>14</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
 				<name>Christian Kosmowski</name>
 				<gravatar>https://www.gravatar.com/avatar/b335c649c5cc0f71f2eaa1927b2127fd?default=identicon</gravatar>
 				<commits>1</commits>
@@ -387,7 +395,15 @@
 				<commits>52</commits>
 				<insertions>4435</insertions>
 				<deletions>631</deletions>
-				<percentage-of-changes>1.21</percentage-of-changes>
+				<percentage-of-changes>1.20</percentage-of-changes>
+			</author>
+			<author>
+				<name>Connor Atherton</name>
+				<gravatar>https://www.gravatar.com/avatar/b48dacf85af30297b85d036ce05f8f8a?default=identicon</gravatar>
+				<commits>1</commits>
+				<insertions>23</insertions>
+				<deletions>0</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
 			</author>
 			<author>
 				<name>Corey Frang</name>
@@ -395,7 +411,7 @@
 				<commits>52</commits>
 				<insertions>8483</insertions>
 				<deletions>1387</deletions>
-				<percentage-of-changes>2.36</percentage-of-changes>
+				<percentage-of-changes>2.35</percentage-of-changes>
 			</author>
 			<author>
 				<name>Corey Jewett</name>
@@ -480,10 +496,10 @@
 			<author>
 				<name>Dave Methvin</name>
 				<gravatar>https://www.gravatar.com/avatar/161a4cc619398bea1e1714036ed122cf?default=identicon</gravatar>
-				<commits>383</commits>
-				<insertions>5605</insertions>
-				<deletions>12248</deletions>
-				<percentage-of-changes>4.26</percentage-of-changes>
+				<commits>389</commits>
+				<insertions>5776</insertions>
+				<deletions>12404</deletions>
+				<percentage-of-changes>4.32</percentage-of-changes>
 			</author>
 			<author>
 				<name>Dave Reed</name>
@@ -555,7 +571,7 @@
 				<commits>63</commits>
 				<insertions>6886</insertions>
 				<deletions>2465</deletions>
-				<percentage-of-changes>2.23</percentage-of-changes>
+				<percentage-of-changes>2.22</percentage-of-changes>
 			</author>
 			<author>
 				<name>Denis Knauf</name>
@@ -676,6 +692,14 @@
 				<insertions>60</insertions>
 				<deletions>2</deletions>
 				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
+				<name>Gary Ye</name>
+				<gravatar>https://www.gravatar.com/avatar/5ae9126994940402ad053e435028ed98?default=identicon</gravatar>
+				<commits>1</commits>
+				<insertions>6</insertions>
+				<deletions>6</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
 				<name>George Kats</name>
@@ -848,10 +872,10 @@
 			<author>
 				<name>Jason Bedard</name>
 				<gravatar>https://www.gravatar.com/avatar/877f866caac7283c49000d4d266a64d6?default=identicon</gravatar>
-				<commits>8</commits>
-				<insertions>98</insertions>
-				<deletions>61</deletions>
-				<percentage-of-changes>0.04</percentage-of-changes>
+				<commits>10</commits>
+				<insertions>157</insertions>
+				<deletions>92</deletions>
+				<percentage-of-changes>0.06</percentage-of-changes>
 			</author>
 			<author>
 				<name>Jason Merino</name>
@@ -926,6 +950,14 @@
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
+				<name>Joelle Fleurantin</name>
+				<gravatar>https://www.gravatar.com/avatar/b06f2c9d2d8bf7672f3b6b7506a8f504?default=identicon</gravatar>
+				<commits>2</commits>
+				<insertions>24</insertions>
+				<deletions>5</deletions>
+				<percentage-of-changes>0.01</percentage-of-changes>
+			</author>
+			<author>
 				<name>John Firebaugh</name>
 				<gravatar>https://www.gravatar.com/avatar/2562c17315c6730c7973daaaa77f24eb?default=identicon</gravatar>
 				<commits>1</commits>
@@ -955,7 +987,7 @@
 				<commits>1374</commits>
 				<insertions>57112</insertions>
 				<deletions>45246</deletions>
-				<percentage-of-changes>24.42</percentage-of-changes>
+				<percentage-of-changes>24.32</percentage-of-changes>
 			</author>
 			<author>
 				<name>Jonathan Sampson</name>
@@ -987,7 +1019,7 @@
 				<commits>293</commits>
 				<insertions>14110</insertions>
 				<deletions>11785</deletions>
-				<percentage-of-changes>6.18</percentage-of-changes>
+				<percentage-of-changes>6.15</percentage-of-changes>
 			</author>
 			<author>
 				<name>Justin</name>
@@ -1011,7 +1043,7 @@
 				<commits>288</commits>
 				<insertions>6969</insertions>
 				<deletions>5113</deletions>
-				<percentage-of-changes>2.88</percentage-of-changes>
+				<percentage-of-changes>2.87</percentage-of-changes>
 			</author>
 			<author>
 				<name>Karl Swedberg</name>
@@ -1078,6 +1110,14 @@
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
+				<name>Liza Ramo</name>
+				<gravatar>https://www.gravatar.com/avatar/5c4b46af8d3614a834b0901c80cbe90b?default=identicon</gravatar>
+				<commits>2</commits>
+				<insertions>18</insertions>
+				<deletions>1</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
 				<name>Louis-Rémi Babé</name>
 				<gravatar>https://www.gravatar.com/avatar/1d924ae6b834d2c43d313a94137ac6fe?default=identicon</gravatar>
 				<commits>43</commits>
@@ -1128,9 +1168,9 @@
 			<author>
 				<name>Martin Naumann</name>
 				<gravatar>https://www.gravatar.com/avatar/004efa016b7b3583467c6310a4a4b043?default=identicon</gravatar>
-				<commits>1</commits>
-				<insertions>11</insertions>
-				<deletions>0</deletions>
+				<commits>2</commits>
+				<insertions>12</insertions>
+				<deletions>1</deletions>
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
@@ -1195,15 +1235,15 @@
 				<commits>1</commits>
 				<insertions>18</insertions>
 				<deletions>3</deletions>
-				<percentage-of-changes>0.01</percentage-of-changes>
+				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
 				<name>Michał Gołębiowski</name>
 				<gravatar>https://www.gravatar.com/avatar/72ea0622f7b690ed82f5261b16ff8cef?default=identicon</gravatar>
-				<commits>130</commits>
-				<insertions>4134</insertions>
-				<deletions>3412</deletions>
-				<percentage-of-changes>1.80</percentage-of-changes>
+				<commits>139</commits>
+				<insertions>4597</insertions>
+				<deletions>3605</deletions>
+				<percentage-of-changes>1.95</percentage-of-changes>
 			</author>
 			<author>
 				<name>Mike Alsup</name>
@@ -1235,7 +1275,7 @@
 				<commits>78</commits>
 				<insertions>8011</insertions>
 				<deletions>8595</deletions>
-				<percentage-of-changes>3.96</percentage-of-changes>
+				<percentage-of-changes>3.95</percentage-of-changes>
 			</author>
 			<author>
 				<name>Mike Sidorov</name>
@@ -1312,10 +1352,10 @@
 			<author>
 				<name>Oleg Gaidarenko</name>
 				<gravatar>https://www.gravatar.com/avatar/6ca5873f4a2dca888b1bfa7096721025?default=identicon</gravatar>
-				<commits>206</commits>
-				<insertions>19500</insertions>
-				<deletions>7695</deletions>
-				<percentage-of-changes>6.49</percentage-of-changes>
+				<commits>212</commits>
+				<insertions>19681</insertions>
+				<deletions>7736</deletions>
+				<percentage-of-changes>6.51</percentage-of-changes>
 			</author>
 			<author>
 				<name>Oskari</name>
@@ -1363,7 +1403,7 @@
 				<commits>3</commits>
 				<insertions>357</insertions>
 				<deletions>211</deletions>
-				<percentage-of-changes>0.14</percentage-of-changes>
+				<percentage-of-changes>0.13</percentage-of-changes>
 			</author>
 			<author>
 				<name>Philip Jägenstedt</name>
@@ -1416,10 +1456,10 @@
 			<author>
 				<name>Richard Gibson</name>
 				<gravatar>https://www.gravatar.com/avatar/f16d4602c1c90646438a0b534ff61889?default=identicon</gravatar>
-				<commits>164</commits>
-				<insertions>8538</insertions>
-				<deletions>6258</deletions>
-				<percentage-of-changes>3.53</percentage-of-changes>
+				<commits>170</commits>
+				<insertions>8650</insertions>
+				<deletions>6317</deletions>
+				<percentage-of-changes>3.56</percentage-of-changes>
 			</author>
 			<author>
 				<name>Richard McDaniel</name>
@@ -1435,7 +1475,7 @@
 				<commits>248</commits>
 				<insertions>5187</insertions>
 				<deletions>11025</deletions>
-				<percentage-of-changes>3.87</percentage-of-changes>
+				<percentage-of-changes>3.85</percentage-of-changes>
 			</author>
 			<author>
 				<name>Robert Katić</name>
@@ -1547,7 +1587,7 @@
 				<commits>24</commits>
 				<insertions>134</insertions>
 				<deletions>11232</deletions>
-				<percentage-of-changes>2.71</percentage-of-changes>
+				<percentage-of-changes>2.70</percentage-of-changes>
 			</author>
 			<author>
 				<name>Scott Hughes</name>
@@ -1571,6 +1611,14 @@
 				<commits>5</commits>
 				<insertions>8</insertions>
 				<deletions>5</deletions>
+				<percentage-of-changes>0.00</percentage-of-changes>
+			</author>
+			<author>
+				<name>Sean Henderson</name>
+				<gravatar>https://www.gravatar.com/avatar/f9f04ced131ad9c0060e11c973d9b49b?default=identicon</gravatar>
+				<commits>1</commits>
+				<insertions>5</insertions>
+				<deletions>1</deletions>
 				<percentage-of-changes>0.00</percentage-of-changes>
 			</author>
 			<author>
@@ -1656,18 +1704,18 @@
 			<author>
 				<name>Thomas Tortorini</name>
 				<gravatar>https://www.gravatar.com/avatar/3b9e1ea0e57a3e027e455259d9e911b9?default=identicon</gravatar>
-				<commits>5</commits>
-				<insertions>245</insertions>
-				<deletions>91</deletions>
-				<percentage-of-changes>0.08</percentage-of-changes>
+				<commits>6</commits>
+				<insertions>266</insertions>
+				<deletions>114</deletions>
+				<percentage-of-changes>0.09</percentage-of-changes>
 			</author>
 			<author>
 				<name>Timmy Willison</name>
 				<gravatar>https://www.gravatar.com/avatar/6b57220ae48e1ac5d02227bdada8a4d6?default=identicon</gravatar>
-				<commits>376</commits>
-				<insertions>45256</insertions>
-				<deletions>34748</deletions>
-				<percentage-of-changes>19.09</percentage-of-changes>
+				<commits>381</commits>
+				<insertions>45275</insertions>
+				<deletions>34770</deletions>
+				<percentage-of-changes>19.02</percentage-of-changes>
 			</author>
 			<author>
 				<name>Timo Tijhof</name>
@@ -1771,7 +1819,7 @@
 				<commits>50</commits>
 				<insertions>1594</insertions>
 				<deletions>439</deletions>
-				<percentage-of-changes>0.49</percentage-of-changes>
+				<percentage-of-changes>0.48</percentage-of-changes>
 			</author>
 			<author>
 				<name>Yiming He</name>
@@ -1863,7 +1911,7 @@
 				<gravatar>https://www.gravatar.com/avatar/26f4179763bd846edcb9c91a6c48f637?default=identicon</gravatar>
 				<rows>35</rows>
 				<stability>70.0</stability>
-				<age>32.2</age>
+				<age>33.6</age>
 				<percentage-in-comments>11.43</percentage-in-comments>
 			</author>
 			<author>
@@ -1871,7 +1919,7 @@
 				<gravatar>https://www.gravatar.com/avatar/d5703fbc1123f0f2f61d90e2f72a1651?default=identicon</gravatar>
 				<rows>5</rows>
 				<stability>25.0</stability>
-				<age>61.6</age>
+				<age>63.1</age>
 				<percentage-in-comments>40.00</percentage-in-comments>
 			</author>
 			<author>
@@ -1879,7 +1927,7 @@
 				<gravatar>https://www.gravatar.com/avatar/f9e018484b429bea400b689687057f40?default=identicon</gravatar>
 				<rows>29</rows>
 				<stability>61.7</stability>
-				<age>8.6</age>
+				<age>10.1</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -1887,7 +1935,7 @@
 				<gravatar>https://www.gravatar.com/avatar/5c4f4e081b98517cf7c5b21f47d9fe33?default=identicon</gravatar>
 				<rows>6</rows>
 				<stability>6.5</stability>
-				<age>62.8</age>
+				<age>64.3</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -1895,7 +1943,7 @@
 				<gravatar>https://www.gravatar.com/avatar/07b37d2f3e007429007aeda19f966980?default=identicon</gravatar>
 				<rows>1</rows>
 				<stability>100.0</stability>
-				<age>5.3</age>
+				<age>6.8</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -1903,7 +1951,7 @@
 				<gravatar>https://www.gravatar.com/avatar/d5df74b59b3c8ed55e3f801b862a548f?default=identicon</gravatar>
 				<rows>10</rows>
 				<stability>41.7</stability>
-				<age>53.0</age>
+				<age>54.5</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -1911,7 +1959,7 @@
 				<gravatar>https://www.gravatar.com/avatar/1f8db0c3752287e83338d7e7fd26e203?default=identicon</gravatar>
 				<rows>31</rows>
 				<stability>81.6</stability>
-				<age>34.8</age>
+				<age>36.2</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -1919,7 +1967,7 @@
 				<gravatar>https://www.gravatar.com/avatar/8b24883b7b60e922e7feec54edfc46e5?default=identicon</gravatar>
 				<rows>10</rows>
 				<stability>45.5</stability>
-				<age>23.9</age>
+				<age>25.3</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -1927,7 +1975,7 @@
 				<gravatar>https://www.gravatar.com/avatar/39255341a51574e9651b1094537e7683?default=identicon</gravatar>
 				<rows>13</rows>
 				<stability>81.2</stability>
-				<age>31.2</age>
+				<age>32.7</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -1935,7 +1983,15 @@
 				<gravatar>https://www.gravatar.com/avatar/8e6813ec25387abcfc7d8318bdf853f3?default=identicon</gravatar>
 				<rows>2</rows>
 				<stability>100.0</stability>
-				<age>8.2</age>
+				<age>9.7</age>
+				<percentage-in-comments>50.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Anthony Ryan</name>
+				<gravatar>https://www.gravatar.com/avatar/b90868126f3586f4dd07c57729435e5b?default=identicon</gravatar>
+				<rows>6</rows>
+				<stability>85.7</stability>
+				<age>3.0</age>
 				<percentage-in-comments>50.00</percentage-in-comments>
 			</author>
 			<author>
@@ -1943,7 +1999,7 @@
 				<gravatar>https://www.gravatar.com/avatar/de4bc2ea0dbe8d1ef6c3e190325a35de?default=identicon</gravatar>
 				<rows>2</rows>
 				<stability>28.6</stability>
-				<age>55.2</age>
+				<age>56.7</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -1951,7 +2007,7 @@
 				<gravatar>https://www.gravatar.com/avatar/264b2c651c8c1e6681a6b4169c1f8228?default=identicon</gravatar>
 				<rows>67</rows>
 				<stability>26.5</stability>
-				<age>55.6</age>
+				<age>57.1</age>
 				<percentage-in-comments>13.43</percentage-in-comments>
 			</author>
 			<author>
@@ -1959,7 +2015,7 @@
 				<gravatar>https://www.gravatar.com/avatar/7ced5fcc5df6426d41c9e9c83bfb54c7?default=identicon</gravatar>
 				<rows>5</rows>
 				<stability>33.3</stability>
-				<age>48.8</age>
+				<age>50.2</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -1967,7 +2023,7 @@
 				<gravatar>https://www.gravatar.com/avatar/3949a5ad8edfd182cadc51822b2522f8?default=identicon</gravatar>
 				<rows>466</rows>
 				<stability>3.2</stability>
-				<age>80.4</age>
+				<age>81.9</age>
 				<percentage-in-comments>12.23</percentage-in-comments>
 			</author>
 			<author>
@@ -1975,7 +2031,7 @@
 				<gravatar>https://www.gravatar.com/avatar/7c06d7929475218e57af89fc3a14e3a3?default=identicon</gravatar>
 				<rows>6</rows>
 				<stability>19.4</stability>
-				<age>42.9</age>
+				<age>44.4</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -1983,7 +2039,7 @@
 				<gravatar>https://www.gravatar.com/avatar/897096a9146902aad35d9d75f0c56410?default=identicon</gravatar>
 				<rows>14</rows>
 				<stability>42.4</stability>
-				<age>4.1</age>
+				<age>5.6</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -1991,15 +2047,23 @@
 				<gravatar>https://www.gravatar.com/avatar/e34daab0d2e344219adb5234198269c5?default=identicon</gravatar>
 				<rows>1</rows>
 				<stability>100.0</stability>
-				<age>10.5</age>
+				<age>11.9</age>
 				<percentage-in-comments>100.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Aurelio De Rosa</name>
+				<gravatar>https://www.gravatar.com/avatar/8b01a8b4d7a0a9079a4e97b1ddedbe56?default=identicon</gravatar>
+				<rows>73</rows>
+				<stability>98.6</stability>
+				<age>1.1</age>
+				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Bastian Buchholz</name>
 				<gravatar>https://www.gravatar.com/avatar/37929d1b7cdf74c69b70406fd65b7895?default=identicon</gravatar>
 				<rows>1</rows>
 				<stability>100.0</stability>
-				<age>4.9</age>
+				<age>6.3</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2007,23 +2071,23 @@
 				<gravatar>https://www.gravatar.com/avatar/8f18d2579d5c8f2fb2a79c09a9234e6e?default=identicon</gravatar>
 				<rows>5</rows>
 				<stability>26.3</stability>
-				<age>68.8</age>
+				<age>70.3</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Ben Alman</name>
 				<gravatar>https://www.gravatar.com/avatar/978a1a2a80394217a0e39c84f07a7c16?default=identicon</gravatar>
-				<rows>80</rows>
-				<stability>27.8</stability>
-				<age>61.7</age>
-				<percentage-in-comments>17.50</percentage-in-comments>
+				<rows>79</rows>
+				<stability>27.4</stability>
+				<age>63.1</age>
+				<percentage-in-comments>17.72</percentage-in-comments>
 			</author>
 			<author>
 				<name>Ben Toews</name>
 				<gravatar>https://www.gravatar.com/avatar/8caa0afdae1a934c30a1998472c63134?default=identicon</gravatar>
 				<rows>30</rows>
 				<stability>96.8</stability>
-				<age>9.5</age>
+				<age>11.0</age>
 				<percentage-in-comments>30.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2031,7 +2095,7 @@
 				<gravatar>https://www.gravatar.com/avatar/59102db8584fb0aec0c7832e6a2065ca?default=identicon</gravatar>
 				<rows>15</rows>
 				<stability>30.6</stability>
-				<age>34.8</age>
+				<age>36.2</age>
 				<percentage-in-comments>6.67</percentage-in-comments>
 			</author>
 			<author>
@@ -2039,7 +2103,7 @@
 				<gravatar>https://www.gravatar.com/avatar/60838f7abe2eb311a6e00b10597f34c2?default=identicon</gravatar>
 				<rows>2</rows>
 				<stability>100.0</stability>
-				<age>17.7</age>
+				<age>19.2</age>
 				<percentage-in-comments>100.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2047,7 +2111,7 @@
 				<gravatar>https://www.gravatar.com/avatar/7372735b5ae367f83cb4ec86fdaf62cd?default=identicon</gravatar>
 				<rows>10</rows>
 				<stability>76.9</stability>
-				<age>33.2</age>
+				<age>34.7</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2055,23 +2119,23 @@
 				<gravatar>https://www.gravatar.com/avatar/2292d6160f50dcee45511ba8802f1946?default=identicon</gravatar>
 				<rows>5</rows>
 				<stability>50.0</stability>
-				<age>9.3</age>
+				<age>10.8</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Brandon Aaron</name>
 				<gravatar>https://www.gravatar.com/avatar/5caa0660a37102fb758ebff952d936d9?default=identicon</gravatar>
-				<rows>999</rows>
-				<stability>16.9</stability>
-				<age>78.8</age>
-				<percentage-in-comments>7.31</percentage-in-comments>
+				<rows>975</rows>
+				<stability>16.5</stability>
+				<age>80.3</age>
+				<percentage-in-comments>7.28</percentage-in-comments>
 			</author>
 			<author>
 				<name>Brandon Sterne</name>
 				<gravatar>https://www.gravatar.com/avatar/251dac8bdb20799e734686087b507463?default=identicon</gravatar>
-				<rows>2</rows>
-				<stability>9.5</stability>
-				<age>55.7</age>
+				<rows>1</rows>
+				<stability>4.8</stability>
+				<age>57.2</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2079,7 +2143,7 @@
 				<gravatar>https://www.gravatar.com/avatar/c016bd37c6d7a9f2093974a65b8eeb4c?default=identicon</gravatar>
 				<rows>7</rows>
 				<stability>18.4</stability>
-				<age>52.8</age>
+				<age>54.2</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2087,7 +2151,7 @@
 				<gravatar>https://www.gravatar.com/avatar/cb214e9e25b8c54e66a1082b3fced5fc?default=identicon</gravatar>
 				<rows>1</rows>
 				<stability>20.0</stability>
-				<age>1.3</age>
+				<age>2.8</age>
 				<percentage-in-comments>100.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2095,7 +2159,7 @@
 				<gravatar>https://www.gravatar.com/avatar/f9383ce985bd48ed45dcff66546f30a7?default=identicon</gravatar>
 				<rows>12</rows>
 				<stability>22.2</stability>
-				<age>34.8</age>
+				<age>36.2</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2103,7 +2167,7 @@
 				<gravatar>https://www.gravatar.com/avatar/51080921cd06bc1c543d4dab18bb2d51?default=identicon</gravatar>
 				<rows>1</rows>
 				<stability>6.7</stability>
-				<age>52.9</age>
+				<age>54.4</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2111,31 +2175,31 @@
 				<gravatar>https://www.gravatar.com/avatar/a3b27be862acba220cc5526d76b8da0c?default=identicon</gravatar>
 				<rows>238</rows>
 				<stability>40.7</stability>
-				<age>38.1</age>
+				<age>39.6</age>
 				<percentage-in-comments>4.20</percentage-in-comments>
 			</author>
 			<author>
 				<name>Charles McNulty</name>
 				<gravatar>https://www.gravatar.com/avatar/e467e8faf2da630973078358df58954d?default=identicon</gravatar>
-				<rows>13</rows>
-				<stability>27.7</stability>
-				<age>44.1</age>
-				<percentage-in-comments>15.38</percentage-in-comments>
+				<rows>12</rows>
+				<stability>25.5</stability>
+				<age>45.8</age>
+				<percentage-in-comments>16.67</percentage-in-comments>
 			</author>
 			<author>
 				<name>Chris Antaki</name>
 				<gravatar>https://www.gravatar.com/avatar/57bb2293713b58e99e7a11c5c12bb898?default=identicon</gravatar>
-				<rows>43</rows>
-				<stability>65.2</stability>
-				<age>21.2</age>
-				<percentage-in-comments>4.65</percentage-in-comments>
+				<rows>37</rows>
+				<stability>56.1</stability>
+				<age>23.0</age>
+				<percentage-in-comments>5.41</percentage-in-comments>
 			</author>
 			<author>
 				<name>Chris Faulkner</name>
 				<gravatar>https://www.gravatar.com/avatar/ac26ad1b04385fb339c6e8f643924b33?default=identicon</gravatar>
 				<rows>5</rows>
 				<stability>26.3</stability>
-				<age>37.9</age>
+				<age>39.4</age>
 				<percentage-in-comments>100.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2143,15 +2207,23 @@
 				<gravatar>https://www.gravatar.com/avatar/c6bae8b2ab55bdadbc5ede0d18697b1f?default=identicon</gravatar>
 				<rows>12</rows>
 				<stability>37.5</stability>
-				<age>27.9</age>
+				<age>29.4</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Christian Grete</name>
+				<gravatar>https://www.gravatar.com/avatar/34fd779908af45ab3636eeaf66548c56?default=identicon</gravatar>
+				<rows>13</rows>
+				<stability>92.9</stability>
+				<age>0.7</age>
+				<percentage-in-comments>7.69</percentage-in-comments>
 			</author>
 			<author>
 				<name>Christopher Jones</name>
 				<gravatar>https://www.gravatar.com/avatar/979d377f108c1bf68e89f4357017e630?default=identicon</gravatar>
 				<rows>323</rows>
 				<stability>60.5</stability>
-				<age>20.9</age>
+				<age>22.4</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2159,15 +2231,23 @@
 				<gravatar>https://www.gravatar.com/avatar/ffe1561ee79aea59ef8a68a56c365883?default=identicon</gravatar>
 				<rows>251</rows>
 				<stability>5.7</stability>
-				<age>57.1</age>
+				<age>58.5</age>
 				<percentage-in-comments>12.75</percentage-in-comments>
+			</author>
+			<author>
+				<name>Connor Atherton</name>
+				<gravatar>https://www.gravatar.com/avatar/b48dacf85af30297b85d036ce05f8f8a?default=identicon</gravatar>
+				<rows>23</rows>
+				<stability>100.0</stability>
+				<age>0.9</age>
+				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Corey Frang</name>
 				<gravatar>https://www.gravatar.com/avatar/52e65a3c802ae662b6c0e0989a7c4425?default=identicon</gravatar>
-				<rows>7674</rows>
-				<stability>90.5</stability>
-				<age>10.8</age>
+				<rows>7670</rows>
+				<stability>90.4</stability>
+				<age>12.3</age>
 				<percentage-in-comments>7.74</percentage-in-comments>
 			</author>
 			<author>
@@ -2175,7 +2255,7 @@
 				<gravatar>https://www.gravatar.com/avatar/71ab3c824ee69459a9e8ddd31f90d175?default=identicon</gravatar>
 				<rows>20</rows>
 				<stability>87.0</stability>
-				<age>13.9</age>
+				<age>15.4</age>
 				<percentage-in-comments>5.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2183,7 +2263,7 @@
 				<gravatar>https://www.gravatar.com/avatar/31bb633ee786ef231ef5dd164f357600?default=identicon</gravatar>
 				<rows>43</rows>
 				<stability>27.2</stability>
-				<age>53.5</age>
+				<age>55.0</age>
 				<percentage-in-comments>6.98</percentage-in-comments>
 			</author>
 			<author>
@@ -2191,7 +2271,7 @@
 				<gravatar>https://www.gravatar.com/avatar/8ca1e928c0ef627ca5001df63faa0afa?default=identicon</gravatar>
 				<rows>8</rows>
 				<stability>29.6</stability>
-				<age>37.4</age>
+				<age>38.9</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2199,7 +2279,7 @@
 				<gravatar>https://www.gravatar.com/avatar/a10f5d926388b03c338284f419e1e9b0?default=identicon</gravatar>
 				<rows>10</rows>
 				<stability>14.9</stability>
-				<age>35.5</age>
+				<age>37.0</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2207,7 +2287,7 @@
 				<gravatar>https://www.gravatar.com/avatar/3e2e999b4e22e749e0ffdbb2e80ba4fb?default=identicon</gravatar>
 				<rows>8</rows>
 				<stability>80.0</stability>
-				<age>30.8</age>
+				<age>32.3</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2215,7 +2295,7 @@
 				<gravatar>https://www.gravatar.com/avatar/73d7a67e9d5537d3c50f2db88ce64db6?default=identicon</gravatar>
 				<rows>2</rows>
 				<stability>40.0</stability>
-				<age>19.0</age>
+				<age>20.5</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2223,7 +2303,7 @@
 				<gravatar>https://www.gravatar.com/avatar/24e14a302cb155b103f4f203f06a65a4?default=identicon</gravatar>
 				<rows>4</rows>
 				<stability>80.0</stability>
-				<age>1.1</age>
+				<age>2.5</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2231,7 +2311,7 @@
 				<gravatar>https://www.gravatar.com/avatar/769a577ab5241dcb640db43972253477?default=identicon</gravatar>
 				<rows>2</rows>
 				<stability>11.1</stability>
-				<age>52.2</age>
+				<age>53.7</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2239,23 +2319,23 @@
 				<gravatar>https://www.gravatar.com/avatar/024ef2ad5f4d75b879350e74b09ffd26?default=identicon</gravatar>
 				<rows>1</rows>
 				<stability>5.9</stability>
-				<age>31.9</age>
+				<age>33.4</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Dave Methvin</name>
 				<gravatar>https://www.gravatar.com/avatar/161a4cc619398bea1e1714036ed122cf?default=identicon</gravatar>
-				<rows>2095</rows>
-				<stability>37.4</stability>
-				<age>39.4</age>
-				<percentage-in-comments>18.62</percentage-in-comments>
+				<rows>2184</rows>
+				<stability>37.8</stability>
+				<age>39.1</age>
+				<percentage-in-comments>17.72</percentage-in-comments>
 			</author>
 			<author>
 				<name>Dave Reed</name>
 				<gravatar>https://www.gravatar.com/avatar/5958bab310f520d4e673eccd38267d4d?default=identicon</gravatar>
 				<rows>10</rows>
 				<stability>6.5</stability>
-				<age>59.3</age>
+				<age>60.8</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2263,7 +2343,7 @@
 				<gravatar>https://www.gravatar.com/avatar/5a39b8e048d7ca23ba3e43110975bd4a?default=identicon</gravatar>
 				<rows>3</rows>
 				<stability>100.0</stability>
-				<age>16.3</age>
+				<age>17.8</age>
 				<percentage-in-comments>33.33</percentage-in-comments>
 			</author>
 			<author>
@@ -2271,7 +2351,7 @@
 				<gravatar>https://www.gravatar.com/avatar/02ac6593f36b3beabda9558ff9506a56?default=identicon</gravatar>
 				<rows>4</rows>
 				<stability>66.7</stability>
-				<age>34.4</age>
+				<age>35.9</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2279,7 +2359,7 @@
 				<gravatar>https://www.gravatar.com/avatar/46068a67c1129be0dd0e4915f62b6677?default=identicon</gravatar>
 				<rows>12</rows>
 				<stability>80.0</stability>
-				<age>21.9</age>
+				<age>23.4</age>
 				<percentage-in-comments>41.67</percentage-in-comments>
 			</author>
 			<author>
@@ -2287,7 +2367,7 @@
 				<gravatar>https://www.gravatar.com/avatar/96e47a9ef3ad65e65bc105e48276c36b?default=identicon</gravatar>
 				<rows>85</rows>
 				<stability>1.2</stability>
-				<age>93.3</age>
+				<age>94.8</age>
 				<percentage-in-comments>27.06</percentage-in-comments>
 			</author>
 			<author>
@@ -2295,7 +2375,7 @@
 				<gravatar>https://www.gravatar.com/avatar/139a5eb4686102e84754b0a89cb7ea43?default=identicon</gravatar>
 				<rows>11</rows>
 				<stability>55.0</stability>
-				<age>36.0</age>
+				<age>37.5</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2303,7 +2383,7 @@
 				<gravatar>https://www.gravatar.com/avatar/b354f3528c10ff5665698c15f0653b04?default=identicon</gravatar>
 				<rows>4</rows>
 				<stability>14.8</stability>
-				<age>30.3</age>
+				<age>31.8</age>
 				<percentage-in-comments>100.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2311,15 +2391,15 @@
 				<gravatar>https://www.gravatar.com/avatar/fc7253276960c6f0718688e330bca47f?default=identicon</gravatar>
 				<rows>16</rows>
 				<stability>2.5</stability>
-				<age>37.0</age>
+				<age>38.4</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Erick Ruiz de Chávez</name>
 				<gravatar>https://www.gravatar.com/avatar/c260139bfeb58d0b703942dc6f0471f4?default=identicon</gravatar>
-				<rows>191</rows>
-				<stability>36.0</stability>
-				<age>34.8</age>
+				<rows>196</rows>
+				<stability>36.9</stability>
+				<age>36.2</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2327,7 +2407,7 @@
 				<gravatar>https://www.gravatar.com/avatar/f4275239c12c29ff8e806282d67814ce?default=identicon</gravatar>
 				<rows>2</rows>
 				<stability>18.2</stability>
-				<age>68.2</age>
+				<age>69.6</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2335,7 +2415,7 @@
 				<gravatar>https://www.gravatar.com/avatar/eb3e104452d654350a5d1a65caa2e49e?default=identicon</gravatar>
 				<rows>2</rows>
 				<stability>100.0</stability>
-				<age>20.0</age>
+				<age>21.5</age>
 				<percentage-in-comments>50.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2343,15 +2423,23 @@
 				<gravatar>https://www.gravatar.com/avatar/acabeff49b5ba95a8e94de9445175f56?default=identicon</gravatar>
 				<rows>37</rows>
 				<stability>61.7</stability>
-				<age>3.9</age>
+				<age>5.4</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Gary Ye</name>
+				<gravatar>https://www.gravatar.com/avatar/5ae9126994940402ad053e435028ed98?default=identicon</gravatar>
+				<rows>5</rows>
+				<stability>83.3</stability>
+				<age>1.2</age>
+				<percentage-in-comments>80.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>George Kats</name>
 				<gravatar>https://www.gravatar.com/avatar/d81551a57ce5a6c6a61c9c34bef45a8d?default=identicon</gravatar>
 				<rows>1</rows>
 				<stability>4.8</stability>
-				<age>23.1</age>
+				<age>24.6</age>
 				<percentage-in-comments>100.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2359,7 +2447,7 @@
 				<gravatar>https://www.gravatar.com/avatar/315b95cdcac83705c10ea14e239aeaf5?default=identicon</gravatar>
 				<rows>20</rows>
 				<stability>87.0</stability>
-				<age>8.1</age>
+				<age>9.5</age>
 				<percentage-in-comments>5.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2367,23 +2455,23 @@
 				<gravatar>https://www.gravatar.com/avatar/4b0209ae3652cc5a7d53545e759fbe39?default=identicon</gravatar>
 				<rows>33</rows>
 				<stability>42.9</stability>
-				<age>56.6</age>
+				<age>58.0</age>
 				<percentage-in-comments>39.39</percentage-in-comments>
 			</author>
 			<author>
 				<name>Gilad Peleg</name>
 				<gravatar>https://www.gravatar.com/avatar/48bd31d5071f3a642486cb8cf737b516?default=identicon</gravatar>
-				<rows>31</rows>
-				<stability>63.3</stability>
-				<age>3.0</age>
-				<percentage-in-comments>3.23</percentage-in-comments>
+				<rows>30</rows>
+				<stability>61.2</stability>
+				<age>4.4</age>
+				<percentage-in-comments>3.33</percentage-in-comments>
 			</author>
 			<author>
 				<name>Guy Bedford</name>
 				<gravatar>https://www.gravatar.com/avatar/d2c41c481476960a595fca175d9256b7?default=identicon</gravatar>
 				<rows>1</rows>
 				<stability>100.0</stability>
-				<age>24.6</age>
+				<age>26.1</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2391,7 +2479,7 @@
 				<gravatar>https://www.gravatar.com/avatar/0cfca32a200bbd63e41058ec5b8e51ed?default=identicon</gravatar>
 				<rows>1</rows>
 				<stability>50.0</stability>
-				<age>22.8</age>
+				<age>24.3</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2399,7 +2487,7 @@
 				<gravatar>https://www.gravatar.com/avatar/3e25e92db432f9adf61b9bf712f90aef?default=identicon</gravatar>
 				<rows>3</rows>
 				<stability>6.1</stability>
-				<age>67.5</age>
+				<age>69.0</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2407,7 +2495,7 @@
 				<gravatar>https://www.gravatar.com/avatar/e9ff6f520490b4b75ad73ea4b5f4e0e4?default=identicon</gravatar>
 				<rows>1</rows>
 				<stability>16.7</stability>
-				<age>60.1</age>
+				<age>61.5</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2415,7 +2503,7 @@
 				<gravatar>https://www.gravatar.com/avatar/00ac28bdce61e7db41be57fb3b7f3525?default=identicon</gravatar>
 				<rows>35</rows>
 				<stability>31.2</stability>
-				<age>49.2</age>
+				<age>50.7</age>
 				<percentage-in-comments>25.71</percentage-in-comments>
 			</author>
 			<author>
@@ -2423,7 +2511,7 @@
 				<gravatar>https://www.gravatar.com/avatar/e11550b1bf793d43639292b196374262?default=identicon</gravatar>
 				<rows>19</rows>
 				<stability>17.0</stability>
-				<age>34.8</age>
+				<age>36.2</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2431,7 +2519,7 @@
 				<gravatar>https://www.gravatar.com/avatar/a6d7596a6e56a228c2f5ec111dd8d7ba?default=identicon</gravatar>
 				<rows>14</rows>
 				<stability>33.3</stability>
-				<age>69.1</age>
+				<age>70.6</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2439,23 +2527,23 @@
 				<gravatar>https://www.gravatar.com/avatar/8feb5b9d82b88d334d2342ae950af804?default=identicon</gravatar>
 				<rows>6</rows>
 				<stability>6.1</stability>
-				<age>59.0</age>
+				<age>60.5</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Jason Bedard</name>
 				<gravatar>https://www.gravatar.com/avatar/877f866caac7283c49000d4d266a64d6?default=identicon</gravatar>
-				<rows>83</rows>
-				<stability>84.7</stability>
-				<age>7.2</age>
-				<percentage-in-comments>6.02</percentage-in-comments>
+				<rows>118</rows>
+				<stability>75.2</stability>
+				<age>5.7</age>
+				<percentage-in-comments>15.25</percentage-in-comments>
 			</author>
 			<author>
 				<name>Jason Merino</name>
 				<gravatar>https://www.gravatar.com/avatar/2981f2981f47ba94e23d224fbb3c6d5e?default=identicon</gravatar>
 				<rows>1</rows>
 				<stability>20.0</stability>
-				<age>26.3</age>
+				<age>27.8</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2463,7 +2551,7 @@
 				<gravatar>https://www.gravatar.com/avatar/8cf307d9c6ed1e0bfc5810369ce805d3?default=identicon</gravatar>
 				<rows>55</rows>
 				<stability>77.5</stability>
-				<age>39.7</age>
+				<age>41.1</age>
 				<percentage-in-comments>18.18</percentage-in-comments>
 			</author>
 			<author>
@@ -2471,7 +2559,7 @@
 				<gravatar>https://www.gravatar.com/avatar/864d4514572979bfedce79bcc7f28d0c?default=identicon</gravatar>
 				<rows>28</rows>
 				<stability>43.8</stability>
-				<age>34.7</age>
+				<age>36.2</age>
 				<percentage-in-comments>7.14</percentage-in-comments>
 			</author>
 			<author>
@@ -2479,7 +2567,7 @@
 				<gravatar>https://www.gravatar.com/avatar/a0f37219f0943a048003ef5269ff31e8?default=identicon</gravatar>
 				<rows>28</rows>
 				<stability>100.0</stability>
-				<age>31.5</age>
+				<age>32.9</age>
 				<percentage-in-comments>21.43</percentage-in-comments>
 			</author>
 			<author>
@@ -2487,7 +2575,7 @@
 				<gravatar>https://www.gravatar.com/avatar/58121768c90886ccb1f6be62058366c0?default=identicon</gravatar>
 				<rows>24</rows>
 				<stability>57.1</stability>
-				<age>38.9</age>
+				<age>40.4</age>
 				<percentage-in-comments>16.67</percentage-in-comments>
 			</author>
 			<author>
@@ -2495,15 +2583,15 @@
 				<gravatar>https://www.gravatar.com/avatar/ce0fbff8524251516341080ce7e9d72a?default=identicon</gravatar>
 				<rows>6</rows>
 				<stability>75.0</stability>
-				<age>57.9</age>
+				<age>59.4</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Jeremy Dunck</name>
 				<gravatar>https://www.gravatar.com/avatar/f3794e603ef53b0513ab45b6565ee457?default=identicon</gravatar>
-				<rows>5</rows>
-				<stability>38.5</stability>
-				<age>24.7</age>
+				<rows>4</rows>
+				<stability>30.8</stability>
+				<age>26.1</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2511,7 +2599,7 @@
 				<gravatar>https://www.gravatar.com/avatar/c8b23b9501765fc23c8bffbbb1827fe3?default=identicon</gravatar>
 				<rows>2</rows>
 				<stability>66.7</stability>
-				<age>54.0</age>
+				<age>55.5</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2519,15 +2607,23 @@
 				<gravatar>https://www.gravatar.com/avatar/722de85109f6ac9408d05dd9a2f16995?default=identicon</gravatar>
 				<rows>2</rows>
 				<stability>200.0</stability>
-				<age>43.6</age>
+				<age>45.0</age>
 				<percentage-in-comments>100.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Joelle Fleurantin</name>
+				<gravatar>https://www.gravatar.com/avatar/b06f2c9d2d8bf7672f3b6b7506a8f504?default=identicon</gravatar>
+				<rows>24</rows>
+				<stability>100.0</stability>
+				<age>0.2</age>
+				<percentage-in-comments>25.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>John Firebaugh</name>
 				<gravatar>https://www.gravatar.com/avatar/2562c17315c6730c7973daaaa77f24eb?default=identicon</gravatar>
 				<rows>2</rows>
 				<stability>40.0</stability>
-				<age>52.9</age>
+				<age>54.4</age>
 				<percentage-in-comments>50.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2535,7 +2631,7 @@
 				<gravatar>https://www.gravatar.com/avatar/41b7eac8be65850f9e150bcc24009463?default=identicon</gravatar>
 				<rows>12</rows>
 				<stability>52.2</stability>
-				<age>18.1</age>
+				<age>19.6</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2543,23 +2639,23 @@
 				<gravatar>https://www.gravatar.com/avatar/eee585a10c1d7c4f1f30e28077ffa720?default=identicon</gravatar>
 				<rows>126</rows>
 				<stability>87.5</stability>
-				<age>28.5</age>
+				<age>30.0</age>
 				<percentage-in-comments>3.17</percentage-in-comments>
 			</author>
 			<author>
 				<name>John Resig</name>
 				<gravatar>https://www.gravatar.com/avatar/b3e04a46e85ad3e165d66f5d927eb609?default=identicon</gravatar>
-				<rows>3424</rows>
+				<rows>3410</rows>
 				<stability>6.0</stability>
-				<age>73.0</age>
-				<percentage-in-comments>11.13</percentage-in-comments>
+				<age>74.5</age>
+				<percentage-in-comments>11.17</percentage-in-comments>
 			</author>
 			<author>
 				<name>Jonathan Sampson</name>
 				<gravatar>https://www.gravatar.com/avatar/a84a8714fd33f6676743f9734a824feb?default=identicon</gravatar>
 				<rows>7</rows>
 				<stability>70.0</stability>
-				<age>18.0</age>
+				<age>19.4</age>
 				<percentage-in-comments>14.29</percentage-in-comments>
 			</author>
 			<author>
@@ -2567,15 +2663,15 @@
 				<gravatar>https://www.gravatar.com/avatar/9a701c9557827f7cdb2ada2a613a9690?default=identicon</gravatar>
 				<rows>14</rows>
 				<stability>8.5</stability>
-				<age>53.7</age>
+				<age>55.2</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Julian Aubourg</name>
 				<gravatar>https://www.gravatar.com/avatar/18a054455309ac03eb48dc8b0bf17f4a?default=identicon</gravatar>
-				<rows>3721</rows>
+				<rows>3722</rows>
 				<stability>26.4</stability>
-				<age>44.6</age>
+				<age>46.1</age>
 				<percentage-in-comments>10.96</percentage-in-comments>
 			</author>
 			<author>
@@ -2583,7 +2679,7 @@
 				<gravatar>https://www.gravatar.com/avatar/70ee60f32937b52758869488d5753259?default=identicon</gravatar>
 				<rows>47</rows>
 				<stability>14.9</stability>
-				<age>68.7</age>
+				<age>70.1</age>
 				<percentage-in-comments>12.77</percentage-in-comments>
 			</author>
 			<author>
@@ -2591,7 +2687,7 @@
 				<gravatar>https://www.gravatar.com/avatar/a9d4d2558b560b0ef168ced0f6c5198c?default=identicon</gravatar>
 				<rows>244</rows>
 				<stability>3.5</stability>
-				<age>53.3</age>
+				<age>54.7</age>
 				<percentage-in-comments>3.28</percentage-in-comments>
 			</author>
 			<author>
@@ -2599,7 +2695,7 @@
 				<gravatar>https://www.gravatar.com/avatar/0f6923fc391653284355a60fb4974e86?default=identicon</gravatar>
 				<rows>82</rows>
 				<stability>33.2</stability>
-				<age>67.0</age>
+				<age>68.5</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2607,7 +2703,7 @@
 				<gravatar>https://www.gravatar.com/avatar/f4ef50910f7968c6b5946385db4f1eb4?default=identicon</gravatar>
 				<rows>8</rows>
 				<stability>42.1</stability>
-				<age>55.6</age>
+				<age>57.1</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2615,7 +2711,7 @@
 				<gravatar>https://www.gravatar.com/avatar/c7317c91c0c56ade456d577dcea4b340?default=identicon</gravatar>
 				<rows>19</rows>
 				<stability>57.6</stability>
-				<age>8.1</age>
+				<age>9.6</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2623,7 +2719,7 @@
 				<gravatar>https://www.gravatar.com/avatar/b0f2248509917bad37551f9166d589da?default=identicon</gravatar>
 				<rows>1</rows>
 				<stability>50.0</stability>
-				<age>30.3</age>
+				<age>31.8</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2631,15 +2727,23 @@
 				<gravatar>https://www.gravatar.com/avatar/8196a8c780361e3d6e91dd987e9ce475?default=identicon</gravatar>
 				<rows>2</rows>
 				<stability>22.2</stability>
-				<age>23.3</age>
+				<age>24.8</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
+			</author>
+			<author>
+				<name>Liza Ramo</name>
+				<gravatar>https://www.gravatar.com/avatar/5c4b46af8d3614a834b0901c80cbe90b?default=identicon</gravatar>
+				<rows>16</rows>
+				<stability>88.9</stability>
+				<age>0.2</age>
+				<percentage-in-comments>6.25</percentage-in-comments>
 			</author>
 			<author>
 				<name>Louis-Rémi Babé</name>
 				<gravatar>https://www.gravatar.com/avatar/1d924ae6b834d2c43d313a94137ac6fe?default=identicon</gravatar>
 				<rows>206</rows>
 				<stability>14.9</stability>
-				<age>52.8</age>
+				<age>54.3</age>
 				<percentage-in-comments>1.94</percentage-in-comments>
 			</author>
 			<author>
@@ -2647,7 +2751,7 @@
 				<gravatar>https://www.gravatar.com/avatar/a0d7f5f7c0df0b8d46ada296079790bb?default=identicon</gravatar>
 				<rows>7</rows>
 				<stability>70.0</stability>
-				<age>34.8</age>
+				<age>36.2</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2655,7 +2759,7 @@
 				<gravatar>https://www.gravatar.com/avatar/2b5af3ebe442f76b88208f63a39052b3?default=identicon</gravatar>
 				<rows>4</rows>
 				<stability>40.0</stability>
-				<age>37.7</age>
+				<age>39.2</age>
 				<percentage-in-comments>25.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2663,7 +2767,7 @@
 				<gravatar>https://www.gravatar.com/avatar/34efb9b12f8065d92a6904706c273a7d?default=identicon</gravatar>
 				<rows>4</rows>
 				<stability>16.7</stability>
-				<age>1.9</age>
+				<age>3.4</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2671,7 +2775,7 @@
 				<gravatar>https://www.gravatar.com/avatar/8a5a091c48caf7c879164549461d54aa?default=identicon</gravatar>
 				<rows>3</rows>
 				<stability>150.0</stability>
-				<age>22.4</age>
+				<age>23.8</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2679,23 +2783,23 @@
 				<gravatar>https://www.gravatar.com/avatar/a8d667a9e3cddf049231bfc05ca512d1?default=identicon</gravatar>
 				<rows>3</rows>
 				<stability>23.1</stability>
-				<age>31.0</age>
+				<age>32.5</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Martin Naumann</name>
 				<gravatar>https://www.gravatar.com/avatar/004efa016b7b3583467c6310a4a4b043?default=identicon</gravatar>
-				<rows>8</rows>
-				<stability>72.7</stability>
-				<age>2.8</age>
-				<percentage-in-comments>37.50</percentage-in-comments>
+				<rows>9</rows>
+				<stability>75.0</stability>
+				<age>3.8</age>
+				<percentage-in-comments>33.33</percentage-in-comments>
 			</author>
 			<author>
 				<name>Mathias Bynens</name>
 				<gravatar>https://www.gravatar.com/avatar/24e08a9ea84deb17ae121074d0f17125?default=identicon</gravatar>
 				<rows>5</rows>
 				<stability>20.0</stability>
-				<age>48.0</age>
+				<age>49.4</age>
 				<percentage-in-comments>40.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2703,7 +2807,7 @@
 				<gravatar>https://www.gravatar.com/avatar/6aaa707270e134bb72a4c2852f088e22?default=identicon</gravatar>
 				<rows>14</rows>
 				<stability>100.0</stability>
-				<age>37.1</age>
+				<age>38.5</age>
 				<percentage-in-comments>57.14</percentage-in-comments>
 			</author>
 			<author>
@@ -2711,7 +2815,7 @@
 				<gravatar>https://www.gravatar.com/avatar/406a8362c5fab783582664fd1557c7f5?default=identicon</gravatar>
 				<rows>6</rows>
 				<stability>60.0</stability>
-				<age>36.4</age>
+				<age>37.8</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2719,23 +2823,23 @@
 				<gravatar>https://www.gravatar.com/avatar/392da320b3aa4068d0b03024135875fb?default=identicon</gravatar>
 				<rows>8</rows>
 				<stability>19.5</stability>
-				<age>67.4</age>
+				<age>68.9</age>
 				<percentage-in-comments>25.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Michał Gołębiowski</name>
 				<gravatar>https://www.gravatar.com/avatar/72ea0622f7b690ed82f5261b16ff8cef?default=identicon</gravatar>
-				<rows>1871</rows>
-				<stability>45.3</stability>
-				<age>16.1</age>
-				<percentage-in-comments>13.20</percentage-in-comments>
+				<rows>2193</rows>
+				<stability>47.7</stability>
+				<age>14.9</age>
+				<percentage-in-comments>12.08</percentage-in-comments>
 			</author>
 			<author>
 				<name>Mike Alsup</name>
 				<gravatar>https://www.gravatar.com/avatar/bc5a05e7a6824f0b9aa95d9b7a0b8beb?default=identicon</gravatar>
 				<rows>3</rows>
 				<stability>4.8</stability>
-				<age>91.7</age>
+				<age>93.2</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2743,23 +2847,23 @@
 				<gravatar>https://www.gravatar.com/avatar/ac9a0bd65c9779e079fe3fc3e60bfccc?default=identicon</gravatar>
 				<rows>1</rows>
 				<stability>100.0</stability>
-				<age>36.6</age>
+				<age>38.0</age>
 				<percentage-in-comments>100.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Mike Sherov</name>
 				<gravatar>https://www.gravatar.com/avatar/a123410cfb9ea6510294a295bb548530?default=identicon</gravatar>
-				<rows>835</rows>
+				<rows>832</rows>
 				<stability>10.4</stability>
-				<age>39.0</age>
-				<percentage-in-comments>10.06</percentage-in-comments>
+				<age>40.4</age>
+				<percentage-in-comments>10.10</percentage-in-comments>
 			</author>
 			<author>
 				<name>Mike Sidorov</name>
 				<gravatar>https://www.gravatar.com/avatar/f3aa839fc7e14c6ff79fbabbea274a6e?default=identicon</gravatar>
 				<rows>4</rows>
 				<stability>80.0</stability>
-				<age>12.6</age>
+				<age>14.0</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2767,7 +2871,7 @@
 				<gravatar>https://www.gravatar.com/avatar/934f858e451cf9b771996b2940cd696b?default=identicon</gravatar>
 				<rows>5</rows>
 				<stability>41.7</stability>
-				<age>67.2</age>
+				<age>68.7</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2775,7 +2879,7 @@
 				<gravatar>https://www.gravatar.com/avatar/786572f25b5d1bd6f89743f184d65eb3?default=identicon</gravatar>
 				<rows>22</rows>
 				<stability>57.9</stability>
-				<age>30.0</age>
+				<age>31.4</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2783,7 +2887,7 @@
 				<gravatar>https://www.gravatar.com/avatar/bc085b47079206f3232cdc87b5713350?default=identicon</gravatar>
 				<rows>14</rows>
 				<stability>58.3</stability>
-				<age>9.0</age>
+				<age>10.5</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2791,7 +2895,7 @@
 				<gravatar>https://www.gravatar.com/avatar/e89f43ee2b55b48a676029747831b583?default=identicon</gravatar>
 				<rows>12</rows>
 				<stability>50.0</stability>
-				<age>36.6</age>
+				<age>38.1</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2799,7 +2903,7 @@
 				<gravatar>https://www.gravatar.com/avatar/5851b336b908bbfe91e941de67d9b321?default=identicon</gravatar>
 				<rows>1</rows>
 				<stability>7.7</stability>
-				<age>67.2</age>
+				<age>68.7</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2807,23 +2911,23 @@
 				<gravatar>https://www.gravatar.com/avatar/4359002031019cec58986dc6aec43d21?default=identicon</gravatar>
 				<rows>1</rows>
 				<stability>20.0</stability>
-				<age>38.1</age>
+				<age>39.6</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Oleg Gaidarenko</name>
 				<gravatar>https://www.gravatar.com/avatar/6ca5873f4a2dca888b1bfa7096721025?default=identicon</gravatar>
-				<rows>12776</rows>
-				<stability>65.5</stability>
-				<age>11.4</age>
-				<percentage-in-comments>7.44</percentage-in-comments>
+				<rows>12859</rows>
+				<stability>65.3</stability>
+				<age>12.7</age>
+				<percentage-in-comments>7.36</percentage-in-comments>
 			</author>
 			<author>
 				<name>Paul Irish</name>
 				<gravatar>https://www.gravatar.com/avatar/ffe68d6f71b225f7661d33f2a8908281?default=identicon</gravatar>
 				<rows>6</rows>
 				<stability>60.0</stability>
-				<age>58.8</age>
+				<age>60.2</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2831,47 +2935,47 @@
 				<gravatar>https://www.gravatar.com/avatar/79af0208d4b62294477de556207b5836?default=identicon</gravatar>
 				<rows>252</rows>
 				<stability>70.6</stability>
-				<age>33.1</age>
+				<age>34.6</age>
 				<percentage-in-comments>2.38</percentage-in-comments>
 			</author>
 			<author>
 				<name>Richard D. Worth</name>
 				<gravatar>https://www.gravatar.com/avatar/d92ea7772f465256ad836de1ce642b37?default=identicon</gravatar>
-				<rows>8</rows>
-				<stability>15.1</stability>
-				<age>53.6</age>
+				<rows>7</rows>
+				<stability>13.2</stability>
+				<age>55.0</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Richard Gibson</name>
 				<gravatar>https://www.gravatar.com/avatar/f16d4602c1c90646438a0b534ff61889?default=identicon</gravatar>
-				<rows>5533</rows>
+				<rows>5603</rows>
 				<stability>64.8</stability>
-				<age>21.7</age>
-				<percentage-in-comments>10.16</percentage-in-comments>
+				<age>22.8</age>
+				<percentage-in-comments>9.94</percentage-in-comments>
 			</author>
 			<author>
 				<name>Richard McDaniel</name>
 				<gravatar>https://www.gravatar.com/avatar/11b2608696511fa5c3398aa9d6af4827?default=identicon</gravatar>
 				<rows>12</rows>
 				<stability>70.6</stability>
-				<age>10.8</age>
+				<age>12.2</age>
 				<percentage-in-comments>16.67</percentage-in-comments>
 			</author>
 			<author>
 				<name>Rick Waldron</name>
 				<gravatar>https://www.gravatar.com/avatar/36c697d974542aadaee06a0f39cb1437?default=identicon</gravatar>
-				<rows>1246</rows>
-				<stability>24.0</stability>
-				<age>40.2</age>
-				<percentage-in-comments>9.55</percentage-in-comments>
+				<rows>1223</rows>
+				<stability>23.6</stability>
+				<age>41.9</age>
+				<percentage-in-comments>9.32</percentage-in-comments>
 			</author>
 			<author>
 				<name>Robert Katić</name>
 				<gravatar>https://www.gravatar.com/avatar/6f854d6ee0d00c278772b9648890574c?default=identicon</gravatar>
 				<rows>73</rows>
 				<stability>36.9</stability>
-				<age>66.9</age>
+				<age>68.3</age>
 				<percentage-in-comments>16.44</percentage-in-comments>
 			</author>
 			<author>
@@ -2879,7 +2983,7 @@
 				<gravatar>https://www.gravatar.com/avatar/026f5af604a336a38301639027757f29?default=identicon</gravatar>
 				<rows>2</rows>
 				<stability>6.5</stability>
-				<age>33.1</age>
+				<age>34.6</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2887,7 +2991,7 @@
 				<gravatar>https://www.gravatar.com/avatar/86f88b725b50a27f9990f4125de373e7?default=identicon</gravatar>
 				<rows>2</rows>
 				<stability>100.0</stability>
-				<age>18.0</age>
+				<age>19.5</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2895,7 +2999,7 @@
 				<gravatar>https://www.gravatar.com/avatar/2a4acbfc0925c77f6703d737beeb7805?default=identicon</gravatar>
 				<rows>20</rows>
 				<stability>43.5</stability>
-				<age>22.9</age>
+				<age>24.4</age>
 				<percentage-in-comments>5.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2903,7 +3007,7 @@
 				<gravatar>https://www.gravatar.com/avatar/741fb3ace9ec4db03c8d2b485ec7068f?default=identicon</gravatar>
 				<rows>6</rows>
 				<stability>100.0</stability>
-				<age>20.0</age>
+				<age>21.4</age>
 				<percentage-in-comments>66.67</percentage-in-comments>
 			</author>
 			<author>
@@ -2911,7 +3015,7 @@
 				<gravatar>https://www.gravatar.com/avatar/7051c7b4dda090858575b5e86c86dfff?default=identicon</gravatar>
 				<rows>30</rows>
 				<stability>26.3</stability>
-				<age>34.8</age>
+				<age>36.2</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2919,7 +3023,7 @@
 				<gravatar>https://www.gravatar.com/avatar/0784ef3cf96ce229544755d63b5cdb4f?default=identicon</gravatar>
 				<rows>12</rows>
 				<stability>120.0</stability>
-				<age>52.8</age>
+				<age>54.3</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2927,15 +3031,23 @@
 				<gravatar>https://www.gravatar.com/avatar/35da631954825179143c86fa42a10954?default=identicon</gravatar>
 				<rows>53</rows>
 				<stability>39.6</stability>
-				<age>41.0</age>
+				<age>42.5</age>
 				<percentage-in-comments>5.66</percentage-in-comments>
+			</author>
+			<author>
+				<name>Sean Henderson</name>
+				<gravatar>https://www.gravatar.com/avatar/f9f04ced131ad9c0060e11c973d9b49b?default=identicon</gravatar>
+				<rows>5</rows>
+				<stability>100.0</stability>
+				<age>1.6</age>
+				<percentage-in-comments>60.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Sebastian Burkhard</name>
 				<gravatar>https://www.gravatar.com/avatar/5a3cdca851be0f6fea2a746b78afa0b8?default=identicon</gravatar>
 				<rows>3</rows>
 				<stability>15.8</stability>
-				<age>32.7</age>
+				<age>34.2</age>
 				<percentage-in-comments>33.33</percentage-in-comments>
 			</author>
 			<author>
@@ -2943,7 +3055,7 @@
 				<gravatar>https://www.gravatar.com/avatar/e4343ed4d9a6ca4fd6d9040a6643eac6?default=identicon</gravatar>
 				<rows>1</rows>
 				<stability>50.0</stability>
-				<age>9.9</age>
+				<age>11.3</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2951,7 +3063,7 @@
 				<gravatar>https://www.gravatar.com/avatar/d36a92237c75c5337c17b60d90686bf9?default=identicon</gravatar>
 				<rows>20</rows>
 				<stability>30.3</stability>
-				<age>38.9</age>
+				<age>40.4</age>
 				<percentage-in-comments>5.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2959,7 +3071,7 @@
 				<gravatar>https://www.gravatar.com/avatar/470ede077313c507c3043c6bb5b297a0?default=identicon</gravatar>
 				<rows>22</rows>
 				<stability>71.0</stability>
-				<age>55.8</age>
+				<age>57.3</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2967,7 +3079,7 @@
 				<gravatar>https://www.gravatar.com/avatar/f1e3ab214a976a39cfd713bc93deb10f?default=identicon</gravatar>
 				<rows>1</rows>
 				<stability>25.0</stability>
-				<age>70.6</age>
+				<age>72.0</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -2975,39 +3087,39 @@
 				<gravatar>https://www.gravatar.com/avatar/83fa9332d8b2d6449a40977b94ac6a6c?default=identicon</gravatar>
 				<rows>17</rows>
 				<stability>89.5</stability>
-				<age>15.3</age>
+				<age>16.8</age>
 				<percentage-in-comments>5.88</percentage-in-comments>
 			</author>
 			<author>
 				<name>Thomas Tortorini</name>
 				<gravatar>https://www.gravatar.com/avatar/3b9e1ea0e57a3e027e455259d9e911b9?default=identicon</gravatar>
-				<rows>225</rows>
-				<stability>91.8</stability>
-				<age>5.4</age>
-				<percentage-in-comments>8.89</percentage-in-comments>
+				<rows>246</rows>
+				<stability>92.5</stability>
+				<age>6.3</age>
+				<percentage-in-comments>8.13</percentage-in-comments>
 			</author>
 			<author>
 				<name>Timmy Willison</name>
 				<gravatar>https://www.gravatar.com/avatar/6b57220ae48e1ac5d02227bdada8a4d6?default=identicon</gravatar>
-				<rows>9427</rows>
-				<stability>20.8</stability>
-				<age>22.8</age>
-				<percentage-in-comments>16.64</percentage-in-comments>
+				<rows>9358</rows>
+				<stability>20.7</stability>
+				<age>24.3</age>
+				<percentage-in-comments>16.68</percentage-in-comments>
 			</author>
 			<author>
 				<name>Timo Tijhof</name>
 				<gravatar>https://www.gravatar.com/avatar/49061e8503ca321a8045c9065963a8c6?default=identicon</gravatar>
-				<rows>231</rows>
-				<stability>40.2</stability>
-				<age>29.8</age>
-				<percentage-in-comments>17.32</percentage-in-comments>
+				<rows>227</rows>
+				<stability>39.5</stability>
+				<age>31.2</age>
+				<percentage-in-comments>15.86</percentage-in-comments>
 			</author>
 			<author>
 				<name>Toby Brain</name>
 				<gravatar>https://www.gravatar.com/avatar/a2aed58cdb9790eb30d63112c78d1275?default=identicon</gravatar>
 				<rows>12</rows>
 				<stability>37.5</stability>
-				<age>46.1</age>
+				<age>47.6</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -3015,7 +3127,7 @@
 				<gravatar>https://www.gravatar.com/avatar/ab723230839161b25b5f8488a9ebbbbd?default=identicon</gravatar>
 				<rows>8</rows>
 				<stability>80.0</stability>
-				<age>29.5</age>
+				<age>31.0</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -3023,7 +3135,7 @@
 				<gravatar>https://www.gravatar.com/avatar/fcbdf8f6968ffc36e5d24adb2ce2d066?default=identicon</gravatar>
 				<rows>10</rows>
 				<stability>41.7</stability>
-				<age>38.0</age>
+				<age>39.5</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -3031,7 +3143,7 @@
 				<gravatar>https://www.gravatar.com/avatar/47e310cd52c099e066e8d86821de953c?default=identicon</gravatar>
 				<rows>2</rows>
 				<stability>100.0</stability>
-				<age>11.0</age>
+				<age>12.5</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -3039,7 +3151,7 @@
 				<gravatar>https://www.gravatar.com/avatar/236a0e2bccd00fd9dc3314d296196d05?default=identicon</gravatar>
 				<rows>1</rows>
 				<stability>25.0</stability>
-				<age>8.6</age>
+				<age>10.1</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -3047,23 +3159,15 @@
 				<gravatar>https://www.gravatar.com/avatar/5ba8aa3de4793a02c9c139a3bc7efc8b?default=identicon</gravatar>
 				<rows>7</rows>
 				<stability>9.9</stability>
-				<age>38.8</age>
+				<age>40.2</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
-			</author>
-			<author>
-				<name>Vladislav Zarakovsky</name>
-				<gravatar>https://www.gravatar.com/avatar/b4d808151160dbf37eae674d2d3f2c86?default=identicon</gravatar>
-				<rows>2</rows>
-				<stability>10.5</stability>
-				<age>42.8</age>
-				<percentage-in-comments>100.00</percentage-in-comments>
 			</author>
 			<author>
 				<name>Xavi Ramirez</name>
 				<gravatar>https://www.gravatar.com/avatar/4df1cfae6e8c7fbdb013818785318aa7?default=identicon</gravatar>
 				<rows>5</rows>
 				<stability>12.8</stability>
-				<age>56.0</age>
+				<age>57.4</age>
 				<percentage-in-comments>20.00</percentage-in-comments>
 			</author>
 			<author>
@@ -3071,7 +3175,7 @@
 				<gravatar>https://www.gravatar.com/avatar/428167a3ec72235ba971162924492609?default=identicon</gravatar>
 				<rows>311</rows>
 				<stability>19.5</stability>
-				<age>68.4</age>
+				<age>69.9</age>
 				<percentage-in-comments>1.61</percentage-in-comments>
 			</author>
 			<author>
@@ -3079,7 +3183,7 @@
 				<gravatar>https://www.gravatar.com/avatar/d226fdd4b353d92a66a1ef71539357f8?default=identicon</gravatar>
 				<rows>8</rows>
 				<stability>36.4</stability>
-				<age>34.6</age>
+				<age>36.0</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -3087,7 +3191,7 @@
 				<gravatar>https://www.gravatar.com/avatar/4f234e6a3e72369e5152c73089163251?default=identicon</gravatar>
 				<rows>1</rows>
 				<stability>100.0</stability>
-				<age>2.2</age>
+				<age>3.7</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -3095,7 +3199,7 @@
 				<gravatar>https://www.gravatar.com/avatar/540e7fd4a151a91d4b2a6b8af8e81390?default=identicon</gravatar>
 				<rows>27</rows>
 				<stability>50.0</stability>
-				<age>51.9</age>
+				<age>53.4</age>
 				<percentage-in-comments>3.70</percentage-in-comments>
 			</author>
 			<author>
@@ -3103,7 +3207,7 @@
 				<gravatar>https://www.gravatar.com/avatar/f2bf3b3ec7df023a0097659b0afe13b2?default=identicon</gravatar>
 				<rows>2</rows>
 				<stability>66.7</stability>
-				<age>43.9</age>
+				<age>45.4</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -3111,7 +3215,7 @@
 				<gravatar>https://www.gravatar.com/avatar/76577c51922b2a065fed8ad55a6416fa?default=identicon</gravatar>
 				<rows>24</rows>
 				<stability>92.3</stability>
-				<age>32.0</age>
+				<age>33.5</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 			<author>
@@ -3119,7 +3223,7 @@
 				<gravatar>https://www.gravatar.com/avatar/e8f134abb46a71f8ec9f100f78e1c2b4?default=identicon</gravatar>
 				<rows>20</rows>
 				<stability>666.7</stability>
-				<age>29.8</age>
+				<age>31.2</age>
 				<percentage-in-comments>15.00</percentage-in-comments>
 			</author>
 			<author>
@@ -3127,7 +3231,7 @@
 				<gravatar>https://www.gravatar.com/avatar/9f487fe85d127e3a1be33cbc84fddd58?default=identicon</gravatar>
 				<rows>2</rows>
 				<stability>20.0</stability>
-				<age>41.1</age>
+				<age>42.6</age>
 				<percentage-in-comments>0.00</percentage-in-comments>
 			</author>
 		</authors>
@@ -7670,6 +7774,11 @@
 				<name>2015-09</name>
 				<authors>
 					<author>
+						<name>Anthony Ryan</name>
+						<gravatar>https://www.gravatar.com/avatar/b90868126f3586f4dd07c57729435e5b?default=identicon</gravatar>
+						<work>.</work>
+					</author>
+					<author>
 						<name>Daniel Nill</name>
 						<gravatar>https://www.gravatar.com/avatar/24e14a302cb155b103f4f203f06a65a4?default=identicon</gravatar>
 						<work>.</work>
@@ -7677,17 +7786,27 @@
 					<author>
 						<name>Jason Bedard</name>
 						<gravatar>https://www.gravatar.com/avatar/877f866caac7283c49000d4d266a64d6?default=identicon</gravatar>
-						<work>.</work>
+						<work>-+</work>
 					</author>
 					<author>
 						<name>Michał Gołębiowski</name>
 						<gravatar>https://www.gravatar.com/avatar/72ea0622f7b690ed82f5261b16ff8cef?default=identicon</gravatar>
-						<work>.</work>
+						<work>---+++++++</work>
 					</author>
 					<author>
 						<name>Oleg Gaidarenko</name>
 						<gravatar>https://www.gravatar.com/avatar/6ca5873f4a2dca888b1bfa7096721025?default=identicon</gravatar>
 						<work>-----++++++++++++++++++</work>
+					</author>
+					<author>
+						<name>Richard Gibson</name>
+						<gravatar>https://www.gravatar.com/avatar/f16d4602c1c90646438a0b534ff61889?default=identicon</gravatar>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Sean Henderson</name>
+						<gravatar>https://www.gravatar.com/avatar/f9f04ced131ad9c0060e11c973d9b49b?default=identicon</gravatar>
+						<work>.</work>
 					</author>
 					<author>
 						<name>Thomas Tortorini</name>
@@ -7700,7 +7819,78 @@
 						<work>.</work>
 					</author>
 				</authors>
-				<modified_rows>1618</modified_rows>
+				<modified_rows>2395</modified_rows>
+			</period>
+			<period>
+				<name>2015-10</name>
+				<authors>
+					<author>
+						<name>Aurelio De Rosa</name>
+						<gravatar>https://www.gravatar.com/avatar/8b01a8b4d7a0a9079a4e97b1ddedbe56?default=identicon</gravatar>
+						<work>+++++</work>
+					</author>
+					<author>
+						<name>Christian Grete</name>
+						<gravatar>https://www.gravatar.com/avatar/34fd779908af45ab3636eeaf66548c56?default=identicon</gravatar>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Connor Atherton</name>
+						<gravatar>https://www.gravatar.com/avatar/b48dacf85af30297b85d036ce05f8f8a?default=identicon</gravatar>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Dave Methvin</name>
+						<gravatar>https://www.gravatar.com/avatar/161a4cc619398bea1e1714036ed122cf?default=identicon</gravatar>
+						<work>-----------++++++++++++</work>
+					</author>
+					<author>
+						<name>Gary Ye</name>
+						<gravatar>https://www.gravatar.com/avatar/5ae9126994940402ad053e435028ed98?default=identicon</gravatar>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Joelle Fleurantin</name>
+						<gravatar>https://www.gravatar.com/avatar/b06f2c9d2d8bf7672f3b6b7506a8f504?default=identicon</gravatar>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Liza Ramo</name>
+						<gravatar>https://www.gravatar.com/avatar/5c4b46af8d3614a834b0901c80cbe90b?default=identicon</gravatar>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Martin Naumann</name>
+						<gravatar>https://www.gravatar.com/avatar/004efa016b7b3583467c6310a4a4b043?default=identicon</gravatar>
+						<work>.</work>
+					</author>
+					<author>
+						<name>Michał Gołębiowski</name>
+						<gravatar>https://www.gravatar.com/avatar/72ea0622f7b690ed82f5261b16ff8cef?default=identicon</gravatar>
+						<work>+</work>
+					</author>
+					<author>
+						<name>Oleg Gaidarenko</name>
+						<gravatar>https://www.gravatar.com/avatar/6ca5873f4a2dca888b1bfa7096721025?default=identicon</gravatar>
+						<work>---+++++++++++++</work>
+					</author>
+					<author>
+						<name>Richard Gibson</name>
+						<gravatar>https://www.gravatar.com/avatar/f16d4602c1c90646438a0b534ff61889?default=identicon</gravatar>
+						<work>---+++++++</work>
+					</author>
+					<author>
+						<name>Thomas Tortorini</name>
+						<gravatar>https://www.gravatar.com/avatar/3b9e1ea0e57a3e027e455259d9e911b9?default=identicon</gravatar>
+						<work>-+</work>
+					</author>
+					<author>
+						<name>Timmy Willison</name>
+						<gravatar>https://www.gravatar.com/avatar/6b57220ae48e1ac5d02227bdada8a4d6?default=identicon</gravatar>
+						<work>-+</work>
+					</author>
+				</authors>
+				<modified_rows>978</modified_rows>
 			</period>
 		</periods>
 	</timeline>
@@ -7716,7 +7906,7 @@
 			</estimated-lines-of-code>
 			<estimated-lines-of-code>
 				<file-name>test/unit/event.js</file-name>
-				<value>2716</value>
+				<value>2711</value>
 			</estimated-lines-of-code>
 			<estimated-lines-of-code>
 				<file-name>test/unit/manipulation.js</file-name>
@@ -7732,35 +7922,35 @@
 			</estimated-lines-of-code>
 			<estimated-lines-of-code>
 				<file-name>test/unit/ajax.js</file-name>
-				<value>2227</value>
+				<value>2366</value>
 			</estimated-lines-of-code>
 			<estimated-lines-of-code>
 				<file-name>external/sizzle/dist/sizzle.js</file-name>
-				<value>1716</value>
+				<value>1717</value>
+			</estimated-lines-of-code>
+			<estimated-lines-of-code>
+				<file-name>test/unit/core.js</file-name>
+				<value>1620</value>
 			</estimated-lines-of-code>
 			<estimated-lines-of-code>
 				<file-name>external/requirejs/require.js</file-name>
 				<value>1514</value>
 			</estimated-lines-of-code>
 			<estimated-lines-of-code>
-				<file-name>test/unit/core.js</file-name>
-				<value>1503</value>
-			</estimated-lines-of-code>
-			<estimated-lines-of-code>
 				<file-name>test/unit/attributes.js</file-name>
-				<value>1449</value>
+				<value>1441</value>
 			</estimated-lines-of-code>
 			<estimated-lines-of-code>
 				<file-name>test/unit/css.js</file-name>
-				<value>1231</value>
+				<value>1253</value>
+			</estimated-lines-of-code>
+			<estimated-lines-of-code>
+				<file-name>test/unit/data.js</file-name>
+				<value>884</value>
 			</estimated-lines-of-code>
 			<estimated-lines-of-code>
 				<file-name>test/unit/deferred.js</file-name>
 				<value>880</value>
-			</estimated-lines-of-code>
-			<estimated-lines-of-code>
-				<file-name>test/unit/data.js</file-name>
-				<value>867</value>
 			</estimated-lines-of-code>
 			<estimated-lines-of-code>
 				<file-name>test/unit/traversing.js</file-name>
@@ -7768,7 +7958,7 @@
 			</estimated-lines-of-code>
 			<estimated-lines-of-code>
 				<file-name>src/event.js</file-name>
-				<value>791</value>
+				<value>792</value>
 			</estimated-lines-of-code>
 			<estimated-lines-of-code>
 				<file-name>src/ajax.js</file-name>
@@ -7780,7 +7970,7 @@
 			</estimated-lines-of-code>
 			<estimated-lines-of-code>
 				<file-name>test/unit/offset.js</file-name>
-				<value>540</value>
+				<value>542</value>
 			</estimated-lines-of-code>
 			<estimated-lines-of-code>
 				<file-name>test/unit/wrap.js</file-name>
@@ -7803,20 +7993,20 @@
 				<value>791</value>
 			</cyclomatic-complexity>
 			<cyclomatic-complexity>
+				<file-name>test/unit/core.js</file-name>
+				<value>634</value>
+			</cyclomatic-complexity>
+			<cyclomatic-complexity>
 				<file-name>test/unit/event.js</file-name>
 				<value>626</value>
 			</cyclomatic-complexity>
 			<cyclomatic-complexity>
-				<file-name>test/unit/core.js</file-name>
-				<value>604</value>
+				<file-name>test/unit/ajax.js</file-name>
+				<value>609</value>
 			</cyclomatic-complexity>
 			<cyclomatic-complexity>
 				<file-name>external/sizzle/dist/sizzle.js</file-name>
 				<value>604</value>
-			</cyclomatic-complexity>
-			<cyclomatic-complexity>
-				<file-name>test/unit/ajax.js</file-name>
-				<value>578</value>
 			</cyclomatic-complexity>
 			<cyclomatic-complexity>
 				<file-name>test/unit/effects.js</file-name>
@@ -7824,7 +8014,7 @@
 			</cyclomatic-complexity>
 			<cyclomatic-complexity>
 				<file-name>test/unit/attributes.js</file-name>
-				<value>559</value>
+				<value>556</value>
 			</cyclomatic-complexity>
 			<cyclomatic-complexity>
 				<file-name>external/requirejs/require.js</file-name>
@@ -7836,15 +8026,15 @@
 			</cyclomatic-complexity>
 			<cyclomatic-complexity>
 				<file-name>test/unit/css.js</file-name>
-				<value>363</value>
+				<value>368</value>
 			</cyclomatic-complexity>
 			<cyclomatic-complexity>
 				<file-name>test/unit/data.js</file-name>
-				<value>305</value>
+				<value>313</value>
 			</cyclomatic-complexity>
 			<cyclomatic-complexity>
 				<file-name>src/event.js</file-name>
-				<value>244</value>
+				<value>242</value>
 			</cyclomatic-complexity>
 			<cyclomatic-complexity>
 				<file-name>test/unit/deferred.js</file-name>
@@ -7883,12 +8073,16 @@
 				<value>116</value>
 			</cyclomatic-complexity>
 			<cyclomatic-complexity>
+				<file-name>test/unit/basic.js</file-name>
+				<value>113</value>
+			</cyclomatic-complexity>
+			<cyclomatic-complexity>
 				<file-name>test/unit/tween.js</file-name>
 				<value>102</value>
 			</cyclomatic-complexity>
 			<cyclomatic-complexity>
 				<file-name>src/css.js</file-name>
-				<value>100</value>
+				<value>91</value>
 			</cyclomatic-complexity>
 			<cyclomatic-complexity>
 				<file-name>test/unit/callbacks.js</file-name>
@@ -7896,11 +8090,11 @@
 			</cyclomatic-complexity>
 			<cyclomatic-complexity>
 				<file-name>test/unit/queue.js</file-name>
-				<value>81</value>
+				<value>83</value>
 			</cyclomatic-complexity>
 			<cyclomatic-complexity>
 				<file-name>test/unit/support.js</file-name>
-				<value>74</value>
+				<value>76</value>
 			</cyclomatic-complexity>
 			<cyclomatic-complexity>
 				<file-name>src/deferred.js</file-name>
@@ -7912,18 +8106,10 @@
 			</cyclomatic-complexity>
 			<cyclomatic-complexity>
 				<file-name>test/data/testinit.js</file-name>
-				<value>65</value>
-			</cyclomatic-complexity>
-			<cyclomatic-complexity>
-				<file-name>src/traversing.js</file-name>
-				<value>61</value>
+				<value>69</value>
 			</cyclomatic-complexity>
 			<cyclomatic-complexity>
 				<file-name>src/selector-native.js</file-name>
-				<value>60</value>
-			</cyclomatic-complexity>
-			<cyclomatic-complexity>
-				<file-name>src/attributes/classes.js</file-name>
 				<value>60</value>
 			</cyclomatic-complexity>
 			<cyclomatic-complexity>
@@ -8088,6 +8274,16 @@
 				</files>
 			</author>
 			<author>
+				<name>Anthony Ryan</name>
+				<gravatar>https://www.gravatar.com/avatar/b90868126f3586f4dd07c57729435e5b?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>src/manipulation/wrapMap.js</name>
+						<rows>3</rows>
+					</file>
+				</files>
+			</author>
+			<author>
 				<name>Anton Kovalyov</name>
 				<gravatar>https://www.gravatar.com/avatar/de4bc2ea0dbe8d1ef6c3e190325a35de?default=identicon</gravatar>
 				<files>
@@ -8216,6 +8412,16 @@
 				</files>
 			</author>
 			<author>
+				<name>Aurelio De Rosa</name>
+				<gravatar>https://www.gravatar.com/avatar/8b01a8b4d7a0a9079a4e97b1ddedbe56?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>test/unit/core.js</name>
+						<rows>73</rows>
+					</file>
+				</files>
+			</author>
+			<author>
 				<name>Bastian Buchholz</name>
 				<gravatar>https://www.gravatar.com/avatar/37929d1b7cdf74c69b70406fd65b7895?default=identicon</gravatar>
 				<files>
@@ -8253,7 +8459,7 @@
 					</file>
 					<file>
 						<name>src/traversing.js</name>
-						<rows>6</rows>
+						<rows>5</rows>
 					</file>
 					<file>
 						<name>src/serialize.js</name>
@@ -8350,12 +8556,12 @@
 						<rows>113</rows>
 					</file>
 					<file>
-						<name>test/unit/attributes.js</name>
-						<rows>106</rows>
-					</file>
-					<file>
 						<name>test/unit/offset.js</name>
 						<rows>103</rows>
+					</file>
+					<file>
+						<name>test/unit/attributes.js</name>
+						<rows>94</rows>
 					</file>
 					<file>
 						<name>test/unit/event.js</name>
@@ -8363,7 +8569,7 @@
 					</file>
 					<file>
 						<name>test/unit/dimensions.js</name>
-						<rows>57</rows>
+						<rows>49</rows>
 					</file>
 					<file>
 						<name>src/offset.js</name>
@@ -8389,10 +8595,6 @@
 				<files>
 					<file>
 						<name>test/data/jquery-1.9.1.js</name>
-						<rows>1</rows>
-					</file>
-					<file>
-						<name>src/attributes/support.js</name>
 						<rows>1</rows>
 					</file>
 				</files>
@@ -8485,10 +8687,6 @@
 						<name>test/unit/manipulation.js</name>
 						<rows>10</rows>
 					</file>
-					<file>
-						<name>src/manipulation.js</name>
-						<rows>1</rows>
-					</file>
 				</files>
 			</author>
 			<author>
@@ -8498,10 +8696,6 @@
 					<file>
 						<name>test/unit/manipulation.js</name>
 						<rows>13</rows>
-					</file>
-					<file>
-						<name>src/attributes/classes.js</name>
-						<rows>6</rows>
 					</file>
 					<file>
 						<name>src/manipulation.js</name>
@@ -8535,6 +8729,10 @@
 						<name>src/event.js</name>
 						<rows>1</rows>
 					</file>
+					<file>
+						<name>src/ajax.js</name>
+						<rows>1</rows>
+					</file>
 				</files>
 			</author>
 			<author>
@@ -8548,6 +8746,20 @@
 					<file>
 						<name>build/release.js</name>
 						<rows>2</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Christian Grete</name>
+				<gravatar>https://www.gravatar.com/avatar/34fd779908af45ab3636eeaf66548c56?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>test/unit/core.js</name>
+						<rows>11</rows>
+					</file>
+					<file>
+						<name>src/core.js</name>
+						<rows>1</rows>
 					</file>
 				</files>
 			</author>
@@ -8620,6 +8832,16 @@
 					<file>
 						<name>test/unit/wrap.js</name>
 						<rows>5</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Connor Atherton</name>
+				<gravatar>https://www.gravatar.com/avatar/b48dacf85af30297b85d036ce05f8f8a?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>test/unit/core.js</name>
+						<rows>23</rows>
 					</file>
 				</files>
 			</author>
@@ -8821,7 +9043,7 @@
 					</file>
 					<file>
 						<name>src/event.js</name>
-						<rows>310</rows>
+						<rows>312</rows>
 					</file>
 					<file>
 						<name>test/unit/manipulation.js</name>
@@ -8832,6 +9054,10 @@
 						<rows>51</rows>
 					</file>
 					<file>
+						<name>test/unit/deprecated.js</name>
+						<rows>40</rows>
+					</file>
+					<file>
 						<name>test/unit/traversing.js</name>
 						<rows>34</rows>
 					</file>
@@ -8840,16 +9066,12 @@
 						<rows>32</rows>
 					</file>
 					<file>
+						<name>test/unit/attributes.js</name>
+						<rows>27</rows>
+					</file>
+					<file>
 						<name>build/tasks/dist.js</name>
 						<rows>24</rows>
-					</file>
-					<file>
-						<name>test/unit/attributes.js</name>
-						<rows>22</rows>
-					</file>
-					<file>
-						<name>test/unit/effects.js</name>
-						<rows>20</rows>
 					</file>
 				</files>
 			</author>
@@ -8981,7 +9203,7 @@
 				<files>
 					<file>
 						<name>test/unit/ajax.js</name>
-						<rows>81</rows>
+						<rows>86</rows>
 					</file>
 					<file>
 						<name>test/unit/attributes.js</name>
@@ -9032,6 +9254,16 @@
 				</files>
 			</author>
 			<author>
+				<name>Gary Ye</name>
+				<gravatar>https://www.gravatar.com/avatar/5ae9126994940402ad053e435028ed98?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>test/unit/event.js</name>
+						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
 				<name>George Mauer</name>
 				<gravatar>https://www.gravatar.com/avatar/315b95cdcac83705c10ea14e239aeaf5?default=identicon</gravatar>
 				<files>
@@ -9077,7 +9309,7 @@
 					</file>
 					<file>
 						<name>src/attributes/attr.js</name>
-						<rows>11</rows>
+						<rows>10</rows>
 					</file>
 				</files>
 			</author>
@@ -9211,30 +9443,34 @@
 				<files>
 					<file>
 						<name>test/unit/data.js</name>
-						<rows>24</rows>
-					</file>
-					<file>
-						<name>test/unit/manipulation.js</name>
-						<rows>15</rows>
-					</file>
-					<file>
-						<name>src/attributes/classes.js</name>
-						<rows>10</rows>
-					</file>
-					<file>
-						<name>src/manipulation.js</name>
-						<rows>8</rows>
+						<rows>30</rows>
 					</file>
 					<file>
 						<name>src/data/Data.js</name>
-						<rows>8</rows>
+						<rows>20</rows>
+					</file>
+					<file>
+						<name>test/unit/manipulation.js</name>
+						<rows>17</rows>
+					</file>
+					<file>
+						<name>src/manipulation.js</name>
+						<rows>11</rows>
+					</file>
+					<file>
+						<name>test/unit/event.js</name>
+						<rows>5</rows>
 					</file>
 					<file>
 						<name>src/event.js</name>
 						<rows>4</rows>
 					</file>
 					<file>
-						<name>src/css.js</name>
+						<name>src/css/showHide.js</name>
+						<rows>4</rows>
+					</file>
+					<file>
+						<name>src/attributes/classes.js</name>
 						<rows>4</rows>
 					</file>
 					<file>
@@ -9244,10 +9480,6 @@
 					<file>
 						<name>src/attributes/val.js</name>
 						<rows>2</rows>
-					</file>
-					<file>
-						<name>src/data.js</name>
-						<rows>1</rows>
 					</file>
 				</files>
 			</author>
@@ -9345,7 +9577,7 @@
 				<files>
 					<file>
 						<name>src/attributes/classes.js</name>
-						<rows>5</rows>
+						<rows>4</rows>
 					</file>
 				</files>
 			</author>
@@ -9359,6 +9591,24 @@
 					</file>
 					<file>
 						<name>src/ajax.js</name>
+						<rows>1</rows>
+					</file>
+				</files>
+			</author>
+			<author>
+				<name>Joelle Fleurantin</name>
+				<gravatar>https://www.gravatar.com/avatar/b06f2c9d2d8bf7672f3b6b7506a8f504?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>src/attributes/prop.js</name>
+						<rows>10</rows>
+					</file>
+					<file>
+						<name>test/unit/attributes.js</name>
+						<rows>7</rows>
+					</file>
+					<file>
+						<name>test/unit/offset.js</name>
 						<rows>1</rows>
 					</file>
 				</files>
@@ -9447,7 +9697,7 @@
 					</file>
 					<file>
 						<name>test/unit/ajax.js</name>
-						<rows>69</rows>
+						<rows>73</rows>
 					</file>
 				</files>
 			</author>
@@ -9485,7 +9735,7 @@
 				<files>
 					<file>
 						<name>test/unit/ajax.js</name>
-						<rows>1172</rows>
+						<rows>1170</rows>
 					</file>
 					<file>
 						<name>test/data/jquery-1.9.1.js</name>
@@ -9493,7 +9743,7 @@
 					</file>
 					<file>
 						<name>src/ajax.js</name>
-						<rows>375</rows>
+						<rows>372</rows>
 					</file>
 					<file>
 						<name>test/unit/deferred.js</name>
@@ -9696,6 +9946,16 @@
 				</files>
 			</author>
 			<author>
+				<name>Liza Ramo</name>
+				<gravatar>https://www.gravatar.com/avatar/5c4b46af8d3614a834b0901c80cbe90b?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>test/unit/core.js</name>
+						<rows>15</rows>
+					</file>
+				</files>
+			</author>
+			<author>
 				<name>Louis-Rémi Babé</name>
 				<gravatar>https://www.gravatar.com/avatar/1d924ae6b834d2c43d313a94137ac6fe?default=identicon</gravatar>
 				<files>
@@ -9811,6 +10071,10 @@
 						<name>src/css.js</name>
 						<rows>5</rows>
 					</file>
+					<file>
+						<name>build/tasks/build.js</name>
+						<rows>1</rows>
+					</file>
 				</files>
 			</author>
 			<author>
@@ -9870,16 +10134,20 @@
 				<gravatar>https://www.gravatar.com/avatar/72ea0622f7b690ed82f5261b16ff8cef?default=identicon</gravatar>
 				<files>
 					<file>
+						<name>test/unit/basic.js</name>
+						<rows>282</rows>
+					</file>
+					<file>
 						<name>external/qunit/qunit.js</name>
 						<rows>214</rows>
 					</file>
 					<file>
 						<name>test/unit/event.js</name>
-						<rows>169</rows>
+						<rows>171</rows>
 					</file>
 					<file>
 						<name>test/unit/support.js</name>
-						<rows>150</rows>
+						<rows>130</rows>
 					</file>
 					<file>
 						<name>test/unit/css.js</name>
@@ -9898,16 +10166,12 @@
 						<rows>74</rows>
 					</file>
 					<file>
-						<name>src/css/support.js</name>
-						<rows>67</rows>
-					</file>
-					<file>
 						<name>Gruntfile.js</name>
-						<rows>34</rows>
+						<rows>51</rows>
 					</file>
 					<file>
-						<name>src/manipulation.js</name>
-						<rows>31</rows>
+						<name>src/css/support.js</name>
+						<rows>50</rows>
 					</file>
 				</files>
 			</author>
@@ -9939,7 +10203,7 @@
 					</file>
 					<file>
 						<name>src/css.js</name>
-						<rows>113</rows>
+						<rows>110</rows>
 					</file>
 					<file>
 						<name>test/unit/css.js</name>
@@ -9971,7 +10235,7 @@
 					</file>
 					<file>
 						<name>test/data/testinit.js</name>
-						<rows>14</rows>
+						<rows>13</rows>
 					</file>
 				</files>
 			</author>
@@ -10083,15 +10347,15 @@
 					</file>
 					<file>
 						<name>test/unit/manipulation.js</name>
-						<rows>857</rows>
-					</file>
-					<file>
-						<name>test/unit/event.js</name>
-						<rows>712</rows>
+						<rows>855</rows>
 					</file>
 					<file>
 						<name>test/unit/ajax.js</name>
-						<rows>671</rows>
+						<rows>802</rows>
+					</file>
+					<file>
+						<name>test/unit/event.js</name>
+						<rows>706</rows>
 					</file>
 					<file>
 						<name>test/unit/effects.js</name>
@@ -10099,11 +10363,11 @@
 					</file>
 					<file>
 						<name>test/unit/core.js</name>
-						<rows>579</rows>
+						<rows>573</rows>
 					</file>
 					<file>
 						<name>test/unit/attributes.js</name>
-						<rows>531</rows>
+						<rows>519</rows>
 					</file>
 					<file>
 						<name>test/unit/traversing.js</name>
@@ -10111,7 +10375,7 @@
 					</file>
 					<file>
 						<name>test/unit/css.js</name>
-						<rows>396</rows>
+						<rows>393</rows>
 					</file>
 					<file>
 						<name>test/unit/selector.js</name>
@@ -10177,7 +10441,7 @@
 				<files>
 					<file>
 						<name>test/unit/css.js</name>
-						<rows>8</rows>
+						<rows>7</rows>
 					</file>
 				</files>
 			</author>
@@ -10210,7 +10474,7 @@
 						<rows>169</rows>
 					</file>
 					<file>
-						<name>src/event.js</name>
+						<name>test/unit/css.js</name>
 						<rows>129</rows>
 					</file>
 					<file>
@@ -10218,11 +10482,11 @@
 						<rows>129</rows>
 					</file>
 					<file>
-						<name>test/unit/event.js</name>
-						<rows>110</rows>
+						<name>src/event.js</name>
+						<rows>128</rows>
 					</file>
 					<file>
-						<name>test/unit/css.js</name>
+						<name>test/unit/event.js</name>
 						<rows>110</rows>
 					</file>
 				</files>
@@ -10254,12 +10518,12 @@
 						<rows>176</rows>
 					</file>
 					<file>
-						<name>test/unit/event.js</name>
-						<rows>136</rows>
-					</file>
-					<file>
 						<name>test/unit/manipulation.js</name>
 						<rows>130</rows>
+					</file>
+					<file>
+						<name>test/unit/event.js</name>
+						<rows>129</rows>
 					</file>
 					<file>
 						<name>test/data/jquery-1.9.1.js</name>
@@ -10274,16 +10538,16 @@
 						<rows>36</rows>
 					</file>
 					<file>
-						<name>src/data/Data.js</name>
-						<rows>33</rows>
-					</file>
-					<file>
 						<name>src/core.js</name>
 						<rows>30</rows>
 					</file>
 					<file>
 						<name>test/unit/css.js</name>
 						<rows>26</rows>
+					</file>
+					<file>
+						<name>test/unit/ajax.js</name>
+						<rows>25</rows>
 					</file>
 				</files>
 			</author>
@@ -10440,6 +10704,16 @@
 				</files>
 			</author>
 			<author>
+				<name>Sean Henderson</name>
+				<gravatar>https://www.gravatar.com/avatar/f9f04ced131ad9c0060e11c973d9b49b?default=identicon</gravatar>
+				<files>
+					<file>
+						<name>src/manipulation.js</name>
+						<rows>2</rows>
+					</file>
+				</files>
+			</author>
+			<author>
 				<name>Sebastian Burkhard</name>
 				<gravatar>https://www.gravatar.com/avatar/5a3cdca851be0f6fea2a746b78afa0b8?default=identicon</gravatar>
 				<files>
@@ -10560,6 +10834,10 @@
 						<rows>43</rows>
 					</file>
 					<file>
+						<name>src/attributes/classes.js</name>
+						<rows>21</rows>
+					</file>
+					<file>
 						<name>external/qunit-assert-step/qunit-assert-step.js</name>
 						<rows>15</rows>
 					</file>
@@ -10583,10 +10861,6 @@
 						<name>src/css.js</name>
 						<rows>6</rows>
 					</file>
-					<file>
-						<name>src/effects/Tween.js</name>
-						<rows>5</rows>
-					</file>
 				</files>
 			</author>
 			<author>
@@ -10595,7 +10869,7 @@
 				<files>
 					<file>
 						<name>external/sizzle/dist/sizzle.js</name>
-						<rows>1648</rows>
+						<rows>1644</rows>
 					</file>
 					<file>
 						<name>external/requirejs/require.js</name>
@@ -10607,7 +10881,7 @@
 					</file>
 					<file>
 						<name>test/unit/attributes.js</name>
-						<rows>246</rows>
+						<rows>250</rows>
 					</file>
 					<file>
 						<name>test/data/jquery-1.9.1.js</name>
@@ -10619,11 +10893,11 @@
 					</file>
 					<file>
 						<name>build/tasks/build.js</name>
-						<rows>185</rows>
+						<rows>184</rows>
 					</file>
 					<file>
 						<name>test/unit/core.js</name>
-						<rows>156</rows>
+						<rows>157</rows>
 					</file>
 					<file>
 						<name>test/unit/event.js</name>
@@ -10919,22 +11193,23 @@
 			<extension>js</extension>
 		</used>
 		<unused>
-			<extension>cgi</extension>
-			<extension>xml</extension>
+			<extension>*</extension>
 			<extension>bat</extension>
-			<extension>php</extension>
-			<extension>md</extension>
-			<extension>markdown</extension>
-			<extension>yml</extension>
+			<extension>cgi</extension>
+			<extension>css</extension>
 			<extension>html</extension>
 			<extension>json</extension>
-			<extension>sh</extension>
 			<extension>map</extension>
-			<extension>css</extension>
-			<extension>txt</extension>
-			<extension>xsl</extension>
+			<extension>markdown</extension>
+			<extension>md</extension>
+			<extension>php</extension>
 			<extension>pl</extension>
 			<extension>pm</extension>
+			<extension>sh</extension>
+			<extension>txt</extension>
+			<extension>xml</extension>
+			<extension>xsl</extension>
+			<extension>yml</extension>
 		</unused>
 	</extensions>
 </gitinspector>

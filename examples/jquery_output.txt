@@ -1,4 +1,4 @@
-Statistical information for the repository 'jquery' was gathered on 2015/09/08.
+Statistical information for the repository 'jquery' was gathered on 2015/10/25.
 The following historical commit information, by author, was found in the
 repository:
 
@@ -17,15 +17,15 @@ Andrea Giammarchi                1             1              1            0.00
 Andrew E Monat                   1             0              6            0.00
 Andrew Plummer                   1            16              2            0.00
 Anne-Gaelle Colom                1             2              3            0.00
-Anthony Ryan                     1             1              1            0.00
+Anthony Ryan                     2             7             14            0.00
 Anton Kovalyov                   1             7              2            0.00
-Anton Matzneller                31           253          14091            3.42
+Anton Matzneller                31           253          14091            3.41
 Anton Ryzhov                     2            15              2            0.00
-Ariel Flesler                  192         14569           3101            4.22
+Ariel Flesler                  192         14569           3101            4.20
 Arne de Bree                     2            31              3            0.01
 Arthur Stolyar                   1            33             17            0.01
 Arthur Verschaeve                1             1              1            0.00
-Aurelio De Rosa                  1             1              1            0.00
+Aurelio De Rosa                  2            74              7            0.02
 Bastian Buchholz                 1             1              1            0.00
 Batiste Bieler                   1            19              3            0.01
 Ben Alman                       12           288            133            0.10
@@ -35,7 +35,7 @@ Benjy Cui                        1             2              2            0.00
 Bennett Sorbo                    1            13              3            0.00
 Berker Peksag                    1             2              7            0.00
 Bin Xin                          1            10              0            0.00
-Brandon Aaron                  239          5912           4368            2.45
+Brandon Aaron                  239          5912           4368            2.44
 Brandon Sterne                   1            21             11            0.01
 Brian Brennan                    2            38              4            0.01
 Bruno Pérel                     1             5              5            0.00
@@ -48,10 +48,12 @@ Chris Faulkner                   1            19             19            0.01
 Chris Price                      1             1              1            0.00
 Chris Rebert                     1             0              1            0.00
 Chris Talkington                 2            32              6            0.01
+Christian Grete                  1            14              1            0.00
 Christian Kosmowski              1             1              1            0.00
 Christopher Jones                1           534            215            0.18
-Colin Snover                    52          4435            631            1.21
-Corey Frang                     52          8483           1387            2.36
+Colin Snover                    52          4435            631            1.20
+Connor Atherton                  1            23              0            0.01
+Corey Frang                     52          8483           1387            2.35
 Corey Jewett                     6            43             14            0.01
 Dan Hart                         1            23              0            0.01
 Dan Heberden                    14           158             94            0.06
@@ -62,7 +64,7 @@ Daniel Husar                     1             5             14            0.00
 Daniel Nill                      1             5              2            0.00
 Daniel Pihlstrom                 1            18              7            0.01
 Danil Somsikov                   1            17              1            0.00
-Dave Methvin                   383          5605          12248            4.26
+Dave Methvin                   389          5776          12404            4.32
 Dave Reed                        5           154             78            0.06
 David Benjamin                   1             6              3            0.00
 David Bonner                     1           105            107            0.05
@@ -71,7 +73,7 @@ David Fox                        1             6              1            0.00
 David Hong                       1            15              5            0.00
 David Murdoch                    2             5              6            0.00
 David Petersen                   2            10              1            0.00
-David Serduke                   63          6886           2465            2.23
+David Serduke                   63          6886           2465            2.22
 Denis Knauf                      1             1              1            0.00
 Devin Cooper                     1            20              2            0.01
 Digitalxero                      1            51              0            0.01
@@ -87,6 +89,7 @@ Forbes Lindesay                  1             2              2            0.00
 Franck Marcia                    3           328              7            0.08
 Frederic Hemberger               1            39              3            0.01
 Gabriel Schulhof                 1            60              2            0.01
+Gary Ye                          1             6              6            0.00
 George Kats                      1            21              1            0.01
 George Mauer                     1            23              2            0.01
 Gianni Alessandro Ch             6            77             33            0.03
@@ -108,7 +111,7 @@ James Burke                      5           112             41            0.04
 James Huston                     7           112             11            0.03
 James Padolsey                   1            42              1            0.01
 Jared Grippe                     1            98              5            0.02
-Jason Bedard                     8            98             61            0.04
+Jason Bedard                    10           157             92            0.06
 Jason Merino                     1             5              1            0.00
 Jason Moon                       2            71              9            0.02
 Jay Merrifield                   3            64             48            0.03
@@ -118,17 +121,18 @@ Jephte Clain                     3             8              4            0.00
 Jeremy Dunck                     1            13              4            0.00
 Jess Thrysoee                    2             3              3            0.00
 Joe Presbrey                     1             1              1            0.00
+Joelle Fleurantin                2            24              5            0.01
 John Firebaugh                   1             5              2            0.00
 John Hoven                       1            23              0            0.01
 John Paul                        1           144            230            0.09
-John Resig                    1374         57112          45246           24.42
+John Resig                    1374         57112          45246           24.32
 Jonathan Sampson                 2            10              3            0.00
 Jordan Boesch                   10           165            146            0.07
 Josh Varner                      1             7              0            0.00
-Julian Aubourg                 293         14110          11785            6.18
+Julian Aubourg                 293         14110          11785            6.15
 Justin                           1             3              3            0.00
 Justin Meyer                     4           316             49            0.09
-Jörn Zaefferer                 288          6969           5113            2.88
+Jörn Zaefferer                 288          6969           5113            2.87
 Karl Swedberg                   12           247            178            0.10
 Klaus Hartl                      2            15              8            0.01
 Kyle Robinson Young              1             1              1            0.00
@@ -137,13 +141,14 @@ Leonardo Braga                   2            33              3            0.01
 Li Xudong                        2             2              2            0.00
 Liang Peng                       1             0              1            0.00
 Lihan Li                         1             9              0            0.00
+Liza Ramo                        2            18              1            0.00
 Louis-Rémi Babé                 43          1380           1270            0.63
 MORGAN                           1            10              1            0.00
 Marcel Greter                    1            10              2            0.00
 Marek Lewandowski                1            24             22            0.01
 Marian Sollmann                  1             2              2            0.00
 Mark Raddatz                     1            13              2            0.00
-Martin Naumann                   1            11              0            0.00
+Martin Naumann                   2            12              1            0.00
 Mathias Bynens                   6            25             23            0.01
 Matt Curry                       1             4              4            0.00
 Matt Farmer                      2            14              8            0.01
@@ -151,12 +156,12 @@ Matt Mueller                     1             0              2            0.00
 Matthias Jäggli                  1            10              1            0.00
 Michael Geary                    1             6              4            0.00
 Michael Monteleone               1            41              5            0.01
-Michael Murray                   1            18              3            0.01
-Michał Gołębiowski             130          4134           3412            1.80
+Michael Murray                   1            18              3            0.00
+Michał Gołębiowski             139          4597           3605            1.95
 Mike Alsup                      10            63             30            0.02
 Mike Pennisi                     1             1              1            0.00
 Mike Petrovich                   1             6              1            0.00
-Mike Sherov                     78          8011           8595            3.96
+Mike Sherov                     78          8011           8595            3.95
 Mike Sidorov                     2             5              6            0.00
 Mu Haibao                        1             0              4            0.00
 Nazar Mokrynskyi                 1             2             12            0.00
@@ -166,22 +171,22 @@ Nicolas HENRY                    1            24              2            0.01
 Nikita Govorov                   1            24              1            0.01
 Noah Sloan                       1            13              6            0.00
 Nowres Rafid                     1             5              2            0.00
-Oleg Gaidarenko                206         19500           7695            6.49
+Oleg Gaidarenko                212         19681           7736            6.51
 Oskari                           1             1              1            0.00
 Pascal Borreli                   1             2              2            0.00
 Paul Bakaus                      9           340             19            0.09
 Paul Irish                       2            10              2            0.00
 Paul Mclanahan                   1             5              5            0.00
-Paul Ramos                       3           357            211            0.14
+Paul Ramos                       3           357            211            0.13
 Philip Jägenstedt                1             2              1            0.00
 Pinhook                          1             4              4            0.00
 Rafaël Blais Masson              1             4              5            0.00
 Renato Oliveira dos              1            69              1            0.02
 Rich Dougherty                   1             8              3            0.00
 Richard D. Worth                 3            53              7            0.01
-Richard Gibson                 164          8538           6258            3.53
+Richard Gibson                 170          8650           6317            3.56
 Richard McDaniel                 1            17              3            0.00
-Rick Waldron                   248          5187          11025            3.87
+Rick Waldron                   248          5187          11025            3.85
 Robert Katić                    22           198             89            0.07
 Rod Vagg                         1            31             16            0.01
 Rodrigo Rosenfeld Ro             1             4              3            0.00
@@ -195,10 +200,11 @@ Sahab Yazdani                    1             1              1            0.00
 Sai Lung Wong                    3           114             45            0.04
 Sam Bisbee                       1            10              7            0.00
 Schalk Neethling                 1             1              1            0.00
-Scott González                  24           134          11232            2.71
+Scott González                  24           134          11232            2.70
 Scott Hughes                     1             2              0            0.00
 Scott Jehl                       4             9              6            0.00
 Sean Catchpole                   5             8              5            0.00
+Sean Henderson                   1             5              1            0.00
 Sebastian Burkhard               2            19              6            0.01
 Shi Chuan                        1             1              1            0.00
 Shivaji Varma                    1             2              3            0.00
@@ -209,8 +215,8 @@ Sylvester Keil                   1            31              3            0.01
 TJ Holowaychuk                   1             4              4            0.00
 TJ VanToll                       2            19              1            0.00
 Terry Jones                      2             3              4            0.00
-Thomas Tortorini                 5           245             91            0.08
-Timmy Willison                 376         45256          34748           19.09
+Thomas Tortorini                 6           266            114            0.09
+Timmy Willison                 381         45275          34770           19.02
 Timo Tijhof                     21           574            343            0.22
 Toby Brain                       1            32              3            0.01
 Tom H Fuertes                    1            10              1            0.00
@@ -223,7 +229,7 @@ Vladislav Zarakovsky             1            19             21            0.01
 Wesley Walser                    1             8              3            0.00
 Winston Howes                    1            39             44            0.02
 Xavi Ramirez                     6            39             32            0.02
-Yehuda Katz                     50          1594            439            0.49
+Yehuda Katz                     50          1594            439            0.48
 Yiming He                        1            22              4            0.01
 Yongwoo Jeon                     1             1              1            0.00
 avaly                            1            54              2            0.01
@@ -239,165 +245,172 @@ Below are the number of rows from each author that have survived and are still
 intact in the current revision:
 
 Author                     Rows      Stability          Age       % in comments
-Adam Coulombe                35           70.0         32.2               11.43
-Adam J. Sontag                5           25.0         61.6               40.00
-Aditya Raghavan              29           61.7          8.6                0.00
-Alexander Farkas              6            6.5         62.8                0.00
-Alexander O'Mara              1          100.0          5.3                0.00
-Alexis Abril                 10           41.7         53.0                0.00
-Allen J Schmidt Jr           31           81.6         34.8                0.00
-Amey Sakhadeo                10           45.5         23.9                0.00
-Andrew Plummer               13           81.2         31.2                0.00
-Anne-Gaelle Colom             2          100.0          8.2               50.00
-Anton Kovalyov                2           28.6         55.2                0.00
-Anton Matzneller             67           26.5         55.6               13.43
-Anton Ryzhov                  5           33.3         48.8                0.00
-Ariel Flesler               466            3.2         80.4               12.23
-Arne de Bree                  6           19.4         42.9                0.00
-Arthur Stolyar               14           42.4          4.1                0.00
-Arthur Verschaeve             1          100.0         10.5              100.00
-Bastian Buchholz              1          100.0          4.9                0.00
-Batiste Bieler                5           26.3         68.8                0.00
-Ben Alman                    80           27.8         61.7               17.50
-Ben Toews                    30           96.8          9.5               30.00
-Benjamin Truyman             15           30.6         34.8                6.67
-Benjy Cui                     2          100.0         17.7              100.00
-Bennett Sorbo                10           76.9         33.2                0.00
-Bin Xin                       5           50.0          9.3                0.00
-Brandon Aaron               999           16.9         78.8                7.31
-Brandon Sterne                2            9.5         55.7                0.00
-Brian Brennan                 7           18.4         52.8                0.00
-Bruno Pérel                  1           20.0          1.3              100.00
-Carl Danley                  12           22.2         34.8                0.00
-Carl Fürstenberg              1            6.7         52.9                0.00
-Chad Killingsworth          238           40.7         38.1                4.20
-Charles McNulty              13           27.7         44.1               15.38
-Chris Antaki                 43           65.2         21.2                4.65
-Chris Faulkner                5           26.3         37.9              100.00
-Chris Talkington             12           37.5         27.9                0.00
-Christopher Jones           323           60.5         20.9                0.00
-Colin Snover                251            5.7         57.1               12.75
-Corey Frang                7674           90.5         10.8                7.74
-Dan Hart                     20           87.0         13.9                5.00
-Dan Heberden                 43           27.2         53.5                6.98
-Daniel Chatfield              8           29.6         37.4                0.00
-Daniel Gálvez                10           14.9         35.5                0.00
-Daniel Herman                 8           80.0         30.8                0.00
-Daniel Husar                  2           40.0         19.0                0.00
-Daniel Nill                   4           80.0          1.1                0.00
-Daniel Pihlstrom              2           11.1         52.2                0.00
-Danil Somsikov                1            5.9         31.9                0.00
-Dave Methvin               2095           37.4         39.4               18.62
-Dave Reed                    10            6.5         59.3                0.00
-David Corbacho                3          100.0         16.3               33.33
-David Fox                     4           66.7         34.4                0.00
-David Hong                   12           80.0         21.9               41.67
-David Serduke                85            1.2         93.3               27.06
-Devin Cooper                 11           55.0         36.0                0.00
-Dmitry Gusev                  4           14.8         30.3              100.00
-Elijah Manor                 16            2.5         37.0                0.00
-Erick Ruiz de Chávez        191           36.0         34.8                0.00
-Filipe Fortes                 2           18.2         68.2                0.00
-Forbes Lindesay               2          100.0         20.0               50.00
-Gabriel Schulhof             37           61.7          3.9                0.00
-George Kats                   1            4.8         23.1              100.00
-George Mauer                 20           87.0          8.1                5.00
-Gianni Alessandro Ch         33           42.9         56.6               39.39
-Gilad Peleg                  31           63.3          3.0                3.23
-Guy Bedford                   1          100.0         24.6                0.00
-Ilya Kantor                   1           50.0         22.8                0.00
-Iraê Carvalho                 3            6.1         67.5                0.00
-Jacob Wright                  1           16.7         60.1                0.00
-James Burke                  35           31.2         49.2               25.71
-James Huston                 19           17.0         34.8                0.00
-James Padolsey               14           33.3         69.1                0.00
-Jared Grippe                  6            6.1         59.0                0.00
-Jason Bedard                 83           84.7          7.2                6.02
-Jason Merino                  1           20.0         26.3                0.00
-Jason Moon                   55           77.5         39.7               18.18
-Jay Merrifield               28           43.8         34.7                7.14
-Jean Boussier                28          100.0         31.5               21.43
-Jeffery To                   24           57.1         38.9               16.67
-Jephte Clain                  6           75.0         57.9                0.00
-Jeremy Dunck                  5           38.5         24.7                0.00
-Jess Thrysoee                 2           66.7         54.0                0.00
-Joe Presbrey                  2          200.0         43.6              100.00
-John Firebaugh                2           40.0         52.9               50.00
-John Hoven                   12           52.2         18.1                0.00
-John Paul                   126           87.5         28.5                3.17
-John Resig                 3424            6.0         73.0               11.13
-Jonathan Sampson              7           70.0         18.0               14.29
-Jordan Boesch                14            8.5         53.7                0.00
-Julian Aubourg             3721           26.4         44.6               10.96
-Justin Meyer                 47           14.9         68.7               12.77
-Jörn Zaefferer              244            3.5         53.3                3.28
-Karl Swedberg                82           33.2         67.0                0.00
-Lee Carpenter                 8           42.1         55.6                0.00
-Leonardo Braga               19           57.6          8.1                0.00
-Li Xudong                     1           50.0         30.3                0.00
-Lihan Li                      2           22.2         23.3                0.00
-Louis-Rémi Babé             206           14.9         52.8                1.94
-MORGAN                        7           70.0         34.8                0.00
-Marcel Greter                 4           40.0         37.7               25.00
-Marek Lewandowski             4           16.7          1.9                0.00
-Marian Sollmann               3          150.0         22.4                0.00
-Mark Raddatz                  3           23.1         31.0                0.00
-Martin Naumann                8           72.7          2.8               37.50
-Mathias Bynens                5           20.0         48.0               40.00
-Matt Farmer                  14          100.0         37.1               57.14
-Matthias Jäggli               6           60.0         36.4                0.00
-Michael Monteleone            8           19.5         67.4               25.00
-Michał Gołębiowski         1871           45.3         16.1               13.20
-Mike Alsup                    3            4.8         91.7                0.00
-Mike Pennisi                  1          100.0         36.6              100.00
-Mike Sherov                 835           10.4         39.0               10.06
-Mike Sidorov                  4           80.0         12.6                0.00
-Neeraj Singh                  5           41.7         67.2                0.00
-Nguyen Phuc Lam              22           57.9         30.0                0.00
-Nicolas HENRY                14           58.3          9.0                0.00
-Nikita Govorov               12           50.0         36.6                0.00
-Noah Sloan                    1            7.7         67.2                0.00
-Nowres Rafid                  1           20.0         38.1                0.00
-Oleg Gaidarenko           12776           65.5         11.4                7.44
-Paul Irish                    6           60.0         58.8                0.00
-Paul Ramos                  252           70.6         33.1                2.38
-Richard D. Worth              8           15.1         53.6                0.00
-Richard Gibson             5533           64.8         21.7               10.16
-Richard McDaniel             12           70.6         10.8               16.67
-Rick Waldron               1246           24.0         40.2                9.55
-Robert Katić                 73           36.9         66.9               16.44
-Rod Vagg                      2            6.5         33.1                0.00
-Roman Reiß                    2          100.0         18.0                0.00
-Ronny Springer               20           43.5         22.9                5.00
-S. Andrew Sheppard            6          100.0         20.0               66.67
-Sai Lung Wong                30           26.3         34.8                0.00
-Sam Bisbee                   12          120.0         52.8                0.00
-Scott González               53           39.6         41.0                5.66
-Sebastian Burkhard            3           15.8         32.7               33.33
-Shivaji Varma                 1           50.0          9.9                0.00
-Sindre Sorhus                20           30.3         38.9                5.00
-Sylvester Keil               22           71.0         55.8                0.00
-TJ Holowaychuk                1           25.0         70.6                0.00
-TJ VanToll                   17           89.5         15.3                5.88
-Thomas Tortorini            225           91.8          5.4                8.89
-Timmy Willison             9427           20.8         22.8               16.64
-Timo Tijhof                 231           40.2         29.8               17.32
-Toby Brain                   12           37.5         46.1                0.00
-Tom H Fuertes                 8           80.0         29.5                0.00
-Uri Gilad                    10           41.7         38.0                0.00
-Veaceslav Grimalschi          2          100.0         11.0                0.00
-Victor Homyakov               1           25.0          8.6                0.00
-Vladimir Zhuravlev            7            9.9         38.8                0.00
-Vladislav Zarakovsky          2           10.5         42.8              100.00
-Xavi Ramirez                  5           12.8         56.0               20.00
-Yehuda Katz                 311           19.5         68.4                1.61
-Yiming He                     8           36.4         34.6                0.00
-Yongwoo Jeon                  1          100.0          2.2                0.00
-avaly                        27           50.0         51.9                3.70
-cmc3cn                        2           66.7         43.9                0.00
-nanto_vi                     24           92.3         32.0                0.00
-ros3cin                      20          666.7         29.8               15.00
-tsinha                        2           20.0         41.1                0.00
+Adam Coulombe                35           70.0         33.6               11.43
+Adam J. Sontag                5           25.0         63.1               40.00
+Aditya Raghavan              29           61.7         10.1                0.00
+Alexander Farkas              6            6.5         64.3                0.00
+Alexander O'Mara              1          100.0          6.8                0.00
+Alexis Abril                 10           41.7         54.5                0.00
+Allen J Schmidt Jr           31           81.6         36.2                0.00
+Amey Sakhadeo                10           45.5         25.3                0.00
+Andrew Plummer               13           81.2         32.7                0.00
+Anne-Gaelle Colom             2          100.0          9.7               50.00
+Anthony Ryan                  6           85.7          3.0               50.00
+Anton Kovalyov                2           28.6         56.7                0.00
+Anton Matzneller             67           26.5         57.1               13.43
+Anton Ryzhov                  5           33.3         50.2                0.00
+Ariel Flesler               466            3.2         81.9               12.23
+Arne de Bree                  6           19.4         44.4                0.00
+Arthur Stolyar               14           42.4          5.6                0.00
+Arthur Verschaeve             1          100.0         11.9              100.00
+Aurelio De Rosa              73           98.6          1.1                0.00
+Bastian Buchholz              1          100.0          6.3                0.00
+Batiste Bieler                5           26.3         70.3                0.00
+Ben Alman                    79           27.4         63.1               17.72
+Ben Toews                    30           96.8         11.0               30.00
+Benjamin Truyman             15           30.6         36.2                6.67
+Benjy Cui                     2          100.0         19.2              100.00
+Bennett Sorbo                10           76.9         34.7                0.00
+Bin Xin                       5           50.0         10.8                0.00
+Brandon Aaron               975           16.5         80.3                7.28
+Brandon Sterne                1            4.8         57.2                0.00
+Brian Brennan                 7           18.4         54.2                0.00
+Bruno Pérel                  1           20.0          2.8              100.00
+Carl Danley                  12           22.2         36.2                0.00
+Carl Fürstenberg              1            6.7         54.4                0.00
+Chad Killingsworth          238           40.7         39.6                4.20
+Charles McNulty              12           25.5         45.8               16.67
+Chris Antaki                 37           56.1         23.0                5.41
+Chris Faulkner                5           26.3         39.4              100.00
+Chris Talkington             12           37.5         29.4                0.00
+Christian Grete              13           92.9          0.7                7.69
+Christopher Jones           323           60.5         22.4                0.00
+Colin Snover                251            5.7         58.5               12.75
+Connor Atherton              23          100.0          0.9                0.00
+Corey Frang                7670           90.4         12.3                7.74
+Dan Hart                     20           87.0         15.4                5.00
+Dan Heberden                 43           27.2         55.0                6.98
+Daniel Chatfield              8           29.6         38.9                0.00
+Daniel Gálvez                10           14.9         37.0                0.00
+Daniel Herman                 8           80.0         32.3                0.00
+Daniel Husar                  2           40.0         20.5                0.00
+Daniel Nill                   4           80.0          2.5                0.00
+Daniel Pihlstrom              2           11.1         53.7                0.00
+Danil Somsikov                1            5.9         33.4                0.00
+Dave Methvin               2184           37.8         39.1               17.72
+Dave Reed                    10            6.5         60.8                0.00
+David Corbacho                3          100.0         17.8               33.33
+David Fox                     4           66.7         35.9                0.00
+David Hong                   12           80.0         23.4               41.67
+David Serduke                85            1.2         94.8               27.06
+Devin Cooper                 11           55.0         37.5                0.00
+Dmitry Gusev                  4           14.8         31.8              100.00
+Elijah Manor                 16            2.5         38.4                0.00
+Erick Ruiz de Chávez        196           36.9         36.2                0.00
+Filipe Fortes                 2           18.2         69.6                0.00
+Forbes Lindesay               2          100.0         21.5               50.00
+Gabriel Schulhof             37           61.7          5.4                0.00
+Gary Ye                       5           83.3          1.2               80.00
+George Kats                   1            4.8         24.6              100.00
+George Mauer                 20           87.0          9.5                5.00
+Gianni Alessandro Ch         33           42.9         58.0               39.39
+Gilad Peleg                  30           61.2          4.4                3.33
+Guy Bedford                   1          100.0         26.1                0.00
+Ilya Kantor                   1           50.0         24.3                0.00
+Iraê Carvalho                 3            6.1         69.0                0.00
+Jacob Wright                  1           16.7         61.5                0.00
+James Burke                  35           31.2         50.7               25.71
+James Huston                 19           17.0         36.2                0.00
+James Padolsey               14           33.3         70.6                0.00
+Jared Grippe                  6            6.1         60.5                0.00
+Jason Bedard                118           75.2          5.7               15.25
+Jason Merino                  1           20.0         27.8                0.00
+Jason Moon                   55           77.5         41.1               18.18
+Jay Merrifield               28           43.8         36.2                7.14
+Jean Boussier                28          100.0         32.9               21.43
+Jeffery To                   24           57.1         40.4               16.67
+Jephte Clain                  6           75.0         59.4                0.00
+Jeremy Dunck                  4           30.8         26.1                0.00
+Jess Thrysoee                 2           66.7         55.5                0.00
+Joe Presbrey                  2          200.0         45.0              100.00
+Joelle Fleurantin            24          100.0          0.2               25.00
+John Firebaugh                2           40.0         54.4               50.00
+John Hoven                   12           52.2         19.6                0.00
+John Paul                   126           87.5         30.0                3.17
+John Resig                 3410            6.0         74.5               11.17
+Jonathan Sampson              7           70.0         19.4               14.29
+Jordan Boesch                14            8.5         55.2                0.00
+Julian Aubourg             3722           26.4         46.1               10.96
+Justin Meyer                 47           14.9         70.1               12.77
+Jörn Zaefferer              244            3.5         54.7                3.28
+Karl Swedberg                82           33.2         68.5                0.00
+Lee Carpenter                 8           42.1         57.1                0.00
+Leonardo Braga               19           57.6          9.6                0.00
+Li Xudong                     1           50.0         31.8                0.00
+Lihan Li                      2           22.2         24.8                0.00
+Liza Ramo                    16           88.9          0.2                6.25
+Louis-Rémi Babé             206           14.9         54.3                1.94
+MORGAN                        7           70.0         36.2                0.00
+Marcel Greter                 4           40.0         39.2               25.00
+Marek Lewandowski             4           16.7          3.4                0.00
+Marian Sollmann               3          150.0         23.8                0.00
+Mark Raddatz                  3           23.1         32.5                0.00
+Martin Naumann                9           75.0          3.8               33.33
+Mathias Bynens                5           20.0         49.4               40.00
+Matt Farmer                  14          100.0         38.5               57.14
+Matthias Jäggli               6           60.0         37.8                0.00
+Michael Monteleone            8           19.5         68.9               25.00
+Michał Gołębiowski         2193           47.7         14.9               12.08
+Mike Alsup                    3            4.8         93.2                0.00
+Mike Pennisi                  1          100.0         38.0              100.00
+Mike Sherov                 832           10.4         40.4               10.10
+Mike Sidorov                  4           80.0         14.0                0.00
+Neeraj Singh                  5           41.7         68.7                0.00
+Nguyen Phuc Lam              22           57.9         31.4                0.00
+Nicolas HENRY                14           58.3         10.5                0.00
+Nikita Govorov               12           50.0         38.1                0.00
+Noah Sloan                    1            7.7         68.7                0.00
+Nowres Rafid                  1           20.0         39.6                0.00
+Oleg Gaidarenko           12859           65.3         12.7                7.36
+Paul Irish                    6           60.0         60.2                0.00
+Paul Ramos                  252           70.6         34.6                2.38
+Richard D. Worth              7           13.2         55.0                0.00
+Richard Gibson             5603           64.8         22.8                9.94
+Richard McDaniel             12           70.6         12.2               16.67
+Rick Waldron               1223           23.6         41.9                9.32
+Robert Katić                 73           36.9         68.3               16.44
+Rod Vagg                      2            6.5         34.6                0.00
+Roman Reiß                    2          100.0         19.5                0.00
+Ronny Springer               20           43.5         24.4                5.00
+S. Andrew Sheppard            6          100.0         21.4               66.67
+Sai Lung Wong                30           26.3         36.2                0.00
+Sam Bisbee                   12          120.0         54.3                0.00
+Scott González               53           39.6         42.5                5.66
+Sean Henderson                5          100.0          1.6               60.00
+Sebastian Burkhard            3           15.8         34.2               33.33
+Shivaji Varma                 1           50.0         11.3                0.00
+Sindre Sorhus                20           30.3         40.4                5.00
+Sylvester Keil               22           71.0         57.3                0.00
+TJ Holowaychuk                1           25.0         72.0                0.00
+TJ VanToll                   17           89.5         16.8                5.88
+Thomas Tortorini            246           92.5          6.3                8.13
+Timmy Willison             9358           20.7         24.3               16.68
+Timo Tijhof                 227           39.5         31.2               15.86
+Toby Brain                   12           37.5         47.6                0.00
+Tom H Fuertes                 8           80.0         31.0                0.00
+Uri Gilad                    10           41.7         39.5                0.00
+Veaceslav Grimalschi          2          100.0         12.5                0.00
+Victor Homyakov               1           25.0         10.1                0.00
+Vladimir Zhuravlev            7            9.9         40.2                0.00
+Xavi Ramirez                  5           12.8         57.4               20.00
+Yehuda Katz                 311           19.5         69.9                1.61
+Yiming He                     8           36.4         36.0                0.00
+Yongwoo Jeon                  1          100.0          3.7                0.00
+avaly                        27           50.0         53.4                3.70
+cmc3cn                        2           66.7         45.4                0.00
+nanto_vi                     24           92.3         33.5                0.00
+ros3cin                      20          666.7         31.2               15.00
+tsinha                        2           20.0         42.6                0.00
 
 The following history timeline has been gathered from the repository:
 
@@ -888,36 +901,47 @@ Timmy Willison                .  ---++++++   ---+++++          .          +
 Winston Howes                 .                                             
 Modified Rows:             1488        792       2245       7677        731 
 
-Author                  2015-08    2015-09 
-Daniel Nill                              . 
-Jason Bedard                             . 
-Michał Gołębiowski            .          . 
-Oleg Gaidarenko        ----++++  --+++++++ 
-Richard Gibson                .            
-Thomas Tortorini                         . 
-Yongwoo Jeon                             . 
-Modified Rows:            10557       1618 
+Author                  2015-08    2015-09    2015-10 
+Anthony Ryan                             .            
+Aurelio De Rosa                                    ++ 
+Christian Grete                                     . 
+Connor Atherton                                     . 
+Daniel Nill                              .            
+Dave Methvin                                 ----++++ 
+Gary Ye                                             . 
+Jason Bedard                             .            
+Joelle Fleurantin                                   . 
+Liza Ramo                                           . 
+Martin Naumann                                      . 
+Michał Gołębiowski            .       -+++          . 
+Oleg Gaidarenko        ----++++  --+++++++     -+++++ 
+Richard Gibson                .          .        -++ 
+Sean Henderson                           .            
+Thomas Tortorini                         .          . 
+Timmy Willison                                      . 
+Yongwoo Jeon                             .            
+Modified Rows:            10557       2395        978 
 
 The following files are suspiciously big (in order of severity):
 test/data/jquery-1.9.1.js (8381 estimated lines of code)
 external/sinon/sinon-1.14.1.js (5389 estimated lines of code)
-test/unit/event.js (2716 estimated lines of code)
+test/unit/event.js (2711 estimated lines of code)
 test/unit/manipulation.js (2581 estimated lines of code)
 external/qunit/qunit.js (2540 estimated lines of code)
 test/unit/effects.js (2380 estimated lines of code)
-test/unit/ajax.js (2227 estimated lines of code)
-external/sizzle/dist/sizzle.js (1716 estimated lines of code)
+test/unit/ajax.js (2366 estimated lines of code)
+external/sizzle/dist/sizzle.js (1717 estimated lines of code)
+test/unit/core.js (1620 estimated lines of code)
 external/requirejs/require.js (1514 estimated lines of code)
-test/unit/core.js (1503 estimated lines of code)
-test/unit/attributes.js (1449 estimated lines of code)
-test/unit/css.js (1231 estimated lines of code)
+test/unit/attributes.js (1441 estimated lines of code)
+test/unit/css.js (1253 estimated lines of code)
+test/unit/data.js (884 estimated lines of code)
 test/unit/deferred.js (880 estimated lines of code)
-test/unit/data.js (867 estimated lines of code)
 test/unit/traversing.js (855 estimated lines of code)
-src/event.js (791 estimated lines of code)
+src/event.js (792 estimated lines of code)
 src/ajax.js (663 estimated lines of code)
 src/effects.js (622 estimated lines of code)
-test/unit/offset.js (540 estimated lines of code)
+test/unit/offset.js (542 estimated lines of code)
 test/unit/wrap.js (524 estimated lines of code)
 
 The following files have an elevated cyclomatic complexity (in order of severity):
@@ -925,17 +949,17 @@ test/data/jquery-1.9.1.js (2837 in cyclomatic complexity)
 external/sinon/sinon-1.14.1.js (2045 in cyclomatic complexity)
 external/qunit/qunit.js (853 in cyclomatic complexity)
 test/unit/manipulation.js (791 in cyclomatic complexity)
+test/unit/core.js (634 in cyclomatic complexity)
 test/unit/event.js (626 in cyclomatic complexity)
-test/unit/core.js (604 in cyclomatic complexity)
+test/unit/ajax.js (609 in cyclomatic complexity)
 external/sizzle/dist/sizzle.js (604 in cyclomatic complexity)
-test/unit/ajax.js (578 in cyclomatic complexity)
 test/unit/effects.js (564 in cyclomatic complexity)
-test/unit/attributes.js (559 in cyclomatic complexity)
+test/unit/attributes.js (556 in cyclomatic complexity)
 external/requirejs/require.js (513 in cyclomatic complexity)
 test/unit/traversing.js (414 in cyclomatic complexity)
-test/unit/css.js (363 in cyclomatic complexity)
-test/unit/data.js (305 in cyclomatic complexity)
-src/event.js (244 in cyclomatic complexity)
+test/unit/css.js (368 in cyclomatic complexity)
+test/unit/data.js (313 in cyclomatic complexity)
+src/event.js (242 in cyclomatic complexity)
 test/unit/deferred.js (240 in cyclomatic complexity)
 src/ajax.js (210 in cyclomatic complexity)
 test/unit/offset.js (200 in cyclomatic complexity)
@@ -945,17 +969,16 @@ test/unit/dimensions.js (195 in cyclomatic complexity)
 src/manipulation.js (144 in cyclomatic complexity)
 test/unit/wrap.js (128 in cyclomatic complexity)
 src/core.js (116 in cyclomatic complexity)
+test/unit/basic.js (113 in cyclomatic complexity)
 test/unit/tween.js (102 in cyclomatic complexity)
-src/css.js (100 in cyclomatic complexity)
+src/css.js (91 in cyclomatic complexity)
 test/unit/callbacks.js (84 in cyclomatic complexity)
-test/unit/queue.js (81 in cyclomatic complexity)
-test/unit/support.js (74 in cyclomatic complexity)
+test/unit/queue.js (83 in cyclomatic complexity)
+test/unit/support.js (76 in cyclomatic complexity)
 src/deferred.js (74 in cyclomatic complexity)
 test/unit/animation.js (73 in cyclomatic complexity)
-test/data/testinit.js (65 in cyclomatic complexity)
-src/traversing.js (61 in cyclomatic complexity)
+test/data/testinit.js (69 in cyclomatic complexity)
 src/selector-native.js (60 in cyclomatic complexity)
-src/attributes/classes.js (60 in cyclomatic complexity)
 src/offset.js (56 in cyclomatic complexity)
 src/callbacks.js (54 in cyclomatic complexity)
 build/tasks/build.js (54 in cyclomatic complexity)
@@ -1006,6 +1029,9 @@ Andrew Plummer is mostly responsible for:
 Anne-Gaelle Colom is mostly responsible for:
      1 Gruntfile.js
 
+Anthony Ryan is mostly responsible for:
+     3 src/manipulation/wrapMap.js
+
 Anton Kovalyov is mostly responsible for:
      1 test/data/jquery-1.9.1.js
      1 src/serialize.js
@@ -1041,6 +1067,9 @@ Arthur Stolyar is mostly responsible for:
      8 test/unit/offset.js
      6 src/offset.js
 
+Aurelio De Rosa is mostly responsible for:
+    73 test/unit/core.js
+
 Bastian Buchholz is mostly responsible for:
      1 src/attributes/attr.js
 
@@ -1051,7 +1080,7 @@ Ben Alman is mostly responsible for:
     22 test/unit/ready.js
     21 test/unit/traversing.js
      9 test/data/jquery-1.9.1.js
-     6 src/traversing.js
+     5 src/traversing.js
      4 src/serialize.js
      2 src/core.js
      1 test/unit/event.js
@@ -1078,10 +1107,10 @@ Bin Xin is mostly responsible for:
 Brandon Aaron is mostly responsible for:
    174 test/data/jquery-1.9.1.js
    113 test/unit/manipulation.js
-   106 test/unit/attributes.js
    103 test/unit/offset.js
+    94 test/unit/attributes.js
     61 test/unit/event.js
-    57 test/unit/dimensions.js
+    49 test/unit/dimensions.js
     42 src/offset.js
     41 src/event.js
     40 test/unit/traversing.js
@@ -1089,7 +1118,6 @@ Brandon Aaron is mostly responsible for:
 
 Brandon Sterne is mostly responsible for:
      1 test/data/jquery-1.9.1.js
-     1 src/attributes/support.js
 
 Brian Brennan is mostly responsible for:
      7 test/unit/event.js
@@ -1115,11 +1143,9 @@ Chad Killingsworth is mostly responsible for:
 
 Charles McNulty is mostly responsible for:
     10 test/unit/manipulation.js
-     1 src/manipulation.js
 
 Chris Antaki is mostly responsible for:
     13 test/unit/manipulation.js
-     6 src/attributes/classes.js
      5 src/manipulation.js
      4 src/effects.js
      3 src/manipulation/buildFragment.js
@@ -1128,10 +1154,15 @@ Chris Antaki is mostly responsible for:
      2 src/manipulation/setGlobalEval.js
      1 src/exports/global.js
      1 src/event.js
+     1 src/ajax.js
 
 Chris Talkington is mostly responsible for:
     10 build/release/cdn.js
      2 build/release.js
+
+Christian Grete is mostly responsible for:
+    11 test/unit/core.js
+     1 src/core.js
 
 Christopher Jones is mostly responsible for:
    272 test/unit/manipulation.js
@@ -1151,6 +1182,9 @@ Colin Snover is mostly responsible for:
      6 test/unit/core.js
      6 test/unit/attributes.js
      5 test/unit/wrap.js
+
+Connor Atherton is mostly responsible for:
+    23 test/unit/core.js
 
 Corey Frang is mostly responsible for:
   5287 external/sinon/sinon-1.14.1.js
@@ -1206,14 +1240,14 @@ Danil Somsikov is mostly responsible for:
 Dave Methvin is mostly responsible for:
    592 test/unit/event.js
    332 test/data/jquery-1.9.1.js
-   310 src/event.js
+   312 src/event.js
     63 test/unit/manipulation.js
     51 test/unit/core.js
+    40 test/unit/deprecated.js
     34 test/unit/traversing.js
     32 build/release/cdn.js
+    27 test/unit/attributes.js
     24 build/tasks/dist.js
-    22 test/unit/attributes.js
-    20 test/unit/effects.js
 
 Dave Reed is mostly responsible for:
      6 test/unit/data.js
@@ -1250,7 +1284,7 @@ Elijah Manor is mostly responsible for:
      5 test/unit/css.js
 
 Erick Ruiz de Chávez is mostly responsible for:
-    81 test/unit/ajax.js
+    86 test/unit/ajax.js
     68 test/unit/attributes.js
     36 test/unit/deferred.js
      6 test/unit/callbacks.js
@@ -1265,6 +1299,9 @@ Gabriel Schulhof is mostly responsible for:
     35 test/unit/event.js
      2 src/event.js
 
+Gary Ye is mostly responsible for:
+     1 test/unit/event.js
+
 George Mauer is mostly responsible for:
     17 test/unit/ajax.js
      2 src/ajax.js
@@ -1277,7 +1314,7 @@ Gianni Alessandro Chiappetta is mostly responsible for:
 
 Gilad Peleg is mostly responsible for:
     19 src/attributes/prop.js
-    11 src/attributes/attr.js
+    10 src/attributes/attr.js
 
 Guy Bedford is mostly responsible for:
      1 src/effects/animatedSelector.js
@@ -1315,16 +1352,16 @@ Jared Grippe is mostly responsible for:
      1 src/core.js
 
 Jason Bedard is mostly responsible for:
-    24 test/unit/data.js
-    15 test/unit/manipulation.js
-    10 src/attributes/classes.js
-     8 src/manipulation.js
-     8 src/data/Data.js
+    30 test/unit/data.js
+    20 src/data/Data.js
+    17 test/unit/manipulation.js
+    11 src/manipulation.js
+     5 test/unit/event.js
      4 src/event.js
-     4 src/css.js
+     4 src/css/showHide.js
+     4 src/attributes/classes.js
      2 src/data/var/acceptData.js
      2 src/attributes/val.js
-     1 src/data.js
 
 Jason Merino is mostly responsible for:
      1 src/css.js
@@ -1352,11 +1389,16 @@ Jephte Clain is mostly responsible for:
      3 src/exports/global.js
 
 Jeremy Dunck is mostly responsible for:
-     5 src/attributes/classes.js
+     4 src/attributes/classes.js
 
 Jess Thrysoee is mostly responsible for:
      1 test/data/jquery-1.9.1.js
      1 src/ajax.js
+
+Joelle Fleurantin is mostly responsible for:
+    10 src/attributes/prop.js
+     7 test/unit/attributes.js
+     1 test/unit/offset.js
 
 John Firebaugh is mostly responsible for:
      1 test/unit/event.js
@@ -1380,7 +1422,7 @@ John Resig is mostly responsible for:
    155 src/core.js
     97 test/unit/data.js
     87 src/event.js
-    69 test/unit/ajax.js
+    73 test/unit/ajax.js
 
 Jonathan Sampson is mostly responsible for:
      6 src/manipulation/support.js
@@ -1391,9 +1433,9 @@ Jordan Boesch is mostly responsible for:
      4 src/core.js
 
 Julian Aubourg is mostly responsible for:
-  1172 test/unit/ajax.js
+  1170 test/unit/ajax.js
    678 test/data/jquery-1.9.1.js
-   375 src/ajax.js
+   372 src/ajax.js
    287 test/unit/deferred.js
    230 test/unit/callbacks.js
     87 src/deferred.js
@@ -1448,6 +1490,9 @@ Li Xudong is mostly responsible for:
 Lihan Li is mostly responsible for:
      2 test/unit/css.js
 
+Liza Ramo is mostly responsible for:
+    15 test/unit/core.js
+
 Louis-Rémi Babé is mostly responsible for:
     56 test/unit/manipulation.js
     37 test/unit/effects.js
@@ -1480,6 +1525,7 @@ Mark Raddatz is mostly responsible for:
 
 Martin Naumann is mostly responsible for:
      5 src/css.js
+     1 build/tasks/build.js
 
 Mathias Bynens is mostly responsible for:
      2 test/data/jquery-1.9.1.js
@@ -1497,16 +1543,16 @@ Michael Monteleone is mostly responsible for:
      6 test/unit/manipulation.js
 
 Michał Gołębiowski is mostly responsible for:
+   282 test/unit/basic.js
    214 external/qunit/qunit.js
-   169 test/unit/event.js
-   150 test/unit/support.js
+   171 test/unit/event.js
+   130 test/unit/support.js
    121 test/unit/css.js
     97 test/integration/data/gh-1764-fullscreen.js
     95 test/unit/wrap.js
     74 external/requirejs/require.js
-    67 src/css/support.js
-    34 Gruntfile.js
-    31 src/manipulation.js
+    51 Gruntfile.js
+    50 src/css/support.js
 
 Mike Alsup is mostly responsible for:
      1 test/unit/ajax.js
@@ -1515,7 +1561,7 @@ Mike Alsup is mostly responsible for:
 
 Mike Sherov is mostly responsible for:
    201 test/data/jquery-1.9.1.js
-   113 src/css.js
+   110 src/css.js
     96 test/unit/css.js
     66 test/unit/dimensions.js
     54 test/unit/effects.js
@@ -1523,7 +1569,7 @@ Mike Sherov is mostly responsible for:
     24 test/unit/core.js
     18 test/unit/manipulation.js
     16 test/unit/offset.js
-    14 test/data/testinit.js
+    13 test/data/testinit.js
 
 Mike Sidorov is mostly responsible for:
      3 src/data.js
@@ -1555,14 +1601,14 @@ Nowres Rafid is mostly responsible for:
 
 Oleg Gaidarenko is mostly responsible for:
   4464 test/data/jquery-1.9.1.js
-   857 test/unit/manipulation.js
-   712 test/unit/event.js
-   671 test/unit/ajax.js
+   855 test/unit/manipulation.js
+   802 test/unit/ajax.js
+   706 test/unit/event.js
    582 test/unit/effects.js
-   579 test/unit/core.js
-   531 test/unit/attributes.js
+   573 test/unit/core.js
+   519 test/unit/attributes.js
    412 test/unit/traversing.js
-   396 test/unit/css.js
+   393 test/unit/css.js
    385 test/unit/selector.js
 
 Paul Irish is mostly responsible for:
@@ -1580,7 +1626,7 @@ Paul Ramos is mostly responsible for:
      1 src/core/parseHTML.js
 
 Richard D. Worth is mostly responsible for:
-     8 test/unit/css.js
+     7 test/unit/css.js
 
 Richard Gibson is mostly responsible for:
   1224 external/qunit/qunit.js
@@ -1589,10 +1635,10 @@ Richard Gibson is mostly responsible for:
    368 test/unit/manipulation.js
    355 test/unit/effects.js
    169 src/deferred.js
-   129 src/event.js
+   129 test/unit/css.js
    129 src/ajax.js
+   128 src/event.js
    110 test/unit/event.js
-   110 test/unit/css.js
 
 Richard McDaniel is mostly responsible for:
      6 test/unit/offset.js
@@ -1601,14 +1647,14 @@ Richard McDaniel is mostly responsible for:
 Rick Waldron is mostly responsible for:
    199 test/unit/data.js
    176 test/unit/core.js
-   136 test/unit/event.js
    130 test/unit/manipulation.js
+   129 test/unit/event.js
    111 test/data/jquery-1.9.1.js
     69 test/unit/attributes.js
     36 test/unit/effects.js
-    33 src/data/Data.js
     30 src/core.js
     26 test/unit/css.js
+    25 test/unit/ajax.js
 
 Robert Katić is mostly responsible for:
     24 test/unit/event.js
@@ -1652,6 +1698,9 @@ Scott González is mostly responsible for:
      2 src/css.js
      1 test/unit/effects.js
 
+Sean Henderson is mostly responsible for:
+     2 src/manipulation.js
+
 Sebastian Burkhard is mostly responsible for:
      1 test/unit/core.js
      1 src/core.js
@@ -1685,23 +1734,23 @@ Thomas Tortorini is mostly responsible for:
     49 src/css/adjustCSS.js
     44 test/unit/css.js
     43 test/unit/effects.js
+    21 src/attributes/classes.js
     15 external/qunit-assert-step/qunit-assert-step.js
      9 test/unit/core.js
      9 src/core.js
      7 src/var/rcssNum.js
      6 src/css/var/getStyles.js
      6 src/css.js
-     5 src/effects/Tween.js
 
 Timmy Willison is mostly responsible for:
-  1648 external/sizzle/dist/sizzle.js
+  1644 external/sizzle/dist/sizzle.js
   1439 external/requirejs/require.js
   1001 external/qunit/qunit.js
-   246 test/unit/attributes.js
+   250 test/unit/attributes.js
    222 test/data/jquery-1.9.1.js
    202 test/unit/effects.js
-   185 build/tasks/build.js
-   156 test/unit/core.js
+   184 build/tasks/build.js
+   157 test/unit/core.js
    141 test/unit/event.js
    116 src/manipulation.js
 
@@ -1784,4 +1833,4 @@ tsinha is mostly responsible for:
 
 The extensions below were found in the repository history (extensions used
 during statistical analysis are marked):
-cgi xml bat php md markdown yml html [js] json sh map css txt xsl pl pm 
+* bat cgi css html [js] json map markdown md php pl pm sh txt xml xsl yml 
