@@ -1,4 +1,4 @@
-This document defines a list of some frequently asked questions from users of gitinspector. If you can't find your question in this list, there might very well be an [issue available](https://github.com/ejwa/gitinspector/issues) in the issue tracker that discusses it.
+This document defines a list of some frequently asked questions from users of gitinspector. If you can't find your question in this list, there might very well be an [issue available](https://github.com/ejwa/gitinspector/issues) in the issue tracker that discusses it. The oldest questions added to this list are at the top.
 
 ----
 
@@ -38,3 +38,9 @@ A: This usually means that your terminal has an incompatible encoding configured
 **Q: When generating a HTML page with the -r flag, the number of minor authors in the responsibilities view does not equal the number of minor authors in the blame view. In fact, there are less minor authors in the responsibilities view. Strange things happen when generating text and HTML output also; some authors responsibilities are never shown at all. How is this possible?**
 
 A: Because the responsibilities view filters out any authors that only have lines inside comments. The responsibilities view calculates responsibilities by ELOC (Estimated-Lines-Of-Code). You can, in fact, even get a major author filtered out and not even shown if that author only has lines inside comments.
+
+----
+
+**Q: When running gitinspector, there are authors missing from the report output that I am absolutely positive should be included. Why are they not being added as part of the statistical report?**
+
+A: Gitinspector is full of features and does a lot of things in order to remove data from reports that it considers *"useless"*. One of the things gitinspector does on each exection is to filter out commits from the statistics based on file extension (suffix) and content. If your authors are not showing up, they have probably not committed any files or data that gitinspector considers valid. By default, gitinspector only considers the file extensions *"java,c,cc,cpp,h,hh,hpp,py,glsl,rb,js,sql"*. Use "-l" to see what file extensions are used and detected by gitinspector. Use "-f" to modify the list of scanned/included file extensions. Make sure to read through the complete [Documentation](https://github.com/ejwa/gitinspector/wiki/Documentation) and learn about the configuration options provided. As gitinspector only considers source code, binary data is never included in statistics. Consequently, pure binary commits are never counted.
