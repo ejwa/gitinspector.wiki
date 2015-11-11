@@ -23,7 +23,7 @@ The gitinspector script itself accepts a number of options that modifies it's be
 | -H, --hard[=BOOL] || Track rows and look for duplicates harder. In essence, this passes additional *-C* (and *-M*) options to the git executable. |
 | -l, --list-file-types[=BOOL] || List all the file extensions available in the current branch of the repository. This can be very useful when you want to check what extensions are available in the repository. These can later be passed to gitinspector using the *-f* or *--file-types* options. |
 | -L, --localize-output[=BOOL] | **> 0.3.0** | By default; the generated statistics are always in English. This flag localizes the generated output to the selected system language if a translation is available. |
-| -m, --metrics[=BOOL] || Include checks for certain metrics during the analysis of commits. |
+| -m, --metrics[=BOOL] || Include checks for certain metrics during the analysis of commits. Metrics can be considered in a number of languages. Please refer to [Supported languages](#supported-languages) for more information. |
 | -r, --responsibilities[=BOOL] || Show which files the different authors seem most responsible for. |
 | --since=DATE | **> 0.2.1** | Show statistics for commits more recent than a specific date. The date format is in approxidate; the same as the format used in git itself. |
 | -T, --timeline[=BOOL] || Show commit timeline, including author names. the timeline shows a statistical analysis where the amount of changes is calculated in relation to all other changes made by all other authors a specific month. Using the *-w* option, it is possible to get this output specified in weeks instead.  |
@@ -69,6 +69,33 @@ Sometimes, sub-string matching (as described above) is simply not enough. Theref
   * <code>gitinspector -x "author:\^(?!(John Smith))"</code>&nbsp;&nbsp;Only show statistics from author *"John Smith"*.
   * <code>gitinspector -x "author:\^(?!([A-C]))"</code>&nbsp;&nbsp;Only show statistics from authors starting with the letters *"A/B/C"*.
   * <code>gitinspector -x "email:.com$"</code>&nbsp;&nbsp;Filter out statistics from all email addresses ending with *".com"*.
+
+## Supported languages
+While gitinspector can include any textual data in reports by just specifying file extensions with *"-f"*, it only supports a given number of languages when calculating comments and metrics. As of the current version, these are the currently supported languages and file extensions:
+
+| Language | Comments | Metrics | File extensions | Included in analysis by default |
+|---|---|---|---|---|
+| ADA | Yes | No | ada, adb, ads | No |
+| C | Yes | Yes | c, h | Yes |
+| C++ | Yes | Yes | cc, h, hh, hpp | Yes |
+| C# | Yes | Yes | cs | No |
+| GNU Gettext | Yes | No | po, pot | No |
+| Haskell | Yes | No | hs | No |
+| HTML | Yes | No | html | No |
+| Java | Yes | Yes | java | Yes |
+| JavaScript | Yes | Yes | js | Yes |
+| LaTeX | Yes | No | tex | No |
+| OCaml | Yes | No | ml, mli | No |
+| OpenGL Shading Language | Yes | No | glsl | Yes |
+| Perl | Yes | No | pl | No |
+| PHP | Yes | No | php | No |
+| Python | Yes | Yes | py | Yes |
+| Ruby | Yes | No | rb | Yes |
+| Scala | Yes | No | scala | No |
+| SQL | Yes | No | sql | Yes |
+| XML | Yes | No | xml, jspx | No |
+
+If you are missing support for a language, patches or pull requests are highly welcome. Adding support for comments or metrics is very easy and briefly described in issue [#59](/ejwa/gitinspector/issues/59).
 
 ## Using git config to configure gitinspector (new since 0.3.0)
 Options in gitinspector can be set using git config. Consequently, it is possible to configure gitinspector behavior globally (in all git repositories) or locally (in a specific git repository). It also means that settings will be permanently stored. All the long options that can be given to gitinspector can also be configure via git config (and take the same arguments).
