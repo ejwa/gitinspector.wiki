@@ -2,8 +2,8 @@ This document defines a list of some frequently asked questions from users of gi
 
 ----
 
-**Q: In our project, someone accidently used two different e-mail
-addresses when commiting and now we have duplicates for the same user shown by the generated gitinspector statistics.**
+**Q: In our project, someone accidentally used two different e-mail
+addresses when committing and now we have duplicates for the same user shown by the generated gitinspector statistics.**
 
 A: This can easily happen. Luckily, git itself (not gitinspector) offers a solution via the use of a '.mailmap' file. See https://www.kernel.org/pub/software/scm/git/docs/git-shortlog.html#_mapping_authors for more information.
 
@@ -43,4 +43,4 @@ A: Because the responsibilities view filters out any authors that only have line
 
 **Q: When running gitinspector, there are authors missing from the report output that I am absolutely positive should be included. Why are they not being added as part of the statistical report?**
 
-A: Gitinspector is full of features and does a lot of things in order to remove data from reports that it considers *"useless"*. One of the things gitinspector does on each exection is to filter out commits from the statistics based on file extension (suffix) and content. If your authors are not showing up, they have probably not committed any files or data that gitinspector considers valid. By default, gitinspector only considers the file extensions *"java,c,cc,cpp,h,hh,hpp,py,glsl,rb,js,sql"*. Use "-l" to see what file extensions are used and detected by gitinspector. Use "-f" to modify the list of scanned/included file extensions. Make sure to read through the complete [Documentation](https://github.com/ejwa/gitinspector/wiki/Documentation) and learn about the configuration options provided. As gitinspector only considers source code, binary data is never included in statistics. Consequently, pure binary commits are never counted.
+A: Gitinspector is full of features and does a lot of things in order to remove data from reports that it considers *"useless"*. One of the things gitinspector does on each execution is to filter out commits from the statistics based on file extension (suffix) and content. If your authors are not showing up, they have probably not committed any files or data that gitinspector considers valid. By default, gitinspector only considers the file extensions *"java,c,cc,cpp,h,hh,hpp,py,glsl,rb,js,sql"*. Use "-l" to see what file extensions are used and detected by gitinspector. Use "-f" to modify the list of scanned/included file extensions. Make sure to read through the complete [Documentation](https://github.com/ejwa/gitinspector/wiki/Documentation) and learn about the configuration options provided. As gitinspector only considers source code, binary data is never included in statistics. Consequently, pure binary commits are never counted.
