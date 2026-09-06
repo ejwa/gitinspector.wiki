@@ -16,22 +16,24 @@ The gitinspector script itself accepts a number of options that modifies it's be
 
 ### Below is a table of the available options and their compatibility
 
+The versions in the availability column are inclusive: *>= 0.2.0* means the option exists from 0.2.0 onwards, and *<= 0.3.1* means it existed up to and including 0.3.1. An empty cell means the option has been there in every release.
+
 | Option | Availability | Description |
 |---|:-:|---|
-| -c,--checkout-missing[=BOOL] | **< 0.4.0** | By default, gitinspector will just print out missing files in a list and skip the inclusion of certain statistics from those files. With this option, gitinspector will try to checkout any missing files before computing statistics. |
+| -c,--checkout-missing[=BOOL] | **<= 0.3.1** | By default, gitinspector will just print out missing files in a list and skip the inclusion of certain statistics from those files. With this option, gitinspector will try to checkout any missing files before computing statistics. |
 | -f, --file-types=EXTENSIONS || A comma separated list of file extensions to include when computing statistics. The default file extensions used are: *java,c,cc,cpp,h,hh,hpp,py,glsl,rb,js,sql,go* *(go is new since 0.5.0)*.<br><br>*(New since 0.4.2):*<br>Specifying a single '\*' asterisk character includes files with no extension. Specifying two consecutive '\*\*' asterisk characters includes all files regardless of extension. |
-| -F, --format=FORMAT | **> 0.2.0** | Defines in which format output should be generated; the default format is *"text"* and the available formats are: *html,htmlembedded,json,text,xml*. Refer to [Output Formats](#supported-output-formats-new-since-020) section for more information about each format available. |
-| --grading[=BOOL] | **> 0.2.0** | Show statistics and information in a way that is formatted for grading of student project; this is the same as supplying *-HlmrTw*. |
+| -F, --format=FORMAT | **>= 0.2.0** | Defines in which format output should be generated; the default format is *"text"* and the available formats are: *html,htmlembedded,json,text,xml*. Refer to [Output Formats](#supported-output-formats-new-since-020) section for more information about each format available. |
+| --grading[=BOOL] | **>= 0.2.0** | Show statistics and information in a way that is formatted for grading of student project; this is the same as supplying *-HlmrTw*. |
 | -H, --hard[=BOOL] || Track lines and look for duplicates harder. In essence, this passes additional *-C* (and *-M*) options to the git executable. |
 | -l, --list-file-types[=BOOL] || List all the file extensions available in the current branch of the repository. This can be very useful when you want to check what extensions are available in the repository. These can later be passed to gitinspector using the *-f* or *--file-types* options. |
-| -L, --localize-output[=BOOL] | **> 0.3.0** | By default; the generated statistics are always in English. This flag localizes the generated output to the selected system language if a translation is available. |
+| -L, --localize-output[=BOOL] | **>= 0.3.0** | By default; the generated statistics are always in English. This flag localizes the generated output to the selected system language if a translation is available. |
 | -m, --metrics[=BOOL] || Include checks for certain metrics during the analysis of commits. Metrics can be considered in a number of languages. Please refer to [Supported languages](#supported-languages) for more information. |
 | -M, --forcemonths[=BOOL] | **>= 0.5.0** | Show statistics in months as well as in weeks when *-w* is used. The blame output then gets both a monthly and a weekly age column, and the timeline is printed both monthly and weekly. |
 | -r, --responsibilities[=BOOL] || Show which files the different authors seem most responsible for. |
-| --since=DATE | **> 0.2.1** | Show statistics for commits more recent than a specific date. The date format is in approxidate; the same as the format used in git itself. |
+| --since=DATE | **>= 0.2.1** | Show statistics for commits more recent than a specific date. The date format is in approxidate; the same as the format used in git itself. |
 | -T, --timeline[=BOOL] || Show commit timeline, including author names. the timeline shows a statistical analysis where the amount of changes is calculated in relation to all other changes made by all other authors a specific month. Using the *-w* option, it is possible to get this output specified in weeks instead.  |
-| --until=DATE | **> 0.2.1** | Show statistics for commits older than a specific date. The date format is in approxidate; the same as the format used in git itself. |
-| --tda367 | **< 0.2.0** | Show statistics and information in a way that is formatted for the course TDA367/DIT211; this parameter equals *-lmrTw*. |
+| --until=DATE | **>= 0.2.1** | Show statistics for commits older than a specific date. The date format is in approxidate; the same as the format used in git itself. |
+| --tda367 | **<= 0.1.0** | Show statistics and information in a way that is formatted for the course TDA367/DIT211; this parameter equals *-lmrTw*. |
 | -w, --weeks[=BOOL] || Show all statistical information in weeks instead of in months. |
 | -x, --exclude=PATTERN || An exclusion filtering expression describing file paths, revisions, revisions with certain commit messages, author names or author emails that should be excluded from the statistics. Works in the same manner as an inverted grep, meaning that any matched expressions will be excluded from the generated statistics. Refer to the [Filtering](#filtering) section about possible expressions. Can be specified multiple times. *(New since 0.3.0: Support for regular expressions.)* ||
 | -h, --help || Display this help and exit. |
