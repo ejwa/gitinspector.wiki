@@ -21,7 +21,7 @@ The versions in the availability column are inclusive: *>= 0.2.0* means the opti
 | Option | Availability | Description |
 |---|:-:|---|
 | -c,--checkout-missing[=BOOL] | **<= 0.3.1** | By default, gitinspector will just print out missing files in a list and skip the inclusion of certain statistics from those files. With this option, gitinspector will try to checkout any missing files before computing statistics. |
-| -f, --file-types=EXTENSIONS || A comma separated list of file extensions to include when computing statistics. The default file extensions used are: *java,c,cc,cpp,h,hh,hpp,py,glsl,rb,js,sql,go* *(go is new since 0.5.0)*.<br><br>*(New since 0.4.2):*<br>Specifying a single '\*' asterisk character includes files with no extension. Specifying two consecutive '\*\*' asterisk characters includes all files regardless of extension. |
+| -f, --file-types=EXTENSIONS || A comma separated list of file extensions to include when computing statistics. The default file extensions used are: *java,c,cc,cpp,h,hh,hpp,py,glsl,rb,js,sql,go,swift* *(go and swift are new since 0.5.0)*.<br><br>*(New since 0.4.2):*<br>Specifying a single '\*' asterisk character includes files with no extension. Specifying two consecutive '\*\*' asterisk characters includes all files regardless of extension. |
 | -F, --format=FORMAT | **>= 0.2.0** | Defines in which format output should be generated; the default format is *"text"* and the available formats are: *html,htmlembedded,json,text,xml*. Refer to [Output Formats](#supported-output-formats-new-since-020) section for more information about each format available. |
 | --grading[=BOOL] | **>= 0.2.0** | Show statistics and information in a way that is formatted for grading of student project; this is the same as supplying *-HlmrTw*. |
 | -H, --hard[=BOOL] || Track lines and look for duplicates harder. In essence, this passes additional *-C* (and *-M*) options to the git executable. |
@@ -106,6 +106,7 @@ While gitinspector can include any textual data in reports by just specifying fi
 | Rust *(new since 0.5.0)* | Yes | No | rs, rlib | No |
 | Scala | Yes | No | scala | No |
 | SQL | Yes | No | sql | Yes |
+| Swift *(new since 0.5.0)* | Yes | Yes | swift | Yes |
 | TypeScript *(new since 0.5.0)* | Yes | No | ts, tsx | No |
 | XML | Yes | No | xml, jspx | No |
 
