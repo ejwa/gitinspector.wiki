@@ -6,15 +6,25 @@ Contact the the current maintainer and inform that person about the documentatio
 ## Contributing new translations
 Currently, gitinspector supports the following languages:
   * Chinese
+  * Dutch
   * English
   * French
   * German
   * Italian
+  * Korean
   * Polish
+  * Russian
   * Spanish
   * Swedish
 
 If you have good language skills in any unsupported language, you can help with translation of gitinspector to that language. The best way is to simply open a new issue of type "Translation" and tell us about the translation you want to add. If accepted, you will be become an official contributor to the project. Whenever the translation needs updating; someone will re-open the issue and you will be informed if any updates are needed.
+
+The translations live in *gitinspector/translations*. The template *messages.pot* is generated from the sources with the *xgettext* command noted in its header, each language has a *messages_xx.po* catalog, and the compiled *messages_xx.mo* files next to them are what gitinspector loads at run time. To update a catalog after the sources changed, merge the template into it and compile it again:
+
+<code>msgmerge --no-wrap -w 140 --update messages_xx.po messages.pot</code><br>
+<code>msgfmt --statistics -o messages_xx.mo messages_xx.po</code>
+
+Entries that *msgmerge* marks as fuzzy need a look from the translator before the flag is removed, since fuzzy entries are left out of the compiled catalog.
 
 ## Contributing bug fixes and/or new features
 If you are a developer and want to contribute code to gitinspector, the best  approach is to post patches in the issue tracker or submit a pull request. When the patch or request is accepted; it will be committed under your name to the master branch of the project by one of the developers. Before you start working on a substantial changes, it might be a good idea to start an issue about it to make sure that the maintainer or somebody else isn't already working on the same thing.
@@ -24,6 +34,16 @@ Submitted pull requests should generally be rebased onto the master branch, unle
 If you really want to contribute to gitinspector but can't think of anything to do, you should check out the [list of open issues](https://github.com/ejwa/gitinspector/issues). Just drop a message in an issue to inform the maintainer that you want to work on that issue and he will assign it to you. All the accepted issues that have not yet been started by anyone are up for grabs.
 
 If your work is substantial enough; we might eventually add you to the project as an official code contributor. Consequently; this means that you also get access the the git repository and can push changes on your own.
+
+### Python versions
+gitinspector keeps working on Python 2.7 as well as on the Python 3 versions listed in [docs/REQUIREMENTS.txt](https://github.com/ejwa/gitinspector/blob/master/docs/REQUIREMENTS.txt), currently 3.5 and later. Contributed code must run on both lines, so avoid syntax and library features that only one of them offers; the same file describes the practices the existing code follows.
+
+### Running the tests
+The tests live in the *tests* directory and run with the unittest module that ships with Python:
+
+<code>python -m unittest discover -s tests -t .</code>
+
+Most of them build a small git repository in a temporary directory through *tests/harness.py*, with chosen authors, dates, branches and merges, and then run the changes and blame analyses on it. This is also the easiest way to reproduce a reported problem: write a test that builds a repository showing the behaviour, watch it fail, and fix the code until it passes. Please add such a test with every bug fix or feature that touches the analysis.
 
 ### What to consider when writing code for new statistics
 When coming up with a new code statistic or code metric to add to gitinspector, always consider the original (and main) use case of gitinspector; *the grading of student projects*. Is the statistics or metric you are about to add of any use when evaluating the performance of an author? If it's not, then it's probably not worth adding and won't be accepted into the code base. A good statistic is a statistic that can be used when evaluating someone.
