@@ -11,6 +11,8 @@ The program can be executed using two different methods.
 
 Several repositories can be given at once *(new since 0.5.0)*. Their statistics are then merged into one unified report.
 
+The report always covers the currently checked out branch of a repository, and names it in its header *(new since 0.5.0)*. When the repository has a detached HEAD, the commit is named instead. In the JSON output the branch is found under *branch* (or *branches* for several repositories), and in the XML output as the *branch* attribute of each *repository* element.
+
 ## The gitinspector options
 The gitinspector script itself accepts a number of options that modifies it's behavior and how statistics are generated. It is possible to get a brief explanation of all available options by supplying **-h** or **--help** when running the program. *Boolean arguments can only be given to long options.*
 
