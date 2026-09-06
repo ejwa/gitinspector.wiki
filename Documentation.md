@@ -32,7 +32,7 @@ The versions in the availability column are inclusive: *>= 0.2.0* means the opti
 | -r, --responsibilities[=BOOL] || Show which files the different authors seem most responsible for. |
 | --since=DATE | **>= 0.2.1** | Show statistics for commits more recent than a specific date. The date format is in approxidate; the same as the format used in git itself. |
 | -T, --timeline[=BOOL] || Show commit timeline, including author names. the timeline shows a statistical analysis where the amount of changes is calculated in relation to all other changes made by all other authors a specific month. Using the *-w* option, it is possible to get this output specified in weeks instead.  |
-| --until=DATE | **>= 0.2.1** | Show statistics for commits older than a specific date. The date format is in approxidate; the same as the format used in git itself. |
+| --until=DATE | **>= 0.2.1** | Show statistics for commits made up to a specific date. The date format is in approxidate; the same as the format used in git itself. |
 | --tda367 | **<= 0.1.0** | Show statistics and information in a way that is formatted for the course TDA367/DIT211; this parameter equals *-lmrTw*. |
 | -w, --weeks[=BOOL] || Show all statistical information in weeks instead of in months. |
 | -x, --exclude=PATTERN || An exclusion filtering expression describing file paths, revisions, revisions with certain commit messages, author names or author emails that should be excluded from the statistics. Works in the same manner as an inverted grep, meaning that any matched expressions will be excluded from the generated statistics. Refer to the [Filtering](#filtering) section about possible expressions. Can be specified multiple times. *(New since 0.3.0: Support for regular expressions.)* ||
