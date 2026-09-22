@@ -90,6 +90,10 @@ Sometimes, sub-string matching (as described above) is simply not enough. Theref
   * <code>gitinspector -x "author:\^(?!([A-C]))"</code>&nbsp;&nbsp;Only show statistics from authors starting with the letters *"A/B/C"*.
   * <code>gitinspector -x "email:.com$"</code>&nbsp;&nbsp;Filter out statistics from all email addresses ending with *".com"*.
 
+The same works for file paths, which limits the statistics to one or more sub directories of a repository;
+  * <code>gitinspector -x "\^(?!(subdir/))"</code>&nbsp;&nbsp;Only show statistics from files in the directory *"subdir"*.
+  * <code>gitinspector -x "\^(?!(src/|lib/))"</code>&nbsp;&nbsp;Only show statistics from files in the directories *"src"* and *"lib"*.
+
 ## Supported languages
 While gitinspector can include any textual data in reports by just specifying file extensions with *"-f"*, it only supports a given number of languages when calculating comments and metrics. As of the current version, these are the currently supported languages and file extensions:
 
