@@ -11,7 +11,22 @@ The program can be executed using two different methods.
 
 Several repositories can be given at once *(new since 0.5.0)*. Their statistics are then merged into one unified report.
 
-The report always covers the currently checked out branch of a repository, and names it in its header *(new since 0.5.0)*. When the repository has a detached HEAD, the commit is named instead. In the JSON output the branch is found under *branch* (or *branches* for several repositories), and in the XML output as the *branch* attribute of each *repository* element.
+Unless told otherwise, the report covers the currently checked out branch of a repository, and names it in its header *(new since 0.5.0)*. When the repository has a detached HEAD, the commit is named instead. In the JSON output the branch is found under *branch* (or *branches* for several repositories), and in the XML output as the *branch* attribute of each *repository* element.
+
+### Analyzing a branch (new since 0.5.2)
+Append a colon and a branch name to a repository to analyze that branch instead of the checked out one:
+
+<code>gitinspector.py [OPTION]... [GIT REPOSITORY]:[BRANCH]...</code>
+
+The branch is read straight from the repository, so nothing is checked out and the working tree is left alone. A repository that is a URL is cloned on that branch, and a branch that does not exist there ends the run with git's own error.
+
+A few things to know:
+  * The colon is only taken as a branch separator when the text before it can be a repository. Drive letters (<code>C:\repo</code>), the port of a URL (<code>ssh://host:22/repo.git</code>) and a path that really exists with a colon in its name are used as given.
+  * A branch that does not exist in a local repository is reported as an error before anything is analyzed.
+  * Give a repository once. Giving it again with another branch merges both histories as if they were separate repositories, so the commits the branches share are counted twice.
+  * In a URL a colon in the path, such as <code>https://host/a:b/repo.git</code>, is taken as the start of a branch name.
+  * *--since* and *--until* bound the history of the given branch. With *rev:REV* as bound the revision must be a commit on that branch, otherwise it is reported as an error.
+  * Without a branch after the repository, *--until=rev:BRANCH* still makes the history end at that branch, but the header keeps naming the checked out branch. Prefer the *REPOSITORY:BRANCH* form.
 
 ## The gitinspector options
 The gitinspector script itself accepts a number of options that modifies it's behavior and how statistics are generated. It is possible to get a brief explanation of all available options by supplying **-h** or **--help** when running the program. *Boolean arguments can only be given to long options.*
@@ -32,9 +47,9 @@ The versions in the availability column are inclusive: *>= 0.2.0* means the opti
 | -m, --metrics[=BOOL] || Include checks for certain metrics during the analysis of commits. Metrics can be considered in a number of languages. Please refer to [Supported languages](#supported-languages) for more information. |
 | -M, --forcemonths[=BOOL] | **>= 0.5.0** | Show statistics in months as well as in weeks when *-w* is used. The blame output then gets both a monthly and a weekly age column, and the timeline is printed both monthly and weekly. |
 | -r, --responsibilities[=BOOL] || Show which files the different authors seem most responsible for. |
-| --since=DATE | **>= 0.2.1** | Show statistics for commits more recent than a specific date. The date format is in approxidate; the same as the format used in git itself. |
+| --since=DATE\|rev:REV | **>= 0.2.1** | Show statistics for commits more recent than a specific date. The date format is in approxidate; the same as the format used in git itself. *(New since 0.5.2):* Given as *rev:REV*, where REV is a commit hash, tag or branch, the statistics start at that revision and include it. |
 | -T, --timeline[=BOOL] || Show commit timeline, including author names. the timeline shows a statistical analysis where the amount of changes is calculated in relation to all other changes made by all other authors a specific month. Using the *-w* option, it is possible to get this output specified in weeks instead.  |
-| --until=DATE | **>= 0.2.1** | Show statistics for commits made up to a specific date. The date format is in approxidate; the same as the format used in git itself. |
+| --until=DATE\|rev:REV | **>= 0.2.1** | Show statistics for commits made up to a specific date. The date format is in approxidate; the same as the format used in git itself. *(New since 0.5.2):* Given as *rev:REV* the statistics end at that revision and include it. A *--since* that lies after *--until* is reported as an error. |
 | --tda367 | **<= 0.1.0** | Show statistics and information in a way that is formatted for the course TDA367/DIT211; this parameter equals *-lmrTw*. |
 | -w, --weeks[=BOOL] || Show all statistical information in weeks instead of in months. |
 | -x, --exclude=PATTERN || An exclusion filtering expression describing file paths, revisions, revisions with certain commit messages, author names or author emails that should be excluded from the statistics. Works in the same manner as an inverted grep, meaning that any matched expressions will be excluded from the generated statistics. Refer to the [Filtering](#filtering) section about possible expressions. Can be specified multiple times. *(New since 0.3.0: Support for regular expressions.)* ||
